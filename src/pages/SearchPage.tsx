@@ -190,6 +190,7 @@ export function SearchPage() {
         title="Search Recipes, Calculators, Guides & Ingredients"
         description="Search across CRAVE & COOK recipes, ingredients, 25 categories, 30 food calculators, 15 cooking guides, articles, and food knowledge."
         canonicalPath="/search"
+        noIndex
       />
 
       <Breadcrumbs items={[{label: 'Search'}]} />

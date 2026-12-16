@@ -3,6 +3,7 @@ import fs from 'fs';
 import path from 'path';
 import {fileURLToPath} from 'url';
 import dotenv from 'dotenv';
+import {generateRobotsTxt, generateSitemapXml} from './src/utils/sitemap';
 
 dotenv.config();
 
@@ -50,6 +51,21 @@ async function startServer() {
   // Health endpoint
   app.get('/api/health', (_req, res) => {
     res.json({status: 'ok', brand: 'CRAVE & COOK'});
+  });
+
+  // Dynamic XML Sitemap & robots.txt (always served before Vite/SPA fallback)
+  app.get('/sitemap.xml', (_req, res) => {
+    res.status(200);
+    res.setHeader('Content-Type', 'application/xml; charset=utf-8');
+    res.setHeader('Cache-Control', 'public, max-age=0, must-revalidate');
+    res.send(generateSitemapXml());
+  });
+
+  app.get('/robots.txt', (_req, res) => {
+    res.status(200);
+    res.setHeader('Content-Type', 'text/plain; charset=utf-8');
+    res.setHeader('Cache-Control', 'public, max-age=3600');
+    res.send(generateRobotsTxt());
   });
 
   // Real Newsletter Subscription Storage Endpoint

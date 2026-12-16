@@ -16,6 +16,7 @@ export function FavouritesPage() {
         title="Saved Favourite Recipes"
         description="Your personally bookmarked recipes saved locally on CRAVE & COOK."
         canonicalPath="/favourites"
+        noIndex
       />
 
       <Breadcrumbs items={[{label: 'Favourites'}]} />

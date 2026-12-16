@@ -5,6 +5,7 @@ interface SeoHeadProps {
   description: string;
   canonicalPath?: string;
   ogType?: 'website' | 'article';
+  noIndex?: boolean;
   schema?: Record<string, unknown> | Record<string, unknown>[];
 }
 
@@ -13,6 +14,7 @@ export function SeoHead({
   description,
   canonicalPath,
   ogType = 'website',
+  noIndex = false,
   schema,
 }: SeoHeadProps) {
   useEffect(() => {
@@ -30,14 +32,19 @@ export function SeoHead({
     };
 
     setMeta('meta[name="description"]', 'name', 'description', description);
+    setMeta('meta[name="robots"]', 'name', 'robots', noIndex ? 'noindex, follow' : 'index, follow');
     setMeta('meta[property="og:title"]', 'property', 'og:title', fullTitle);
     setMeta('meta[property="og:description"]', 'property', 'og:description', description);
     setMeta('meta[property="og:type"]', 'property', 'og:type', ogType);
     setMeta('meta[name="twitter:title"]', 'name', 'twitter:title', fullTitle);
     setMeta('meta[name="twitter:description"]', 'name', 'twitter:description', description);
 
-    const origin = window.location.origin;
-    const url = `${origin}${canonicalPath ?? window.location.pathname}`;
+    const origin = window.location.hostname.endsWith('craveandcook.online')
+      ? 'https://craveandcook.online'
+      : window.location.origin;
+    const rawPath = canonicalPath ?? window.location.pathname;
+    const normalizedPath = rawPath === '/' ? '/' : rawPath.replace(/\/+$/, '');
+    const url = `${origin}${normalizedPath}`;
 
     setMeta('meta[property="og:url"]', 'property', 'og:url', url);
 
@@ -75,7 +82,7 @@ export function SeoHead({
     } else if (scriptEl) {
       scriptEl.remove();
     }
-  }, [title, description, canonicalPath, ogType, schema]);
+  }, [title, description, canonicalPath, ogType, noIndex, schema]);
 
   return null;
 }
