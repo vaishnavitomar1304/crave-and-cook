@@ -74,9 +74,9 @@ export function GuideDetailPage() {
         </div>
       </header>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-14">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 mb-14">
         {/* Table of Contents Sidebar */}
-        <aside className="lg:col-span-4">
+        <aside className="lg:col-span-4 min-w-0">
           <div className="lg:sticky lg:top-24 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-5">
             <h2 className="font-serif-display text-lg font-semibold mb-3">Table of Contents</h2>
             <ul className="space-y-2 text-sm">
@@ -119,7 +119,7 @@ export function GuideDetailPage() {
         </aside>
 
         {/* Guide Main Body */}
-        <div className="lg:col-span-8 space-y-10">
+        <div className="lg:col-span-8 min-w-0 space-y-10">
           {guide.sections.map((sec) => (
             <section key={sec.id} id={sec.id} className="scroll-mt-24 space-y-3">
               <h2 className="font-serif-display text-2xl sm:text-3xl font-semibold text-[#354B3C] dark:text-[#FFF7EB]">

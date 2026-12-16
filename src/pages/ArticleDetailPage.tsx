@@ -40,7 +40,7 @@ export function ArticleDetailPage() {
   };
 
   return (
-    <article className="max-w-4xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+    <article className="w-full max-w-4xl mx-auto px-4 sm:px-6 py-10 sm:py-14 min-w-0">
       <SeoHead
         title={article.seoTitle}
         description={article.metaDescription}
@@ -230,7 +230,7 @@ export function ArticleDetailPage() {
           ))}
 
           {article.sampleWeek && (
-            <div>
+            <div className="min-w-0">
               <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
                 <h2 className="font-serif-display text-2xl sm:text-3xl font-semibold">
                   Sample Balanced Vegetarian Weekly Plan
@@ -242,7 +242,7 @@ export function ArticleDetailPage() {
                   Open Interactive Meal Planner &rarr;
                 </Link>
               </div>
-              <div className="overflow-x-auto rounded-2xl border border-[#79543D]/15 dark:border-[#A9B99A]/15 bg-[#FFFFFF] dark:bg-[#242E27]">
+              <div className="w-full max-w-full overflow-x-auto rounded-2xl border border-[#79543D]/15 dark:border-[#A9B99A]/15 bg-[#FFFFFF] dark:bg-[#242E27]">
                 <table className="w-full text-left text-sm">
                   <thead className="bg-[#F9DFCC]/50 dark:bg-[#1D251F] text-xs uppercase tracking-wider text-[#79543D] dark:text-[#C8C5B9]">
                     <tr>

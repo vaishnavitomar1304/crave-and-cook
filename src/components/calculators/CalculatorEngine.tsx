@@ -25,10 +25,10 @@ function FieldLabel({htmlFor, children}: {htmlFor?: string; children: React.Reac
 }
 
 const inputCls =
-  'w-full px-3.5 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm text-[#354B3C] dark:text-[#FFF7EB] font-mono-tabular focus:outline-none focus:ring-2 focus:ring-[#F4A261]';
+  'w-full min-w-0 px-3.5 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm text-[#354B3C] dark:text-[#FFF7EB] font-mono-tabular focus:outline-none focus:ring-2 focus:ring-[#F4A261]';
 
 const selectCls =
-  'w-full px-3.5 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm text-[#354B3C] dark:text-[#FFF7EB] focus:outline-none focus:ring-2 focus:ring-[#F4A261]';
+  'w-full min-w-0 px-3.5 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm text-[#354B3C] dark:text-[#FFF7EB] focus:outline-none focus:ring-2 focus:ring-[#F4A261]';
 
 function ResultBox({
   headline,
@@ -43,24 +43,24 @@ function ResultBox({
 }) {
   if (error) {
     return (
-      <div className="rounded-2xl bg-[#F9DFCC]/65 dark:bg-[#1D251F] border border-[#F4A261]/50 p-5 flex items-start gap-3">
+      <div className="rounded-2xl bg-[#F9DFCC]/65 dark:bg-[#1D251F] border border-[#F4A261]/50 p-4 sm:p-5 flex items-start gap-3">
         <AlertCircle className="w-5 h-5 text-[#79543D] dark:text-[#F4A261] shrink-0 mt-0.5" />
-        <p className="text-sm font-medium text-[#354B3C] dark:text-[#FFF7EB]">{error}</p>
+        <p className="text-sm font-medium text-[#354B3C] dark:text-[#FFF7EB] break-words">{error}</p>
       </div>
     );
   }
 
   return (
-    <div className="rounded-2xl bg-[#F9DFCC]/45 dark:bg-[#1D251F] border border-[#79543D]/18 dark:border-[#A9B99A]/20 p-6 space-y-4">
-      <div>
+    <div className="rounded-2xl bg-[#F9DFCC]/45 dark:bg-[#1D251F] border border-[#79543D]/18 dark:border-[#A9B99A]/20 p-5 sm:p-6 space-y-4 min-w-0">
+      <div className="min-w-0">
         <p className="text-xs uppercase tracking-wider text-[#79543D] dark:text-[#F4A261] font-medium mb-1">
           Calculated Result
         </p>
-        <p className="font-serif-display text-3xl sm:text-4xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] font-mono-tabular">
+        <p className="font-serif-display text-2xl sm:text-4xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] font-mono-tabular break-words">
           {headline}
         </p>
         {subline && (
-          <p className="text-sm text-[#79543D] dark:text-[#C8C5B9] mt-1.5 leading-relaxed">
+          <p className="text-sm text-[#79543D] dark:text-[#C8C5B9] mt-1.5 leading-relaxed break-words">
             {subline}
           </p>
         )}
@@ -69,7 +69,7 @@ function ResultBox({
       {details && details.length > 0 && (
         <dl className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-4 border-t border-[#79543D]/12 dark:border-[#A9B99A]/15">
           {details.map((d) => (
-            <div key={d.label} className="flex items-baseline justify-between gap-2 text-sm">
+            <div key={d.label} className="flex flex-wrap items-baseline justify-between gap-2 text-sm min-w-0">
               <dt className="text-[#79543D] dark:text-[#C8C5B9]">{d.label}</dt>
               <dd className="font-mono-tabular font-semibold text-[#354B3C] dark:text-[#FFF7EB]">
                 {d.value}
@@ -286,7 +286,7 @@ function CalcVolumeWeight({defaultMode = 'volume'}: {defaultMode?: 'volume' | 'w
 
   return (
     <div className="space-y-6">
-      <div className="inline-flex rounded-xl p-1 bg-[#F9DFCC]/60 dark:bg-[#151A17] border border-[#79543D]/15 dark:border-[#A9B99A]/15">
+      <div className="flex flex-wrap sm:inline-flex w-full sm:w-auto gap-1 rounded-xl p-1 bg-[#F9DFCC]/60 dark:bg-[#151A17] border border-[#79543D]/15 dark:border-[#A9B99A]/15">
         <button
           type="button"
           onClick={() => {
@@ -294,7 +294,7 @@ function CalcVolumeWeight({defaultMode = 'volume'}: {defaultMode?: 'volume' | 'w
             setFromUnit('cup');
             setToUnit('ml');
           }}
-          className={`px-4 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
+          className={`flex-1 sm:flex-initial px-3.5 sm:px-4 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
             mode === 'volume'
               ? 'bg-[#354B3C] text-[#FFF8EF] dark:bg-[#F4A261] dark:text-[#151A17]'
               : 'text-[#79543D] dark:text-[#C8C5B9]'
@@ -309,7 +309,7 @@ function CalcVolumeWeight({defaultMode = 'volume'}: {defaultMode?: 'volume' | 'w
             setFromUnit('g');
             setToUnit('oz');
           }}
-          className={`px-4 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
+          className={`flex-1 sm:flex-initial px-3.5 sm:px-4 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
             mode === 'weight'
               ? 'bg-[#354B3C] text-[#FFF8EF] dark:bg-[#F4A261] dark:text-[#151A17]'
               : 'text-[#79543D] dark:text-[#C8C5B9]'
@@ -585,18 +585,18 @@ function CalcBmi() {
 
   return (
     <div className="space-y-6">
-      <div className="inline-flex rounded-xl p-1 bg-[#F9DFCC]/60 dark:bg-[#151A17] border border-[#79543D]/15">
+      <div className="flex flex-wrap sm:inline-flex w-full sm:w-auto gap-1 rounded-xl p-1 bg-[#F9DFCC]/60 dark:bg-[#151A17] border border-[#79543D]/15">
         <button
           type="button"
           onClick={() => { setUnitMode('metric'); setWeight('64'); setHeight('168'); }}
-          className={`px-4 py-1.5 rounded-lg text-xs font-semibold cursor-pointer ${unitMode === 'metric' ? 'bg-[#354B3C] text-[#FFF8EF] dark:bg-[#F4A261] dark:text-[#151A17]' : 'text-[#79543D] dark:text-[#C8C5B9]'}`}
+          className={`flex-1 sm:flex-initial px-3.5 sm:px-4 py-1.5 rounded-lg text-xs font-semibold cursor-pointer ${unitMode === 'metric' ? 'bg-[#354B3C] text-[#FFF8EF] dark:bg-[#F4A261] dark:text-[#151A17]' : 'text-[#79543D] dark:text-[#C8C5B9]'}`}
         >
           Metric (kg / cm)
         </button>
         <button
           type="button"
           onClick={() => { setUnitMode('imperial'); setWeight('141'); setHeight('66'); }}
-          className={`px-4 py-1.5 rounded-lg text-xs font-semibold cursor-pointer ${unitMode === 'imperial' ? 'bg-[#354B3C] text-[#FFF8EF] dark:bg-[#F4A261] dark:text-[#151A17]' : 'text-[#79543D] dark:text-[#C8C5B9]'}`}
+          className={`flex-1 sm:flex-initial px-3.5 sm:px-4 py-1.5 rounded-lg text-xs font-semibold cursor-pointer ${unitMode === 'imperial' ? 'bg-[#354B3C] text-[#FFF8EF] dark:bg-[#F4A261] dark:text-[#151A17]' : 'text-[#79543D] dark:text-[#C8C5B9]'}`}
         >
           Imperial (lb / in)
         </button>
@@ -785,7 +785,7 @@ function CalcRecipeCost() {
               aria-label="Package weight or volume"
               className={`${inputCls} sm:col-span-3`}
             />
-            <div className="sm:col-span-3 flex items-center gap-2">
+            <div className="sm:col-span-3 flex items-center gap-2 min-w-0">
               <input
                 type="number"
                 min="0"
@@ -930,7 +930,7 @@ function CalcGroceryCost() {
               aria-label="Unit price"
               className={`${inputCls} sm:col-span-3`}
             />
-            <div className="sm:col-span-3 flex items-center gap-2">
+            <div className="sm:col-span-3 flex items-center gap-2 min-w-0">
               <input
                 type="number"
                 min="0"

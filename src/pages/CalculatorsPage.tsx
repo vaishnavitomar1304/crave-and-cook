@@ -54,14 +54,14 @@ export function CalculatorsPage() {
       </div>
 
       {/* Category Filter Tabs & Search */}
-      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-8">
-        <div className="flex flex-wrap items-center gap-1.5 p-1.5 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15">
+      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-8 min-w-0">
+        <div className="flex flex-wrap items-center gap-1.5 p-1.5 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 min-w-0">
           {CATEGORIES.map((cat) => (
             <button
               key={cat}
               type="button"
               onClick={() => setSelectedCat(cat)}
-              className={`px-3.5 py-2 rounded-xl text-xs font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+              className={`px-3 sm:px-3.5 py-2 rounded-xl text-xs font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                 selectedCat === cat
                   ? 'bg-[#354B3C] text-[#FFF8EF] dark:bg-[#F4A261] dark:text-[#151A17]'
                   : 'text-[#79543D] dark:text-[#C8C5B9] hover:text-[#354B3C] dark:hover:text-[#FFF7EB]'
@@ -72,7 +72,7 @@ export function CalculatorsPage() {
           ))}
         </div>
 
-        <div className="relative w-full lg:w-72">
+        <div className="relative w-full lg:w-72 min-w-0">
           <Search className="w-4 h-4 text-[#79543D] dark:text-[#C8C5B9] absolute left-3.5 top-1/2 -translate-y-1/2" />
           <input
             type="search"
@@ -80,7 +80,7 @@ export function CalculatorsPage() {
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Find a calculator..."
             aria-label="Find a food calculator"
-            className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
+            className="w-full min-w-0 pl-10 pr-4 py-2.5 rounded-xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
           />
         </div>
       </div>

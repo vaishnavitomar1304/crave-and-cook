@@ -104,15 +104,15 @@ export function AboutPage() {
         </p>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          <div className="rounded-2xl bg-[#FFF8EF] p-5 border border-[#79543D]/15 flex flex-col items-center justify-center gap-2">
+          <div className="min-w-0 rounded-2xl bg-[#FFF8EF] p-5 border border-[#79543D]/15 flex flex-col items-center justify-center gap-2">
             <BrandLogo variant="light" />
             <span className="text-[11px] text-[#79543D]">Light Theme Horizontal</span>
           </div>
-          <div className="rounded-2xl bg-[#151A17] p-5 border border-[#A9B99A]/20 flex flex-col items-center justify-center gap-2">
+          <div className="min-w-0 rounded-2xl bg-[#151A17] p-5 border border-[#A9B99A]/20 flex flex-col items-center justify-center gap-2">
             <BrandLogo variant="dark" />
             <span className="text-[11px] text-[#C8C5B9]">Dark Theme Horizontal</span>
           </div>
-          <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] p-5 border border-[#79543D]/15 flex items-center justify-around gap-3">
+          <div className="min-w-0 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] p-5 border border-[#79543D]/15 flex flex-wrap items-center justify-around gap-3">
             <div className="flex flex-col items-center gap-1.5">
               <BrandLogo variant="compact" />
               <span className="text-[11px] text-[#79543D] dark:text-[#C8C5B9]">Compact</span>

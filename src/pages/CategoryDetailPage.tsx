@@ -76,7 +76,7 @@ export function CategoryDetailPage({overrideSlug}: {overrideSlug?: string}) {
 
       {/* Category Editorial Banner */}
       <div className="rounded-3xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch mb-10">
-        <div className="lg:col-span-7 p-7 sm:p-10 flex flex-col justify-center">
+        <div className="lg:col-span-7 min-w-0 p-6 sm:p-10 flex flex-col justify-center">
           <p className="text-xs tracking-[0.16em] uppercase text-[#79543D] dark:text-[#F4A261] font-medium mb-2">
             CRAVE &amp; COOK Category &middot;{' '}
             <span className="font-mono-tabular">
@@ -90,7 +90,7 @@ export function CategoryDetailPage({overrideSlug}: {overrideSlug?: string}) {
             {category.intro}
           </p>
         </div>
-        <div className="lg:col-span-5">
+        <div className="lg:col-span-5 min-w-0">
           <FoodImage
             src={category.image}
             alt={category.name}
@@ -102,7 +102,7 @@ export function CategoryDetailPage({overrideSlug}: {overrideSlug?: string}) {
 
       {/* Search & Sort Controls */}
       <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 mb-8">
-        <div className="relative flex-1 max-w-md">
+        <div className="relative flex-1 min-w-0 max-w-md">
           <Search className="w-4 h-4 text-[#79543D] dark:text-[#C8C5B9] absolute left-3.5 top-1/2 -translate-y-1/2" />
           <input
             type="search"
@@ -110,7 +110,7 @@ export function CategoryDetailPage({overrideSlug}: {overrideSlug?: string}) {
             onChange={(e) => setQuery(e.target.value)}
             placeholder={`Search within ${category.name}...`}
             aria-label={`Search within ${category.name}`}
-            className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm text-[#354B3C] dark:text-[#FFF7EB] focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
+            className="w-full min-w-0 pl-10 pr-4 py-2.5 rounded-xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm text-[#354B3C] dark:text-[#FFF7EB] focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
           />
         </div>
 

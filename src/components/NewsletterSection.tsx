@@ -42,8 +42,8 @@ export function NewsletterSection() {
   };
 
   return (
-    <section className="py-16 px-4 sm:px-6">
-      <div className="max-w-5xl mx-auto rounded-3xl bg-[#F9DFCC]/65 dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/20 p-8 sm:p-12 text-center">
+    <section className="w-full max-w-full py-12 sm:py-16 px-4 sm:px-6">
+      <div className="w-full max-w-5xl mx-auto rounded-3xl bg-[#F9DFCC]/65 dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/20 p-6 sm:p-12 text-center">
         <p className="text-xs tracking-[0.18em] uppercase text-[#79543D] dark:text-[#F4A261] font-medium mb-3">
           CRAVE &amp; COOK Dispatch
         </p>
@@ -56,7 +56,7 @@ export function NewsletterSection() {
 
         <form
           onSubmit={handleSubmit}
-          className="max-w-md mx-auto flex flex-col sm:flex-row items-stretch sm:items-center gap-3"
+          className="w-full max-w-md mx-auto flex flex-col sm:flex-row items-stretch sm:items-center gap-3 min-w-0"
           noValidate
         >
           <label htmlFor="newsletter-email" className="sr-only">
@@ -69,7 +69,7 @@ export function NewsletterSection() {
             onChange={(e) => setEmail(e.target.value)}
             placeholder="you@example.com"
             required
-            className="flex-1 px-4 py-3 rounded-xl bg-[#FFFFFF] dark:bg-[#151A17] border border-[#79543D]/25 dark:border-[#A9B99A]/25 text-sm text-[#354B3C] dark:text-[#FFF7EB] placeholder:text-[#79543D]/55 dark:placeholder:text-[#C8C5B9]/55 focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
+            className="w-full flex-1 min-w-0 px-4 py-3 rounded-xl bg-[#FFFFFF] dark:bg-[#151A17] border border-[#79543D]/25 dark:border-[#A9B99A]/25 text-sm text-[#354B3C] dark:text-[#FFF7EB] placeholder:text-[#79543D]/55 dark:placeholder:text-[#C8C5B9]/55 focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
           />
           <button
             type="submit"

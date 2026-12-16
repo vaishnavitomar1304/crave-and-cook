@@ -161,7 +161,7 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
   };
 
   return (
-    <article className="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14 print-full">
+    <article className="w-full max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14 print-full min-w-0">
       <SeoHead
         title={recipe.title}
         description={recipe.summary}
@@ -238,7 +238,7 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
 
         {/* Hero Photo + Quick Metadata Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-          <div className="lg:col-span-8 rounded-2xl overflow-hidden border border-[#79543D]/15 dark:border-[#A9B99A]/15">
+          <div className="lg:col-span-8 min-w-0 rounded-2xl overflow-hidden border border-[#79543D]/15 dark:border-[#A9B99A]/15">
             <FoodImage
               src={recipe.image}
               alt={recipe.imageAlt}
@@ -247,7 +247,7 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
             />
           </div>
 
-          <div className="lg:col-span-4 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-6 flex flex-col justify-between">
+          <div className="lg:col-span-4 min-w-0 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-5 sm:p-6 flex flex-col justify-between">
             <div>
               <h2 className="font-serif-display text-xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] mb-4">
                 Kitchen Overview
@@ -288,10 +288,10 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
       </header>
 
       {/* Ingredients (Interactive Scaler + Checklist) & Instructions */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-14">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 mb-14">
         {/* Left: Ingredients */}
-        <section className="lg:col-span-5">
-          <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-6">
+        <section className="lg:col-span-5 min-w-0">
+          <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-5 sm:p-6">
             <div className="flex flex-wrap items-center justify-between gap-3 mb-5 pb-4 border-b border-[#79543D]/12 dark:border-[#A9B99A]/15">
               <h2 className="font-serif-display text-2xl font-semibold text-[#354B3C] dark:text-[#FFF7EB]">
                 Ingredients
@@ -374,14 +374,14 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
           </div>
 
           {/* Estimated Nutrition Breakdown */}
-          <div className="mt-6 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-6">
+          <div className="mt-6 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-5 sm:p-6">
             <h3 className="font-serif-display text-lg font-semibold text-[#354B3C] dark:text-[#FFF7EB] mb-1">
               Estimated Nutrition (Per Serving)
             </h3>
             <p className="text-xs text-[#79543D] dark:text-[#C8C5B9] mb-4">
               Approximate culinary values—not laboratory-verified or medical measurements.
             </p>
-            <div className="grid grid-cols-5 gap-2 text-center">
+            <div className="grid grid-cols-2 min-[400px]:grid-cols-3 sm:grid-cols-5 gap-2 text-center">
               {[
                 {label: 'Calories', val: `${recipe.nutrition.calories}`, unit: 'kcal'},
                 {label: 'Protein', val: `${recipe.nutrition.proteinG}`, unit: 'g'},
@@ -405,7 +405,7 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
         </section>
 
         {/* Right: Step-by-Step Instructions & Culinary Notes */}
-        <section className="lg:col-span-7 space-y-8">
+        <section className="lg:col-span-7 min-w-0 space-y-8">
           <div>
             <h2 className="font-serif-display text-2xl sm:text-3xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] mb-5">
               Step-by-Step Instructions

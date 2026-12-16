@@ -88,8 +88,8 @@ export function RecipesPage() {
       </div>
 
       {/* Filters Bar */}
-      <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-4 sm:p-5 mb-8 grid grid-cols-1 md:grid-cols-12 gap-3 items-center">
-        <div className="md:col-span-5 relative">
+      <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-4 sm:p-5 mb-8 grid grid-cols-1 md:grid-cols-12 gap-3 items-center min-w-0">
+        <div className="md:col-span-5 relative min-w-0">
           <Search className="w-4 h-4 text-[#79543D] dark:text-[#C8C5B9] absolute left-3.5 top-1/2 -translate-y-1/2" />
           <input
             type="search"
@@ -97,16 +97,16 @@ export function RecipesPage() {
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Filter by dish or ingredient..."
             aria-label="Filter recipes by dish or ingredient"
-            className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm text-[#354B3C] dark:text-[#FFF7EB] focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
+            className="w-full min-w-0 pl-10 pr-4 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm text-[#354B3C] dark:text-[#FFF7EB] focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
           />
         </div>
 
-        <div className="md:col-span-3">
+        <div className="md:col-span-3 min-w-0">
           <select
             value={cuisineFilter}
             onChange={(e) => setCuisineFilter(e.target.value)}
             aria-label="Filter by cuisine"
-            className="w-full px-3.5 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm text-[#354B3C] dark:text-[#FFF7EB] focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
+            className="w-full min-w-0 px-3.5 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm text-[#354B3C] dark:text-[#FFF7EB] focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
           >
             {cuisines.map((c) => (
               <option key={c} value={c}>
@@ -116,12 +116,12 @@ export function RecipesPage() {
           </select>
         </div>
 
-        <div className="md:col-span-2">
+        <div className="md:col-span-2 min-w-0">
           <select
             value={dietFilter}
             onChange={(e) => setDietFilter(e.target.value)}
             aria-label="Filter by dietary preference"
-            className="w-full px-3.5 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm text-[#354B3C] dark:text-[#FFF7EB] focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
+            className="w-full min-w-0 px-3.5 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm text-[#354B3C] dark:text-[#FFF7EB] focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
           >
             {dietaryOptions.map((d) => (
               <option key={d} value={d}>
@@ -131,12 +131,12 @@ export function RecipesPage() {
           </select>
         </div>
 
-        <div className="md:col-span-2">
+        <div className="md:col-span-2 min-w-0">
           <select
             value={sortBy}
             onChange={(e) => setSortBy(e.target.value as 'newest' | 'quickest')}
             aria-label="Sort recipes"
-            className="w-full px-3.5 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm text-[#354B3C] dark:text-[#FFF7EB] focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
+            className="w-full min-w-0 px-3.5 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm text-[#354B3C] dark:text-[#FFF7EB] focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
           >
             <option value="newest">Sort: Newest</option>
             <option value="quickest">Sort: Fastest Time</option>

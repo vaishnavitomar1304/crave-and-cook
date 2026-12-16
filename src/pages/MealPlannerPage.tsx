@@ -300,7 +300,7 @@ export function MealPlannerPage() {
   };
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-14 print-full">
+    <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-14 print-full min-w-0">
       <SeoHead
         title="Smart Weekly Meal Planner & Grocery Generator"
         description="Plan Monday to Sunday meals across Breakfast, Lunch, Evening Snacks, and Dinner, track estimated calories, and generate a consolidated grocery list."
@@ -371,28 +371,28 @@ export function MealPlannerPage() {
       )}
 
       {/* Weekly Overview KPI Strip */}
-      <section className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
-        <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-5">
+      <section className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mb-8">
+        <div className="min-w-0 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-4 sm:p-5">
           <p className="text-xs text-[#79543D] dark:text-[#C8C5B9] mb-1">Planned Meals</p>
-          <p className="font-serif-display text-3xl font-semibold font-mono-tabular">
-            {stats.totalMeals} <span className="text-sm font-normal opacity-60">/ 28</span>
+          <p className="font-serif-display text-2xl sm:text-3xl font-semibold font-mono-tabular">
+            {stats.totalMeals} <span className="text-xs sm:text-sm font-normal opacity-60">/ 28</span>
           </p>
         </div>
-        <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-5">
+        <div className="min-w-0 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-4 sm:p-5">
           <p className="text-xs text-[#79543D] dark:text-[#C8C5B9] mb-1">Weekly Est. Calories</p>
-          <p className="font-serif-display text-3xl font-semibold font-mono-tabular">
+          <p className="font-serif-display text-2xl sm:text-3xl font-semibold font-mono-tabular">
             ~{stats.totalCalories.toLocaleString()}
           </p>
         </div>
-        <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-5">
+        <div className="min-w-0 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-4 sm:p-5">
           <p className="text-xs text-[#79543D] dark:text-[#C8C5B9] mb-1">Avg / Planned Day</p>
-          <p className="font-serif-display text-3xl font-semibold font-mono-tabular">
+          <p className="font-serif-display text-2xl sm:text-3xl font-semibold font-mono-tabular">
             ~{stats.avgCaloriesPerPlannedDay.toLocaleString()} <span className="text-xs font-normal">kcal</span>
           </p>
         </div>
-        <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-5">
+        <div className="min-w-0 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-4 sm:p-5">
           <p className="text-xs text-[#79543D] dark:text-[#C8C5B9] mb-1">Grocery Items</p>
-          <p className="font-serif-display text-3xl font-semibold font-mono-tabular">
+          <p className="font-serif-display text-2xl sm:text-3xl font-semibold font-mono-tabular">
             {groceryList.length}
           </p>
         </div>
@@ -401,7 +401,7 @@ export function MealPlannerPage() {
       {/* Main Split: 7-Day Grid + Consolidated Grocery Drawer */}
       <div className="grid grid-cols-1 xl:grid-cols-12 gap-8 items-start">
         {/* 7-Day Planner Matrix */}
-        <section className="xl:col-span-8 space-y-4">
+        <section className="xl:col-span-8 min-w-0 space-y-4">
           {DAYS.map((day) => (
             <div
               key={day}
@@ -480,7 +480,7 @@ export function MealPlannerPage() {
         </section>
 
         {/* Grocery List Generator Panel */}
-        <aside className="xl:col-span-4 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-6 xl:sticky xl:top-24">
+        <aside className="xl:col-span-4 min-w-0 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-5 sm:p-6 xl:sticky xl:top-24">
           <h2 className="font-serif-display text-2xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] mb-1">
             Grocery List
           </h2>
@@ -496,7 +496,7 @@ export function MealPlannerPage() {
               setCustomGroceries((prev) => [...prev, clean]);
               setNewGroceryText('');
             }}
-            className="flex gap-2 mb-4 no-print"
+            className="flex gap-2 mb-4 min-w-0 no-print"
           >
             <input
               type="text"
@@ -504,11 +504,11 @@ export function MealPlannerPage() {
               onChange={(e) => setNewGroceryText(e.target.value)}
               placeholder="Add extra item (e.g. Fresh lemons)"
               aria-label="Add custom grocery item"
-              className="flex-1 px-3 py-2 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-xs focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
+              className="flex-1 min-w-0 px-3 py-2 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-xs focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
             />
             <button
               type="submit"
-              className="px-3.5 py-2 rounded-xl bg-[#354B3C] dark:bg-[#F4A261] text-[#FFF8EF] dark:text-[#151A17] text-xs font-semibold cursor-pointer"
+              className="px-3.5 py-2 rounded-xl bg-[#354B3C] dark:bg-[#F4A261] text-[#FFF8EF] dark:text-[#151A17] text-xs font-semibold shrink-0 cursor-pointer"
             >
               Add
             </button>

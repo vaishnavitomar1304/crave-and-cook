@@ -185,7 +185,7 @@ export function SearchPage() {
   }, [corpus, query, typeFilter, sortBy]);
 
   return (
-    <div className="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+    <div className="w-full max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14 min-w-0">
       <SeoHead
         title="Search Recipes, Calculators, Guides & Ingredients"
         description="Search across CRAVE & COOK recipes, ingredients, 25 categories, 30 food calculators, 15 cooking guides, articles, and food knowledge."
@@ -204,22 +204,22 @@ export function SearchPage() {
       </div>
 
       {/* Search Input & Live Suggestions */}
-      <div className="relative mb-6">
-        <form onSubmit={handleSubmit} className="flex gap-2.5">
-          <div className="relative flex-1">
-            <Search className="w-4 h-4 text-[#79543D] dark:text-[#C8C5B9] absolute left-4 top-1/2 -translate-y-1/2" />
+      <div className="relative mb-6 min-w-0">
+        <form onSubmit={handleSubmit} className="flex gap-2 sm:gap-2.5 min-w-0">
+          <div className="relative flex-1 min-w-0">
+            <Search className="w-4 h-4 text-[#79543D] dark:text-[#C8C5B9] absolute left-3.5 sm:left-4 top-1/2 -translate-y-1/2" />
             <input
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Try 'tagliatelle', 'cardamom', 'grams to cups', or 'meal plan'..."
               aria-label="Global search query"
-              className="w-full pl-11 pr-4 py-3.5 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/25 dark:border-[#A9B99A]/25 text-sm text-[#354B3C] dark:text-[#FFF7EB] focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
+              className="w-full pl-10 sm:pl-11 pr-3 sm:pr-4 py-3.5 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/25 dark:border-[#A9B99A]/25 text-sm text-[#354B3C] dark:text-[#FFF7EB] focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
             />
           </div>
           <button
             type="submit"
-            className="px-6 py-3.5 rounded-2xl bg-[#354B3C] dark:bg-[#F4A261] text-[#FFF8EF] dark:text-[#151A17] text-sm font-semibold whitespace-nowrap shrink-0 cursor-pointer"
+            className="px-4 sm:px-6 py-3.5 rounded-2xl bg-[#354B3C] dark:bg-[#F4A261] text-[#FFF8EF] dark:text-[#151A17] text-sm font-semibold whitespace-nowrap shrink-0 cursor-pointer"
           >
             Search
           </button>

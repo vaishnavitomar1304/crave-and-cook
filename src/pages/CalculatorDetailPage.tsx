@@ -40,7 +40,7 @@ export function CalculatorDetailPage({overrideSlug}: {overrideSlug?: string}) {
   };
 
   return (
-    <div className="max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+    <div className="w-full max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-14 min-w-0">
       <SeoHead
         title={calc.seoTitle}
         description={calc.metaDescription}
@@ -55,7 +55,7 @@ export function CalculatorDetailPage({overrideSlug}: {overrideSlug?: string}) {
         ]}
       />
 
-      <header className="mb-8">
+      <header className="mb-8 min-w-0">
         <div className="text-xs text-[#79543D] dark:text-[#C8C5B9] mb-2">
           {calc.category} &middot; Tool #{String(calc.number).padStart(2, '0')} of 30
         </div>
@@ -68,15 +68,15 @@ export function CalculatorDetailPage({overrideSlug}: {overrideSlug?: string}) {
       </header>
 
       {/* Interactive Calculator Surface */}
-      <section className="rounded-3xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-6 sm:p-8 mb-10">
+      <section className="rounded-3xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-5 sm:p-8 mb-10 min-w-0">
         <CalculatorEngine slug={calc.slug} />
       </section>
 
       {/* Formula, Assumptions, Sample & Disclaimer */}
       <section className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
-        <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-6 space-y-3">
+        <div className="min-w-0 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-5 sm:p-6 space-y-3">
           <h2 className="font-serif-display text-xl font-semibold">Formula &amp; Methodology</h2>
-          <p className="text-xs font-mono-tabular bg-[#FFF8EF] dark:bg-[#151A17] p-3 rounded-xl border border-[#79543D]/10 dark:border-[#A9B99A]/15 text-[#354B3C] dark:text-[#FFF7EB]">
+          <p className="text-xs font-mono-tabular bg-[#FFF8EF] dark:bg-[#151A17] p-3 rounded-xl border border-[#79543D]/10 dark:border-[#A9B99A]/15 text-[#354B3C] dark:text-[#FFF7EB] break-words">
             {calc.formulaSummary}
           </p>
           <p className="text-sm text-[#79543D] dark:text-[#C8C5B9] leading-relaxed">
@@ -85,7 +85,7 @@ export function CalculatorDetailPage({overrideSlug}: {overrideSlug?: string}) {
           </p>
         </div>
 
-        <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-6 space-y-3">
+        <div className="min-w-0 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-5 sm:p-6 space-y-3">
           <h2 className="font-serif-display text-xl font-semibold">Sample Calculation &amp; Note</h2>
           <p className="text-sm text-[#354B3C] dark:text-[#FFF7EB] leading-relaxed">
             <strong>Example:</strong> {calc.sampleCalculation}

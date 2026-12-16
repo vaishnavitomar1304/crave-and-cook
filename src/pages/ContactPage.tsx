@@ -58,7 +58,7 @@ export function ContactPage() {
       <Breadcrumbs items={[{label: 'Contact Us'}]} />
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-        <div className="lg:col-span-5 space-y-6">
+        <div className="lg:col-span-5 min-w-0 space-y-6">
           <div>
             <p className="text-xs tracking-[0.16em] uppercase text-[#79543D] dark:text-[#F4A261] font-medium mb-2">
               Get in Touch
@@ -86,7 +86,7 @@ export function ContactPage() {
           </div>
         </div>
 
-        <div className="lg:col-span-7 rounded-3xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-6 sm:p-8">
+        <div className="lg:col-span-7 min-w-0 rounded-3xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-5 sm:p-8">
           <h2 className="font-serif-display text-2xl font-semibold mb-1">Send a Message</h2>
           <p className="text-xs text-[#79543D] dark:text-[#C8C5B9] mb-6">
             Submitting this form validates your message and prepares an email via your device&apos;s mail client (direct server SMTP relay is not configured).

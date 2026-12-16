@@ -126,9 +126,9 @@ export function BrandLogo({variant = 'horizontal', className = ''}: BrandLogoPro
 
   if (variant === 'mobile') {
     return (
-      <span className={`inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 ${className}`}>
-        <WineAmpersandMark className="w-7 h-7 text-[#354B3C] dark:text-[#FFF7EB]" />
-        <span className="font-serif-display text-base font-bold tracking-[0.06em] text-[#354B3C] dark:text-[#FFF7EB]">
+      <span className={`inline-flex items-center gap-1 min-[360px]:gap-1.5 whitespace-nowrap shrink-0 ${className}`}>
+        <WineAmpersandMark className="w-5 h-5 min-[360px]:w-6 min-[360px]:h-6 text-[#354B3C] dark:text-[#FFF7EB] shrink-0" />
+        <span className="font-serif-display text-[13px] min-[360px]:text-[15px] font-bold tracking-[0.03em] min-[360px]:tracking-[0.05em] text-[#354B3C] dark:text-[#FFF7EB]">
           CRAVE <span className="text-[#F4A261]">&amp;</span> COOK
         </span>
       </span>

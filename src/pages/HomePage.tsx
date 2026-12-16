@@ -28,7 +28,7 @@ export function HomePage() {
     RECIPES.filter((r) => r.categories.includes(slug)).length;
 
   return (
-    <div>
+    <div className="w-full max-w-full min-w-0">
       <SeoHead
         title="CRAVE & COOK — Discover Flavours. Create Cravings."
         description="Explore international recipes, 30 food calculators, cooking guides, food knowledge, and a smart weekly meal planner on CRAVE & COOK."
@@ -42,18 +42,18 @@ export function HomePage() {
       />
 
       {/* SECTION 2 & 3: Editorial Hero + Animated Food Atmosphere */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-[#FFF8EF] via-[#FFF8EF] to-[#F9DFCC]/35 dark:from-[#151A17] dark:via-[#151A17] dark:to-[#1D251F] border-b border-[#79543D]/12 dark:border-[#A9B99A]/15">
+      <section className="relative w-full max-w-full overflow-hidden bg-gradient-to-b from-[#FFF8EF] via-[#FFF8EF] to-[#F9DFCC]/35 dark:from-[#151A17] dark:via-[#151A17] dark:to-[#1D251F] border-b border-[#79543D]/12 dark:border-[#A9B99A]/15">
         <FloatingFoodAtmosphere />
 
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16 lg:py-20">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
+        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-16 lg:py-20">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
             {/* Editorial Copy */}
-            <div className="lg:col-span-6 flex flex-col justify-center">
+            <div className="lg:col-span-6 min-w-0 flex flex-col justify-center">
               <p className="text-xs tracking-[0.18em] uppercase text-[#79543D] dark:text-[#F4A261] font-medium mb-4">
                 Discover Flavours. Create Cravings.
               </p>
 
-              <h1 className="font-serif-display text-4xl sm:text-5xl lg:text-[54px] font-semibold text-[#354B3C] dark:text-[#FFF7EB] leading-[1.1] tracking-tight mb-5 text-balance">
+              <h1 className="font-serif-display text-3xl min-[360px]:text-4xl sm:text-5xl lg:text-[54px] font-semibold text-[#354B3C] dark:text-[#FFF7EB] leading-[1.1] tracking-tight mb-5 text-balance">
                 Good Food. Great Mood. Endless Cravings.
               </h1>
 
@@ -61,47 +61,47 @@ export function HomePage() {
                 Explore delicious recipes, discover cooking secrets, plan smarter meals and make every kitchen moment special.
               </p>
 
-              <div className="flex flex-wrap items-center gap-3.5 mb-8">
+              <div className="flex flex-wrap items-center gap-3 sm:gap-3.5 mb-8">
                 <Link
                   to="/recipes"
-                  className="px-6 py-3.5 rounded-xl bg-[#354B3C] dark:bg-[#F4A261] text-[#FFF8EF] dark:text-[#151A17] text-sm font-semibold inline-flex items-center gap-2 hover:opacity-92 transition-opacity whitespace-nowrap shrink-0"
+                  className="px-5 sm:px-6 py-3.5 rounded-xl bg-[#354B3C] dark:bg-[#F4A261] text-[#FFF8EF] dark:text-[#151A17] text-sm font-semibold inline-flex items-center gap-2 hover:opacity-92 transition-opacity whitespace-nowrap shrink-0"
                 >
                   Explore Recipes
                   <ArrowRight className="w-4 h-4" aria-hidden="true" />
                 </Link>
                 <Link
                   to="/calculators"
-                  className="px-6 py-3.5 rounded-xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/25 dark:border-[#A9B99A]/25 text-[#354B3C] dark:text-[#FFF7EB] text-sm font-semibold inline-flex items-center gap-2 hover:bg-[#F9DFCC]/50 dark:hover:bg-[#1D251F] transition-colors whitespace-nowrap shrink-0"
+                  className="px-5 sm:px-6 py-3.5 rounded-xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/25 dark:border-[#A9B99A]/25 text-[#354B3C] dark:text-[#FFF7EB] text-sm font-semibold inline-flex items-center gap-2 hover:bg-[#F9DFCC]/50 dark:hover:bg-[#1D251F] transition-colors whitespace-nowrap shrink-0"
                 >
                   Explore Food Tools
                 </Link>
               </div>
 
               {/* Clean editorial summary strip */}
-              <div className="grid grid-cols-3 gap-4 pt-6 border-t border-[#79543D]/15 dark:border-[#A9B99A]/15 max-w-lg">
-                <div>
+              <div className="grid grid-cols-3 gap-3 sm:gap-4 pt-6 border-t border-[#79543D]/15 dark:border-[#A9B99A]/15 max-w-lg min-w-0">
+                <div className="min-w-0">
                   <p className="font-serif-display text-2xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] font-mono-tabular">
                     25
                   </p>
-                  <p className="text-xs text-[#79543D] dark:text-[#C8C5B9]">Recipe Categories</p>
+                  <p className="text-[11px] sm:text-xs text-[#79543D] dark:text-[#C8C5B9]">Recipe Categories</p>
                 </div>
-                <div>
+                <div className="min-w-0">
                   <p className="font-serif-display text-2xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] font-mono-tabular">
                     30
                   </p>
-                  <p className="text-xs text-[#79543D] dark:text-[#C8C5B9]">Kitchen Calculators</p>
+                  <p className="text-[11px] sm:text-xs text-[#79543D] dark:text-[#C8C5B9]">Kitchen Calculators</p>
                 </div>
-                <div>
+                <div className="min-w-0">
                   <p className="font-serif-display text-2xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] font-mono-tabular">
                     15
                   </p>
-                  <p className="text-xs text-[#79543D] dark:text-[#C8C5B9]">Cooking Guides</p>
+                  <p className="text-[11px] sm:text-xs text-[#79543D] dark:text-[#C8C5B9]">Cooking Guides</p>
                 </div>
               </div>
             </div>
 
             {/* Hero Editorial Visual Mosaic */}
-            <div className="lg:col-span-6 grid grid-cols-12 gap-3 sm:gap-4 items-stretch">
+            <div className="lg:col-span-6 min-w-0 grid grid-cols-12 gap-2.5 sm:gap-4 items-stretch">
               <div className="col-span-12 rounded-2xl overflow-hidden border border-[#79543D]/15 dark:border-[#A9B99A]/15">
                 <FoodImage
                   src="/src/assets/images/hero_editorial_table_1797411767401.jpg"
@@ -408,14 +408,14 @@ export function HomePage() {
                 to={`/articles/${article.slug}`}
                 className="group rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 overflow-hidden grid grid-cols-1 sm:grid-cols-12 items-stretch transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md"
               >
-                <div className="sm:col-span-5">
+                <div className="sm:col-span-5 min-w-0">
                   <FoodImage
                     src={article.image}
                     alt={article.imageAlt}
                     aspectClass="aspect-[4/3] sm:h-full"
                   />
                 </div>
-                <div className="sm:col-span-7 p-6 flex flex-col justify-between">
+                <div className="sm:col-span-7 min-w-0 p-5 sm:p-6 flex flex-col justify-between">
                   <div>
                     <div className="text-xs text-[#79543D] dark:text-[#C8C5B9] mb-2">
                       {article.category} &middot; {article.readTime}
