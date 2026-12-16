@@ -1,0 +1,6 @@
+{
+  "name": "CRAVE & COOK",
+  "description": "Discover Flavours. Create Cravings. An international food magazine, recipe discovery platform, 30 kitchen & nutrition calculators, cooking guides, food knowledge hub, and smart meal planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

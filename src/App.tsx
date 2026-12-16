@@ -1,0 +1,91 @@
+import {BrowserRouter, Navigate, Route, Routes, useParams} from 'react-router-dom';
+import {ThemeProvider} from './context/ThemeContext';
+import {FavouritesProvider} from './context/FavouritesContext';
+import {Layout} from './components/Layout';
+import {HomePage} from './pages/HomePage';
+import {RecipesPage} from './pages/RecipesPage';
+import {CategoriesPage} from './pages/CategoriesPage';
+import {CategoryDetailPage} from './pages/CategoryDetailPage';
+import {RecipeDetailPage} from './pages/RecipeDetailPage';
+import {ArticlesPage} from './pages/ArticlesPage';
+import {ArticleDetailPage} from './pages/ArticleDetailPage';
+import {GuidesPage} from './pages/GuidesPage';
+import {GuideDetailPage} from './pages/GuideDetailPage';
+import {KnowledgePage} from './pages/KnowledgePage';
+import {KnowledgeDetailPage} from './pages/KnowledgeDetailPage';
+import {CalculatorsPage} from './pages/CalculatorsPage';
+import {CalculatorDetailPage} from './pages/CalculatorDetailPage';
+import {MealPlannerPage} from './pages/MealPlannerPage';
+import {SearchPage} from './pages/SearchPage';
+import {FavouritesPage} from './pages/FavouritesPage';
+import {AboutPage} from './pages/AboutPage';
+import {ContactPage} from './pages/ContactPage';
+import {DisclaimerPage, PrivacyPolicyPage, TermsPage} from './pages/LegalPages';
+import {CATEGORIES} from './data/categories';
+import {RECIPES} from './data/recipes';
+
+/**
+ * Supports both /recipes/:categorySlug (e.g. /recipes/indian)
+ * and /recipes/:recipeSlug (e.g. /recipes/roasted-garlic-basil-tagliatelle).
+ */
+function RecipeOrCategoryResolver() {
+  const {slug = ''} = useParams();
+  const isCategory = CATEGORIES.some((c) => c.slug === slug);
+  if (isCategory) {
+    return <CategoryDetailPage overrideSlug={slug} />;
+  }
+  const isRecipe = RECIPES.some((r) => r.slug === slug);
+  if (isRecipe) {
+    return <RecipeDetailPage overrideSlug={slug} />;
+  }
+  // Handle friendly alias /recipes/healthy-breakfast
+  if (slug === 'healthy-breakfast') {
+    return <CategoryDetailPage overrideSlug="breakfast" />;
+  }
+  return <RecipeDetailPage overrideSlug={slug} />;
+}
+
+export default function App() {
+  return (
+    <ThemeProvider>
+      <FavouritesProvider>
+        <BrowserRouter>
+          <Layout>
+            <Routes>
+              <Route path="/" element={<HomePage />} />
+              <Route path="/recipes" element={<RecipesPage />} />
+              <Route path="/categories" element={<CategoriesPage />} />
+              <Route path="/recipes/category/:slug" element={<CategoryDetailPage />} />
+              <Route path="/recipes/:slug" element={<RecipeOrCategoryResolver />} />
+
+              <Route path="/articles" element={<ArticlesPage />} />
+              <Route path="/articles/:slug" element={<ArticleDetailPage />} />
+
+              <Route path="/guides" element={<GuidesPage />} />
+              <Route path="/guides/:slug" element={<GuideDetailPage />} />
+
+              <Route path="/knowledge" element={<KnowledgePage />} />
+              <Route path="/knowledge/:slug" element={<KnowledgeDetailPage />} />
+
+              <Route path="/calculators" element={<CalculatorsPage />} />
+              <Route path="/calculators/:slug" element={<CalculatorDetailPage />} />
+
+              <Route path="/meal-planner" element={<MealPlannerPage />} />
+              <Route path="/search" element={<SearchPage />} />
+              <Route path="/favourites" element={<FavouritesPage />} />
+
+              <Route path="/about" element={<AboutPage />} />
+              <Route path="/contact" element={<ContactPage />} />
+
+              <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
+              <Route path="/terms" element={<TermsPage />} />
+              <Route path="/disclaimer" element={<DisclaimerPage />} />
+
+              <Route path="*" element={<Navigate to="/" replace />} />
+            </Routes>
+          </Layout>
+        </BrowserRouter>
+      </FavouritesProvider>
+    </ThemeProvider>
+  );
+}
