@@ -15,7 +15,7 @@ import {RecipeCard} from '../components/RecipeCard';
 import {GlobalRecipeSearchBar} from '../components/GlobalRecipeSearchBar';
 import {CategoryCarousel} from '../components/CategoryCarousel';
 import {NewsletterSection} from '../components/NewsletterSection';
-import {CATEGORIES, HOME_FEATURED_CATEGORIES} from '../data/categories';
+import {CATEGORIES} from '../data/categories';
 import {RECIPES} from '../data/recipes';
 import {CALCULATORS} from '../data/calculators';
 import {COOKING_GUIDES} from '../data/guides';
@@ -87,8 +87,8 @@ const QUICK_NAV_ITEMS = [
     ),
   },
   {
-    label: 'Desserts',
-    to: '/categories/desserts',
+    label: 'Cakes',
+    to: '/categories/cakes-baking',
     svg: (
       <svg viewBox="0 0 56 56" className="w-11 h-11 sm:w-12 sm:h-12" fill="none" aria-hidden="true">
         <path d="M15 31H41L37 46C36.6 47.3 35.4 48 34 48H22C20.6 48 19.4 47.3 19 46L15 31Z" fill="#A61B89" />
@@ -244,7 +244,7 @@ export function HomePage() {
           </div>
 
           <CategoryCarousel
-            categories={HOME_FEATURED_CATEGORIES}
+            categories={CATEGORIES}
             onSelectCategory={(slug) => navigate(`/categories/${slug}`)}
           />
         </section>

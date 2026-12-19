@@ -302,7 +302,7 @@ const CORE_RECIPES: Recipe[] = [
     difficulty: 'Medium',
     cuisine: 'European',
     dietary: ['Vegetarian'],
-    categories: ['desserts', 'cakes-baking', 'festive', 'vegetarian'],
+    categories: ['cakes-baking', 'festive', 'vegetarian'],
     trending: true,
     ingredients: [
       {amount: 180, unit: 'g', item: 'all-purpose flour'},
@@ -523,7 +523,7 @@ const CORE_RECIPES: Recipe[] = [
     difficulty: 'Easy',
     cuisine: 'Bakery',
     dietary: ['Vegetarian'],
-    categories: ['cookies', 'cakes-baking', 'desserts', 'snacks', 'kids-friendly', 'vegetarian'],
+    categories: ['cookies', 'cakes-baking', 'snacks', 'kids-friendly', 'vegetarian'],
     ingredients: [
       {amount: 115, unit: 'g', item: 'unsalted butter'},
       {amount: 100, unit: 'g', item: 'light brown sugar'},

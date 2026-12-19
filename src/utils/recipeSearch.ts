@@ -300,33 +300,6 @@ export function getCategoryQuickFilters(categorySlug: string): CategoryQuickFilt
         match: (r) => r.dietary.includes('High Protein') || r.nutrition.proteinG >= 16,
       },
     ],
-    desserts: [
-      {
-        id: 'cakes',
-        label: 'Cakes',
-        match: (r) => recipeMatchesKeywords(r, ['cake', 'tart', 'cheesecake', 'brownie']),
-      },
-      {
-        id: 'cookies',
-        label: 'Cookies',
-        match: (r) => r.categories.includes('cookies') || recipeMatchesKeywords(r, ['cookie']),
-      },
-      {
-        id: 'ice-cream',
-        label: 'Ice Cream',
-        match: (r) => recipeMatchesKeywords(r, ['ice cream', 'frozen dessert']),
-      },
-      {
-        id: 'indian-sweets',
-        label: 'Indian Sweets',
-        match: (r) => r.cuisine.toLowerCase().includes('indian') || recipeMatchesKeywords(r, ['gulab jamun', 'indian sweet', 'mithai']),
-      },
-      {
-        id: 'chocolate-desserts',
-        label: 'Chocolate Desserts',
-        match: (r) => recipeMatchesKeywords(r, ['chocolate', 'cocoa', 'brownie', 'fudge']),
-      },
-    ],
     snacks: [
       {
         id: 'indian-snacks',
@@ -488,18 +461,6 @@ export function getCategoryQuickFilters(categorySlug: string): CategoryQuickFilt
         id: 'quick-nb',
         label: 'Under 20 Mins',
         match: (r) => r.prepMinutes <= 20,
-      },
-    ],
-    smoothies: [
-      {
-        id: 'fruit-smoothies',
-        label: 'Fruit Smoothies',
-        match: (r) => recipeMatchesKeywords(r, ['mango', 'blueberry', 'strawberry']),
-      },
-      {
-        id: 'green-smoothies',
-        label: 'Green & Wellness',
-        match: (r) => recipeMatchesKeywords(r, ['spinach', 'green', 'wellness']),
       },
     ],
     'mocktails-party-drinks': [

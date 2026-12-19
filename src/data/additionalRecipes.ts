@@ -413,7 +413,7 @@ export const ADDITIONAL_RECIPES: Recipe[] = [
     foodType: 'Chocolate Dessert',
     dietary: ['Vegetarian'],
     keywords: ['chocolate cake', 'cake', 'dark chocolate cake', 'fudge cake', 'cakes', 'chocolate desserts', 'birthday cake', 'baking'],
-    categories: ['desserts', 'cakes-baking', 'festive', 'vegetarian'],
+    categories: ['cakes-baking', 'festive', 'vegetarian'],
     ingredients: [
       {amount: 210, unit: 'g', item: 'all-purpose flour'},
       {amount: 75, unit: 'g', item: 'unsweetened cocoa powder'},
@@ -457,7 +457,7 @@ export const ADDITIONAL_RECIPES: Recipe[] = [
     foodType: 'Chocolate Dessert',
     dietary: ['Vegetarian'],
     keywords: ['brownies', 'chocolate brownies', 'fudge brownies', 'walnut brownies', 'chocolate desserts', 'baked snacks', 'baking'],
-    categories: ['desserts', 'brownies-bars', 'cakes-baking', 'snacks', 'vegetarian', 'kids-friendly'],
+    categories: ['brownies-bars', 'cakes-baking', 'snacks', 'vegetarian', 'kids-friendly'],
     ingredients: [
       {amount: 160, unit: 'g', item: 'dark chocolate (70%)', note: 'chopped'},
       {amount: 115, unit: 'g', item: 'unsalted butter'},
@@ -499,7 +499,7 @@ export const ADDITIONAL_RECIPES: Recipe[] = [
     foodType: 'Frozen Dessert',
     dietary: ['Vegetarian', 'Gluten-Free'],
     keywords: ['ice cream', 'vanilla ice cream', 'no churn ice cream', 'frozen dessert', 'summer dessert', 'creamy dessert'],
-    categories: ['desserts', 'ice-cream-frozen', 'no-bake', 'kids-friendly', 'vegetarian', 'gluten-free', 'quick-meals'],
+    categories: ['ice-cream-frozen', 'no-bake', 'kids-friendly', 'vegetarian', 'gluten-free', 'quick-meals'],
     ingredients: [
       {amount: 400, unit: 'ml', item: 'cold heavy whipping cream'},
       {amount: 300, unit: 'g', item: 'sweetened condensed milk'},
@@ -537,7 +537,7 @@ export const ADDITIONAL_RECIPES: Recipe[] = [
     foodType: 'Baked Cheesecake',
     dietary: ['Vegetarian'],
     keywords: ['cheesecake', 'vanilla cheesecake', 'baked cheesecake', 'cakes', 'cream cheese dessert', 'festive dessert'],
-    categories: ['desserts', 'cheesecakes', 'cakes-baking', 'festive', 'vegetarian'],
+    categories: ['cheesecakes', 'cakes-baking', 'festive', 'vegetarian'],
     ingredients: [
       {amount: 180, unit: 'g', item: 'digestive biscuits', note: 'finely crushed'},
       {amount: 75, unit: 'g', item: 'melted unsalted butter'},
@@ -579,7 +579,7 @@ export const ADDITIONAL_RECIPES: Recipe[] = [
     foodType: 'Indian Sweet',
     dietary: ['Vegetarian'],
     keywords: ['gulab jamun', 'indian sweets', 'mithai', 'cardamom dessert', 'festive sweet', 'indian dessert', 'diwali sweet'],
-    categories: ['desserts', 'indian', 'festive', 'vegetarian'],
+    categories: ['indian', 'festive', 'vegetarian'],
     ingredients: [
       {amount: 120, unit: 'g', item: 'full-cream milk powder'},
       {amount: 40, unit: 'g', item: 'all-purpose flour'},
@@ -621,7 +621,7 @@ export const ADDITIONAL_RECIPES: Recipe[] = [
     foodType: 'Healthy Pudding',
     dietary: ['Vegan', 'Vegetarian', 'Gluten-Free'],
     keywords: ['pudding', 'chocolate pudding', 'chia pudding', 'healthy dessert', 'chocolate desserts', 'healthy snacks', 'vegan dessert'],
-    categories: ['desserts', 'healthy', 'breakfast', 'snacks', 'vegan', 'vegetarian', 'gluten-free', 'quick-meals'],
+    categories: ['healthy', 'breakfast', 'snacks', 'vegan', 'vegetarian', 'gluten-free', 'quick-meals'],
     ingredients: [
       {amount: 40, unit: 'g', item: 'whole chia seeds'},
       {amount: 260, unit: 'ml', item: 'unsweetened almond or oat milk'},
@@ -739,7 +739,7 @@ export const ADDITIONAL_RECIPES: Recipe[] = [
     foodType: 'Milkshake',
     dietary: ['Vegetarian', 'Gluten-Free'],
     keywords: ['milkshake', 'chocolate milkshake', 'milkshakes', 'almond shake', 'cold drink', 'chocolate drink', 'kids drink'],
-    categories: ['smoothies-juices', 'desserts', 'kids-friendly', 'vegetarian', 'gluten-free', 'quick-meals'],
+    categories: ['smoothies-juices', 'kids-friendly', 'vegetarian', 'gluten-free', 'quick-meals'],
     ingredients: [
       {amount: 320, unit: 'ml', item: 'chilled milk'},
       {amount: 2, unit: 'scoops', item: 'vanilla or chocolate ice cream'},
@@ -777,7 +777,7 @@ export const ADDITIONAL_RECIPES: Recipe[] = [
     foodType: 'Healthy Drink',
     dietary: ['Vegan', 'Vegetarian', 'Gluten-Free'],
     keywords: ['healthy drinks', 'green smoothie', 'smoothies', 'wellness drink', 'mango smoothie', 'spinach drink', 'morning drink'],
-    categories: ['smoothies-juices', 'smoothies', 'healthy', 'breakfast', 'vegan', 'vegetarian', 'gluten-free', 'quick-meals'],
+    categories: ['smoothies-juices', 'healthy', 'breakfast', 'vegan', 'vegetarian', 'gluten-free', 'quick-meals'],
     ingredients: [
       {amount: 180, unit: 'g', item: 'ripe or frozen mango chunks'},
       {amount: 50, unit: 'g', item: 'fresh baby spinach leaves'},
