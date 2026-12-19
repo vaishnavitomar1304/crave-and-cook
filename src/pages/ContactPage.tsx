@@ -60,42 +60,42 @@ export function ContactPage() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
         <div className="lg:col-span-5 min-w-0 space-y-6">
           <div>
-            <p className="text-xs tracking-[0.16em] uppercase text-[#79543D] dark:text-[#F4A261] font-medium mb-2">
+            <p className="text-xs tracking-[0.16em] uppercase text-[#795D7B] dark:text-[#EC278F] font-medium mb-2">
               Get in Touch
             </p>
-            <h1 className="font-serif-display text-4xl sm:text-5xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] mb-3">
+            <h1 className="font-display text-4xl sm:text-5xl font-semibold text-[#241426] dark:text-[#FDF4FA] mb-3">
               Contact Us
             </h1>
-            <p className="text-base text-[#79543D] dark:text-[#C8C5B9] leading-relaxed">
+            <p className="text-base text-[#795D7B] dark:text-[#D9BEDF] leading-relaxed">
               Have a recipe question, ingredient density request, or feedback on any calculator? Write directly to our support inbox.
             </p>
           </div>
 
-          <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-6 space-y-3">
-            <h2 className="font-serif-display text-xl font-semibold">Direct Support Email</h2>
+          <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/15 dark:border-[#5E286D]/15 p-6 space-y-3">
+            <h2 className="font-display text-xl font-semibold">Direct Support Email</h2>
             <a
               href={`mailto:${SUPPORT_EMAIL}`}
-              className="inline-flex items-center gap-2 text-sm font-semibold text-[#354B3C] dark:text-[#F4A261] hover:underline break-all"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-[#241426] dark:text-[#EC278F] hover:underline break-all"
             >
               <Mail className="w-4 h-4 shrink-0" />
               {SUPPORT_EMAIL}
             </a>
-            <p className="text-xs text-[#79543D] dark:text-[#C8C5B9] leading-relaxed">
+            <p className="text-xs text-[#795D7B] dark:text-[#D9BEDF] leading-relaxed">
               Founder: Vaishnavi Tomar (BA Honours in Philosophy, Final Year).
             </p>
           </div>
         </div>
 
-        <div className="lg:col-span-7 min-w-0 rounded-3xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-5 sm:p-8">
-          <h2 className="font-serif-display text-2xl font-semibold mb-1">Send a Message</h2>
-          <p className="text-xs text-[#79543D] dark:text-[#C8C5B9] mb-6">
+        <div className="lg:col-span-7 min-w-0 rounded-3xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/15 dark:border-[#5E286D]/15 p-5 sm:p-8">
+          <h2 className="font-display text-2xl font-semibold mb-1">Send a Message</h2>
+          <p className="text-xs text-[#795D7B] dark:text-[#D9BEDF] mb-6">
             Submitting this form validates your message and prepares an email via your device&apos;s mail client (direct server SMTP relay is not configured).
           </p>
 
           <form onSubmit={handleSubmit} noValidate className="space-y-4">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label htmlFor="contact-name" className="block text-xs font-medium text-[#79543D] dark:text-[#C8C5B9] mb-1.5">
+                <label htmlFor="contact-name" className="block text-xs font-medium text-[#795D7B] dark:text-[#D9BEDF] mb-1.5">
                   Full Name
                 </label>
                 <input
@@ -104,17 +104,17 @@ export function ContactPage() {
                   value={fullName}
                   onChange={(e) => setFullName(e.target.value)}
                   placeholder="Your name"
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-[#FDF6FE] dark:bg-[#190920] border border-[#76127F]/20 dark:border-[#5E286D]/20 text-sm focus:outline-none focus:ring-2 focus:ring-[#EC278F]"
                 />
                 {errors.fullName && (
-                  <p className="mt-1 text-xs text-[#79543D] dark:text-[#F4A261] flex items-center gap-1">
+                  <p className="mt-1 text-xs text-[#795D7B] dark:text-[#EC278F] flex items-center gap-1">
                     <AlertCircle className="w-3.5 h-3.5" /> {errors.fullName}
                   </p>
                 )}
               </div>
 
               <div>
-                <label htmlFor="contact-email" className="block text-xs font-medium text-[#79543D] dark:text-[#C8C5B9] mb-1.5">
+                <label htmlFor="contact-email" className="block text-xs font-medium text-[#795D7B] dark:text-[#D9BEDF] mb-1.5">
                   Email Address
                 </label>
                 <input
@@ -123,10 +123,10 @@ export function ContactPage() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="you@example.com"
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-[#FDF6FE] dark:bg-[#190920] border border-[#76127F]/20 dark:border-[#5E286D]/20 text-sm focus:outline-none focus:ring-2 focus:ring-[#EC278F]"
                 />
                 {errors.email && (
-                  <p className="mt-1 text-xs text-[#79543D] dark:text-[#F4A261] flex items-center gap-1">
+                  <p className="mt-1 text-xs text-[#795D7B] dark:text-[#EC278F] flex items-center gap-1">
                     <AlertCircle className="w-3.5 h-3.5" /> {errors.email}
                   </p>
                 )}
@@ -134,7 +134,7 @@ export function ContactPage() {
             </div>
 
             <div>
-              <label htmlFor="contact-subject" className="block text-xs font-medium text-[#79543D] dark:text-[#C8C5B9] mb-1.5">
+              <label htmlFor="contact-subject" className="block text-xs font-medium text-[#795D7B] dark:text-[#D9BEDF] mb-1.5">
                 Subject
               </label>
               <input
@@ -143,17 +143,17 @@ export function ContactPage() {
                 value={subject}
                 onChange={(e) => setSubject(e.target.value)}
                 placeholder="Recipe inquiry, calculator feedback, or collaboration"
-                className="w-full px-3.5 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
+                className="w-full px-3.5 py-2.5 rounded-xl bg-[#FDF6FE] dark:bg-[#190920] border border-[#76127F]/20 dark:border-[#5E286D]/20 text-sm focus:outline-none focus:ring-2 focus:ring-[#EC278F]"
               />
               {errors.subject && (
-                <p className="mt-1 text-xs text-[#79543D] dark:text-[#F4A261] flex items-center gap-1">
+                <p className="mt-1 text-xs text-[#795D7B] dark:text-[#EC278F] flex items-center gap-1">
                   <AlertCircle className="w-3.5 h-3.5" /> {errors.subject}
                 </p>
               )}
             </div>
 
             <div>
-              <label htmlFor="contact-message" className="block text-xs font-medium text-[#79543D] dark:text-[#C8C5B9] mb-1.5">
+              <label htmlFor="contact-message" className="block text-xs font-medium text-[#795D7B] dark:text-[#D9BEDF] mb-1.5">
                 Message
               </label>
               <textarea
@@ -162,10 +162,10 @@ export function ContactPage() {
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
                 placeholder="Write your message here..."
-                className="w-full px-3.5 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
+                className="w-full px-3.5 py-2.5 rounded-xl bg-[#FDF6FE] dark:bg-[#190920] border border-[#76127F]/20 dark:border-[#5E286D]/20 text-sm focus:outline-none focus:ring-2 focus:ring-[#EC278F]"
               />
               {errors.message && (
-                <p className="mt-1 text-xs text-[#79543D] dark:text-[#F4A261] flex items-center gap-1">
+                <p className="mt-1 text-xs text-[#795D7B] dark:text-[#EC278F] flex items-center gap-1">
                   <AlertCircle className="w-3.5 h-3.5" /> {errors.message}
                 </p>
               )}
@@ -173,7 +173,7 @@ export function ContactPage() {
 
             <button
               type="submit"
-              className="px-6 py-3 rounded-xl bg-[#354B3C] dark:bg-[#F4A261] text-[#FFF8EF] dark:text-[#151A17] text-sm font-semibold inline-flex items-center gap-2 cursor-pointer hover:opacity-90 transition-opacity"
+              className="px-6 py-3 rounded-xl bg-cc-purple-btn dark:bg-[#EC278F] text-white dark:text-white text-sm font-semibold inline-flex items-center gap-2 cursor-pointer hover:opacity-90 transition-opacity"
             >
               <Send className="w-4 h-4" />
               Open in Email App
@@ -181,25 +181,25 @@ export function ContactPage() {
           </form>
 
           {preparedMailto && (
-            <div className="mt-6 rounded-2xl bg-[#A9B99A]/20 border border-[#A9B99A]/35 p-4 space-y-2.5">
-              <p className="text-xs font-semibold text-[#354B3C] dark:text-[#FFF7EB] flex items-center gap-1.5">
-                <CheckCircle2 className="w-4 h-4 text-[#354B3C] dark:text-[#A9B99A]" />
+            <div className="mt-6 rounded-2xl bg-[#D9BEDF]/20 border border-[#5E286D]/35 p-4 space-y-2.5">
+              <p className="text-xs font-semibold text-[#241426] dark:text-[#FDF4FA] flex items-center gap-1.5">
+                <CheckCircle2 className="w-4 h-4 text-[#241426] dark:text-[#F9A8D4]" />
                 Email draft prepared for {SUPPORT_EMAIL}.
               </p>
-              <p className="text-xs text-[#79543D] dark:text-[#C8C5B9]">
+              <p className="text-xs text-[#795D7B] dark:text-[#D9BEDF]">
                 If your browser did not automatically open an email app, click the direct link or copy your message below:
               </p>
               <div className="flex flex-wrap gap-2">
                 <a
                   href={preparedMailto}
-                  className="px-3.5 py-2 rounded-lg bg-[#354B3C] dark:bg-[#F4A261] text-[#FFF8EF] dark:text-[#151A17] text-xs font-semibold"
+                  className="px-3.5 py-2 rounded-lg bg-cc-purple-btn dark:bg-[#EC278F] text-white dark:text-white text-xs font-semibold"
                 >
                   Launch Mailto Link
                 </a>
                 <button
                   type="button"
                   onClick={handleCopyMessage}
-                  className="px-3.5 py-2 rounded-lg bg-[#FFFFFF] dark:bg-[#151A17] border border-[#79543D]/25 text-xs font-semibold inline-flex items-center gap-1.5 cursor-pointer"
+                  className="px-3.5 py-2 rounded-lg bg-[#FFFFFF] dark:bg-[#190920] border border-[#76127F]/25 text-xs font-semibold inline-flex items-center gap-1.5 cursor-pointer"
                 >
                   <Copy className="w-3.5 h-3.5" />
                   {copied ? 'Copied!' : 'Copy Message'}

@@ -10,29 +10,29 @@ export function PrivacyPolicyPage() {
         canonicalPath="/privacy-policy"
       />
       <Breadcrumbs items={[{label: 'Privacy Policy'}]} />
-      <h1 className="font-serif-display text-4xl font-semibold mb-6">Privacy Policy</h1>
-      <div className="space-y-4 text-sm sm:text-base text-[#79543D] dark:text-[#C8C5B9] leading-relaxed">
+      <h1 className="font-display text-4xl font-semibold mb-6">Privacy Policy</h1>
+      <div className="space-y-4 text-sm sm:text-base text-[#795D7B] dark:text-[#D9BEDF] leading-relaxed">
         <p>
           CRAVE &amp; COOK respects your privacy. This policy outlines what information is stored locally in your browser versus transmitted when you interact with our website.
         </p>
-        <h2 className="font-serif-display text-2xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] pt-3">
+        <h2 className="font-display text-2xl font-semibold text-[#241426] dark:text-[#FDF4FA] pt-3">
           1. Local Browser Storage
         </h2>
         <p>
           Your Light/Dark theme selection, saved Favourite recipes, recent search keywords, and Weekly Meal Planner entries are stored locally in your own browser via <code>localStorage</code>. You can clear them anytime by clearing browser site data or using the in-app clear controls.
         </p>
-        <h2 className="font-serif-display text-2xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] pt-3">
+        <h2 className="font-display text-2xl font-semibold text-[#241426] dark:text-[#FDF4FA] pt-3">
           2. Newsletter Subscriptions
         </h2>
         <p>
           When you voluntarily submit your email address in the CRAVE &amp; COOK newsletter form, that email address is saved solely for newsletter dispatch records. We do not sell, rent, or share subscriber emails with third-party advertisers.
         </p>
-        <h2 className="font-serif-display text-2xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] pt-3">
+        <h2 className="font-display text-2xl font-semibold text-[#241426] dark:text-[#FDF4FA] pt-3">
           3. Contact Inquiries
         </h2>
         <p>
           Questions or removal requests can be sent directly to{' '}
-          <a href="mailto:vaishnavitomar1304@gmail.com" className="underline text-[#354B3C] dark:text-[#F4A261]">
+          <a href="mailto:vaishnavitomar1304@gmail.com" className="underline text-[#241426] dark:text-[#EC278F]">
             vaishnavitomar1304@gmail.com
           </a>
           .
@@ -51,18 +51,18 @@ export function TermsPage() {
         canonicalPath="/terms"
       />
       <Breadcrumbs items={[{label: 'Terms & Conditions'}]} />
-      <h1 className="font-serif-display text-4xl font-semibold mb-6">Terms &amp; Conditions</h1>
-      <div className="space-y-4 text-sm sm:text-base text-[#79543D] dark:text-[#C8C5B9] leading-relaxed">
+      <h1 className="font-display text-4xl font-semibold mb-6">Terms &amp; Conditions</h1>
+      <div className="space-y-4 text-sm sm:text-base text-[#795D7B] dark:text-[#D9BEDF] leading-relaxed">
         <p>
           Welcome to CRAVE &amp; COOK. By accessing this platform, you agree to use our recipes, guides, calculators, and meal planning tools for personal, educational, and non-commercial kitchen reference unless written permission is granted.
         </p>
-        <h2 className="font-serif-display text-2xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] pt-3">
+        <h2 className="font-display text-2xl font-semibold text-[#241426] dark:text-[#FDF4FA] pt-3">
           1. Original Content &amp; Attribution
         </h2>
         <p>
           All original editorial articles, recipe text, brand marks, and tool designs published on CRAVE &amp; COOK remain the intellectual property of CRAVE &amp; COOK (founded by Vaishnavi Tomar).
         </p>
-        <h2 className="font-serif-display text-2xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] pt-3">
+        <h2 className="font-display text-2xl font-semibold text-[#241426] dark:text-[#FDF4FA] pt-3">
           2. Kitchen Safety &amp; Allergies
         </h2>
         <p>
@@ -82,11 +82,11 @@ export function DisclaimerPage() {
         canonicalPath="/disclaimer"
       />
       <Breadcrumbs items={[{label: 'Disclaimer'}]} />
-      <h1 className="font-serif-display text-4xl font-semibold mb-6">
+      <h1 className="font-display text-4xl font-semibold mb-6">
         Nutrition &amp; Culinary Disclaimer
       </h1>
-      <div className="space-y-4 text-sm sm:text-base text-[#79543D] dark:text-[#C8C5B9] leading-relaxed">
-        <div className="rounded-2xl bg-[#F9DFCC]/45 dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-6 text-[#354B3C] dark:text-[#FFF7EB]">
+      <div className="space-y-4 text-sm sm:text-base text-[#795D7B] dark:text-[#D9BEDF] leading-relaxed">
+        <div className="rounded-2xl bg-[#F9DDF2]/45 dark:bg-[#31123B] border border-[#76127F]/15 dark:border-[#5E286D]/15 p-6 text-[#241426] dark:text-[#FDF4FA]">
           <p className="font-semibold mb-2">Important Educational Notice</p>
           <p className="text-sm leading-relaxed">
             All calorie, macronutrient, BMI, hydration, and intake calculator outputs on CRAVE &amp; COOK are general educational estimates only. Nothing on this website constitutes medical advice, clinical nutrition therapy, or medical diagnosis.

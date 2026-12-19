@@ -457,7 +457,7 @@ export const ADDITIONAL_RECIPES: Recipe[] = [
     foodType: 'Chocolate Dessert',
     dietary: ['Vegetarian'],
     keywords: ['brownies', 'chocolate brownies', 'fudge brownies', 'walnut brownies', 'chocolate desserts', 'baked snacks', 'baking'],
-    categories: ['desserts', 'cakes-baking', 'snacks', 'vegetarian', 'kids-friendly'],
+    categories: ['desserts', 'brownies-bars', 'cakes-baking', 'snacks', 'vegetarian', 'kids-friendly'],
     ingredients: [
       {amount: 160, unit: 'g', item: 'dark chocolate (70%)', note: 'chopped'},
       {amount: 115, unit: 'g', item: 'unsalted butter'},
@@ -499,7 +499,7 @@ export const ADDITIONAL_RECIPES: Recipe[] = [
     foodType: 'Frozen Dessert',
     dietary: ['Vegetarian', 'Gluten-Free'],
     keywords: ['ice cream', 'vanilla ice cream', 'no churn ice cream', 'frozen dessert', 'summer dessert', 'creamy dessert'],
-    categories: ['desserts', 'kids-friendly', 'vegetarian', 'gluten-free', 'quick-meals'],
+    categories: ['desserts', 'ice-cream-frozen', 'no-bake', 'kids-friendly', 'vegetarian', 'gluten-free', 'quick-meals'],
     ingredients: [
       {amount: 400, unit: 'ml', item: 'cold heavy whipping cream'},
       {amount: 300, unit: 'g', item: 'sweetened condensed milk'},
@@ -537,7 +537,7 @@ export const ADDITIONAL_RECIPES: Recipe[] = [
     foodType: 'Baked Cheesecake',
     dietary: ['Vegetarian'],
     keywords: ['cheesecake', 'vanilla cheesecake', 'baked cheesecake', 'cakes', 'cream cheese dessert', 'festive dessert'],
-    categories: ['desserts', 'cakes-baking', 'festive', 'vegetarian'],
+    categories: ['desserts', 'cheesecakes', 'cakes-baking', 'festive', 'vegetarian'],
     ingredients: [
       {amount: 180, unit: 'g', item: 'digestive biscuits', note: 'finely crushed'},
       {amount: 75, unit: 'g', item: 'melted unsalted butter'},
@@ -777,7 +777,7 @@ export const ADDITIONAL_RECIPES: Recipe[] = [
     foodType: 'Healthy Drink',
     dietary: ['Vegan', 'Vegetarian', 'Gluten-Free'],
     keywords: ['healthy drinks', 'green smoothie', 'smoothies', 'wellness drink', 'mango smoothie', 'spinach drink', 'morning drink'],
-    categories: ['smoothies-juices', 'healthy', 'breakfast', 'vegan', 'vegetarian', 'gluten-free', 'quick-meals'],
+    categories: ['smoothies-juices', 'smoothies', 'healthy', 'breakfast', 'vegan', 'vegetarian', 'gluten-free', 'quick-meals'],
     ingredients: [
       {amount: 180, unit: 'g', item: 'ripe or frozen mango chunks'},
       {amount: 50, unit: 'g', item: 'fresh baby spinach leaves'},

@@ -1,4 +1,5 @@
 import {ADDITIONAL_RECIPES} from './additionalRecipes';
+import {BAKERY_AND_DRINK_RECIPES} from './bakeryDrinkRecipes';
 
 export interface RecipeIngredient {
   amount: number;
@@ -586,4 +587,8 @@ const CORE_RECIPES: Recipe[] = [
   },
 ];
 
-export const RECIPES: Recipe[] = [...CORE_RECIPES, ...ADDITIONAL_RECIPES];
+export const RECIPES: Recipe[] = [
+  ...CORE_RECIPES,
+  ...ADDITIONAL_RECIPES,
+  ...BAKERY_AND_DRINK_RECIPES,
+];

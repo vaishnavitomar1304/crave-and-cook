@@ -3,20 +3,22 @@
 
 @layer base {
   :root {
-    --cc-cream: #FFF8EF;
-    --cc-orange: #F4A261;
-    --cc-peach: #F9DFCC;
-    --cc-butter: #F5D77A;
-    --cc-sage: #A9B99A;
-    --cc-forest: #354B3C;
-    --cc-brown: #79543D;
+    --cc-purple: #76127F;
+    --cc-deep-purple: #4D075B;
+    --cc-plum: #380744;
+    --cc-pink: #EC278F;
+    --cc-soft-pink: #F9DDF2;
+    --cc-lavender: #F5E8F7;
     --cc-white: #FFFFFF;
+    --cc-text: #241426;
+    --cc-muted: #795D7B;
 
-    --cc-dark-bg: #151A17;
-    --cc-dark-surface: #1D251F;
-    --cc-dark-card: #242E27;
-    --cc-dark-text: #FFF7EB;
-    --cc-dark-muted: #C8C5B9;
+    --cc-dark-bg: #190920;
+    --cc-dark-surface: #260E2E;
+    --cc-dark-card: #31123B;
+    --cc-dark-border: #5E286D;
+    --cc-dark-text: #FDF4FA;
+    --cc-dark-muted: #D9BEDF;
   }
 
   *,
@@ -42,6 +44,14 @@
 
   body {
     overflow-x: clip;
+    background-color: #F5E8F7;
+    color: #241426;
+  }
+
+  .dark body,
+  html.dark body {
+    background-color: #190920;
+    color: #FDF4FA;
   }
 
   img,
@@ -50,8 +60,9 @@
     max-width: 100%;
   }
 
-  h1, h2, h3, .font-serif-display {
-    font-family: 'Playfair Display', Georgia, serif;
+  h1, h2, h3, .font-display, .font-serif-display {
+    font-family: 'Plus Jakarta Sans', 'DM Sans', system-ui, sans-serif;
+    letter-spacing: -0.02em;
   }
 
   .font-mono-tabular {
@@ -60,12 +71,59 @@
   }
 }
 
+/* Signature Brand Gradients & Shadows */
+.bg-cc-header {
+  background: linear-gradient(95deg, #4D075B 0%, #76127F 52%, #520A60 100%);
+}
+
+.bg-cc-hero {
+  background: linear-gradient(120deg, #380744 0%, #5E0D6D 46%, #9E1E94 82%, #D42E96 100%);
+}
+
+.bg-cc-cta {
+  background: linear-gradient(95deg, #EC278F 0%, #D91E85 100%);
+}
+
+.bg-cc-purple-btn {
+  background: linear-gradient(135deg, #76127F 0%, #4D075B 100%);
+}
+
+.bg-cc-bottom-nav {
+  background: linear-gradient(95deg, #380744 0%, #6A1078 50%, #3F084C 100%);
+}
+
+.ring-cc-category {
+  background: linear-gradient(135deg, #EC278F 0%, #76127F 55%, #4D075B 100%);
+}
+
+.shadow-cc-card {
+  box-shadow: 0 10px 28px -10px rgba(77, 7, 91, 0.14), 0 2px 8px -2px rgba(77, 7, 91, 0.06);
+}
+
+.dark .shadow-cc-card {
+  box-shadow: 0 12px 32px -10px rgba(0, 0, 0, 0.5), 0 2px 10px -2px rgba(236, 39, 143, 0.08);
+}
+
+.shadow-cc-nav {
+  box-shadow: 0 14px 36px -8px rgba(56, 7, 68, 0.38);
+}
+
+/* Hide scrollbars cleanly for horizontal carousels */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
 @keyframes cc-float-slow {
   0%, 100% {
     transform: translate3d(0, 0px, 0) rotate(0deg);
   }
   50% {
-    transform: translate3d(6px, -16px, 0) rotate(6deg);
+    transform: translate3d(6px, -12px, 0) rotate(6deg);
   }
 }
 
@@ -74,31 +132,46 @@
     transform: translate3d(0, 0px, 0) rotate(0deg);
   }
   50% {
-    transform: translate3d(-8px, 14px, 0) rotate(-7deg);
+    transform: translate3d(-7px, 11px, 0) rotate(-6deg);
   }
 }
 
 @keyframes cc-float-drift {
   0%, 100% {
     transform: translate3d(0, 0px, 0) rotate(-3deg);
-    opacity: 0.42;
+    opacity: 0.55;
   }
   50% {
-    transform: translate3d(10px, -10px, 0) rotate(4deg);
-    opacity: 0.65;
+    transform: translate3d(8px, -9px, 0) rotate(4deg);
+    opacity: 0.85;
+  }
+}
+
+@keyframes cc-fade-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
   }
 }
 
 .animate-float-slow {
-  animation: cc-float-slow 9s ease-in-out infinite;
+  animation: cc-float-slow 8s ease-in-out infinite;
 }
 
 .animate-float-reverse {
-  animation: cc-float-reverse 11s ease-in-out infinite;
+  animation: cc-float-reverse 10s ease-in-out infinite;
 }
 
 .animate-float-drift {
-  animation: cc-float-drift 13s ease-in-out infinite;
+  animation: cc-float-drift 12s ease-in-out infinite;
+}
+
+.animate-fade-up {
+  animation: cc-fade-up 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -107,8 +180,14 @@
   }
   .animate-float-slow,
   .animate-float-reverse,
-  .animate-float-drift {
+  .animate-float-drift,
+  .animate-fade-up {
     animation: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
   }
 }
 

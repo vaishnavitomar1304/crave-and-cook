@@ -6,6 +6,35 @@ export interface CategoryItem {
   seoTitle: string;
   metaDescription: string;
   image: string;
+  iconKey:
+    | 'flame'
+    | 'coffee'
+    | 'utensils'
+    | 'chef-hat'
+    | 'leaf'
+    | 'sprout'
+    | 'heart-pulse'
+    | 'pizza'
+    | 'soup'
+    | 'citrus'
+    | 'globe'
+    | 'cake'
+    | 'cupcake'
+    | 'cookie'
+    | 'sandwich'
+    | 'sparkles'
+    | 'glass'
+    | 'dumbbell'
+    | 'salad'
+    | 'zap'
+    | 'wallet'
+    | 'smile'
+    | 'party'
+    | 'wheat-off'
+    | 'snowflake'
+    | 'ice-cream'
+    | 'martini'
+    | 'croissant';
   featuredOnHome?: boolean;
   relatedSlugs: string[];
 }
@@ -16,37 +45,40 @@ export const CATEGORIES: CategoryItem[] = [
     name: 'Indian Recipes',
     shortDesc: 'Aromatic dals, slow-simmered curries, spice-tempered flatbreads, and regional classics.',
     intro:
-      'Indian home cooking balances whole roasted spices, bright citrus, slow-caramelised aromatics, and comforting grains or flatbreads. Explore everyday dals, vibrant sabzis, and celebratory dishes built around thoughtful technique.',
+      'Indian home cooking balances whole roasted spices, bright citrus, slow-caramelised aromatics, and comforting grains or flatbreads. Explore everyday dals, vibrant curries, and celebratory dishes.',
     seoTitle: 'Indian Recipes — Authentic Everyday Curries, Dal & Spice-Tempered Dishes',
     metaDescription:
-      'Discover approachable Indian recipes on CRAVE & COOK, from slow-simmered dals and spiced chickpea masalas to fragrant rice and snacks.',
+      'Discover approachable Indian recipes on CRAVE & COOK, from slow-simmered dals and spiced paneer butter masala to fragrant street food.',
     image: '/src/assets/images/recipe_spiced_masala_1797411765767.jpg',
+    iconKey: 'flame',
     featuredOnHome: true,
     relatedSlugs: ['vegetarian', 'vegan', 'festive', 'street-food'],
   },
   {
     slug: 'breakfast',
     name: 'Breakfast Recipes',
-    shortDesc: 'Warm oat bowls, savoury herb scrambles, spiced parathas, and bright morning plates.',
+    shortDesc: 'Warm oat bowls, fluffy pancakes, poha, idli, masala dosa, and bright morning plates.',
     intro:
-      'Start your morning with recipes designed for steady energy—from five-minute citrus yogurt bowls and soaked oats to crisp weekend frittatas and warm Indian breakfast staples.',
-    seoTitle: 'Breakfast Recipes — Wholesome Morning Bowls, Eggs & Warm Classics',
+      'Start your morning with recipes designed for steady energy—from five-minute citrus yogurt bowls and soaked oats to crispy parathas and golden buttermilk pancakes.',
+    seoTitle: 'Breakfast Recipes — Wholesome Morning Bowls, Pancakes & Warm Classics',
     metaDescription:
-      'Browse nourishing breakfast recipes on CRAVE & COOK including oats, smoothies, savoury plates, and beginner-friendly morning meals.',
+      'Browse nourishing breakfast recipes on CRAVE & COOK including poha, aloo paratha, pancakes, oats, idli, dosa, and smoothies.',
     image: '/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg',
+    iconKey: 'coffee',
     featuredOnHome: true,
-    relatedSlugs: ['healthy', 'smoothies-juices', 'quick-meals', 'high-protein'],
+    relatedSlugs: ['healthy', 'smoothies', 'quick-meals', 'high-protein'],
   },
   {
     slug: 'lunch',
     name: 'Lunch Recipes',
     shortDesc: 'Balanced grain bowls, vibrant salads, warm wraps, and midday pasta plates.',
     intro:
-      'Midday meals should satisfy without weighing down the afternoon. Explore layered harvest bowls, crisp salads, and skillet meals that pack cleanly or come together in twenty minutes.',
+      'Midday meals should satisfy without weighing down the afternoon. Explore layered harvest bowls, grilled paneer sandwiches, and quick skillet meals.',
     seoTitle: 'Lunch Recipes — Balanced Bowls, Salads & Midday Comforts',
     metaDescription:
       'Find fresh, practical lunch recipes on CRAVE & COOK with clear prep times, scaling tools, and estimated nutrition details.',
     image: '/src/assets/images/recipe_harvest_bowl_1797411768348.jpg',
+    iconKey: 'utensils',
     featuredOnHome: true,
     relatedSlugs: ['salads-bowls', 'quick-meals', 'healthy', 'budget-friendly'],
   },
@@ -58,8 +90,9 @@ export const CATEGORIES: CategoryItem[] = [
       'Whether you have twenty minutes after work or a slow Sunday evening, these dinner recipes focus on layered flavour, dependable pantry ingredients, and minimal cleanup.',
     seoTitle: 'Dinner Recipes — Satisfying Weeknight Meals & Comforting Suppers',
     metaDescription:
-      'Explore dinner recipes on CRAVE & COOK from quick weeknight pastas and stir-fries to slow-simmered curries and sheet-pan meals.',
+      'Explore dinner recipes on CRAVE & COOK from quick weeknight pastas and stir-fries to slow-simmered curries and hearty bowls.',
     image: '/src/assets/images/recipe_truffle_pasta_1797411767425.jpg',
+    iconKey: 'chef-hat',
     featuredOnHome: true,
     relatedSlugs: ['italian', 'indian', 'quick-meals', 'vegetarian'],
   },
@@ -68,17 +101,18 @@ export const CATEGORIES: CategoryItem[] = [
     name: 'Vegetarian Recipes',
     shortDesc: 'Plant-forward mains, lentil stews, herb pastas, and seasonal vegetable feasts.',
     intro:
-      'Vegetarian cooking shines when vegetables, legumes, herbs, and dairy or nuts are treated as the centrepiece rather than an afterthought. Explore bold textures and deeply savoury dishes.',
+      'Vegetarian cooking shines when vegetables, legumes, herbs, paneer, and nuts are treated as the centrepiece. Explore bold textures and deeply savoury dishes.',
     seoTitle: 'Vegetarian Recipes — Flavour-Forward Plant & Dairy Classics',
     metaDescription:
       'Discover vegetarian recipes across Indian, Italian, Mexican, and Asian cuisines on CRAVE & COOK with serving calculators.',
     image: '/src/assets/images/recipe_harvest_bowl_1797411768348.jpg',
+    iconKey: 'leaf',
     featuredOnHome: true,
     relatedSlugs: ['vegan', 'indian', 'salads-bowls', 'healthy'],
   },
   {
     slug: 'vegan',
-    name: 'Vegan Food',
+    name: 'Vegan Recipes',
     shortDesc: '100% plant-based curries, tahini bowls, oat bakes, and dairy-free desserts.',
     intro:
       'Wholesome plant-based dishes built with legumes, whole grains, cold-pressed oils, nuts, and fresh herbs—crafted for vibrant texture and everyday kitchen practicality.',
@@ -86,12 +120,13 @@ export const CATEGORIES: CategoryItem[] = [
     metaDescription:
       'Explore 100% plant-based vegan recipes on CRAVE & COOK, complete with substitutions and step-by-step instructions.',
     image: '/src/assets/images/recipe_spiced_masala_1797411765767.jpg',
+    iconKey: 'sprout',
     featuredOnHome: true,
     relatedSlugs: ['vegetarian', 'gluten-free', 'healthy', 'salads-bowls'],
   },
   {
     slug: 'healthy',
-    name: 'Healthy Food',
+    name: 'Healthy Recipes',
     shortDesc: 'Nutrient-dense bowls, fibre-rich breakfasts, light broths, and balanced plates.',
     intro:
       'Everyday cooking centred on whole ingredients, gentle cooking methods, and balanced portions of fibre, protein, and nourishing fats.',
@@ -99,12 +134,13 @@ export const CATEGORIES: CategoryItem[] = [
     metaDescription:
       'Cook nourishing, balanced meals with CRAVE & COOK healthy recipes featuring transparent estimated nutrition.',
     image: '/src/assets/images/recipe_harvest_bowl_1797411768348.jpg',
+    iconKey: 'heart-pulse',
     featuredOnHome: true,
     relatedSlugs: ['salads-bowls', 'high-protein', 'low-carb', 'breakfast'],
   },
   {
     slug: 'italian',
-    name: 'Italian Cuisine',
+    name: 'Italian Recipes',
     shortDesc: 'Silky emulsions, handmade-style pasta, olive-oil roasted vegetables, and citrus tarts.',
     intro:
       'Italian cuisine celebrates restraint and ingredient quality—letting slow-roasted garlic, good olive oil, starchy pasta water, and fresh basil speak with clarity.',
@@ -112,8 +148,9 @@ export const CATEGORIES: CategoryItem[] = [
     metaDescription:
       'Explore authentic-inspired Italian recipes on CRAVE & COOK including silky garlic basil tagliatelle, risottos, and tarts.',
     image: '/src/assets/images/recipe_truffle_pasta_1797411767425.jpg',
+    iconKey: 'pizza',
     featuredOnHome: true,
-    relatedSlugs: ['dinner', 'vegetarian', 'cakes-baking', 'quick-meals'],
+    relatedSlugs: ['dinner', 'vegetarian', 'bread-baking', 'quick-meals'],
   },
   {
     slug: 'chinese',
@@ -125,6 +162,7 @@ export const CATEGORIES: CategoryItem[] = [
     metaDescription:
       'Cook fast, flavourful Chinese-inspired stir-fries, noodles, and soups with clear step-by-step prep on CRAVE & COOK.',
     image: '/src/assets/images/hero_editorial_table_1797411767401.jpg',
+    iconKey: 'soup',
     relatedSlugs: ['asian', 'quick-meals', 'dinner', 'snacks'],
   },
   {
@@ -137,11 +175,12 @@ export const CATEGORIES: CategoryItem[] = [
     metaDescription:
       'Explore Mexican-inspired bowls, tacos, and pantry-friendly bean dishes on CRAVE & COOK.',
     image: '/src/assets/images/recipe_harvest_bowl_1797411768348.jpg',
+    iconKey: 'citrus',
     relatedSlugs: ['lunch', 'vegan', 'quick-meals', 'gluten-free'],
   },
   {
     slug: 'asian',
-    name: 'Asian Cuisine',
+    name: 'Asian Recipes',
     shortDesc: 'Noodle bowls, miso-glazed greens, fragrant curries, and crisp ginger dressings.',
     intro:
       'A broad pantry of ginger, garlic, soy, miso, sesame, and fresh herbs powers weeknight dishes across East and Southeast Asian home kitchens.',
@@ -149,184 +188,304 @@ export const CATEGORIES: CategoryItem[] = [
     metaDescription:
       'Discover Asian-inspired noodle dishes, fragrant curries, and rice bowls on CRAVE & COOK.',
     image: '/src/assets/images/hero_editorial_table_1797411767401.jpg',
-    featuredOnHome: true,
+    iconKey: 'globe',
     relatedSlugs: ['chinese', 'indian', 'quick-meals', 'dinner'],
   },
   {
     slug: 'desserts',
-    name: 'Desserts',
-    shortDesc: 'Fruit tarts, spiced almond bakes, dark chocolate mousse, and citrus puddings.',
+    name: 'Desserts Recipes',
+    shortDesc: 'Fruit tarts, layered cakes, creamy cheesecakes, cupcakes, ice creams, and Indian sweets.',
     intro:
-      'Thoughtful desserts that highlight ripe seasonal fruit, toasted nuts, warm spices, and balanced sweetness rather than heavy frostings.',
-    seoTitle: 'Desserts — Fruit Tarts, Almond Bakes & Sweet Classics',
+      'Thoughtful desserts highlighting ripe seasonal fruit, dark cocoa, toasted nuts, warm spices, and balanced sweetness for everyday cravings and celebrations.',
+    seoTitle: 'Desserts Recipes — Cakes, Tarts, Ice Cream & Sweet Classics',
     metaDescription:
       'Bake and chill refined desserts on CRAVE & COOK with exact gram/cup scaling and clear oven temperatures.',
-    image: '/src/assets/images/recipe_artisan_tart_1797411767281.jpg',
+    image: '/src/assets/images/hero_cupcake_berry_1797699372563.jpg',
+    iconKey: 'cake',
     featuredOnHome: true,
-    relatedSlugs: ['cakes-baking', 'cookies', 'festive', 'vegetarian'],
+    relatedSlugs: ['cakes-baking', 'cupcakes-muffins', 'cheesecakes', 'ice-cream-frozen'],
   },
   {
     slug: 'cakes-baking',
-    name: 'Cakes & Baking',
-    shortDesc: 'Reliable loaf cakes, flaky tart shells, focaccia, and warm weekend bakes.',
+    name: 'Cake Recipes',
+    shortDesc: 'Rich chocolate fudge, classic vanilla sponge, red velvet layers, and Black Forest cake.',
     intro:
-      'Precision meets warmth in baking. Every CRAVE & COOK baking recipe pairs metric weights with practical kitchen cues for golden, tender results.',
-    seoTitle: 'Cakes & Baking Recipes — Tarts, Loaves & Artisan Breads',
+      'Reliable celebration and teatime cakes crafted with metric weights, balanced moisture, and clear step-by-step frosting guidance.',
+    seoTitle: 'Cake Recipes — Chocolate, Vanilla, Red Velvet & Black Forest Cakes',
     metaDescription:
-      'Explore reliable baking recipes on CRAVE & COOK with gram-to-cup conversions and oven temperature guides.',
-    image: '/src/assets/images/recipe_artisan_tart_1797411767281.jpg',
+      'Bake moist chocolate, vanilla, red velvet, and Black Forest cakes on CRAVE & COOK with exact measurements and scaling.',
+    image: '/src/assets/images/cat_chocolate_cake_1797699375057.jpg',
+    iconKey: 'cake',
     featuredOnHome: true,
-    relatedSlugs: ['desserts', 'cookies', 'festive', 'breakfast'],
+    relatedSlugs: ['cupcakes-muffins', 'cheesecakes', 'brownies-bars', 'desserts'],
+  },
+  {
+    slug: 'cupcakes-muffins',
+    name: 'Cupcake & Muffin Recipes',
+    shortDesc: 'Frosted chocolate and vanilla cupcakes, blueberry crumb muffins, and tender banana bakes.',
+    intro:
+      'Portioned joy in every paper liner—light, domed cupcakes topped with silky buttercream and wholesome breakfast muffins bursting with fresh fruit.',
+    seoTitle: 'Cupcake & Muffin Recipes — Frosted Cupcakes & Bakery Muffins',
+    metaDescription:
+      'Bake fluffy chocolate cupcakes, vanilla cupcakes, blueberry muffins, and banana muffins on CRAVE & COOK.',
+    image: '/src/assets/images/hero_cupcake_berry_1797699372563.jpg',
+    iconKey: 'cupcake',
+    featuredOnHome: true,
+    relatedSlugs: ['cakes-baking', 'desserts', 'cookies', 'kids-friendly'],
+  },
+  {
+    slug: 'brownies-bars',
+    name: 'Brownie & Dessert Bar Recipes',
+    shortDesc: 'Fudgy dark chocolate brownies, toasted walnut squares, lemon bars, and caramel layers.',
+    intro:
+      'Crisp crinkle tops, glossy ganache, tart citrus curds, and buttery shortbread bases baked cleanly in one square pan.',
+    seoTitle: 'Brownie & Dessert Bar Recipes — Fudgy Brownies & Layered Bars',
+    metaDescription:
+      'Discover fudgy brownies, walnut brownies, lemon dessert bars, and chocolate caramel bars on CRAVE & COOK.',
+    image: '/src/assets/images/cat_chocolate_cake_1797699375057.jpg',
+    iconKey: 'cookie',
+    relatedSlugs: ['cakes-baking', 'cookies', 'desserts', 'no-bake'],
+  },
+  {
+    slug: 'cheesecakes',
+    name: 'Cheesecake Recipes',
+    shortDesc: 'Creamy New York baked, strawberry swirl, blueberry compote, and no-bake cheesecakes.',
+    intro:
+      'Velvety cream cheese fillings over crisp buttery biscuit crusts—covering slow-baked classics and quick chilled no-bake cheesecakes.',
+    seoTitle: 'Cheesecake Recipes — New York, Strawberry, Blueberry & No-Bake',
+    metaDescription:
+      'Bake silky New York cheesecake, strawberry cheesecake, blueberry cheesecake, and easy no-bake cheesecake on CRAVE & COOK.',
+    image: '/src/assets/images/cat_cheesecake_berry_1797699373687.jpg',
+    iconKey: 'cake',
+    featuredOnHome: true,
+    relatedSlugs: ['desserts', 'cakes-baking', 'no-bake', 'festive'],
+  },
+  {
+    slug: 'bread-baking',
+    name: 'Bread & Baking Recipes',
+    shortDesc: 'Homemade sandwich loaves, crisp garlic herb bread, flaky croissants, and cinnamon rolls.',
+    intro:
+      'Warm oven aromas start here—reliable yeast doughs, savoury herb flatbreads, laminated croissants, and gooey glazed breakfast rolls.',
+    seoTitle: 'Bread & Baking Recipes — Homemade Bread, Garlic Bread, Croissants & Rolls',
+    metaDescription:
+      'Bake homemade bread, garlic bread, golden croissants, and soft cinnamon rolls on CRAVE & COOK with gram-precise steps.',
+    image: '/src/assets/images/cat_bakery_bread_1797699374669.jpg',
+    iconKey: 'croissant',
+    featuredOnHome: true,
+    relatedSlugs: ['cakes-baking', 'breakfast', 'cookies', 'italian'],
   },
   {
     slug: 'cookies',
-    name: 'Cookies',
+    name: 'Cookies Recipes',
     shortDesc: 'Crisp-edged oat cookies, almond biscotti, and spiced brown-butter rounds.',
     intro:
-      'Small-batch cookie recipes tested for dependable spread, chewy centres, and crisp golden edges—easy to scale for gifting or quiet tea breaks.',
-    seoTitle: 'Cookie Recipes — Crisp, Chewy & Small-Batch Bakes',
+      'Small-batch cookie recipes tested for dependable spread, chewy centres, and crisp golden edges—easy to scale for gifting or tea breaks.',
+    seoTitle: 'Cookies Recipes — Crisp, Chewy & Small-Batch Bakes',
     metaDescription:
       'Bake small-batch cookies on CRAVE & COOK with clear dough chilling times and scalable ingredient lists.',
     image: '/src/assets/images/recipe_artisan_tart_1797411767281.jpg',
-    relatedSlugs: ['cakes-baking', 'desserts', 'snacks', 'kids-friendly'],
+    iconKey: 'cookie',
+    relatedSlugs: ['cakes-baking', 'brownies-bars', 'desserts', 'kids-friendly'],
   },
   {
     slug: 'snacks',
-    name: 'Snacks',
-    shortDesc: 'Spiced roasted chickpeas, crisp flatbread bites, energy oat squares, and dips.',
+    name: 'Snacks Recipes',
+    shortDesc: 'Gourmet burgers, roasted chickpeas, crispy pani puri, grilled sandwiches, and bites.',
     intro:
-      'Afternoon and evening snacks designed to bridge meals with wholesome crunch, warm spices, and minimal prep.',
-    seoTitle: 'Snack Recipes — Roasted Legumes, Dips & Wholesome Bites',
+      'Afternoon and evening snacks designed to bridge meals with bold crunch, savoury fillings, warm spices, and simple prep.',
+    seoTitle: 'Snacks Recipes — Burgers, Roasted Legumes & Wholesome Bites',
     metaDescription:
-      'Find quick, satisfying snack recipes on CRAVE & COOK for study sessions, workdays, and gatherings.',
-    image: '/src/assets/images/recipe_spiced_masala_1797411765767.jpg',
+      'Find quick, satisfying snack recipes on CRAVE & COOK for study sessions, tea time, and gatherings.',
+    image: '/src/assets/images/cat_burger_snacks_1797699373512.jpg',
+    iconKey: 'sandwich',
     featuredOnHome: true,
     relatedSlugs: ['street-food', 'quick-meals', 'budget-friendly', 'kids-friendly'],
   },
   {
     slug: 'street-food',
-    name: 'Street Food',
-    shortDesc: 'Tangy chaat bowls, crispy skillet wraps, and bold market-inspired favourites.',
+    name: 'Street Food Recipes',
+    shortDesc: 'Tangy chaat bowls, crispy pani puri, skillet tacos, and bold market favourites.',
     intro:
-      'Vibrant, high-contrast flavours inspired by bustling street stalls—bright chutneys, crunchy toppings, and freshly griddled breads made cleanly at home.',
-    seoTitle: 'Street Food Recipes — Tangy Chaat, Wraps & Bold Bites',
+      'Vibrant, high-contrast flavours inspired by bustling street stalls—bright chutneys, crunchy toppings, and freshly griddled bites made cleanly at home.',
+    seoTitle: 'Street Food Recipes — Tangy Chaat, Pani Puri & Bold Bites',
     metaDescription:
       'Recreate vibrant street food classics at home with CRAVE & COOK step-by-step recipes.',
-    image: '/src/assets/images/recipe_spiced_masala_1797411765767.jpg',
+    image: '/src/assets/images/cat_burger_snacks_1797699373512.jpg',
+    iconKey: 'sparkles',
     relatedSlugs: ['indian', 'snacks', 'mexican', 'quick-meals'],
   },
   {
-    slug: 'smoothies-juices',
-    name: 'Drinks & Smoothies',
-    shortDesc: 'Citrus-ginger coolers, creamy berry smoothies, spiced chai, and herbal infusions.',
+    slug: 'smoothies',
+    name: 'Smoothie Recipes',
+    shortDesc: 'Creamy mango, blueberry, strawberry-ginger, and nutrient-packed green smoothie blends.',
     intro:
-      'Hydrating drinks and blended smoothies built with whole fruits, soaked seeds, warming spices, and zero artificial syrups.',
-    seoTitle: 'Smoothies, Juices & Drinks — Refreshing Blends & Infusions',
+      'Thick, naturally sweetened smoothies blended with whole fruits, yogurt, soaked seeds, and greens—ready in under five minutes.',
+    seoTitle: 'Smoothie Recipes — Mango, Blueberry, Berry & Green Blends',
     metaDescription:
-      'Blend nourishing smoothies, citrus coolers, and warming spiced drinks on CRAVE & COOK.',
+      'Blend creamy mango smoothies, blueberry smoothies, and fresh green breakfast drinks on CRAVE & COOK.',
     image: '/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg',
-    featuredOnHome: true,
-    relatedSlugs: ['breakfast', 'healthy', 'vegan', 'quick-meals'],
+    iconKey: 'glass',
+    relatedSlugs: ['smoothies-juices', 'breakfast', 'healthy', 'mocktails-party-drinks'],
   },
   {
     slug: 'high-protein',
-    name: 'High Protein Food',
-    shortDesc: 'Lentil-quinoa bowls, paneer & tofu skillets, Greek yogurt parfaits, and egg dishes.',
+    name: 'High Protein Recipes',
+    shortDesc: 'Lentil-quinoa bowls, paneer & tofu skillets, Greek yogurt parfaits, and protein plates.',
     intro:
       'Satisfying meals centred around lentils, chickpeas, tofu, paneer, eggs, yogurt, and seeds to support steady fullness.',
-    seoTitle: 'High Protein Recipes — Lentil Bowls, Yogurt Plates & More',
+    seoTitle: 'High Protein Recipes — Lentil Bowls, Paneer Plates & More',
     metaDescription:
-      'Browse high-protein vegetarian and omnivore-friendly recipes on CRAVE & COOK with estimated macro breakdowns.',
+      'Browse high-protein vegetarian and plant-based recipes on CRAVE & COOK with estimated macro breakdowns.',
     image: '/src/assets/images/recipe_harvest_bowl_1797411768348.jpg',
-    featuredOnHome: true,
+    iconKey: 'dumbbell',
     relatedSlugs: ['healthy', 'breakfast', 'lunch', 'salads-bowls'],
   },
   {
     slug: 'low-carb',
     name: 'Low Carb Recipes',
-    shortDesc: 'Herb-roasted vegetables, cauliflower rice skillets, leafy salads, and light soups.',
+    shortDesc: 'Herb-roasted vegetables, cauliflower bowls, leafy salads, and light soups.',
     intro:
       'Lighter, vegetable-rich plates that focus on crisp greens, roasted brassicas, healthy oils, and savoury proteins.',
     seoTitle: 'Low Carb Recipes — Roasted Vegetables, Salads & Light Mains',
     metaDescription:
       'Discover flavourful low-carb recipes on CRAVE & COOK designed with fresh produce and herbs.',
     image: '/src/assets/images/recipe_harvest_bowl_1797411768348.jpg',
+    iconKey: 'salad',
     relatedSlugs: ['healthy', 'salads-bowls', 'gluten-free', 'dinner'],
   },
   {
     slug: 'quick-meals',
-    name: 'Quick Meals',
+    name: 'Quick Meal Recipes',
     shortDesc: '20-minute weeknight pastas, 15-minute grain bowls, and pantry rescue skillets.',
     intro:
       'Designed for busy evenings and student schedules—every dish here moves from chopping board to table in thirty minutes or less.',
-    seoTitle: 'Quick Meals — 15 to 30 Minute Recipes for Busy Days',
+    seoTitle: 'Quick Meal Recipes — 15 to 30 Minute Recipes for Busy Days',
     metaDescription:
       'Cook delicious meals in under 30 minutes with CRAVE & COOK quick recipes and pantry shortcuts.',
     image: '/src/assets/images/recipe_truffle_pasta_1797411767425.jpg',
-    featuredOnHome: true,
+    iconKey: 'zap',
     relatedSlugs: ['dinner', 'lunch', 'budget-friendly', 'breakfast'],
   },
   {
     slug: 'budget-friendly',
-    name: 'Budget Meals',
+    name: 'Budget Recipes',
     shortDesc: 'Pantry-smart lentil curries, seasonal vegetable pastas, and thrifty oat bakes.',
     intro:
       'Great cooking never requires luxury ingredients. These recipes turn affordable staples—lentils, oats, rice, pasta, and seasonal vegetables—into memorable meals.',
-    seoTitle: 'Budget-Friendly Recipes — Wholesome Meals on a Smart Budget',
+    seoTitle: 'Budget Recipes — Wholesome Meals on a Smart Budget',
     metaDescription:
-      'Save on groceries without sacrificing flavour using CRAVE & COOK budget-friendly recipes and cost calculators.',
+      'Save on groceries without sacrificing flavour using CRAVE & COOK budget recipes and cost calculators.',
     image: '/src/assets/images/recipe_spiced_masala_1797411765767.jpg',
-    featuredOnHome: true,
+    iconKey: 'wallet',
     relatedSlugs: ['quick-meals', 'indian', 'vegetarian', 'dinner'],
   },
   {
     slug: 'kids-friendly',
-    name: 'Kids-Friendly Recipes',
-    shortDesc: 'Mild creamy pastas, fruit oat cups, crispy baked bites, and gentle flavours.',
+    name: 'Kids Recipes',
+    shortDesc: 'Mild creamy pastas, fluffy pancakes, cupcakes, fruit cups, and gentle flavours.',
     intro:
       'Approachable textures and gentle seasoning that appeal to younger palates while remaining genuinely enjoyable for adults at the same table.',
-    seoTitle: 'Kids-Friendly Recipes — Mild, Nourishing Family Favourites',
+    seoTitle: 'Kids Recipes — Mild, Fun & Nourishing Family Favourites',
     metaDescription:
       'Find family-friendly recipes on CRAVE & COOK that are easy to prepare and loved by kids.',
-    image: '/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg',
-    relatedSlugs: ['cookies', 'breakfast', 'snacks', 'italian'],
+    image: '/src/assets/images/hero_cupcake_berry_1797699372563.jpg',
+    iconKey: 'smile',
+    relatedSlugs: ['cupcakes-muffins', 'cookies', 'breakfast', 'snacks'],
   },
   {
     slug: 'festive',
     name: 'Festive Recipes',
-    shortDesc: 'Cardamom tarts, saffron rice pilafs, celebratory curries, and table centrepieces.',
+    shortDesc: 'Cardamom gulab jamun, layered cakes, cheesecakes, saffron mains, and mocktails.',
     intro:
-      'Dishes made for sharing around a long table—fragrant with cardamom, roasted nuts, slow-simmered spices, and bright citrus.',
-    seoTitle: 'Festive Recipes — Celebratory Mains, Pilafs & Patisserie Tarts',
+      'Dishes made for sharing around a celebration table—fragrant with cardamom, berries, dark chocolate, roasted nuts, and bright citrus.',
+    seoTitle: 'Festive Recipes — Celebratory Mains, Sweets & Party Drinks',
     metaDescription:
       'Plan memorable gatherings with CRAVE & COOK festive recipes, serving scalers, and menu planning tools.',
-    image: '/src/assets/images/recipe_artisan_tart_1797411767281.jpg',
-    relatedSlugs: ['indian', 'desserts', 'cakes-baking', 'dinner'],
+    image: '/src/assets/images/cat_cheesecake_berry_1797699373687.jpg',
+    iconKey: 'party',
+    relatedSlugs: ['indian', 'desserts', 'cakes-baking', 'mocktails-party-drinks'],
   },
   {
     slug: 'gluten-free',
     name: 'Gluten-Free Recipes',
-    shortDesc: 'Naturally gluten-free rice bowls, lentil stews, nut tarts, and herb salads.',
+    shortDesc: 'Naturally gluten-free rice bowls, lentil stews, sorbets, and herb salads.',
     intro:
-      'Naturally gluten-free cooking centred on rice, quinoa, chickpeas, lentils, corn, fresh produce, and almond flour bakes.',
-    seoTitle: 'Gluten-Free Recipes — Naturally Wholesome Bowls & Curries',
+      'Naturally gluten-free cooking centred on rice, quinoa, chickpeas, lentils, corn, fresh fruit, and almond flour bakes.',
+    seoTitle: 'Gluten-Free Recipes — Naturally Wholesome Bowls & Sweets',
     metaDescription:
-      'Explore naturally gluten-free meals and snacks on CRAVE & COOK with clear ingredient notes.',
+      'Explore naturally gluten-free meals and desserts on CRAVE & COOK with clear ingredient notes.',
     image: '/src/assets/images/recipe_harvest_bowl_1797411768348.jpg',
+    iconKey: 'wheat-off',
     relatedSlugs: ['vegan', 'healthy', 'indian', 'salads-bowls'],
   },
   {
     slug: 'salads-bowls',
-    name: 'Salads & Bowls',
+    name: 'Salad & Bowl Recipes',
     shortDesc: 'Layered harvest bowls, citrus-herb salads, warm quinoa plates, and dressings.',
     intro:
       'Building a memorable salad or bowl is an exercise in contrast: crisp greens, warm roasted roots, creamy dressings, and toasted seeds.',
-    seoTitle: 'Salads & Bowls — Vibrant Grain Plates & Crisp Dressings',
+    seoTitle: 'Salad & Bowl Recipes — Vibrant Grain Plates & Crisp Dressings',
     metaDescription:
       'Discover layered salads and nourish bowls on CRAVE & COOK with homemade dressings and nutrition estimates.',
     image: '/src/assets/images/recipe_harvest_bowl_1797411768348.jpg',
+    iconKey: 'salad',
     relatedSlugs: ['healthy', 'lunch', 'vegetarian', 'vegan'],
+  },
+  {
+    slug: 'ice-cream-frozen',
+    name: 'Ice Cream & Frozen Dessert Recipes',
+    shortDesc: 'Creamy chocolate & vanilla ice cream, bright mango sorbet, and berry frozen yogurt.',
+    intro:
+      'Scoopable homemade treats chilled cleanly without fancy machines—rich cream bases, ripe mango sorbets, and tangy strawberry frozen yogurt.',
+    seoTitle: 'Ice Cream & Frozen Dessert Recipes — Ice Cream, Sorbet & Frozen Yogurt',
+    metaDescription:
+      'Make chocolate ice cream, vanilla ice cream, mango sorbet, and strawberry frozen yogurt at home on CRAVE & COOK.',
+    image: '/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg',
+    iconKey: 'ice-cream',
+    featuredOnHome: true,
+    relatedSlugs: ['desserts', 'no-bake', 'kids-friendly', 'smoothies'],
+  },
+  {
+    slug: 'no-bake',
+    name: 'No-Bake Recipes',
+    shortDesc: 'Layered mango cups, fruit cream bowls, chocolate biscuit cake, and quick chilled treats.',
+    intro:
+      'Zero oven heat required—elegant layered cups, creamy chilled bites, and rich chocolate treats ready in minutes and set in the fridge.',
+    seoTitle: 'No-Bake Recipes — Mango Cups, Biscuit Cake & Chilled Desserts',
+    metaDescription:
+      'Discover easy no-bake mango dessert cups, fruit cream cups, chocolate biscuit cake, and chilled treats on CRAVE & COOK.',
+    image: '/src/assets/images/cat_cheesecake_berry_1797699373687.jpg',
+    iconKey: 'snowflake',
+    relatedSlugs: ['desserts', 'cheesecakes', 'ice-cream-frozen', 'quick-meals'],
+  },
+  {
+    slug: 'smoothies-juices',
+    name: 'Drinks, Coffee & Smoothie Recipes',
+    shortDesc: 'Mango and blueberry smoothies, iced coffee, fresh citrus juices, and milkshakes.',
+    intro:
+      'Refreshing café-style beverages and blended smoothies crafted with ripe fruit, cold-brewed coffee, cocoa, and gentle spices.',
+    seoTitle: 'Drinks, Coffee & Smoothie Recipes — Iced Coffee, Shakes & Juices',
+    metaDescription:
+      'Blend mango smoothies, blueberry smoothies, iced coffee, fresh juices, and chocolate milkshakes on CRAVE & COOK.',
+    image: '/src/assets/images/cat_mocktail_drinks_1797699374516.jpg',
+    iconKey: 'glass',
+    featuredOnHome: true,
+    relatedSlugs: ['smoothies', 'mocktails-party-drinks', 'breakfast', 'healthy'],
+  },
+  {
+    slug: 'mocktails-party-drinks',
+    name: 'Mocktail & Party Drinks Recipes',
+    shortDesc: 'Virgin mojito, blue lagoon mocktail, strawberry fizz, and tropical sunrise coolers.',
+    intro:
+      'Alcohol-free celebration coolers bursting with fresh citrus, crushed berries, garden mint, and sparkling bubbles—crafted for parties and warm evenings.',
+    seoTitle: 'Mocktail & Party Drinks Recipes — Virgin Mojito, Blue Lagoon & Coolers',
+    metaDescription:
+      'Shake refreshing virgin mojito, blue lagoon mocktail, strawberry mocktail, and tropical sunrise mocktail on CRAVE & COOK.',
+    image: '/src/assets/images/cat_mocktail_drinks_1797699374516.jpg',
+    iconKey: 'martini',
+    featuredOnHome: true,
+    relatedSlugs: ['smoothies-juices', 'festive', 'smoothies', 'quick-meals'],
   },
 ];
 
-export const HOME_FEATURED_CATEGORIES = CATEGORIES.filter((c) => c.featuredOnHome).slice(0, 16);
+export const HOME_FEATURED_CATEGORIES = CATEGORIES.filter((c) => c.featuredOnHome);

@@ -9,27 +9,27 @@ export interface BreadcrumbItem {
 export function Breadcrumbs({items}: {items: BreadcrumbItem[]}) {
   return (
     <nav aria-label="Breadcrumb" className="mb-6">
-      <ol className="flex flex-wrap items-center gap-1.5 text-xs text-[#79543D] dark:text-[#C8C5B9]">
+      <ol className="flex flex-wrap items-center gap-1.5 text-xs text-[#795D7B] dark:text-[#D9BEDF]">
         <li>
           <Link
             to="/"
-            className="hover:text-[#354B3C] dark:hover:text-[#FFF7EB] transition-colors underline-offset-4 hover:underline"
+            className="hover:text-[#EC278F] dark:hover:text-[#F9A8D4] transition-colors underline-offset-4 hover:underline"
           >
             Home
           </Link>
         </li>
         {items.map((item, idx) => (
           <li key={item.label} className="inline-flex items-center gap-1.5">
-            <ChevronRight className="w-3.5 h-3.5 opacity-60" aria-hidden="true" />
+            <ChevronRight className="w-3.5 h-3.5 opacity-60 text-[#76127F] dark:text-[#F9A8D4]" aria-hidden="true" />
             {item.to && idx < items.length - 1 ? (
               <Link
                 to={item.to}
-                className="hover:text-[#354B3C] dark:hover:text-[#FFF7EB] transition-colors underline-offset-4 hover:underline"
+                className="hover:text-[#EC278F] dark:hover:text-[#F9A8D4] transition-colors underline-offset-4 hover:underline"
               >
                 {item.label}
               </Link>
             ) : (
-              <span className="font-medium text-[#354B3C] dark:text-[#FFF7EB]">
+              <span className="font-semibold text-[#4D075B] dark:text-[#FDF4FA]">
                 {item.label}
               </span>
             )}

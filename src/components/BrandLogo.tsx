@@ -1,5 +1,3 @@
-import React from 'react';
-
 export type LogoVariant =
   | 'horizontal'
   | 'compact'
@@ -15,21 +13,10 @@ interface BrandLogoProps {
 }
 
 /**
- * Bespoke CRAVE & COOK Sculptural Ampersand SVG Mark
- * The upper counter of the ampersand forms an understated, luxury wine-glass silhouette
- * with a fine stem and base nestled inside the flowing serif curves.
+ * Signature CRAVE & COOK Chef Hat SVG Mark
+ * Styled with bright pink, soft lavender-white shading, and crisp purple outline.
  */
-export function WineAmpersandMark({
-  className = 'w-9 h-9',
-  strokeColor = 'currentColor',
-  accentColor = '#F4A261',
-  bgFill,
-}: {
-  className?: string;
-  strokeColor?: string;
-  accentColor?: string;
-  bgFill?: string;
-}) {
+export function ChefHatMark({className = 'w-8 h-8'}: {className?: string}) {
   return (
     <svg
       viewBox="0 0 64 64"
@@ -38,70 +25,75 @@ export function WineAmpersandMark({
       className={className}
       aria-hidden="true"
     >
-      {bgFill && (
-        <rect
-          width="64"
-          height="64"
-          rx="14"
-          fill={bgFill}
-          stroke={accentColor}
-          strokeOpacity="0.35"
-          strokeWidth="1.5"
-        />
-      )}
-      {/* Sculptural editorial ampersand outer path */}
+      <defs>
+        <linearGradient id="ccHatFill" x1="12" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#FFFFFF" />
+          <stop offset="55%" stopColor="#F9DDF2" />
+          <stop offset="100%" stopColor="#EC278F" />
+        </linearGradient>
+        <linearGradient id="ccHatBand" x1="18" y1="40" x2="46" y2="52" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#F9DDF2" />
+          <stop offset="100%" stopColor="#EC278F" />
+        </linearGradient>
+      </defs>
       <path
-        d="M35.8 22.8C35.8 18.1 32.1 14.8 27.8 14.8C23.8 14.8 20.8 17.7 20.8 21.5C20.8 25.4 24.5 28.4 30.1 33.4L40.1 42.3C42.6 39.2 44.3 35.8 44.8 32.4H40.9"
-        stroke={strokeColor}
-        strokeWidth="2.8"
-        strokeLinecap="round"
+        d="M17.5 39C13.6 38 11.4 34.4 12.1 30.4C12.8 26.3 16.3 23.7 20.3 24.2C21.8 18.6 26.4 14.8 32 14.8C37.6 14.8 42.2 18.6 43.7 24.2C47.7 23.7 51.2 26.3 51.9 30.4C52.6 34.4 50.4 38 46.5 39H17.5Z"
+        fill="url(#ccHatFill)"
+        stroke="#FF6FB9"
+        strokeWidth="1.5"
         strokeLinejoin="round"
       />
+      <rect
+        x="19.5"
+        y="38.5"
+        width="25"
+        height="11.5"
+        rx="3.5"
+        fill="url(#ccHatBand)"
+        stroke="#FFFFFF"
+        strokeOpacity="0.65"
+        strokeWidth="1.25"
+      />
       <path
-        d="M30.1 33.4C22.4 36.2 17.4 40 17.4 45.4C17.4 50.4 21.8 53.8 27.6 53.8C32.6 53.8 36.8 51 40.1 42.3L46.2 48.8"
-        stroke={strokeColor}
-        strokeWidth="2.8"
+        d="M25.5 29.5V34.2M32 27.5V34.2M38.5 29.5V34.2"
+        stroke="#EC278F"
+        strokeWidth="2.1"
         strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-      {/* Subtle minimal stemmed wine-glass silhouette integrated inside upper loop */}
-      <path
-        d="M24.9 18.2H30.7C30.7 21 29.3 22.9 27.8 22.9C26.3 22.9 24.9 21 24.9 18.2Z"
-        fill={accentColor}
+        strokeOpacity="0.7"
       />
       <path
-        d="M27.8 22.9V27.1M25.5 27.1H30.1"
-        stroke={accentColor}
-        strokeWidth="1.55"
+        d="M25 44.5H39"
+        stroke="#4D075B"
+        strokeOpacity="0.45"
+        strokeWidth="1.8"
         strokeLinecap="round"
       />
     </svg>
   );
 }
 
+/** Kept as alias for backwards compatibility with any legacy import */
+export function WineAmpersandMark(props: {className?: string}) {
+  return <ChefHatMark className={props.className} />;
+}
+
 export function BrandLogo({variant = 'horizontal', className = ''}: BrandLogoProps) {
   if (variant === 'favicon') {
     return (
-      <WineAmpersandMark
-        className={className || 'w-10 h-10'}
-        strokeColor="#FFF8EF"
-        accentColor="#F4A261"
-        bgFill="#354B3C"
-      />
+      <span className={`inline-flex items-center justify-center w-10 h-10 rounded-xl bg-cc-header shadow-sm ${className}`}>
+        <ChefHatMark className="w-7 h-7" />
+      </span>
     );
   }
 
   if (variant === 'compact') {
     return (
       <div
-        className={`inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl border border-[#79543D]/20 dark:border-[#A9B99A]/25 bg-[#FFF8EF] dark:bg-[#242E27] ${className}`}
+        className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-2xl bg-cc-header shadow-sm ${className}`}
       >
-        <span className="font-serif-display text-lg font-bold tracking-tight text-[#354B3C] dark:text-[#FFF7EB]">
-          C
-        </span>
-        <WineAmpersandMark className="w-6 h-6 text-[#354B3C] dark:text-[#FFF7EB]" />
-        <span className="font-serif-display text-lg font-bold tracking-tight text-[#354B3C] dark:text-[#FFF7EB]">
-          C
+        <ChefHatMark className="w-6 h-6" />
+        <span className="font-display text-sm font-extrabold tracking-tight text-white">
+          C<span className="text-[#EC278F]">&amp;</span>C
         </span>
       </div>
     );
@@ -110,15 +102,11 @@ export function BrandLogo({variant = 'horizontal', className = ''}: BrandLogoPro
   if (variant === 'social') {
     return (
       <div
-        className={`inline-flex flex-col items-center justify-center w-28 h-28 rounded-2xl bg-[#354B3C] text-[#FFF8EF] border border-[#F4A261]/35 p-3 ${className}`}
+        className={`inline-flex flex-col items-center justify-center w-28 h-28 rounded-3xl bg-cc-header text-white border border-[#EC278F]/40 p-3 shadow-cc-nav ${className}`}
       >
-        <WineAmpersandMark
-          className="w-12 h-12"
-          strokeColor="#FFF8EF"
-          accentColor="#F4A261"
-        />
-        <span className="font-serif-display text-[10px] tracking-[0.2em] font-semibold mt-1 text-[#FFF8EF]">
-          CRAVE &amp; COOK
+        <ChefHatMark className="w-12 h-12" />
+        <span className="font-display text-[10px] tracking-[0.12em] font-extrabold mt-1 text-white">
+          CRAVE <span className="text-[#EC278F]">&amp;</span> COOK
         </span>
       </div>
     );
@@ -126,10 +114,10 @@ export function BrandLogo({variant = 'horizontal', className = ''}: BrandLogoPro
 
   if (variant === 'mobile') {
     return (
-      <span className={`inline-flex items-center gap-1 min-[360px]:gap-1.5 whitespace-nowrap shrink-0 ${className}`}>
-        <WineAmpersandMark className="w-5 h-5 min-[360px]:w-6 min-[360px]:h-6 text-[#354B3C] dark:text-[#FFF7EB] shrink-0" />
-        <span className="font-serif-display text-[13px] min-[360px]:text-[15px] font-bold tracking-[0.03em] min-[360px]:tracking-[0.05em] text-[#354B3C] dark:text-[#FFF7EB]">
-          CRAVE <span className="text-[#F4A261]">&amp;</span> COOK
+      <span className={`inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 ${className}`}>
+        <ChefHatMark className="w-6 h-6 min-[360px]:w-7 min-[360px]:h-7 shrink-0 drop-shadow-sm" />
+        <span className="font-display text-[14px] min-[360px]:text-[16px] font-extrabold tracking-tight text-white">
+          CRAVE <span className="text-[#EC278F]">&amp;</span> COOK
         </span>
       </span>
     );
@@ -138,9 +126,9 @@ export function BrandLogo({variant = 'horizontal', className = ''}: BrandLogoPro
   if (variant === 'light') {
     return (
       <span className={`inline-flex items-center gap-2 whitespace-nowrap shrink-0 ${className}`}>
-        <WineAmpersandMark className="w-8 h-8" strokeColor="#354B3C" accentColor="#F4A261" />
-        <span className="font-serif-display text-xl font-bold tracking-[0.06em] text-[#354B3C]">
-          CRAVE <span className="text-[#79543D] italic">&amp;</span> COOK
+        <ChefHatMark className="w-8 h-8 shrink-0" />
+        <span className="font-display text-xl font-extrabold tracking-tight text-[#241426]">
+          CRAVE <span className="text-[#EC278F]">&amp;</span> COOK
         </span>
       </span>
     );
@@ -149,20 +137,20 @@ export function BrandLogo({variant = 'horizontal', className = ''}: BrandLogoPro
   if (variant === 'dark') {
     return (
       <span className={`inline-flex items-center gap-2 whitespace-nowrap shrink-0 ${className}`}>
-        <WineAmpersandMark className="w-8 h-8" strokeColor="#FFF7EB" accentColor="#F4A261" />
-        <span className="font-serif-display text-xl font-bold tracking-[0.06em] text-[#FFF7EB]">
-          CRAVE <span className="text-[#F4A261] italic">&amp;</span> COOK
+        <ChefHatMark className="w-8 h-8 shrink-0 drop-shadow-sm" />
+        <span className="font-display text-xl font-extrabold tracking-tight text-white">
+          CRAVE <span className="text-[#EC278F]">&amp;</span> COOK
         </span>
       </span>
     );
   }
 
-  // Default: 'horizontal' responsive to light/dark theme
+  // Default horizontal inside purple header
   return (
     <span className={`inline-flex items-center gap-2 whitespace-nowrap shrink-0 ${className}`}>
-      <WineAmpersandMark className="w-8 h-8 text-[#354B3C] dark:text-[#FFF7EB]" />
-      <span className="font-serif-display text-xl font-bold tracking-[0.06em] text-[#354B3C] dark:text-[#FFF7EB]">
-        CRAVE <span className="text-[#F4A261] italic font-semibold">&amp;</span> COOK
+      <ChefHatMark className="w-8 h-8 shrink-0 drop-shadow-sm" />
+      <span className="font-display text-xl font-extrabold tracking-tight text-white">
+        CRAVE <span className="text-[#EC278F]">&amp;</span> COOK
       </span>
     </span>
   );

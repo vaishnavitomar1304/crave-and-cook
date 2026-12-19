@@ -74,13 +74,13 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
     return (
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-20 text-center">
         <SeoHead title="Recipe Not Found" description="Requested recipe was not found." />
-        <h1 className="font-serif-display text-3xl font-semibold mb-3">Recipe Not Found</h1>
-        <p className="text-sm text-[#79543D] dark:text-[#C8C5B9] mb-6">
+        <h1 className="font-display text-3xl font-semibold mb-3">Recipe Not Found</h1>
+        <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] mb-6">
           Explore our full recipe archive to find dishes by cuisine, meal time, or dietary style.
         </p>
         <Link
           to="/recipes"
-          className="px-6 py-3 rounded-xl bg-[#354B3C] dark:bg-[#F4A261] text-[#FFF8EF] dark:text-[#151A17] text-sm font-semibold inline-block"
+          className="px-6 py-3 rounded-xl bg-cc-purple-btn dark:bg-[#EC278F] text-white dark:text-white text-sm font-semibold inline-block"
         >
           Browse Recipes
         </Link>
@@ -184,7 +184,7 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
 
       {/* Header & Main Image */}
       <header className="mb-10">
-        <div className="flex flex-wrap items-center gap-2 text-xs text-[#79543D] dark:text-[#C8C5B9] mb-3">
+        <div className="flex flex-wrap items-center gap-2 text-xs text-[#795D7B] dark:text-[#D9BEDF] mb-3">
           <span>{recipe.cuisine}</span>
           <span aria-hidden="true">&middot;</span>
           <span>{recipe.difficulty}</span>
@@ -194,11 +194,11 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
           <span>By {recipe.author}</span>
         </div>
 
-        <h1 className="font-serif-display text-3xl sm:text-5xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] leading-tight mb-4 text-balance">
+        <h1 className="font-display text-3xl sm:text-5xl font-semibold text-[#241426] dark:text-[#FDF4FA] leading-tight mb-4 text-balance">
           {recipe.title}
         </h1>
 
-        <p className="text-base sm:text-lg text-[#79543D] dark:text-[#C8C5B9] leading-relaxed max-w-3xl mb-6">
+        <p className="text-base sm:text-lg text-[#795D7B] dark:text-[#D9BEDF] leading-relaxed max-w-3xl mb-6">
           {recipe.intro}
         </p>
 
@@ -209,8 +209,8 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
             onClick={() => toggleFavourite(recipe.slug)}
             className={`px-4 py-2.5 rounded-xl border text-xs font-semibold inline-flex items-center gap-2 transition-colors cursor-pointer ${
               fav
-                ? 'bg-[#F4A261] border-[#F4A261] text-[#151A17]'
-                : 'bg-[#FFFFFF] dark:bg-[#242E27] border-[#79543D]/25 dark:border-[#A9B99A]/25 text-[#354B3C] dark:text-[#FFF7EB]'
+                ? 'bg-[#EC278F] border-[#EC278F] text-white'
+                : 'bg-[#FFFFFF] dark:bg-[#31123B] border-[#76127F]/25 dark:border-[#5E286D]/25 text-[#241426] dark:text-[#FDF4FA]'
             }`}
           >
             <Heart className={`w-4 h-4 ${fav ? 'fill-current' : ''}`} />
@@ -220,7 +220,7 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
           <button
             type="button"
             onClick={handlePrint}
-            className="px-4 py-2.5 rounded-xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/25 dark:border-[#A9B99A]/25 text-xs font-semibold text-[#354B3C] dark:text-[#FFF7EB] inline-flex items-center gap-2 hover:bg-[#F9DFCC]/40 transition-colors cursor-pointer"
+            className="px-4 py-2.5 rounded-xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/25 dark:border-[#5E286D]/25 text-xs font-semibold text-[#241426] dark:text-[#FDF4FA] inline-flex items-center gap-2 hover:bg-[#F9DDF2]/40 transition-colors cursor-pointer"
           >
             <Printer className="w-4 h-4" />
             Print Recipe
@@ -229,7 +229,7 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
           <button
             type="button"
             onClick={handleShare}
-            className="px-4 py-2.5 rounded-xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/25 dark:border-[#A9B99A]/25 text-xs font-semibold text-[#354B3C] dark:text-[#FFF7EB] inline-flex items-center gap-2 hover:bg-[#F9DFCC]/40 transition-colors cursor-pointer"
+            className="px-4 py-2.5 rounded-xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/25 dark:border-[#5E286D]/25 text-xs font-semibold text-[#241426] dark:text-[#FDF4FA] inline-flex items-center gap-2 hover:bg-[#F9DDF2]/40 transition-colors cursor-pointer"
           >
             <Share2 className="w-4 h-4" />
             {shareFeedback || 'Share Recipe'}
@@ -238,7 +238,7 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
 
         {/* Hero Photo + Quick Metadata Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-          <div className="lg:col-span-8 min-w-0 rounded-2xl overflow-hidden border border-[#79543D]/15 dark:border-[#A9B99A]/15">
+          <div className="lg:col-span-8 min-w-0 rounded-2xl overflow-hidden border border-[#76127F]/15 dark:border-[#5E286D]/15">
             <FoodImage
               src={recipe.image}
               alt={recipe.imageAlt}
@@ -247,40 +247,40 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
             />
           </div>
 
-          <div className="lg:col-span-4 min-w-0 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-5 sm:p-6 flex flex-col justify-between">
+          <div className="lg:col-span-4 min-w-0 rounded-2xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/15 dark:border-[#5E286D]/15 p-5 sm:p-6 flex flex-col justify-between">
             <div>
-              <h2 className="font-serif-display text-xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] mb-4">
+              <h2 className="font-display text-xl font-semibold text-[#241426] dark:text-[#FDF4FA] mb-4">
                 Kitchen Overview
               </h2>
-              <dl className="space-y-3 text-sm border-t border-[#79543D]/12 dark:border-[#A9B99A]/15 pt-4">
+              <dl className="space-y-3 text-sm border-t border-[#76127F]/12 dark:border-[#5E286D]/15 pt-4">
                 <div className="flex justify-between">
-                  <dt className="text-[#79543D] dark:text-[#C8C5B9] inline-flex items-center gap-1.5">
+                  <dt className="text-[#795D7B] dark:text-[#D9BEDF] inline-flex items-center gap-1.5">
                     <Clock className="w-4 h-4" aria-hidden="true" /> Prep Time
                   </dt>
                   <dd className="font-mono-tabular font-medium">{recipe.prepMinutes} mins</dd>
                 </div>
                 <div className="flex justify-between">
-                  <dt className="text-[#79543D] dark:text-[#C8C5B9]">Cook Time</dt>
+                  <dt className="text-[#795D7B] dark:text-[#D9BEDF]">Cook Time</dt>
                   <dd className="font-mono-tabular font-medium">{recipe.cookMinutes} mins</dd>
                 </div>
                 <div className="flex justify-between">
-                  <dt className="text-[#79543D] dark:text-[#C8C5B9]">Total Time</dt>
+                  <dt className="text-[#795D7B] dark:text-[#D9BEDF]">Total Time</dt>
                   <dd className="font-mono-tabular font-semibold">{totalMinutes} mins</dd>
                 </div>
                 <div className="flex justify-between">
-                  <dt className="text-[#79543D] dark:text-[#C8C5B9] inline-flex items-center gap-1.5">
+                  <dt className="text-[#795D7B] dark:text-[#D9BEDF] inline-flex items-center gap-1.5">
                     <Users className="w-4 h-4" aria-hidden="true" /> Base Servings
                   </dt>
                   <dd className="font-mono-tabular font-medium">{recipe.servings}</dd>
                 </div>
                 <div className="flex justify-between">
-                  <dt className="text-[#79543D] dark:text-[#C8C5B9]">Estimated Energy</dt>
+                  <dt className="text-[#795D7B] dark:text-[#D9BEDF]">Estimated Energy</dt>
                   <dd className="font-mono-tabular font-medium">~{recipe.nutrition.calories} kcal / serving</dd>
                 </div>
               </dl>
             </div>
 
-            <div className="mt-6 pt-4 border-t border-[#79543D]/12 dark:border-[#A9B99A]/15 text-xs text-[#79543D] dark:text-[#C8C5B9] leading-relaxed">
+            <div className="mt-6 pt-4 border-t border-[#76127F]/12 dark:border-[#5E286D]/15 text-xs text-[#795D7B] dark:text-[#D9BEDF] leading-relaxed">
               Preparation times and nutrition estimates vary based on ingredient brands, stove output, and portion sizes.
             </div>
           </div>
@@ -291,21 +291,21 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 mb-14">
         {/* Left: Ingredients */}
         <section className="lg:col-span-5 min-w-0">
-          <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-5 sm:p-6">
-            <div className="flex flex-wrap items-center justify-between gap-3 mb-5 pb-4 border-b border-[#79543D]/12 dark:border-[#A9B99A]/15">
-              <h2 className="font-serif-display text-2xl font-semibold text-[#354B3C] dark:text-[#FFF7EB]">
+          <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/15 dark:border-[#5E286D]/15 p-5 sm:p-6">
+            <div className="flex flex-wrap items-center justify-between gap-3 mb-5 pb-4 border-b border-[#76127F]/12 dark:border-[#5E286D]/15">
+              <h2 className="font-display text-2xl font-semibold text-[#241426] dark:text-[#FDF4FA]">
                 Ingredients
               </h2>
 
               {/* Dynamic Serving Adjuster */}
               <div className="flex items-center gap-2 no-print">
-                <span className="text-xs text-[#79543D] dark:text-[#C8C5B9]">Servings:</span>
-                <div className="inline-flex items-center rounded-xl border border-[#79543D]/25 dark:border-[#A9B99A]/25 bg-[#FFF8EF] dark:bg-[#151A17]">
+                <span className="text-xs text-[#795D7B] dark:text-[#D9BEDF]">Servings:</span>
+                <div className="inline-flex items-center rounded-xl border border-[#76127F]/25 dark:border-[#5E286D]/25 bg-[#FDF6FE] dark:bg-[#190920]">
                   <button
                     type="button"
                     aria-label="Decrease servings"
                     onClick={() => setTargetServings(Math.max(1, activeServings - 1))}
-                    className="p-2 text-[#354B3C] dark:text-[#FFF7EB] hover:text-[#F4A261] cursor-pointer"
+                    className="p-2 text-[#241426] dark:text-[#FDF4FA] hover:text-[#EC278F] cursor-pointer"
                   >
                     <Minus className="w-3.5 h-3.5" />
                   </button>
@@ -316,7 +316,7 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
                     type="button"
                     aria-label="Increase servings"
                     onClick={() => setTargetServings(Math.min(24, activeServings + 1))}
-                    className="p-2 text-[#354B3C] dark:text-[#FFF7EB] hover:text-[#F4A261] cursor-pointer"
+                    className="p-2 text-[#241426] dark:text-[#FDF4FA] hover:text-[#EC278F] cursor-pointer"
                   >
                     <Plus className="w-3.5 h-3.5" />
                   </button>
@@ -325,7 +325,7 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
             </div>
 
             {activeServings !== recipe.servings && (
-              <p className="text-xs text-[#79543D] dark:text-[#F4A261] mb-4 font-medium">
+              <p className="text-xs text-[#795D7B] dark:text-[#EC278F] mb-4 font-medium">
                 Scaled from {recipe.servings} to {activeServings} servings ({scaleFactor.toFixed(2)}&times;)
               </p>
             )}
@@ -344,8 +344,8 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
                         onClick={() => toggleCheck(idx)}
                         className={`mt-0.5 w-5 h-5 rounded-md border flex items-center justify-center shrink-0 transition-colors cursor-pointer ${
                           checked
-                            ? 'bg-[#354B3C] dark:bg-[#F4A261] border-[#354B3C] dark:border-[#F4A261] text-[#FFF8EF] dark:text-[#151A17]'
-                            : 'border-[#79543D]/35 dark:border-[#A9B99A]/40 bg-[#FFF8EF] dark:bg-[#151A17]'
+                            ? 'bg-[#76127F] dark:bg-[#EC278F] border-[#76127F] dark:border-[#EC278F] text-white dark:text-white'
+                            : 'border-[#76127F]/35 dark:border-[#5E286D]/40 bg-[#FDF6FE] dark:bg-[#190920]'
                         }`}
                       >
                         {checked && <Check className="w-3.5 h-3.5" />}
@@ -355,12 +355,12 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
                           checked ? 'line-through opacity-55' : ''
                         }`}
                       >
-                        <strong className="font-mono-tabular font-semibold text-[#354B3C] dark:text-[#FFF7EB]">
+                        <strong className="font-mono-tabular font-semibold text-[#241426] dark:text-[#FDF4FA]">
                           {scaledQty} {ing.unit}
                         </strong>{' '}
                         <span>{ing.item}</span>
                         {ing.note && (
-                          <span className="text-xs text-[#79543D] dark:text-[#C8C5B9]">
+                          <span className="text-xs text-[#795D7B] dark:text-[#D9BEDF]">
                             {' '}
                             ({ing.note})
                           </span>
@@ -374,11 +374,11 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
           </div>
 
           {/* Estimated Nutrition Breakdown */}
-          <div className="mt-6 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-5 sm:p-6">
-            <h3 className="font-serif-display text-lg font-semibold text-[#354B3C] dark:text-[#FFF7EB] mb-1">
+          <div className="mt-6 rounded-2xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/15 dark:border-[#5E286D]/15 p-5 sm:p-6">
+            <h3 className="font-display text-lg font-semibold text-[#241426] dark:text-[#FDF4FA] mb-1">
               Estimated Nutrition (Per Serving)
             </h3>
-            <p className="text-xs text-[#79543D] dark:text-[#C8C5B9] mb-4">
+            <p className="text-xs text-[#795D7B] dark:text-[#D9BEDF] mb-4">
               Approximate culinary values—not laboratory-verified or medical measurements.
             </p>
             <div className="grid grid-cols-2 min-[400px]:grid-cols-3 sm:grid-cols-5 gap-2 text-center">
@@ -391,13 +391,13 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
               ].map((m) => (
                 <div
                   key={m.label}
-                  className="rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] p-2.5 border border-[#79543D]/10 dark:border-[#A9B99A]/15"
+                  className="rounded-xl bg-[#FDF6FE] dark:bg-[#190920] p-2.5 border border-[#76127F]/10 dark:border-[#5E286D]/15"
                 >
-                  <p className="text-sm font-mono-tabular font-semibold text-[#354B3C] dark:text-[#FFF7EB]">
+                  <p className="text-sm font-mono-tabular font-semibold text-[#241426] dark:text-[#FDF4FA]">
                     {m.val}
                     <span className="text-[10px] font-normal ml-0.5">{m.unit}</span>
                   </p>
-                  <p className="text-[11px] text-[#79543D] dark:text-[#C8C5B9]">{m.label}</p>
+                  <p className="text-[11px] text-[#795D7B] dark:text-[#D9BEDF]">{m.label}</p>
                 </div>
               ))}
             </div>
@@ -407,19 +407,19 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
         {/* Right: Step-by-Step Instructions & Culinary Notes */}
         <section className="lg:col-span-7 min-w-0 space-y-8">
           <div>
-            <h2 className="font-serif-display text-2xl sm:text-3xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] mb-5">
+            <h2 className="font-display text-2xl sm:text-3xl font-semibold text-[#241426] dark:text-[#FDF4FA] mb-5">
               Step-by-Step Instructions
             </h2>
             <ol className="space-y-5">
               {recipe.instructions.map((step, idx) => (
                 <li
                   key={idx}
-                  className="flex gap-4 pb-5 border-b border-[#79543D]/10 dark:border-[#A9B99A]/15 last:border-b-0"
+                  className="flex gap-4 pb-5 border-b border-[#76127F]/10 dark:border-[#5E286D]/15 last:border-b-0"
                 >
-                  <span className="w-8 h-8 rounded-full bg-[#F9DFCC] dark:bg-[#242E27] text-[#354B3C] dark:text-[#F4A261] font-mono-tabular text-sm font-semibold flex items-center justify-center shrink-0">
+                  <span className="w-8 h-8 rounded-full bg-[#F9DDF2] dark:bg-[#31123B] text-[#241426] dark:text-[#EC278F] font-mono-tabular text-sm font-semibold flex items-center justify-center shrink-0">
                     {idx + 1}
                   </span>
-                  <p className="text-base text-[#354B3C] dark:text-[#FFF7EB] leading-relaxed pt-0.5">
+                  <p className="text-base text-[#241426] dark:text-[#FDF4FA] leading-relaxed pt-0.5">
                     {step}
                   </p>
                 </li>
@@ -428,51 +428,51 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-            <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-5">
-              <h3 className="font-serif-display text-lg font-semibold mb-3">Cooking Tips</h3>
-              <ul className="space-y-2 text-sm text-[#79543D] dark:text-[#C8C5B9] leading-relaxed list-disc pl-4">
+            <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/15 dark:border-[#5E286D]/15 p-5">
+              <h3 className="font-display text-lg font-semibold mb-3">Cooking Tips</h3>
+              <ul className="space-y-2 text-sm text-[#795D7B] dark:text-[#D9BEDF] leading-relaxed list-disc pl-4">
                 {recipe.cookingTips.map((tip, i) => (
                   <li key={i}>{tip}</li>
                 ))}
               </ul>
             </div>
 
-            <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-5">
-              <h3 className="font-serif-display text-lg font-semibold mb-3">Substitutions</h3>
-              <ul className="space-y-2 text-sm text-[#79543D] dark:text-[#C8C5B9] leading-relaxed list-disc pl-4">
+            <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/15 dark:border-[#5E286D]/15 p-5">
+              <h3 className="font-display text-lg font-semibold mb-3">Substitutions</h3>
+              <ul className="space-y-2 text-sm text-[#795D7B] dark:text-[#D9BEDF] leading-relaxed list-disc pl-4">
                 {recipe.substitutions.map((sub, i) => (
                   <li key={i}>{sub}</li>
                 ))}
               </ul>
             </div>
 
-            <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-5">
-              <h3 className="font-serif-display text-lg font-semibold mb-2">Storage Instructions</h3>
-              <p className="text-sm text-[#79543D] dark:text-[#C8C5B9] leading-relaxed">
+            <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/15 dark:border-[#5E286D]/15 p-5">
+              <h3 className="font-display text-lg font-semibold mb-2">Storage Instructions</h3>
+              <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] leading-relaxed">
                 {recipe.storage}
               </p>
             </div>
 
-            <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-5">
-              <h3 className="font-serif-display text-lg font-semibold mb-2">Serving Suggestions</h3>
-              <p className="text-sm text-[#79543D] dark:text-[#C8C5B9] leading-relaxed">
+            <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/15 dark:border-[#5E286D]/15 p-5">
+              <h3 className="font-display text-lg font-semibold mb-2">Serving Suggestions</h3>
+              <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] leading-relaxed">
                 {recipe.servingSuggestions}
               </p>
             </div>
           </div>
 
           {recipe.faqs.length > 0 && (
-            <div className="rounded-2xl bg-[#F9DFCC]/35 dark:bg-[#1D251F] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-6">
-              <h3 className="font-serif-display text-xl font-semibold mb-4">
+            <div className="rounded-2xl bg-[#F9DDF2]/35 dark:bg-[#260E2E] border border-[#76127F]/15 dark:border-[#5E286D]/15 p-6">
+              <h3 className="font-display text-xl font-semibold mb-4">
                 Frequently Asked Questions
               </h3>
               <div className="space-y-4">
                 {recipe.faqs.map((faq) => (
                   <div key={faq.question}>
-                    <h4 className="text-sm font-semibold text-[#354B3C] dark:text-[#FFF7EB] mb-1">
+                    <h4 className="text-sm font-semibold text-[#241426] dark:text-[#FDF4FA] mb-1">
                       {faq.question}
                     </h4>
-                    <p className="text-sm text-[#79543D] dark:text-[#C8C5B9] leading-relaxed">
+                    <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] leading-relaxed">
                       {faq.answer}
                     </p>
                   </div>
@@ -485,8 +485,8 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
 
       {/* Related Recipes */}
       {relatedRecipes.length > 0 && (
-        <section className="pt-10 border-t border-[#79543D]/12 dark:border-[#A9B99A]/15 no-print">
-          <h2 className="font-serif-display text-2xl sm:text-3xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] mb-6">
+        <section className="pt-10 border-t border-[#76127F]/12 dark:border-[#5E286D]/15 no-print">
+          <h2 className="font-display text-2xl sm:text-3xl font-semibold text-[#241426] dark:text-[#FDF4FA] mb-6">
             More Recipes You May Enjoy
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">

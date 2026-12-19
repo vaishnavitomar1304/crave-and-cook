@@ -17,7 +17,7 @@ function FieldLabel({htmlFor, children}: {htmlFor?: string; children: React.Reac
   return (
     <label
       htmlFor={htmlFor}
-      className="block text-xs font-medium text-[#79543D] dark:text-[#C8C5B9] mb-1.5"
+      className="block text-xs font-medium text-[#795D7B] dark:text-[#D9BEDF] mb-1.5"
     >
       {children}
     </label>
@@ -25,10 +25,10 @@ function FieldLabel({htmlFor, children}: {htmlFor?: string; children: React.Reac
 }
 
 const inputCls =
-  'w-full min-w-0 px-3.5 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm text-[#354B3C] dark:text-[#FFF7EB] font-mono-tabular focus:outline-none focus:ring-2 focus:ring-[#F4A261]';
+  'w-full min-w-0 px-3.5 py-2.5 rounded-xl bg-[#FDF6FE] dark:bg-[#190920] border border-[#76127F]/20 dark:border-[#5E286D]/20 text-sm text-[#241426] dark:text-[#FDF4FA] font-mono-tabular focus:outline-none focus:ring-2 focus:ring-[#EC278F]';
 
 const selectCls =
-  'w-full min-w-0 px-3.5 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm text-[#354B3C] dark:text-[#FFF7EB] focus:outline-none focus:ring-2 focus:ring-[#F4A261]';
+  'w-full min-w-0 px-3.5 py-2.5 rounded-xl bg-[#FDF6FE] dark:bg-[#190920] border border-[#76127F]/20 dark:border-[#5E286D]/20 text-sm text-[#241426] dark:text-[#FDF4FA] focus:outline-none focus:ring-2 focus:ring-[#EC278F]';
 
 function ResultBox({
   headline,
@@ -43,35 +43,35 @@ function ResultBox({
 }) {
   if (error) {
     return (
-      <div className="rounded-2xl bg-[#F9DFCC]/65 dark:bg-[#1D251F] border border-[#F4A261]/50 p-4 sm:p-5 flex items-start gap-3">
-        <AlertCircle className="w-5 h-5 text-[#79543D] dark:text-[#F4A261] shrink-0 mt-0.5" />
-        <p className="text-sm font-medium text-[#354B3C] dark:text-[#FFF7EB] break-words">{error}</p>
+      <div className="rounded-2xl bg-[#F9DDF2]/65 dark:bg-[#260E2E] border border-[#EC278F]/50 p-4 sm:p-5 flex items-start gap-3">
+        <AlertCircle className="w-5 h-5 text-[#795D7B] dark:text-[#EC278F] shrink-0 mt-0.5" />
+        <p className="text-sm font-medium text-[#241426] dark:text-[#FDF4FA] break-words">{error}</p>
       </div>
     );
   }
 
   return (
-    <div className="rounded-2xl bg-[#F9DFCC]/45 dark:bg-[#1D251F] border border-[#79543D]/18 dark:border-[#A9B99A]/20 p-5 sm:p-6 space-y-4 min-w-0">
+    <div className="rounded-2xl bg-[#F9DDF2]/45 dark:bg-[#260E2E] border border-[#76127F]/18 dark:border-[#5E286D]/20 p-5 sm:p-6 space-y-4 min-w-0">
       <div className="min-w-0">
-        <p className="text-xs uppercase tracking-wider text-[#79543D] dark:text-[#F4A261] font-medium mb-1">
+        <p className="text-xs uppercase tracking-wider text-[#795D7B] dark:text-[#EC278F] font-medium mb-1">
           Calculated Result
         </p>
-        <p className="font-serif-display text-2xl sm:text-4xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] font-mono-tabular break-words">
+        <p className="font-display text-2xl sm:text-4xl font-semibold text-[#241426] dark:text-[#FDF4FA] font-mono-tabular break-words">
           {headline}
         </p>
         {subline && (
-          <p className="text-sm text-[#79543D] dark:text-[#C8C5B9] mt-1.5 leading-relaxed break-words">
+          <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] mt-1.5 leading-relaxed break-words">
             {subline}
           </p>
         )}
       </div>
 
       {details && details.length > 0 && (
-        <dl className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-4 border-t border-[#79543D]/12 dark:border-[#A9B99A]/15">
+        <dl className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-4 border-t border-[#76127F]/12 dark:border-[#5E286D]/15">
           {details.map((d) => (
             <div key={d.label} className="flex flex-wrap items-baseline justify-between gap-2 text-sm min-w-0">
-              <dt className="text-[#79543D] dark:text-[#C8C5B9]">{d.label}</dt>
-              <dd className="font-mono-tabular font-semibold text-[#354B3C] dark:text-[#FFF7EB]">
+              <dt className="text-[#795D7B] dark:text-[#D9BEDF]">{d.label}</dt>
+              <dd className="font-mono-tabular font-semibold text-[#241426] dark:text-[#FDF4FA]">
                 {d.value}
               </dd>
             </div>
@@ -89,7 +89,7 @@ function ActionRow({onCalculate, onReset}: {onCalculate?: () => void; onReset: (
         <button
           type="button"
           onClick={onCalculate}
-          className="px-5 py-2.5 rounded-xl bg-[#354B3C] dark:bg-[#F4A261] text-[#FFF8EF] dark:text-[#151A17] text-xs font-semibold cursor-pointer hover:opacity-90 transition-opacity"
+          className="px-5 py-2.5 rounded-xl bg-cc-purple-btn dark:bg-[#EC278F] text-white dark:text-white text-xs font-semibold cursor-pointer hover:opacity-90 transition-opacity"
         >
           Calculate
         </button>
@@ -97,7 +97,7 @@ function ActionRow({onCalculate, onReset}: {onCalculate?: () => void; onReset: (
       <button
         type="button"
         onClick={onReset}
-        className="px-4 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/25 dark:border-[#A9B99A]/25 text-xs font-semibold text-[#354B3C] dark:text-[#FFF7EB] inline-flex items-center gap-1.5 cursor-pointer hover:bg-[#F9DFCC]/40 transition-colors"
+        className="px-4 py-2.5 rounded-xl bg-[#FDF6FE] dark:bg-[#190920] border border-[#76127F]/25 dark:border-[#5E286D]/25 text-xs font-semibold text-[#241426] dark:text-[#FDF4FA] inline-flex items-center gap-1.5 cursor-pointer hover:bg-[#F9DDF2]/40 transition-colors"
       >
         <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
         Reset
@@ -155,7 +155,7 @@ function CalcRecipeServing() {
           max="24"
           value={Math.min(24, Math.max(1, Math.round(t || 1)))}
           onChange={(e) => setTargetServings(e.target.value)}
-          className="w-full accent-[#F4A261]"
+          className="w-full accent-[#EC278F]"
         />
       </div>
 
@@ -286,7 +286,7 @@ function CalcVolumeWeight({defaultMode = 'volume'}: {defaultMode?: 'volume' | 'w
 
   return (
     <div className="space-y-6">
-      <div className="flex flex-wrap sm:inline-flex w-full sm:w-auto gap-1 rounded-xl p-1 bg-[#F9DFCC]/60 dark:bg-[#151A17] border border-[#79543D]/15 dark:border-[#A9B99A]/15">
+      <div className="flex flex-wrap sm:inline-flex w-full sm:w-auto gap-1 rounded-xl p-1 bg-[#F9DDF2]/60 dark:bg-[#190920] border border-[#76127F]/15 dark:border-[#5E286D]/15">
         <button
           type="button"
           onClick={() => {
@@ -296,8 +296,8 @@ function CalcVolumeWeight({defaultMode = 'volume'}: {defaultMode?: 'volume' | 'w
           }}
           className={`flex-1 sm:flex-initial px-3.5 sm:px-4 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
             mode === 'volume'
-              ? 'bg-[#354B3C] text-[#FFF8EF] dark:bg-[#F4A261] dark:text-[#151A17]'
-              : 'text-[#79543D] dark:text-[#C8C5B9]'
+              ? 'bg-[#76127F] text-white dark:bg-[#EC278F] dark:text-white'
+              : 'text-[#795D7B] dark:text-[#D9BEDF]'
           }`}
         >
           Liquid Volume (ml, cups, tbsp)
@@ -311,8 +311,8 @@ function CalcVolumeWeight({defaultMode = 'volume'}: {defaultMode?: 'volume' | 'w
           }}
           className={`flex-1 sm:flex-initial px-3.5 sm:px-4 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
             mode === 'weight'
-              ? 'bg-[#354B3C] text-[#FFF8EF] dark:bg-[#F4A261] dark:text-[#151A17]'
-              : 'text-[#79543D] dark:text-[#C8C5B9]'
+              ? 'bg-[#76127F] text-white dark:bg-[#EC278F] dark:text-white'
+              : 'text-[#795D7B] dark:text-[#D9BEDF]'
           }`}
         >
           Dry / Solid Weight (g, kg, oz, lb)
@@ -543,7 +543,7 @@ function CalcMacroShare({kind}: {kind: 'carbs' | 'fat'}) {
             max={kind === 'carbs' ? '70' : '45'}
             value={pct}
             onChange={(e) => setPct(e.target.value)}
-            className="w-full accent-[#F4A261] mt-3"
+            className="w-full accent-[#EC278F] mt-3"
           />
         </div>
       </div>
@@ -585,18 +585,18 @@ function CalcBmi() {
 
   return (
     <div className="space-y-6">
-      <div className="flex flex-wrap sm:inline-flex w-full sm:w-auto gap-1 rounded-xl p-1 bg-[#F9DFCC]/60 dark:bg-[#151A17] border border-[#79543D]/15">
+      <div className="flex flex-wrap sm:inline-flex w-full sm:w-auto gap-1 rounded-xl p-1 bg-[#F9DDF2]/60 dark:bg-[#190920] border border-[#76127F]/15">
         <button
           type="button"
           onClick={() => { setUnitMode('metric'); setWeight('64'); setHeight('168'); }}
-          className={`flex-1 sm:flex-initial px-3.5 sm:px-4 py-1.5 rounded-lg text-xs font-semibold cursor-pointer ${unitMode === 'metric' ? 'bg-[#354B3C] text-[#FFF8EF] dark:bg-[#F4A261] dark:text-[#151A17]' : 'text-[#79543D] dark:text-[#C8C5B9]'}`}
+          className={`flex-1 sm:flex-initial px-3.5 sm:px-4 py-1.5 rounded-lg text-xs font-semibold cursor-pointer ${unitMode === 'metric' ? 'bg-[#76127F] text-white dark:bg-[#EC278F] dark:text-white' : 'text-[#795D7B] dark:text-[#D9BEDF]'}`}
         >
           Metric (kg / cm)
         </button>
         <button
           type="button"
           onClick={() => { setUnitMode('imperial'); setWeight('141'); setHeight('66'); }}
-          className={`flex-1 sm:flex-initial px-3.5 sm:px-4 py-1.5 rounded-lg text-xs font-semibold cursor-pointer ${unitMode === 'imperial' ? 'bg-[#354B3C] text-[#FFF8EF] dark:bg-[#F4A261] dark:text-[#151A17]' : 'text-[#79543D] dark:text-[#C8C5B9]'}`}
+          className={`flex-1 sm:flex-initial px-3.5 sm:px-4 py-1.5 rounded-lg text-xs font-semibold cursor-pointer ${unitMode === 'imperial' ? 'bg-[#76127F] text-white dark:bg-[#EC278F] dark:text-white' : 'text-[#795D7B] dark:text-[#D9BEDF]'}`}
         >
           Imperial (lb / in)
         </button>
@@ -687,12 +687,12 @@ function CalcWaterIntake() {
           <FieldLabel>Daily Exercise (minutes)</FieldLabel>
           <input type="number" min="0" value={exerciseMin} onChange={(e) => setExerciseMin(e.target.value)} className={inputCls} />
         </div>
-        <label className="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm cursor-pointer">
+        <label className="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-[#FDF6FE] dark:bg-[#190920] border border-[#76127F]/20 dark:border-[#5E286D]/20 text-sm cursor-pointer">
           <input
             type="checkbox"
             checked={warmClimate}
             onChange={(e) => setWarmClimate(e.target.checked)}
-            className="accent-[#F4A261]"
+            className="accent-[#EC278F]"
           />
           Warm / humid weather (+400 ml)
         </label>
@@ -804,7 +804,7 @@ function CalcRecipeCost() {
                   type="button"
                   aria-label="Remove ingredient line"
                   onClick={() => setRows(rows.filter((_, i) => i !== idx))}
-                  className="p-2 text-[#79543D] hover:text-[#354B3C] cursor-pointer"
+                  className="p-2 text-[#795D7B] hover:text-[#241426] cursor-pointer"
                 >
                   <Trash2 className="w-4 h-4" />
                 </button>
@@ -815,7 +815,7 @@ function CalcRecipeCost() {
         <button
           type="button"
           onClick={() => setRows([...rows, {name: '', pkgPrice: '0', pkgSize: '100', usedQty: '50'}])}
-          className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#354B3C] dark:text-[#F4A261] cursor-pointer"
+          className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#241426] dark:text-[#EC278F] cursor-pointer"
         >
           <Plus className="w-4 h-4" /> Add Ingredient Row
         </button>
@@ -949,7 +949,7 @@ function CalcGroceryCost() {
                   type="button"
                   onClick={() => setItems(items.filter((_, i) => i !== idx))}
                   aria-label="Remove item"
-                  className="p-2 text-[#79543D] cursor-pointer"
+                  className="p-2 text-[#795D7B] cursor-pointer"
                 >
                   <Trash2 className="w-4 h-4" />
                 </button>
@@ -960,7 +960,7 @@ function CalcGroceryCost() {
         <button
           type="button"
           onClick={() => setItems([...items, {name: '', price: '0', qty: '1'}])}
-          className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#354B3C] dark:text-[#F4A261] cursor-pointer"
+          className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#241426] dark:text-[#EC278F] cursor-pointer"
         >
           <Plus className="w-4 h-4" /> Add Grocery Item
         </button>
@@ -1360,8 +1360,8 @@ function CalcSmoothie() {
             {Object.entries(boosts).map(([k, v]) => <option key={k} value={k}>{v.label}</option>)}
           </select>
         </div>
-        <label className="flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm cursor-pointer">
-          <input type="checkbox" checked={yogurt} onChange={(e) => setYogurt(e.target.checked)} className="accent-[#F4A261]" />
+        <label className="flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-[#FDF6FE] dark:bg-[#190920] border border-[#76127F]/20 dark:border-[#5E286D]/20 text-sm cursor-pointer">
+          <input type="checkbox" checked={yogurt} onChange={(e) => setYogurt(e.target.checked)} className="accent-[#EC278F]" />
           + 100g Greek Yogurt
         </label>
       </div>
@@ -1548,7 +1548,7 @@ function CalcPizzaDough() {
         </div>
         <div>
           <FieldLabel>Hydration ({hydration}%)</FieldLabel>
-          <input type="range" min="55" max="75" value={hydration} onChange={(e) => setHydration(e.target.value)} className="w-full accent-[#F4A261] mt-3" />
+          <input type="range" min="55" max="75" value={hydration} onChange={(e) => setHydration(e.target.value)} className="w-full accent-[#EC278F] mt-3" />
         </div>
       </div>
 

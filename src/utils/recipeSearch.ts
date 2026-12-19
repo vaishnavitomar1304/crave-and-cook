@@ -359,9 +359,157 @@ export function getCategoryQuickFilters(categorySlug: string): CategoryQuickFilt
         match: (r) => recipeMatchesKeywords(r, ['milkshake', 'shake']),
       },
       {
-        id: 'healthy-drinks',
-        label: 'Healthy Drinks',
-        match: (r) => r.categories.includes('healthy') || recipeMatchesKeywords(r, ['healthy drink', 'wellness drink']),
+        id: 'coffee',
+        label: 'Iced Coffee',
+        match: (r) => recipeMatchesKeywords(r, ['coffee', 'espresso', 'latte']),
+      },
+    ],
+    'cakes-baking': [
+      {
+        id: 'chocolate-cake',
+        label: 'Chocolate',
+        match: (r) => recipeMatchesKeywords(r, ['chocolate', 'cocoa', 'black forest']),
+      },
+      {
+        id: 'vanilla-cake',
+        label: 'Vanilla & Fruit',
+        match: (r) => recipeMatchesKeywords(r, ['vanilla', 'orange', 'cherry', 'berry']),
+      },
+      {
+        id: 'festive-cake',
+        label: 'Celebration Cakes',
+        match: (r) => r.categories.includes('festive'),
+      },
+      {
+        id: 'easy-cake',
+        label: 'Easy Bakes',
+        match: (r) => r.difficulty === 'Easy',
+      },
+    ],
+    'cupcakes-muffins': [
+      {
+        id: 'cupcakes',
+        label: 'Cupcakes',
+        match: (r) => recipeMatchesKeywords(r, ['cupcake']),
+      },
+      {
+        id: 'muffins',
+        label: 'Muffins',
+        match: (r) => recipeMatchesKeywords(r, ['muffin']),
+      },
+      {
+        id: 'berry-bake',
+        label: 'Berry & Fruit',
+        match: (r) => recipeMatchesKeywords(r, ['berry', 'blueberry', 'banana']),
+      },
+    ],
+    'brownies-bars': [
+      {
+        id: 'brownies',
+        label: 'Brownies',
+        match: (r) => recipeMatchesKeywords(r, ['brownie']),
+      },
+      {
+        id: 'bars',
+        label: 'Dessert Bars',
+        match: (r) => recipeMatchesKeywords(r, ['bar', 'lemon bar', 'caramel bar']),
+      },
+      {
+        id: 'chocolate-bars',
+        label: 'Chocolate',
+        match: (r) => recipeMatchesKeywords(r, ['chocolate', 'fudge', 'cocoa']),
+      },
+    ],
+    cheesecakes: [
+      {
+        id: 'no-bake-cc',
+        label: 'No-Bake',
+        match: (r) => r.categories.includes('no-bake') || recipeMatchesKeywords(r, ['no-bake', 'no bake']),
+      },
+      {
+        id: 'berry-cc',
+        label: 'Berry',
+        match: (r) => recipeMatchesKeywords(r, ['strawberry', 'blueberry', 'berry']),
+      },
+      {
+        id: 'baked-cc',
+        label: 'Baked',
+        match: (r) => r.cookMinutes > 0,
+      },
+    ],
+    'bread-baking': [
+      {
+        id: 'savory-bread',
+        label: 'Savoury Breads',
+        match: (r) => recipeMatchesKeywords(r, ['garlic', 'sandwich', 'loaf', 'bread']),
+      },
+      {
+        id: 'sweet-pastry',
+        label: 'Pastries & Rolls',
+        match: (r) => recipeMatchesKeywords(r, ['croissant', 'cinnamon roll', 'pastry']),
+      },
+    ],
+    'ice-cream-frozen': [
+      {
+        id: 'ice-cream',
+        label: 'Ice Cream',
+        match: (r) => recipeMatchesKeywords(r, ['ice cream']),
+      },
+      {
+        id: 'sorbet',
+        label: 'Sorbet & Yogurt',
+        match: (r) => recipeMatchesKeywords(r, ['sorbet', 'frozen yogurt']),
+      },
+      {
+        id: 'no-churn',
+        label: 'No-Churn',
+        match: (r) => r.cookMinutes === 0,
+      },
+    ],
+    'no-bake': [
+      {
+        id: 'cups',
+        label: 'Dessert Cups',
+        match: (r) => recipeMatchesKeywords(r, ['cup', 'layered', 'parfait']),
+      },
+      {
+        id: 'chocolate-nb',
+        label: 'Chocolate',
+        match: (r) => recipeMatchesKeywords(r, ['chocolate', 'biscuit']),
+      },
+      {
+        id: 'quick-nb',
+        label: 'Under 20 Mins',
+        match: (r) => r.prepMinutes <= 20,
+      },
+    ],
+    smoothies: [
+      {
+        id: 'fruit-smoothies',
+        label: 'Fruit Smoothies',
+        match: (r) => recipeMatchesKeywords(r, ['mango', 'blueberry', 'strawberry']),
+      },
+      {
+        id: 'green-smoothies',
+        label: 'Green & Wellness',
+        match: (r) => recipeMatchesKeywords(r, ['spinach', 'green', 'wellness']),
+      },
+    ],
+    'mocktails-party-drinks': [
+      {
+        id: 'citrus-mocktail',
+        label: 'Citrus & Mint',
+        match: (r) => recipeMatchesKeywords(r, ['mojito', 'lime', 'lemon', 'lagoon']),
+      },
+      {
+        id: 'berry-mocktail',
+        label: 'Berry & Tropical',
+        match: (r) => recipeMatchesKeywords(r, ['strawberry', 'tropical', 'sunrise', 'mango']),
+      },
+      {
+        id: 'quick-drink',
+        label: 'Ready in 5 Mins',
+        match: (r) => r.prepMinutes <= 5,
       },
     ],
   };

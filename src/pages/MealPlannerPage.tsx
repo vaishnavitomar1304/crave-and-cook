@@ -314,13 +314,13 @@ export function MealPlannerPage() {
       {/* Header & Workspace Toolbar */}
       <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
         <div>
-          <p className="text-xs tracking-[0.16em] uppercase text-[#79543D] dark:text-[#F4A261] font-medium mb-2">
+          <p className="text-xs tracking-[0.16em] uppercase text-[#795D7B] dark:text-[#EC278F] font-medium mb-2">
             Weekly Kitchen Workspace
           </p>
-          <h1 className="font-serif-display text-4xl sm:text-5xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] mb-2">
+          <h1 className="font-display text-4xl sm:text-5xl font-semibold text-[#241426] dark:text-[#FDF4FA] mb-2">
             Smart Weekly Meal Planner
           </h1>
-          <p className="text-sm sm:text-base text-[#79543D] dark:text-[#C8C5B9] max-w-2xl">
+          <p className="text-sm sm:text-base text-[#795D7B] dark:text-[#D9BEDF] max-w-2xl">
             Plan Monday through Sunday, monitor estimated daily calories, and build an automatic grocery checklist saved locally in your browser.
           </p>
         </div>
@@ -329,15 +329,15 @@ export function MealPlannerPage() {
           <button
             type="button"
             onClick={() => setPlan(createSampleWeek())}
-            className="px-4 py-2.5 rounded-xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/25 dark:border-[#A9B99A]/25 text-xs font-semibold inline-flex items-center gap-1.5 hover:bg-[#F9DFCC]/40 cursor-pointer"
+            className="px-4 py-2.5 rounded-xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/25 dark:border-[#5E286D]/25 text-xs font-semibold inline-flex items-center gap-1.5 hover:bg-[#F9DDF2]/40 cursor-pointer"
           >
-            <Sparkles className="w-3.5 h-3.5 text-[#F4A261]" />
+            <Sparkles className="w-3.5 h-3.5 text-[#EC278F]" />
             Load Sample Week
           </button>
           <button
             type="button"
             onClick={handleManualSave}
-            className="px-4 py-2.5 rounded-xl bg-[#354B3C] dark:bg-[#F4A261] text-[#FFF8EF] dark:text-[#151A17] text-xs font-semibold inline-flex items-center gap-1.5 cursor-pointer"
+            className="px-4 py-2.5 rounded-xl bg-cc-purple-btn dark:bg-[#EC278F] text-white dark:text-white text-xs font-semibold inline-flex items-center gap-1.5 cursor-pointer"
           >
             <Save className="w-3.5 h-3.5" />
             Save Plan Locally
@@ -345,7 +345,7 @@ export function MealPlannerPage() {
           <button
             type="button"
             onClick={() => window.print()}
-            className="px-4 py-2.5 rounded-xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/25 dark:border-[#A9B99A]/25 text-xs font-semibold inline-flex items-center gap-1.5 cursor-pointer"
+            className="px-4 py-2.5 rounded-xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/25 dark:border-[#5E286D]/25 text-xs font-semibold inline-flex items-center gap-1.5 cursor-pointer"
           >
             <Printer className="w-3.5 h-3.5" />
             Print Plan
@@ -356,7 +356,7 @@ export function MealPlannerPage() {
               setPlan(createEmptyWeek());
               setCustomGroceries([]);
             }}
-            className="px-3.5 py-2.5 rounded-xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/25 dark:border-[#A9B99A]/25 text-xs font-semibold text-[#79543D] dark:text-[#C8C5B9] inline-flex items-center gap-1.5 cursor-pointer"
+            className="px-3.5 py-2.5 rounded-xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/25 dark:border-[#5E286D]/25 text-xs font-semibold text-[#795D7B] dark:text-[#D9BEDF] inline-flex items-center gap-1.5 cursor-pointer"
           >
             <RotateCcw className="w-3.5 h-3.5" />
             Clear
@@ -365,34 +365,34 @@ export function MealPlannerPage() {
       </div>
 
       {saveNotice && (
-        <div className="mb-6 rounded-xl bg-[#A9B99A]/25 border border-[#A9B99A]/40 px-4 py-2.5 text-xs font-semibold text-[#354B3C] dark:text-[#FFF7EB] no-print">
+        <div className="mb-6 rounded-xl bg-[#D9BEDF]/25 border border-[#5E286D]/40 px-4 py-2.5 text-xs font-semibold text-[#241426] dark:text-[#FDF4FA] no-print">
           {saveNotice}
         </div>
       )}
 
       {/* Weekly Overview KPI Strip */}
       <section className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mb-8">
-        <div className="min-w-0 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-4 sm:p-5">
-          <p className="text-xs text-[#79543D] dark:text-[#C8C5B9] mb-1">Planned Meals</p>
-          <p className="font-serif-display text-2xl sm:text-3xl font-semibold font-mono-tabular">
+        <div className="min-w-0 rounded-2xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/12 dark:border-[#5E286D]/15 p-4 sm:p-5">
+          <p className="text-xs text-[#795D7B] dark:text-[#D9BEDF] mb-1">Planned Meals</p>
+          <p className="font-display text-2xl sm:text-3xl font-semibold font-mono-tabular">
             {stats.totalMeals} <span className="text-xs sm:text-sm font-normal opacity-60">/ 28</span>
           </p>
         </div>
-        <div className="min-w-0 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-4 sm:p-5">
-          <p className="text-xs text-[#79543D] dark:text-[#C8C5B9] mb-1">Weekly Est. Calories</p>
-          <p className="font-serif-display text-2xl sm:text-3xl font-semibold font-mono-tabular">
+        <div className="min-w-0 rounded-2xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/12 dark:border-[#5E286D]/15 p-4 sm:p-5">
+          <p className="text-xs text-[#795D7B] dark:text-[#D9BEDF] mb-1">Weekly Est. Calories</p>
+          <p className="font-display text-2xl sm:text-3xl font-semibold font-mono-tabular">
             ~{stats.totalCalories.toLocaleString()}
           </p>
         </div>
-        <div className="min-w-0 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-4 sm:p-5">
-          <p className="text-xs text-[#79543D] dark:text-[#C8C5B9] mb-1">Avg / Planned Day</p>
-          <p className="font-serif-display text-2xl sm:text-3xl font-semibold font-mono-tabular">
+        <div className="min-w-0 rounded-2xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/12 dark:border-[#5E286D]/15 p-4 sm:p-5">
+          <p className="text-xs text-[#795D7B] dark:text-[#D9BEDF] mb-1">Avg / Planned Day</p>
+          <p className="font-display text-2xl sm:text-3xl font-semibold font-mono-tabular">
             ~{stats.avgCaloriesPerPlannedDay.toLocaleString()} <span className="text-xs font-normal">kcal</span>
           </p>
         </div>
-        <div className="min-w-0 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-4 sm:p-5">
-          <p className="text-xs text-[#79543D] dark:text-[#C8C5B9] mb-1">Grocery Items</p>
-          <p className="font-serif-display text-2xl sm:text-3xl font-semibold font-mono-tabular">
+        <div className="min-w-0 rounded-2xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/12 dark:border-[#5E286D]/15 p-4 sm:p-5">
+          <p className="text-xs text-[#795D7B] dark:text-[#D9BEDF] mb-1">Grocery Items</p>
+          <p className="font-display text-2xl sm:text-3xl font-semibold font-mono-tabular">
             {groceryList.length}
           </p>
         </div>
@@ -405,13 +405,13 @@ export function MealPlannerPage() {
           {DAYS.map((day) => (
             <div
               key={day}
-              className="rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-5"
+              className="rounded-2xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/12 dark:border-[#5E286D]/15 p-5"
             >
-              <div className="flex items-center justify-between gap-3 pb-3 mb-4 border-b border-[#79543D]/10 dark:border-[#A9B99A]/15">
-                <h2 className="font-serif-display text-xl font-semibold text-[#354B3C] dark:text-[#FFF7EB]">
+              <div className="flex items-center justify-between gap-3 pb-3 mb-4 border-b border-[#76127F]/10 dark:border-[#5E286D]/15">
+                <h2 className="font-display text-xl font-semibold text-[#241426] dark:text-[#FDF4FA]">
                   {day}
                 </h2>
-                <span className="text-xs font-mono-tabular text-[#79543D] dark:text-[#C8C5B9]">
+                <span className="text-xs font-mono-tabular text-[#795D7B] dark:text-[#D9BEDF]">
                   Est. {stats.dayCalories[day]} kcal
                 </span>
               </div>
@@ -422,33 +422,33 @@ export function MealPlannerPage() {
                   return (
                     <div
                       key={slot}
-                      className="rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-3.5 flex flex-col justify-between min-h-[108px]"
+                      className="rounded-xl bg-[#FDF6FE] dark:bg-[#190920] border border-[#76127F]/12 dark:border-[#5E286D]/15 p-3.5 flex flex-col justify-between min-h-[108px]"
                     >
                       <div>
-                        <p className="text-[11px] font-semibold uppercase tracking-wider text-[#79543D] dark:text-[#F4A261] mb-1.5">
+                        <p className="text-[11px] font-semibold uppercase tracking-wider text-[#795D7B] dark:text-[#EC278F] mb-1.5">
                           {slot}
                         </p>
                         {meal ? (
                           <>
-                            <p className="text-xs font-semibold text-[#354B3C] dark:text-[#FFF7EB] leading-snug line-clamp-2 mb-1">
+                            <p className="text-xs font-semibold text-[#241426] dark:text-[#FDF4FA] leading-snug line-clamp-2 mb-1">
                               {meal.title}
                             </p>
-                            <p className="text-[11px] font-mono-tabular text-[#79543D] dark:text-[#C8C5B9]">
+                            <p className="text-[11px] font-mono-tabular text-[#795D7B] dark:text-[#D9BEDF]">
                               ~{meal.estimatedCalories} kcal
                             </p>
                           </>
                         ) : (
-                          <p className="text-xs text-[#79543D]/60 dark:text-[#C8C5B9]/55 italic">
+                          <p className="text-xs text-[#795D7B]/60 dark:text-[#D9BEDF]/55 italic">
                             No meal planned
                           </p>
                         )}
                       </div>
 
-                      <div className="flex items-center gap-2 pt-2.5 mt-2 border-t border-[#79543D]/10 dark:border-[#A9B99A]/10 no-print">
+                      <div className="flex items-center gap-2 pt-2.5 mt-2 border-t border-[#76127F]/10 dark:border-[#5E286D]/10 no-print">
                         <button
                           type="button"
                           onClick={() => openEditor(day, slot)}
-                          className="text-[11px] font-semibold text-[#354B3C] dark:text-[#F4A261] hover:underline inline-flex items-center gap-1 cursor-pointer"
+                          className="text-[11px] font-semibold text-[#241426] dark:text-[#EC278F] hover:underline inline-flex items-center gap-1 cursor-pointer"
                         >
                           {meal ? (
                             <>
@@ -465,7 +465,7 @@ export function MealPlannerPage() {
                             type="button"
                             onClick={() => handleDeleteSlot(day, slot)}
                             aria-label={`Remove ${meal.title}`}
-                            className="ml-auto text-[11px] text-[#79543D] dark:text-[#C8C5B9] hover:text-[#354B3C] cursor-pointer"
+                            className="ml-auto text-[11px] text-[#795D7B] dark:text-[#D9BEDF] hover:text-[#241426] cursor-pointer"
                           >
                             <Trash2 className="w-3.5 h-3.5" />
                           </button>
@@ -480,11 +480,11 @@ export function MealPlannerPage() {
         </section>
 
         {/* Grocery List Generator Panel */}
-        <aside className="xl:col-span-4 min-w-0 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/15 p-5 sm:p-6 xl:sticky xl:top-24">
-          <h2 className="font-serif-display text-2xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] mb-1">
+        <aside className="xl:col-span-4 min-w-0 rounded-2xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/15 dark:border-[#5E286D]/15 p-5 sm:p-6 xl:sticky xl:top-24">
+          <h2 className="font-display text-2xl font-semibold text-[#241426] dark:text-[#FDF4FA] mb-1">
             Grocery List
           </h2>
-          <p className="text-xs text-[#79543D] dark:text-[#C8C5B9] mb-4">
+          <p className="text-xs text-[#795D7B] dark:text-[#D9BEDF] mb-4">
             Automatically compiled from CRAVE &amp; COOK recipes in your week.
           </p>
 
@@ -504,18 +504,18 @@ export function MealPlannerPage() {
               onChange={(e) => setNewGroceryText(e.target.value)}
               placeholder="Add extra item (e.g. Fresh lemons)"
               aria-label="Add custom grocery item"
-              className="flex-1 min-w-0 px-3 py-2 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-xs focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
+              className="flex-1 min-w-0 px-3 py-2 rounded-xl bg-[#FDF6FE] dark:bg-[#190920] border border-[#76127F]/20 dark:border-[#5E286D]/20 text-xs focus:outline-none focus:ring-2 focus:ring-[#EC278F]"
             />
             <button
               type="submit"
-              className="px-3.5 py-2 rounded-xl bg-[#354B3C] dark:bg-[#F4A261] text-[#FFF8EF] dark:text-[#151A17] text-xs font-semibold shrink-0 cursor-pointer"
+              className="px-3.5 py-2 rounded-xl bg-cc-purple-btn dark:bg-[#EC278F] text-white dark:text-white text-xs font-semibold shrink-0 cursor-pointer"
             >
               Add
             </button>
           </form>
 
           {groceryList.length === 0 ? (
-            <p className="text-sm text-[#79543D] dark:text-[#C8C5B9] py-6 text-center">
+            <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] py-6 text-center">
               Add CRAVE &amp; COOK recipes to any day to generate your grocery checklist automatically.
             </p>
           ) : (
@@ -532,13 +532,13 @@ export function MealPlannerPage() {
                           [item.key]: !prev[item.key],
                         }))
                       }
-                      className="w-full text-left flex items-start gap-2.5 p-2 rounded-lg hover:bg-[#FFF8EF] dark:hover:bg-[#151A17] transition-colors cursor-pointer"
+                      className="w-full text-left flex items-start gap-2.5 p-2 rounded-lg hover:bg-[#FDF6FE] dark:hover:bg-[#260E2E] transition-colors cursor-pointer"
                     >
                       <span
                         className={`mt-0.5 w-4 h-4 rounded border flex items-center justify-center shrink-0 ${
                           done
-                            ? 'bg-[#354B3C] dark:bg-[#F4A261] border-[#354B3C] dark:border-[#F4A261] text-[#FFF8EF] dark:text-[#151A17]'
-                            : 'border-[#79543D]/35 dark:border-[#A9B99A]/35'
+                            ? 'bg-[#76127F] dark:bg-[#EC278F] border-[#76127F] dark:border-[#EC278F] text-white dark:text-white'
+                            : 'border-[#76127F]/35 dark:border-[#5E286D]/35'
                         }`}
                       >
                         {done && <Check className="w-3 h-3" />}
@@ -548,12 +548,12 @@ export function MealPlannerPage() {
                           className={`block text-xs font-medium capitalize ${
                             done
                               ? 'line-through opacity-50'
-                              : 'text-[#354B3C] dark:text-[#FFF7EB]'
+                              : 'text-[#241426] dark:text-[#FDF4FA]'
                           }`}
                         >
                           {item.label}
                         </span>
-                        <span className="block text-[11px] text-[#79543D] dark:text-[#C8C5B9]">
+                        <span className="block text-[11px] text-[#795D7B] dark:text-[#D9BEDF]">
                           {item.meta}
                         </span>
                       </span>
@@ -564,7 +564,7 @@ export function MealPlannerPage() {
             </ul>
           )}
 
-          <p className="mt-5 pt-4 border-t border-[#79543D]/10 dark:border-[#A9B99A]/15 text-[11px] text-[#79543D] dark:text-[#C8C5B9]">
+          <p className="mt-5 pt-4 border-t border-[#76127F]/10 dark:border-[#5E286D]/15 text-[11px] text-[#795D7B] dark:text-[#D9BEDF]">
             Calorie figures are estimates only for general planning purposes.
           </p>
         </aside>
@@ -578,19 +578,19 @@ export function MealPlannerPage() {
           aria-modal="true"
           aria-label={`Plan ${editingSlot.slot} for ${editingSlot.day}`}
         >
-          <div className="w-full max-w-md rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/20 dark:border-[#A9B99A]/20 p-6 shadow-xl">
+          <div className="w-full max-w-md rounded-2xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/20 dark:border-[#5E286D]/20 p-6 shadow-xl">
             <div className="flex items-center justify-between mb-4">
               <div>
-                <p className="text-xs text-[#79543D] dark:text-[#F4A261] font-medium">
+                <p className="text-xs text-[#795D7B] dark:text-[#EC278F] font-medium">
                   {editingSlot.day} &middot; {editingSlot.slot}
                 </p>
-                <h3 className="font-serif-display text-2xl font-semibold">Select or Enter Meal</h3>
+                <h3 className="font-display text-2xl font-semibold">Select or Enter Meal</h3>
               </div>
               <button
                 type="button"
                 onClick={() => setEditingSlot(null)}
                 aria-label="Close modal"
-                className="p-2 text-[#79543D] dark:text-[#C8C5B9] cursor-pointer"
+                className="p-2 text-[#795D7B] dark:text-[#D9BEDF] cursor-pointer"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -598,13 +598,13 @@ export function MealPlannerPage() {
 
             <form onSubmit={handleSaveSlot} className="space-y-4">
               <div>
-                <label className="block text-xs font-medium text-[#79543D] dark:text-[#C8C5B9] mb-1.5">
+                <label className="block text-xs font-medium text-[#795D7B] dark:text-[#D9BEDF] mb-1.5">
                   Choose Recipe or Custom Meal
                 </label>
                 <select
                   value={selectedRecipeSlug}
                   onChange={(e) => setSelectedRecipeSlug(e.target.value)}
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-[#FDF6FE] dark:bg-[#190920] border border-[#76127F]/20 dark:border-[#5E286D]/20 text-sm"
                 >
                   {RECIPES.map((r) => (
                     <option key={r.slug} value={r.slug}>
@@ -618,7 +618,7 @@ export function MealPlannerPage() {
               {selectedRecipeSlug === 'custom' && (
                 <>
                   <div>
-                    <label className="block text-xs font-medium text-[#79543D] dark:text-[#C8C5B9] mb-1.5">
+                    <label className="block text-xs font-medium text-[#795D7B] dark:text-[#D9BEDF] mb-1.5">
                       Custom Meal Name
                     </label>
                     <input
@@ -627,11 +627,11 @@ export function MealPlannerPage() {
                       value={customTitle}
                       onChange={(e) => setCustomTitle(e.target.value)}
                       placeholder="e.g. Besan Chilla & Mint Chutney"
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#FDF6FE] dark:bg-[#190920] border border-[#76127F]/20 dark:border-[#5E286D]/20 text-sm"
                     />
                   </div>
                   <div>
-                    <label className="block text-xs font-medium text-[#79543D] dark:text-[#C8C5B9] mb-1.5">
+                    <label className="block text-xs font-medium text-[#795D7B] dark:text-[#D9BEDF] mb-1.5">
                       Estimated Calories (kcal)
                     </label>
                     <input
@@ -639,7 +639,7 @@ export function MealPlannerPage() {
                       min="0"
                       value={customCalories}
                       onChange={(e) => setCustomCalories(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-sm font-mono-tabular"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-[#FDF6FE] dark:bg-[#190920] border border-[#76127F]/20 dark:border-[#5E286D]/20 text-sm font-mono-tabular"
                     />
                   </div>
                 </>
@@ -649,13 +649,13 @@ export function MealPlannerPage() {
                 <button
                   type="button"
                   onClick={() => setEditingSlot(null)}
-                  className="px-4 py-2.5 rounded-xl border border-[#79543D]/25 text-xs font-semibold cursor-pointer"
+                  className="px-4 py-2.5 rounded-xl border border-[#76127F]/25 text-xs font-semibold cursor-pointer"
                 >
                   Cancel
                 </button>
                 <button
                   type="submit"
-                  className="px-5 py-2.5 rounded-xl bg-[#354B3C] dark:bg-[#F4A261] text-[#FFF8EF] dark:text-[#151A17] text-xs font-semibold cursor-pointer"
+                  className="px-5 py-2.5 rounded-xl bg-cc-purple-btn dark:bg-[#EC278F] text-white dark:text-white text-xs font-semibold cursor-pointer"
                 >
                   Save Meal
                 </button>

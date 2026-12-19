@@ -1,13 +1,15 @@
-import {Link, useParams} from 'react-router-dom';
+import {Link, useNavigate, useParams} from 'react-router-dom';
 import {SeoHead} from '../components/SeoHead';
 import {Breadcrumbs} from '../components/Breadcrumbs';
-import {FoodImage} from '../components/FoodImage';
+import {CategoryIcon} from '../components/CategoryIcon';
+import {CircularCategoryCard} from '../components/CircularCategoryCard';
 import {RecipeSearchPanel} from '../components/RecipeSearchPanel';
 import {CATEGORIES} from '../data/categories';
 import {RECIPES} from '../data/recipes';
 
 export function CategoryDetailPage({overrideSlug}: {overrideSlug?: string}) {
   const params = useParams();
+  const navigate = useNavigate();
   const slug = overrideSlug ?? params.slug ?? '';
   const category = CATEGORIES.find((c) => c.slug === slug);
 
@@ -18,15 +20,17 @@ export function CategoryDetailPage({overrideSlug}: {overrideSlug?: string}) {
           title="Category Not Found"
           description="The requested recipe category could not be found."
         />
-        <h1 className="font-serif-display text-3xl font-semibold mb-3">Category Not Found</h1>
-        <p className="text-sm text-[#79543D] dark:text-[#C8C5B9] mb-6">
-          Browse all 25 CRAVE &amp; COOK categories to discover recipes by cuisine, meal time, or dietary style.
+        <h1 className="font-display text-3xl font-extrabold text-[#241426] dark:text-[#FDF4FA] mb-3">
+          Category Not Found
+        </h1>
+        <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] mb-6">
+          Browse all {CATEGORIES.length} CRAVE &amp; COOK categories to discover recipes by cuisine, meal time, or dietary style.
         </p>
         <Link
           to="/categories"
-          className="px-6 py-3 rounded-xl bg-[#354B3C] dark:bg-[#F4A261] text-[#FFF8EF] dark:text-[#151A17] text-sm font-semibold inline-block"
+          className="bg-cc-cta px-6 py-3 rounded-full text-white text-sm font-bold inline-block shadow-sm"
         >
-          View All 25 Categories
+          View All {CATEGORIES.length} Categories
         </Link>
       </div>
     );
@@ -36,11 +40,11 @@ export function CategoryDetailPage({overrideSlug}: {overrideSlug?: string}) {
   const related = CATEGORIES.filter((c) => category.relatedSlugs.includes(c.slug));
 
   return (
-    <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-14 min-w-0">
+    <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-12 min-w-0">
       <SeoHead
         title={category.seoTitle}
         description={category.metaDescription}
-        canonicalPath={`/recipes/category/${category.slug}`}
+        canonicalPath={`/categories/${category.slug}`}
       />
 
       <Breadcrumbs
@@ -50,55 +54,63 @@ export function CategoryDetailPage({overrideSlug}: {overrideSlug?: string}) {
         ]}
       />
 
-      {/* Category Editorial Banner */}
-      <div className="rounded-3xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch mb-8">
-        <div className="lg:col-span-7 min-w-0 p-6 sm:p-10 flex flex-col justify-center">
-          <p className="text-xs tracking-[0.16em] uppercase text-[#79543D] dark:text-[#F4A261] font-medium mb-2">
-            CRAVE &amp; COOK Category &middot;{' '}
-            <span className="font-mono-tabular">
-              {totalCategoryCount} {totalCategoryCount === 1 ? 'recipe' : 'recipes'}
+      {/* Category Banner with Circular Food Thumbnail */}
+      <div className="bg-cc-hero shadow-cc-nav rounded-[30px] border border-white/15 overflow-hidden p-6 sm:p-10 mb-8 text-white">
+        <div className="flex flex-col sm:flex-row items-center gap-6 sm:gap-8 text-center sm:text-left">
+          <div className="relative shrink-0">
+            <div className="ring-cc-category rounded-full p-[4px] shadow-[0_14px_34px_-8px_rgba(0,0,0,0.45)]">
+              <div className="h-28 w-28 sm:h-36 sm:w-36 overflow-hidden rounded-full border-4 border-white bg-[#F9DDF2]">
+                <img
+                  src={category.image}
+                  alt={category.name}
+                  className="h-full w-full rounded-full object-cover object-center"
+                />
+              </div>
+            </div>
+            <span
+              aria-hidden="true"
+              className="absolute bottom-1 right-1 flex h-9 w-9 items-center justify-center rounded-full border-2 border-white bg-gradient-to-br from-[#EC278F] to-[#76127F] text-white shadow-md"
+            >
+              <CategoryIcon iconKey={category.iconKey} className="h-4 w-4" />
             </span>
-          </p>
-          <h1 className="font-serif-display text-3xl sm:text-5xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] mb-4">
-            {category.name}
-          </h1>
-          <p className="text-base text-[#79543D] dark:text-[#C8C5B9] leading-relaxed">
-            {category.intro}
-          </p>
-        </div>
-        <div className="lg:col-span-5 min-w-0">
-          <FoodImage
-            src={category.image}
-            alt={category.name}
-            aspectClass="aspect-[4/3] lg:h-full"
-            priority
-          />
+          </div>
+
+          <div className="min-w-0 flex-1">
+            <p className="text-xs tracking-[0.18em] uppercase text-[#F9DDF2] font-bold mb-2">
+              CRAVE &amp; COOK Category &middot;{' '}
+              <span className="font-mono-tabular">
+                {totalCategoryCount} {totalCategoryCount === 1 ? 'recipe' : 'recipes'}
+              </span>
+            </p>
+            <h1 className="font-display text-3xl sm:text-5xl font-extrabold text-white mb-3">
+              {category.name}
+            </h1>
+            <p className="text-sm sm:text-base text-[#F9DDF2]/92 leading-relaxed max-w-2xl">
+              {category.intro}
+            </p>
+          </div>
         </div>
       </div>
 
-      {/* Advanced Category-Wise Dish Search & Filters */}
+      {/* Category-Specific Search & Filters */}
       <RecipeSearchPanel category={category} />
 
-      {/* Related Categories */}
+      {/* Related Categories with Circular Thumbnails */}
       {related.length > 0 && (
-        <section className="pt-10 border-t border-[#79543D]/12 dark:border-[#A9B99A]/15">
-          <h2 className="font-serif-display text-2xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] mb-5">
+        <section className="pt-10 border-t border-[#76127F]/14 dark:border-[#5E286D]">
+          <h2 className="font-display text-2xl font-extrabold text-[#241426] dark:text-[#FDF4FA] mb-6">
             Related Categories
           </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-5">
             {related.map((rel) => (
-              <Link
+              <CircularCategoryCard
                 key={rel.slug}
-                to={`/recipes/category/${rel.slug}`}
-                className="rounded-xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-4 hover:border-[#F4A261] transition-colors"
-              >
-                <h3 className="font-serif-display text-lg font-semibold text-[#354B3C] dark:text-[#FFF7EB] mb-1">
-                  {rel.name}
-                </h3>
-                <p className="text-xs text-[#79543D] dark:text-[#C8C5B9] line-clamp-2">
-                  {rel.shortDesc}
-                </p>
-              </Link>
+                category={rel}
+                recipeCount={RECIPES.filter((r) => r.categories.includes(rel.slug)).length}
+                onClick={() => navigate(`/categories/${rel.slug}`)}
+                size="sm"
+                className="h-full w-full"
+              />
             ))}
           </div>
         </section>

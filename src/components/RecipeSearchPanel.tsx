@@ -43,9 +43,8 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
   const [showFilters, setShowFilters] = useState(false);
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const [highlightedIdx, setHighlightedIdx] = useState(-1);
-  const [visibleCount, setVisibleCount] = useState(9);
+  const [visibleCount, setVisibleCount] = useState(6);
 
-  // Reset search state cleanly whenever switching categories
   useEffect(() => {
     setRawQuery('');
     setDebouncedQuery('');
@@ -57,10 +56,9 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
     setDifficulty('all');
     setDropdownOpen(false);
     setHighlightedIdx(-1);
-    setVisibleCount(9);
+    setVisibleCount(6);
   }, [category.slug]);
 
-  // Debounce input for fast, smooth typing experience
   useEffect(() => {
     if (rawQuery === debouncedQuery) {
       setIsSearching(false);
@@ -70,12 +68,11 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
     const timer = window.setTimeout(() => {
       setDebouncedQuery(rawQuery);
       setIsSearching(false);
-      setVisibleCount(9);
+      setVisibleCount(6);
     }, 150);
     return () => window.clearTimeout(timer);
   }, [rawQuery, debouncedQuery]);
 
-  // Close suggestions dropdown on outside click
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
       if (containerRef.current && !containerRef.current.contains(event.target as Node)) {
@@ -88,6 +85,7 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
 
   const quickFilters = useMemo(() => getCategoryQuickFilters(category.slug), [category.slug]);
   const activeCategoryScope = scope === 'category' ? category.slug : null;
+  const shortCatLabel = category.name.replace(/ Recipes$/i, '');
 
   const suggestions = useMemo(() => {
     if (!rawQuery.trim()) return [];
@@ -143,7 +141,7 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
     setSortBy('relevance');
     setDropdownOpen(false);
     setHighlightedIdx(-1);
-    setVisibleCount(9);
+    setVisibleCount(6);
   };
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -180,17 +178,16 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
 
   return (
     <div className="w-full min-w-0 mb-12">
-      {/* Premium Search Card Container */}
       <div
         ref={containerRef}
-        className="w-full min-w-0 rounded-2xl sm:rounded-3xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/20 p-4 sm:p-6 mb-8 shadow-sm"
+        className="w-full min-w-0 rounded-[28px] bg-white dark:bg-[#31123B] border border-[#76127F]/14 dark:border-[#5E286D] shadow-cc-card p-4 sm:p-6 mb-8"
       >
         {/* Scope Switcher */}
         <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
           <div
             role="tablist"
             aria-label="Search scope"
-            className="inline-flex flex-wrap items-center gap-1 p-1 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/12 dark:border-[#A9B99A]/15"
+            className="inline-flex flex-wrap items-center gap-1 p-1 rounded-full bg-[#F5E8F7] dark:bg-[#260E2E] border border-[#76127F]/12 dark:border-[#5E286D]"
           >
             <button
               type="button"
@@ -200,13 +197,13 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
                 setScope('category');
                 setHighlightedIdx(-1);
               }}
-              className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
+              className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer ${
                 scope === 'category'
-                  ? 'bg-[#354B3C] text-[#FFF8EF] dark:bg-[#F4A261] dark:text-[#151A17]'
-                  : 'text-[#79543D] dark:text-[#C8C5B9] hover:text-[#354B3C] dark:hover:text-[#FFF7EB]'
+                  ? 'bg-cc-purple-btn text-white shadow-sm'
+                  : 'text-[#795D7B] dark:text-[#D9BEDF] hover:text-[#4D075B] dark:hover:text-white'
               }`}
             >
-              In {category.name}
+              In {shortCatLabel}
             </button>
             <button
               type="button"
@@ -217,10 +214,10 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
                 setQuickFilterId(null);
                 setHighlightedIdx(-1);
               }}
-              className={`px-3 py-1.5 rounded-lg text-xs font-semibold inline-flex items-center gap-1.5 transition-colors cursor-pointer ${
+              className={`px-3.5 py-1.5 rounded-full text-xs font-bold inline-flex items-center gap-1.5 transition-all cursor-pointer ${
                 scope === 'global'
-                  ? 'bg-[#354B3C] text-[#FFF8EF] dark:bg-[#F4A261] dark:text-[#151A17]'
-                  : 'text-[#79543D] dark:text-[#C8C5B9] hover:text-[#354B3C] dark:hover:text-[#FFF7EB]'
+                  ? 'bg-cc-purple-btn text-white shadow-sm'
+                  : 'text-[#795D7B] dark:text-[#D9BEDF] hover:text-[#4D075B] dark:hover:text-white'
               }`}
             >
               <Globe className="w-3.5 h-3.5" aria-hidden="true" />
@@ -228,19 +225,19 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
             </button>
           </div>
 
-          <span className="text-xs font-mono-tabular text-[#79543D] dark:text-[#C8C5B9]">
+          <span className="text-xs font-mono-tabular font-semibold text-[#76127F] dark:text-[#F9A8D4]">
             {isSearching
               ? 'Searching...'
               : `${results.length} ${results.length === 1 ? 'recipe' : 'recipes'} found`}
           </span>
         </div>
 
-        {/* Main Search Bar + Suggestions */}
+        {/* Main Search Bar */}
         <div className="relative w-full min-w-0">
-          <form onSubmit={handleSubmit} className="flex items-stretch gap-2 min-w-0">
+          <form onSubmit={handleSubmit} className="flex items-stretch gap-2.5 min-w-0">
             <div className="relative flex-1 min-w-0">
               <Search
-                className="w-4 h-4 text-[#79543D] dark:text-[#C8C5B9] absolute left-3.5 sm:left-4 top-1/2 -translate-y-1/2 pointer-events-none"
+                className="w-4 h-4 text-[#76127F] dark:text-[#F9A8D4] absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none"
                 aria-hidden="true"
               />
               <input
@@ -257,18 +254,22 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
                   setDropdownOpen(Boolean(val.trim()));
                 }}
                 onKeyDown={handleKeyDown}
-                placeholder="Search dishes, recipes or ingredients..."
+                placeholder={
+                  scope === 'category'
+                    ? `Search ${shortCatLabel.toLowerCase()} recipes...`
+                    : 'Search dishes, recipes or ingredients...'
+                }
                 aria-label={`Search ${scope === 'category' ? category.name : 'all recipes'}`}
                 aria-expanded={dropdownOpen && suggestions.length > 0}
                 aria-autocomplete="list"
-                className="w-full min-w-0 pl-10 sm:pl-11 pr-10 py-3 sm:py-3.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/25 dark:border-[#A9B99A]/25 text-sm text-[#354B3C] dark:text-[#FFF7EB] placeholder:text-[#79543D]/70 dark:placeholder:text-[#C8C5B9]/65 focus:outline-none focus:ring-2 focus:ring-[#F4A261] focus:border-[#F4A261] transition-all"
+                className="w-full min-w-0 pl-11 pr-10 py-3 sm:py-3.5 rounded-full bg-[#FDF6FE] dark:bg-[#260E2E] border border-[#76127F]/20 dark:border-[#5E286D] text-sm text-[#241426] dark:text-[#FDF4FA] placeholder:text-[#795D7B] dark:placeholder:text-[#D9BEDF]/70 focus:outline-none focus:ring-2 focus:ring-[#EC278F] focus:border-[#EC278F] transition-all"
               />
               {rawQuery && (
                 <button
                   type="button"
                   onClick={clearSearch}
                   aria-label="Clear search"
-                  className="absolute right-2.5 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full flex items-center justify-center text-[#79543D] dark:text-[#C8C5B9] hover:bg-[#F9DFCC]/60 dark:hover:bg-[#242E27] cursor-pointer transition-colors"
+                  className="absolute right-2.5 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full flex items-center justify-center text-[#795D7B] dark:text-[#D9BEDF] hover:bg-[#F9DDF2] dark:hover:bg-[#3D164A] cursor-pointer transition-colors"
                 >
                   <X className="w-4 h-4" />
                 </button>
@@ -277,22 +278,21 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
 
             <button
               type="submit"
-              className="px-4 sm:px-5 py-3 rounded-xl bg-[#354B3C] dark:bg-[#F4A261] text-[#FFF8EF] dark:text-[#151A17] text-sm font-semibold hover:opacity-92 transition-opacity whitespace-nowrap shrink-0 cursor-pointer"
+              className="bg-cc-cta px-5 sm:px-6 py-3 rounded-full text-white text-sm font-bold hover:brightness-105 transition-all whitespace-nowrap shrink-0 cursor-pointer shadow-sm"
             >
               Search
             </button>
           </form>
 
-          {/* Dynamic Recipe Suggestions Dropdown */}
           {dropdownOpen && rawQuery.trim().length > 0 && (
             <div
               role="listbox"
               aria-label="Recipe suggestions"
-              className="absolute left-0 right-0 top-full mt-2 z-30 rounded-2xl bg-[#FFFFFF] dark:bg-[#1D251F] border border-[#79543D]/20 dark:border-[#A9B99A]/25 shadow-xl overflow-hidden max-h-[340px] overflow-y-auto"
+              className="absolute left-0 right-0 top-full mt-2 z-30 rounded-[22px] bg-white dark:bg-[#260E2E] border border-[#76127F]/20 dark:border-[#5E286D] shadow-2xl overflow-hidden max-h-[340px] overflow-y-auto"
             >
               {suggestions.length > 0 ? (
-                <div className="p-1.5">
-                  <p className="px-3 py-1.5 text-[11px] uppercase tracking-wider font-medium text-[#79543D] dark:text-[#C8C5B9]">
+                <div className="p-2">
+                  <p className="px-3 py-1.5 text-[11px] uppercase tracking-wider font-bold text-[#795D7B] dark:text-[#D9BEDF]">
                     {scope === 'category'
                       ? `Suggestions in ${category.name}`
                       : 'Global Recipe Suggestions'}
@@ -304,26 +304,26 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
                       role="option"
                       aria-selected={idx === highlightedIdx}
                       onClick={() => setDropdownOpen(false)}
-                      className={`flex items-center gap-3 px-2.5 py-2 rounded-xl transition-colors ${
+                      className={`flex items-center gap-3 px-2.5 py-2 rounded-2xl transition-colors ${
                         idx === highlightedIdx
-                          ? 'bg-[#F9DFCC]/60 dark:bg-[#242E27]'
-                          : 'hover:bg-[#FFF8EF] dark:hover:bg-[#242E27]'
+                          ? 'bg-[#F9DDF2] dark:bg-[#3D164A]'
+                          : 'hover:bg-[#F5E8F7] dark:hover:bg-[#31123B]'
                       }`}
                     >
                       <img
                         src={sug.image}
                         alt={sug.imageAlt}
-                        className="w-11 h-11 rounded-lg object-cover shrink-0 bg-[#F9DFCC]/40"
+                        className="w-11 h-11 rounded-full object-cover shrink-0 border-2 border-[#F9DDF2] dark:border-[#5E286D]"
                       />
                       <div className="flex-1 min-w-0">
-                        <p className="text-sm font-semibold text-[#354B3C] dark:text-[#FFF7EB] truncate">
+                        <p className="text-sm font-bold text-[#241426] dark:text-[#FDF4FA] truncate">
                           {sug.title}
                         </p>
-                        <p className="text-xs text-[#79543D] dark:text-[#C8C5B9] truncate flex items-center gap-1.5">
+                        <p className="text-xs text-[#795D7B] dark:text-[#D9BEDF] truncate flex items-center gap-1.5">
                           <span>{sug.cuisine}</span>
                           <span aria-hidden="true">&middot;</span>
                           <span className="inline-flex items-center gap-0.5 font-mono-tabular">
-                            <Clock className="w-3 h-3" aria-hidden="true" />
+                            <Clock className="w-3 h-3 text-[#EC278F]" aria-hidden="true" />
                             {sug.prepMinutes + sug.cookMinutes}m
                           </span>
                           <span aria-hidden="true">&middot;</span>
@@ -331,15 +331,15 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
                         </p>
                       </div>
                       <ArrowRight
-                        className="w-4 h-4 text-[#79543D] dark:text-[#F4A261] shrink-0"
+                        className="w-4 h-4 text-[#76127F] dark:text-[#F9A8D4] shrink-0"
                         aria-hidden="true"
                       />
                     </Link>
                   ))}
                 </div>
               ) : (
-                <div className="p-4 text-center">
-                  <p className="text-sm font-medium text-[#354B3C] dark:text-[#FFF7EB] mb-1">
+                <div className="p-5 text-center">
+                  <p className="text-sm font-bold text-[#241426] dark:text-[#FDF4FA] mb-1">
                     No matching dishes in {scope === 'category' ? category.name : 'all recipes'}.
                   </p>
                   {scope === 'category' && (
@@ -349,7 +349,7 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
                         setScope('global');
                         setQuickFilterId(null);
                       }}
-                      className="text-xs font-semibold text-[#79543D] dark:text-[#F4A261] underline cursor-pointer"
+                      className="text-xs font-bold text-[#EC278F] underline cursor-pointer"
                     >
                       Search across all CRAVE &amp; COOK recipes instead
                     </button>
@@ -360,19 +360,19 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
           )}
         </div>
 
-        {/* Independent Category Quick Filters */}
+        {/* Category Quick Filters */}
         {scope === 'category' && quickFilters.length > 0 && (
           <div className="flex flex-wrap items-center gap-2 mt-4">
             <button
               type="button"
               onClick={() => setQuickFilterId(null)}
-              className={`px-3 py-1.5 rounded-lg text-xs font-semibold border transition-colors cursor-pointer ${
+              className={`px-3.5 py-1.5 rounded-full text-xs font-bold border transition-all cursor-pointer ${
                 quickFilterId === null
-                  ? 'bg-[#354B3C] text-[#FFF8EF] border-[#354B3C] dark:bg-[#F4A261] dark:text-[#151A17] dark:border-[#F4A261]'
-                  : 'bg-[#FFF8EF] dark:bg-[#151A17] text-[#79543D] dark:text-[#C8C5B9] border-[#79543D]/20 dark:border-[#A9B99A]/20 hover:border-[#F4A261]'
+                  ? 'bg-[#EC278F] text-white border-[#EC278F] shadow-sm'
+                  : 'bg-[#F5E8F7] dark:bg-[#260E2E] text-[#4D075B] dark:text-[#FDF4FA] border-[#76127F]/18 dark:border-[#5E286D] hover:border-[#EC278F]'
               }`}
             >
-              All {category.name.replace(/ Recipes$/i, '')}
+              All {shortCatLabel}
             </button>
             {quickFilters.map((filter) => {
               const active = quickFilterId === filter.id;
@@ -381,10 +381,10 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
                   key={filter.id}
                   type="button"
                   onClick={() => setQuickFilterId(active ? null : filter.id)}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold border transition-colors cursor-pointer ${
+                  className={`px-3.5 py-1.5 rounded-full text-xs font-bold border transition-all cursor-pointer ${
                     active
-                      ? 'bg-[#354B3C] text-[#FFF8EF] border-[#354B3C] dark:bg-[#F4A261] dark:text-[#151A17] dark:border-[#F4A261]'
-                      : 'bg-[#FFF8EF] dark:bg-[#151A17] text-[#79543D] dark:text-[#C8C5B9] border-[#79543D]/20 dark:border-[#A9B99A]/20 hover:border-[#F4A261]'
+                      ? 'bg-[#EC278F] text-white border-[#EC278F] shadow-sm'
+                      : 'bg-[#F5E8F7] dark:bg-[#260E2E] text-[#4D075B] dark:text-[#FDF4FA] border-[#76127F]/18 dark:border-[#5E286D] hover:border-[#EC278F]'
                   }`}
                 >
                   {filter.label}
@@ -394,16 +394,16 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
           </div>
         )}
 
-        {/* Controls Bar: Mobile Toggle + Sort + Advanced Filters */}
-        <div className="mt-4 pt-4 border-t border-[#79543D]/12 dark:border-[#A9B99A]/15 flex flex-col gap-3">
+        {/* Controls Bar */}
+        <div className="mt-4 pt-4 border-t border-[#76127F]/12 dark:border-[#5E286D] flex flex-col gap-3">
           <div className="flex flex-wrap items-center justify-between gap-2.5">
             <button
               type="button"
               onClick={() => setShowFilters((v) => !v)}
               aria-expanded={showFilters}
-              className="md:hidden inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-xs font-semibold text-[#354B3C] dark:text-[#FFF7EB] cursor-pointer"
+              className="md:hidden inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#F5E8F7] dark:bg-[#260E2E] border border-[#76127F]/20 dark:border-[#5E286D] text-xs font-bold text-[#4D075B] dark:text-[#FDF4FA] cursor-pointer"
             >
-              <SlidersHorizontal className="w-3.5 h-3.5" aria-hidden="true" />
+              <SlidersHorizontal className="w-3.5 h-3.5 text-[#EC278F]" aria-hidden="true" />
               Filters{activeFilterCount > 0 ? ` (${activeFilterCount})` : ''}
             </button>
 
@@ -412,7 +412,7 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
                 value={prepTime}
                 onChange={(e) => setPrepTime(e.target.value as PrepTimeFilter)}
                 aria-label="Filter by preparation time"
-                className="px-3 py-2 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-xs font-medium text-[#354B3C] dark:text-[#FFF7EB] focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
+                className="px-3.5 py-2 rounded-full bg-[#FDF6FE] dark:bg-[#260E2E] border border-[#76127F]/18 dark:border-[#5E286D] text-xs font-semibold text-[#4D075B] dark:text-[#FDF4FA] focus:outline-none focus:ring-2 focus:ring-[#EC278F]"
               >
                 <option value="all">Prep Time: Any</option>
                 <option value="10">Prep: 10 mins or less</option>
@@ -425,7 +425,7 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
                 value={dietary}
                 onChange={(e) => setDietary(e.target.value as DietaryFilter)}
                 aria-label="Filter by dietary preference"
-                className="px-3 py-2 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-xs font-medium text-[#354B3C] dark:text-[#FFF7EB] focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
+                className="px-3.5 py-2 rounded-full bg-[#FDF6FE] dark:bg-[#260E2E] border border-[#76127F]/18 dark:border-[#5E286D] text-xs font-semibold text-[#4D075B] dark:text-[#FDF4FA] focus:outline-none focus:ring-2 focus:ring-[#EC278F]"
               >
                 <option value="all">Dietary: Any</option>
                 <option value="Vegetarian">Vegetarian</option>
@@ -438,7 +438,7 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
                 value={difficulty}
                 onChange={(e) => setDifficulty(e.target.value as DifficultyFilter)}
                 aria-label="Filter by difficulty"
-                className="px-3 py-2 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-xs font-medium text-[#354B3C] dark:text-[#FFF7EB] focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
+                className="px-3.5 py-2 rounded-full bg-[#FDF6FE] dark:bg-[#260E2E] border border-[#76127F]/18 dark:border-[#5E286D] text-xs font-semibold text-[#4D075B] dark:text-[#FDF4FA] focus:outline-none focus:ring-2 focus:ring-[#EC278F]"
               >
                 <option value="all">Difficulty: Any</option>
                 <option value="Easy">Easy</option>
@@ -452,7 +452,7 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value as RecipeSortOption)}
                 aria-label="Sort recipes"
-                className="px-3 py-2 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-xs font-medium text-[#354B3C] dark:text-[#FFF7EB] focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
+                className="px-3.5 py-2 rounded-full bg-[#FDF6FE] dark:bg-[#260E2E] border border-[#76127F]/18 dark:border-[#5E286D] text-xs font-semibold text-[#4D075B] dark:text-[#FDF4FA] focus:outline-none focus:ring-2 focus:ring-[#EC278F]"
               >
                 <option value="relevance">Sort: Best Match</option>
                 <option value="newest">Sort: Newest</option>
@@ -465,7 +465,7 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
                   type="button"
                   onClick={resetAll}
                   aria-label="Reset search and filters"
-                  className="inline-flex items-center gap-1 px-2.5 py-2 rounded-xl text-xs font-semibold text-[#79543D] dark:text-[#F4A261] hover:bg-[#F9DFCC]/40 dark:hover:bg-[#151A17] transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-1 px-3 py-2 rounded-full text-xs font-bold text-[#EC278F] hover:bg-[#F9DDF2] dark:hover:bg-[#3D164A] transition-colors cursor-pointer"
                 >
                   <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
                   <span className="hidden sm:inline">Reset</span>
@@ -474,14 +474,13 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
             </div>
           </div>
 
-          {/* Mobile Expanded Filter Selects */}
           {showFilters && (
             <div className="grid grid-cols-1 min-[420px]:grid-cols-3 gap-2 md:hidden pt-1">
               <select
                 value={prepTime}
                 onChange={(e) => setPrepTime(e.target.value as PrepTimeFilter)}
                 aria-label="Filter by preparation time (mobile)"
-                className="w-full min-w-0 px-3 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-xs font-medium text-[#354B3C] dark:text-[#FFF7EB]"
+                className="w-full min-w-0 px-3 py-2.5 rounded-full bg-[#FDF6FE] dark:bg-[#260E2E] border border-[#76127F]/20 dark:border-[#5E286D] text-xs font-semibold text-[#4D075B] dark:text-[#FDF4FA]"
               >
                 <option value="all">Prep: Any</option>
                 <option value="10">Prep: ≤ 10m</option>
@@ -494,7 +493,7 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
                 value={dietary}
                 onChange={(e) => setDietary(e.target.value as DietaryFilter)}
                 aria-label="Filter by dietary preference (mobile)"
-                className="w-full min-w-0 px-3 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-xs font-medium text-[#354B3C] dark:text-[#FFF7EB]"
+                className="w-full min-w-0 px-3 py-2.5 rounded-full bg-[#FDF6FE] dark:bg-[#260E2E] border border-[#76127F]/20 dark:border-[#5E286D] text-xs font-semibold text-[#4D075B] dark:text-[#FDF4FA]"
               >
                 <option value="all">Dietary: Any</option>
                 <option value="Vegetarian">Vegetarian</option>
@@ -507,7 +506,7 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
                 value={difficulty}
                 onChange={(e) => setDifficulty(e.target.value as DifficultyFilter)}
                 aria-label="Filter by difficulty (mobile)"
-                className="w-full min-w-0 px-3 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-xs font-medium text-[#354B3C] dark:text-[#FFF7EB]"
+                className="w-full min-w-0 px-3 py-2.5 rounded-full bg-[#FDF6FE] dark:bg-[#260E2E] border border-[#76127F]/20 dark:border-[#5E286D] text-xs font-semibold text-[#4D075B] dark:text-[#FDF4FA]"
               >
                 <option value="all">Difficulty: Any</option>
                 <option value="Easy">Easy</option>
@@ -525,41 +524,41 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
           {[1, 2, 3].map((n) => (
             <div
               key={n}
-              className="rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 overflow-hidden animate-pulse"
+              className="rounded-[24px] bg-white dark:bg-[#31123B] border border-[#76127F]/12 dark:border-[#5E286D] overflow-hidden animate-pulse"
             >
-              <div className="aspect-[16/10] bg-[#F9DFCC]/45 dark:bg-[#1D251F]" />
+              <div className="aspect-[16/10] bg-[#F9DDF2]/60 dark:bg-[#260E2E]" />
               <div className="p-5 space-y-3">
-                <div className="h-3 w-28 rounded bg-[#F9DFCC]/50 dark:bg-[#1D251F]" />
-                <div className="h-5 w-3/4 rounded bg-[#F9DFCC]/60 dark:bg-[#1D251F]" />
-                <div className="h-3 w-full rounded bg-[#F9DFCC]/40 dark:bg-[#1D251F]" />
+                <div className="h-3 w-28 rounded bg-[#F9DDF2] dark:bg-[#260E2E]" />
+                <div className="h-5 w-3/4 rounded bg-[#F9DDF2] dark:bg-[#260E2E]" />
+                <div className="h-3 w-full rounded bg-[#F9DDF2]/70 dark:bg-[#260E2E]" />
               </div>
             </div>
           ))}
         </div>
       ) : visibleResults.length === 0 ? (
         <div className="space-y-8">
-          <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/15 dark:border-[#A9B99A]/20 p-8 sm:p-12 text-center">
+          <div className="rounded-[28px] bg-white dark:bg-[#31123B] border border-[#76127F]/14 dark:border-[#5E286D] shadow-cc-card p-8 sm:p-12 text-center">
             <Search
-              className="w-8 h-8 text-[#F4A261] mx-auto mb-3 opacity-85"
+              className="w-9 h-9 text-[#EC278F] mx-auto mb-3 opacity-85"
               aria-hidden="true"
             />
-            <h2 className="font-serif-display text-2xl sm:text-3xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] mb-2">
+            <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#241426] dark:text-[#FDF4FA] mb-2">
               No recipes found.
             </h2>
-            <p className="text-sm sm:text-base text-[#79543D] dark:text-[#C8C5B9] max-w-md mx-auto mb-6">
+            <p className="text-sm sm:text-base text-[#795D7B] dark:text-[#D9BEDF] max-w-md mx-auto mb-6">
               Try another dish name, ingredient or keyword.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
               <button
                 type="button"
                 onClick={resetAll}
-                className="px-5 py-2.5 rounded-xl bg-[#354B3C] dark:bg-[#F4A261] text-[#FFF8EF] dark:text-[#151A17] text-xs font-semibold cursor-pointer hover:opacity-92 transition-opacity"
+                className="bg-cc-cta px-6 py-2.5 rounded-full text-white text-xs font-bold cursor-pointer shadow-sm hover:brightness-105"
               >
                 Clear Search
               </button>
               <Link
                 to="/recipes"
-                className="px-5 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/25 dark:border-[#A9B99A]/25 text-[#354B3C] dark:text-[#FFF7EB] text-xs font-semibold hover:border-[#F4A261] transition-colors"
+                className="px-6 py-2.5 rounded-full bg-[#F5E8F7] dark:bg-[#260E2E] border border-[#76127F]/20 dark:border-[#5E286D] text-[#4D075B] dark:text-[#FDF4FA] text-xs font-bold hover:border-[#EC278F] transition-colors"
               >
                 Browse All Recipes
               </Link>
@@ -570,7 +569,7 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
                     setScope('global');
                     setQuickFilterId(null);
                   }}
-                  className="px-5 py-2.5 rounded-xl border border-[#F4A261]/60 text-[#79543D] dark:text-[#F4A261] text-xs font-semibold cursor-pointer hover:bg-[#F9DFCC]/30 dark:hover:bg-[#151A17]"
+                  className="px-6 py-2.5 rounded-full border border-[#EC278F]/60 text-[#EC278F] text-xs font-bold cursor-pointer hover:bg-[#F9DDF2]/50"
                 >
                   Search All Categories
                 </button>
@@ -580,7 +579,7 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
 
           {relatedSuggestions.length > 0 && (
             <div>
-              <h3 className="font-serif-display text-2xl font-semibold text-[#354B3C] dark:text-[#FFF7EB] mb-5">
+              <h3 className="font-display text-2xl font-extrabold text-[#241426] dark:text-[#FDF4FA] mb-5">
                 {scope === 'category'
                   ? `Popular in ${category.name}`
                   : 'You May Also Like'}
@@ -605,8 +604,8 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
             <div className="text-center mt-10">
               <button
                 type="button"
-                onClick={() => setVisibleCount((n) => n + 9)}
-                className="px-6 py-3 rounded-xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/25 dark:border-[#A9B99A]/25 text-sm font-semibold text-[#354B3C] dark:text-[#FFF7EB] hover:border-[#F4A261] transition-colors cursor-pointer"
+                onClick={() => setVisibleCount((n) => n + 6)}
+                className="bg-cc-purple-btn px-7 py-3 rounded-full text-sm font-bold text-white shadow-cc-nav hover:brightness-110 transition-all cursor-pointer"
               >
                 Load More Recipes ({results.length - visibleCount} remaining)
               </button>
