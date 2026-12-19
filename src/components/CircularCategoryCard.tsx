@@ -53,7 +53,11 @@ export const CircularCategoryCard: React.FC<CircularCategoryCardProps> = ({
               alt={category.name}
               loading="lazy"
               decoding="async"
-              className="h-full w-full rounded-full object-cover object-center transition-transform duration-500 group-hover:scale-110"
+              className={`h-full w-full rounded-full object-cover object-center transition-transform duration-500 ${
+                category.trimBorder
+                  ? 'scale-[1.10] group-hover:scale-[1.18]'
+                  : 'group-hover:scale-110'
+              }`}
             />
           </div>
         </div>

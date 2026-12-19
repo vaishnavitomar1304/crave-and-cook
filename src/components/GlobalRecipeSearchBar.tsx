@@ -330,11 +330,15 @@ export function GlobalRecipeSearchBar({className = ''}: {className?: string}) {
                       onClick={() => setOpen(false)}
                       className="flex items-center gap-3 px-2.5 py-2 rounded-2xl hover:bg-[#F5E8F7] dark:hover:bg-[#31123B] transition-colors text-sm"
                     >
-                      <img
-                        src={cat.image}
-                        alt={cat.name}
-                        className="w-9 h-9 rounded-full object-cover shrink-0 border-2 border-[#EC278F]/50"
-                      />
+                      <div className="w-9 h-9 rounded-full overflow-hidden shrink-0 border-2 border-[#EC278F]/50 bg-[#F9DDF2]">
+                        <img
+                          src={cat.image}
+                          alt={cat.name}
+                          className={`w-full h-full object-cover object-center ${
+                            cat.trimBorder ? 'scale-[1.10]' : ''
+                          }`}
+                        />
+                      </div>
                       <span className="flex-1 font-semibold text-[#241426] dark:text-[#FDF4FA] truncate">
                         {cat.name}
                       </span>

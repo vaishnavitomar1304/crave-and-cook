@@ -63,7 +63,9 @@ export function CategoryDetailPage({overrideSlug}: {overrideSlug?: string}) {
                 <img
                   src={category.image}
                   alt={category.name}
-                  className="h-full w-full rounded-full object-cover object-center"
+                  className={`h-full w-full rounded-full object-cover object-center ${
+                    category.trimBorder ? 'scale-[1.10]' : ''
+                  }`}
                 />
               </div>
             </div>

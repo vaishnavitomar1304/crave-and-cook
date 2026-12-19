@@ -39,6 +39,7 @@ export interface CategoryItem {
     | 'fish'
     | 'drumstick';
   featuredOnHome?: boolean;
+  trimBorder?: boolean;
   relatedSlugs: string[];
 }
 
@@ -245,7 +246,8 @@ export const CATEGORIES: CategoryItem[] = [
     seoTitle: 'Brownie & Dessert Bar Recipes — Fudgy Brownies & Layered Bars',
     metaDescription:
       'Discover fudgy brownies, walnut brownies, lemon dessert bars, and chocolate caramel bars on CRAVE & COOK.',
-    image: '/src/assets/images/cat_chocolate_cake_1797699375057.jpg',
+    image: '/assets/aistudio/IMG_20261219_232306_014_2596b062.jpg',
+    trimBorder: true,
     iconKey: 'cookie',
     relatedSlugs: ['cakes-baking', 'cookies', 'desserts', 'no-bake'],
   },
@@ -286,7 +288,8 @@ export const CATEGORIES: CategoryItem[] = [
     seoTitle: 'Cookies Recipes — Crisp, Chewy & Small-Batch Bakes',
     metaDescription:
       'Bake small-batch cookies on CRAVE & COOK with clear dough chilling times and scalable ingredient lists.',
-    image: '/src/assets/images/recipe_artisan_tart_1797411767281.jpg',
+    image: '/assets/aistudio/IMG_20261219_231743_063_4b4b56c7.jpg',
+    trimBorder: true,
     iconKey: 'cookie',
     relatedSlugs: ['cakes-baking', 'brownies-bars', 'desserts', 'kids-friendly'],
   },
@@ -443,7 +446,8 @@ export const CATEGORIES: CategoryItem[] = [
     seoTitle: 'Ice Cream & Frozen Dessert Recipes — Ice Cream, Sorbet & Frozen Yogurt',
     metaDescription:
       'Make chocolate ice cream, vanilla ice cream, mango sorbet, and strawberry frozen yogurt at home on CRAVE & COOK.',
-    image: '/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg',
+    image: '/assets/aistudio/IMG_20261219_231859_880_8c743c7a.jpg',
+    trimBorder: true,
     iconKey: 'ice-cream',
     featuredOnHome: true,
     relatedSlugs: ['desserts', 'no-bake', 'kids-friendly', 'smoothies'],
@@ -457,7 +461,8 @@ export const CATEGORIES: CategoryItem[] = [
     seoTitle: 'No-Bake Recipes — Mango Cups, Biscuit Cake & Chilled Desserts',
     metaDescription:
       'Discover easy no-bake mango dessert cups, fruit cream cups, chocolate biscuit cake, and chilled treats on CRAVE & COOK.',
-    image: '/src/assets/images/cat_cheesecake_berry_1797699373687.jpg',
+    image: '/assets/aistudio/IMG_20261219_232226_796_a1eff4c5.jpg',
+    trimBorder: true,
     iconKey: 'snowflake',
     relatedSlugs: ['desserts', 'cheesecakes', 'ice-cream-frozen', 'quick-meals'],
   },
@@ -470,7 +475,8 @@ export const CATEGORIES: CategoryItem[] = [
     seoTitle: 'Drinks, Coffee & Smoothie Recipes — Iced Coffee, Shakes & Juices',
     metaDescription:
       'Blend mango smoothies, blueberry smoothies, iced coffee, fresh juices, and chocolate milkshakes on CRAVE & COOK.',
-    image: '/src/assets/images/cat_mocktail_drinks_1797699374516.jpg',
+    image: '/assets/aistudio/file_000000001ca882118a30d6c4ba3d3697_4e1f8941.png',
+    trimBorder: true,
     iconKey: 'glass',
     featuredOnHome: true,
     relatedSlugs: ['smoothies', 'mocktails-party-drinks', 'breakfast', 'healthy'],
