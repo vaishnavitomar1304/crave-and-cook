@@ -165,7 +165,8 @@ export const CATEGORIES: CategoryItem[] = [
     seoTitle: 'Chinese Recipes — Wok Stir-Fries, Sesame Noodles & Broths',
     metaDescription:
       'Cook fast, flavourful Chinese-inspired stir-fries, noodles, and soups with clear step-by-step prep on CRAVE & COOK.',
-    image: '/src/assets/images/hero_editorial_table_1797411767401.jpg',
+    image: '/assets/aistudio/IMG_20261220_000031_279_47b2765e.jpg',
+    trimBorder: true,
     iconKey: 'soup',
     relatedSlugs: ['asian', 'quick-meals', 'dinner', 'snacks'],
   },
@@ -192,7 +193,8 @@ export const CATEGORIES: CategoryItem[] = [
     seoTitle: 'Asian Recipes — Noodles, Rice Bowls & Aromatic Stir-Fries',
     metaDescription:
       'Discover Asian-inspired noodle dishes, fragrant curries, and rice bowls on CRAVE & COOK.',
-    image: '/src/assets/images/hero_editorial_table_1797411767401.jpg',
+    image: '/assets/aistudio/IMG_20261219_235450_341_581cef15.jpg',
+    trimBorder: true,
     iconKey: 'globe',
     relatedSlugs: ['chinese', 'indian', 'quick-meals', 'dinner'],
   },
@@ -303,7 +305,8 @@ export const CATEGORIES: CategoryItem[] = [
     seoTitle: 'Snacks Recipes — Burgers, Roasted Legumes & Wholesome Bites',
     metaDescription:
       'Find quick, satisfying snack recipes on CRAVE & COOK for study sessions, tea time, and gatherings.',
-    image: '/src/assets/images/cat_burger_snacks_1797699373512.jpg',
+    image: '/assets/aistudio/IMG_20261220_000333_081_383822b6.jpg',
+    trimBorder: true,
     iconKey: 'sandwich',
     featuredOnHome: true,
     relatedSlugs: ['street-food', 'quick-meals', 'budget-friendly', 'kids-friendly'],
@@ -356,7 +359,8 @@ export const CATEGORIES: CategoryItem[] = [
     seoTitle: 'Low Carb Recipes — Roasted Vegetables, Salads & Light Mains',
     metaDescription:
       'Discover flavourful low-carb recipes on CRAVE & COOK designed with fresh produce and herbs.',
-    image: '/src/assets/images/recipe_harvest_bowl_1797411768348.jpg',
+    image: '/assets/aistudio/IMG_20261220_000600_308_b25bae45.jpg',
+    trimBorder: true,
     iconKey: 'salad',
     relatedSlugs: ['healthy', 'salads-bowls', 'gluten-free', 'dinner'],
   },
@@ -369,7 +373,8 @@ export const CATEGORIES: CategoryItem[] = [
     seoTitle: 'Quick Meal Recipes — 15 to 30 Minute Recipes for Busy Days',
     metaDescription:
       'Cook delicious meals in under 30 minutes with CRAVE & COOK quick recipes and pantry shortcuts.',
-    image: '/src/assets/images/recipe_truffle_pasta_1797411767425.jpg',
+    image: '/assets/aistudio/IMG_20261220_000911_395_64428811.jpg',
+    trimBorder: true,
     iconKey: 'zap',
     relatedSlugs: ['dinner', 'lunch', 'budget-friendly', 'breakfast'],
   },
@@ -395,7 +400,8 @@ export const CATEGORIES: CategoryItem[] = [
     seoTitle: 'Kids Recipes — Mild, Fun & Nourishing Family Favourites',
     metaDescription:
       'Find family-friendly recipes on CRAVE & COOK that are easy to prepare and loved by kids.',
-    image: '/src/assets/images/hero_cupcake_berry_1797699372563.jpg',
+    image: '/assets/aistudio/IMG_20261220_001306_355_5f0529d6.jpg',
+    trimBorder: true,
     iconKey: 'smile',
     relatedSlugs: ['cupcakes-muffins', 'cookies', 'breakfast', 'snacks'],
   },
