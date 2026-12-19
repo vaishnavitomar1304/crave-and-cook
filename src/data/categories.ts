@@ -34,7 +34,10 @@ export interface CategoryItem {
     | 'snowflake'
     | 'ice-cream'
     | 'martini'
-    | 'croissant';
+    | 'croissant'
+    | 'beef'
+    | 'fish'
+    | 'drumstick';
   featuredOnHome?: boolean;
   relatedSlugs: string[];
 }
@@ -485,6 +488,76 @@ export const CATEGORIES: CategoryItem[] = [
     iconKey: 'martini',
     featuredOnHome: true,
     relatedSlugs: ['smoothies-juices', 'festive', 'smoothies', 'quick-meals'],
+  },
+  {
+    slug: 'soup',
+    name: 'Soup Recipes',
+    shortDesc: 'Creamy tomato basil, classic mushroom, comforting chicken noodle, and sweet corn soup.',
+    intro:
+      'Warm, restorative bowls built on slow-simmered aromatics, velvety vegetable purees, and balanced seasoning—ideal for cosy dinners or light midday meals.',
+    seoTitle: 'Soup Recipes — Tomato, Mushroom, Chicken Noodle & Sweet Corn Soups',
+    metaDescription:
+      'Cook comforting homemade soups on CRAVE & COOK including creamy tomato soup, classic mushroom soup, chicken noodle soup, and sweet corn soup.',
+    image: '/src/assets/images/cat_soup_bowl_1797701569632.jpg',
+    iconKey: 'soup',
+    featuredOnHome: true,
+    relatedSlugs: ['dinner', 'lunch', 'healthy', 'chicken'],
+  },
+  {
+    slug: 'steak-beef-dinner',
+    name: 'Steak & Beef Dinner Recipes',
+    shortDesc: 'Garlic butter steak, grilled ribeye, roasted vegetable plates, and black pepper steak.',
+    intro:
+      'Steakhouse-quality dinners perfected in a home skillet or grill—high-heat searing, aromatic herb butter basting, and tender sliced cuts paired with vibrant sides.',
+    seoTitle: 'Steak & Beef Dinner Recipes — Garlic Butter, Ribeye & Pepper Steak',
+    metaDescription:
+      'Master juicy steak dinners on CRAVE & COOK including garlic butter steak, grilled ribeye, roasted vegetable steak, and savoury pepper steak.',
+    image: '/src/assets/images/cat_steak_dinner_1797701571041.jpg',
+    iconKey: 'beef',
+    featuredOnHome: true,
+    relatedSlugs: ['dinner', 'ground-beef', 'high-protein', 'festive'],
+  },
+  {
+    slug: 'seafood',
+    name: 'Seafood Recipes',
+    shortDesc: 'Garlic butter shrimp, grilled salmon, crispy fish and chips, and lemon butter fish.',
+    intro:
+      'Bright, fast-cooking coastal favourites pairing flaky fish and plump prawns with fresh citrus, garlic herb butter, and crisp golden finishes.',
+    seoTitle: 'Seafood Recipes — Garlic Butter Shrimp, Salmon, Fish & Chips & More',
+    metaDescription:
+      'Explore simple seafood dinners on CRAVE & COOK including garlic butter shrimp, grilled salmon, classic fish and chips, and lemon butter fish.',
+    image: '/src/assets/images/cat_seafood_platter_1797701570761.jpg',
+    iconKey: 'fish',
+    featuredOnHome: true,
+    relatedSlugs: ['dinner', 'high-protein', 'healthy', 'quick-meals'],
+  },
+  {
+    slug: 'chicken',
+    name: 'Chicken Recipes',
+    shortDesc: 'Crispy baked chicken, garlic butter skillet chicken, homestyle curry, and herb-grilled plates.',
+    intro:
+      'Dependable, flavour-packed poultry dinners ranging from crisp golden oven bakes and lemon-herb grills to aromatic spiced curries ready for busy weeknights.',
+    seoTitle: 'Chicken Recipes — Crispy Baked, Garlic Butter, Curry & Grilled Chicken',
+    metaDescription:
+      'Discover juicy chicken recipes on CRAVE & COOK including crispy baked chicken, garlic butter chicken, comforting chicken curry, and grilled chicken.',
+    image: '/src/assets/images/cat_chicken_roast_1797701571521.jpg',
+    iconKey: 'drumstick',
+    featuredOnHome: true,
+    relatedSlugs: ['dinner', 'high-protein', 'soup', 'steak-beef-dinner'],
+  },
+  {
+    slug: 'ground-beef',
+    name: 'Ground Beef Recipes',
+    shortDesc: 'Classic beef meatballs, spiced ground beef tacos, stuffed peppers, and one-pan skillets.',
+    intro:
+      'Hearty, budget-smart comfort classics using richly browned ground beef, warm pantry spices, herbs, and melted cheese—designed for effortless family dinners.',
+    seoTitle: 'Ground Beef Recipes — Meatballs, Tacos, Stuffed Peppers & Skillet Meals',
+    metaDescription:
+      'Cook hearty ground beef dinners on CRAVE & COOK including classic beef meatballs, ground beef tacos, stuffed bell peppers, and cheesy beef skillets.',
+    image: '/src/assets/images/cat_ground_beef_full_1797701599615.jpg',
+    iconKey: 'flame',
+    featuredOnHome: true,
+    relatedSlugs: ['steak-beef-dinner', 'dinner', 'mexican', 'quick-meals'],
   },
 ];
 

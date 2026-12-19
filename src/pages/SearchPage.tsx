@@ -238,7 +238,7 @@ export function SearchPage() {
     <div className="w-full max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14 min-w-0">
       <SeoHead
         title="Search Recipes, Calculators, Guides & Ingredients"
-        description="Search across CRAVE & COOK recipes, ingredients, 33 categories, 30 food calculators, 15 cooking guides, articles, and food knowledge."
+        description="Search across CRAVE & COOK recipes, ingredients, 38 categories, 30 food calculators, 15 cooking guides, articles, and food knowledge."
         canonicalPath="/search"
         noIndex
       />
@@ -250,7 +250,7 @@ export function SearchPage() {
           Global Search
         </h1>
         <p className="text-base text-[#795D7B] dark:text-[#D9BEDF]">
-          Search across recipes, ingredients, 33 categories, 4 magazine articles, 15 cooking guides, 30 calculators, and 12 food knowledge hubs.
+          Search across recipes, ingredients, 38 categories, 4 magazine articles, 15 cooking guides, 30 calculators, and 12 food knowledge hubs.
         </p>
       </div>
 

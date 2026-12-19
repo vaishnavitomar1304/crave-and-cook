@@ -2,6 +2,7 @@ import {Link} from 'react-router-dom';
 import {SeoHead} from '../components/SeoHead';
 import {Breadcrumbs} from '../components/Breadcrumbs';
 import {BrandLogo} from '../components/BrandLogo';
+import {CATEGORIES} from '../data/categories';
 
 export function AboutPage() {
   const personSchema = {
@@ -89,7 +90,7 @@ export function AboutPage() {
         <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/12 dark:border-[#5E286D]/15 p-6 space-y-2.5">
           <h2 className="font-display text-2xl font-semibold">What You Can Discover</h2>
           <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] leading-relaxed">
-            Browse 33 recipe categories, 15 step-by-step cooking guides, 12 food knowledge encyclopedias, 30 dedicated calculators, and a browser-saved weekly meal planner with automated grocery checklists.
+            Browse {CATEGORIES.length} recipe categories, 15 step-by-step cooking guides, 12 food knowledge encyclopedias, 30 dedicated calculators, and a browser-saved weekly meal planner with automated grocery checklists.
           </p>
         </div>
       </section>

@@ -83,7 +83,7 @@ export function RecipesPage() {
           to="/categories"
           className="px-3 py-1.5 text-xs font-semibold text-[#795D7B] dark:text-[#EC278F] hover:underline whitespace-nowrap"
         >
-          All 33 Categories &rarr;
+          All {CATEGORIES.length} Categories &rarr;
         </Link>
       </div>
 

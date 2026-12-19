@@ -179,7 +179,12 @@ export function GlobalRecipeSearchBar({className = ''}: {className?: string}) {
               {label: 'Cake Recipes', to: '/categories/cakes-baking'},
               {label: 'No-Bake Treats', to: '/categories/no-bake'},
               {label: 'Mocktails', to: '/categories/mocktails-party-drinks'},
-              {label: 'All 33 Categories', to: '/categories'},
+              {label: 'Soup Recipes', to: '/categories/soup'},
+              {label: 'Steak & Beef', to: '/categories/steak-beef-dinner'},
+              {label: 'Seafood', to: '/categories/seafood'},
+              {label: 'Chicken Recipes', to: '/categories/chicken'},
+              {label: 'Ground Beef', to: '/categories/ground-beef'},
+              {label: `All ${CATEGORIES.length} Categories`, to: '/categories'},
             ].map((item) => (
               <Link
                 key={item.to}

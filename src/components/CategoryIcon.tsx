@@ -28,6 +28,9 @@ import {
   Martini,
   Croissant,
   Cake,
+  Beef,
+  Fish,
+  Drumstick,
 } from 'lucide-react';
 import type {CategoryItem} from '../data/categories';
 
@@ -97,6 +100,12 @@ export const CategoryIcon: React.FC<CategoryIconProps> = ({
       return <Martini className={className} />;
     case 'croissant':
       return <Croissant className={className} />;
+    case 'beef':
+      return <Beef className={className} />;
+    case 'fish':
+      return <Fish className={className} />;
+    case 'drumstick':
+      return <Drumstick className={className} />;
     default:
       return <ChefHat className={className} />;
   }

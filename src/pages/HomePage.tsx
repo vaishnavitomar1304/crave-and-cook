@@ -125,7 +125,7 @@ export function HomePage() {
     <div className="w-full max-w-full min-w-0">
       <SeoHead
         title="CRAVE & COOK — Discover Flavours. Create Cravings."
-        description="Explore international recipes, 33 food categories, 30 kitchen calculators, cooking guides, and a smart weekly meal planner on CRAVE & COOK."
+        description={`Explore international recipes, ${CATEGORIES.length} food categories, 30 kitchen calculators, cooking guides, and a smart weekly meal planner on CRAVE & COOK.`}
         canonicalPath="/"
         schema={{
           '@context': 'https://schema.org',

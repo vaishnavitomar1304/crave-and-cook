@@ -68,6 +68,13 @@ const SPELLING_SYNONYMS: Record<string, string[]> = {
   glutenfree: ['gluten free', 'gf'],
   highprotein: ['high protein', 'protein rich', 'protein'],
   healthy: ['nutritious', 'wholesome', 'wellness', 'light'],
+  shrimp: ['prawn', 'prawns', 'scampi'],
+  soup: ['broth', 'bisque', 'chowder', 'stew'],
+  steak: ['ribeye', 'sirloin', 'strip steak', 'beef steak'],
+  groundbeef: ['ground beef', 'minced beef', 'beef mince', 'keema'],
+  seafood: ['fish', 'salmon', 'cod', 'shrimp', 'prawn', 'prawns'],
+  chicken: ['poultry', 'roast chicken', 'baked chicken', 'grilled chicken'],
+  meatball: ['meatballs', 'kofta'],
 };
 
 const VARIANT_TO_CANONICAL: Map<string, string[]> = (() => {
@@ -510,6 +517,91 @@ export function getCategoryQuickFilters(categorySlug: string): CategoryQuickFilt
         id: 'quick-drink',
         label: 'Ready in 5 Mins',
         match: (r) => r.prepMinutes <= 5,
+      },
+    ],
+    soup: [
+      {
+        id: 'creamy-soup',
+        label: 'Creamy Soups',
+        match: (r) => recipeMatchesKeywords(r, ['tomato soup', 'mushroom soup', 'creamy']),
+      },
+      {
+        id: 'broth-soup',
+        label: 'Noodle & Broth',
+        match: (r) => recipeMatchesKeywords(r, ['noodle', 'corn', 'broth', 'chicken']),
+      },
+      {
+        id: 'veg-soup',
+        label: 'Vegetarian',
+        match: (r) => r.dietary.includes('Vegetarian'),
+      },
+    ],
+    'steak-beef-dinner': [
+      {
+        id: 'butter-steak',
+        label: 'Garlic Butter',
+        match: (r) => recipeMatchesKeywords(r, ['garlic butter', 'herb butter']),
+      },
+      {
+        id: 'grilled-steak',
+        label: 'Grilled & Ribeye',
+        match: (r) => recipeMatchesKeywords(r, ['ribeye', 'grilled']),
+      },
+      {
+        id: 'quick-steak',
+        label: 'Under 25 Mins',
+        match: (r) => r.prepMinutes + r.cookMinutes <= 25,
+      },
+    ],
+    seafood: [
+      {
+        id: 'shrimp-prawns',
+        label: 'Shrimp & Prawns',
+        match: (r) => recipeMatchesKeywords(r, ['shrimp', 'prawn']),
+      },
+      {
+        id: 'fish-fillets',
+        label: 'Salmon & Fish',
+        match: (r) => recipeMatchesKeywords(r, ['salmon', 'fish', 'cod', 'lemon butter']),
+      },
+      {
+        id: 'quick-seafood',
+        label: 'Under 20 Mins',
+        match: (r) => r.prepMinutes + r.cookMinutes <= 20,
+      },
+    ],
+    chicken: [
+      {
+        id: 'baked-grilled-chicken',
+        label: 'Baked & Grilled',
+        match: (r) => recipeMatchesKeywords(r, ['baked', 'grilled', 'roast']),
+      },
+      {
+        id: 'curry-skillet-chicken',
+        label: 'Curry & Skillet',
+        match: (r) => recipeMatchesKeywords(r, ['curry', 'garlic butter', 'skillet']),
+      },
+      {
+        id: 'soup-chicken',
+        label: 'Chicken Soup',
+        match: (r) => r.categories.includes('soup'),
+      },
+    ],
+    'ground-beef': [
+      {
+        id: 'meatballs',
+        label: 'Meatballs',
+        match: (r) => recipeMatchesKeywords(r, ['meatball']),
+      },
+      {
+        id: 'tacos',
+        label: 'Tacos',
+        match: (r) => recipeMatchesKeywords(r, ['taco']),
+      },
+      {
+        id: 'one-pan-beef',
+        label: 'Skillet & Baked',
+        match: (r) => recipeMatchesKeywords(r, ['skillet', 'stuffed pepper', 'baked']),
       },
     ],
   };
