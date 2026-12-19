@@ -213,7 +213,8 @@ export const CATEGORIES: CategoryItem[] = [
     seoTitle: 'Healthy Recipes — Balanced, Whole-Ingredient Cooking',
     metaDescription:
       'Cook nourishing, balanced meals with CRAVE & COOK healthy recipes featuring transparent estimated nutrition.',
-    image: '/src/assets/images/recipe_harvest_bowl_1797411768348.jpg',
+    image: '/assets/aistudio/IMG_20261220_010632_460_1adea3a9.jpg',
+    trimBorder: true,
     iconKey: 'heart-pulse',
     featuredOnHome: true,
     relatedSlugs: ['salads-bowls', 'high-protein', 'low-carb', 'breakfast'],
@@ -240,7 +241,8 @@ export const CATEGORIES: CategoryItem[] = [
     seoTitle: 'Gluten-Free Recipes — Naturally Wholesome Bowls & Sweets',
     metaDescription:
       'Explore naturally gluten-free meals and desserts on CRAVE & COOK with clear ingredient notes.',
-    image: '/src/assets/images/recipe_harvest_bowl_1797411768348.jpg',
+    image: '/assets/aistudio/IMG_20261220_010424_195_98131c7b.jpg',
+    trimBorder: true,
     iconKey: 'wheat-off',
     relatedSlugs: ['vegan', 'healthy', 'indian', 'salads-bowls'],
   },
