@@ -178,7 +178,8 @@ export const CATEGORIES: CategoryItem[] = [
     seoTitle: 'Mexican Recipes — Vibrant Bowls, Tacos & Fresh Salsas',
     metaDescription:
       'Explore Mexican-inspired bowls, tacos, and pantry-friendly bean dishes on CRAVE & COOK.',
-    image: '/src/assets/images/recipe_harvest_bowl_1797411768348.jpg',
+    image: '/assets/aistudio/IMG_20261219_234859_715_f01cd664.jpg',
+    trimBorder: true,
     iconKey: 'citrus',
     relatedSlugs: ['lunch', 'vegan', 'quick-meals', 'gluten-free'],
   },
