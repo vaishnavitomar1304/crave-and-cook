@@ -12,6 +12,7 @@ import {SeoHead} from '../components/SeoHead';
 import {FloatingFoodAtmosphere} from '../components/FloatingFoodAtmosphere';
 import {FoodImage} from '../components/FoodImage';
 import {RecipeCard} from '../components/RecipeCard';
+import {GlobalRecipeSearchBar} from '../components/GlobalRecipeSearchBar';
 import {NewsletterSection} from '../components/NewsletterSection';
 import {HOME_FEATURED_CATEGORIES} from '../data/categories';
 import {RECIPES} from '../data/recipes';
@@ -76,6 +77,9 @@ export function HomePage() {
                   Explore Food Tools
                 </Link>
               </div>
+
+              {/* Global Recipe Search Bar */}
+              <GlobalRecipeSearchBar />
 
               {/* Clean editorial summary strip */}
               <div className="grid grid-cols-3 gap-3 sm:gap-4 pt-6 border-t border-[#79543D]/15 dark:border-[#A9B99A]/15 max-w-lg min-w-0">

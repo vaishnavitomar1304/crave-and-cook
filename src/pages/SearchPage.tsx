@@ -9,6 +9,11 @@ import {ARTICLES} from '../data/articles';
 import {COOKING_GUIDES} from '../data/guides';
 import {CALCULATORS} from '../data/calculators';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
+import {
+  getRelatedRecipeSuggestions,
+  normalizeText,
+  searchRecipes,
+} from '../utils/recipeSearch';
 
 type SearchEntityType =
   | 'All'
@@ -47,7 +52,7 @@ export function SearchPage() {
   const initialQ = searchParams.get('q') ?? '';
   const [query, setQuery] = useState(initialQ);
   const [typeFilter, setTypeFilter] = useState<SearchEntityType>('All');
-  const [sortBy, setSortBy] = useState<'relevance' | 'newest' | 'cookTime'>('relevance');
+  const [sortBy, setSortBy] = useState<'relevance' | 'newest' | 'cookTime' | 'alphabetical'>('relevance');
   const [recentSearches, setRecentSearches] = useState<string[]>(() => {
     try {
       const saved = window.localStorage.getItem(RECENT_KEY);
@@ -71,7 +76,9 @@ export function SearchPage() {
         title: r.title,
         subtitle: `${r.cuisine} · ${r.prepMinutes + r.cookMinutes} mins · ${r.summary}`,
         to: `/recipes/${r.slug}`,
-        searchableText: `${r.title} ${r.summary} ${r.cuisine} ${r.dietary.join(' ')} ${r.ingredients.map((i) => i.item).join(' ')}`.toLowerCase(),
+        searchableText: normalizeText(
+          `${r.title} ${r.summary} ${r.cuisine} ${r.foodType ?? ''} ${(r.keywords ?? []).join(' ')} ${r.dietary.join(' ')} ${r.ingredients.map((i) => i.item).join(' ')}`,
+        ),
         publishedAt: r.publishedAt,
         cookTimeMinutes: r.prepMinutes + r.cookMinutes,
       });
@@ -158,17 +165,47 @@ export function SearchPage() {
   };
 
   const suggestions = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const q = normalizeText(query);
     if (q.length < 2) return [];
-    return corpus.filter((item) => item.title.toLowerCase().includes(q)).slice(0, 5);
+    const recipeMatches = searchRecipes({query, sortBy: 'relevance'})
+      .slice(0, 4)
+      .map((r) => ({
+        id: `recipe-${r.slug}`,
+        type: 'Recipe' as const,
+        title: r.title,
+        to: `/recipes/${r.slug}`,
+      }));
+    const otherMatches = corpus
+      .filter((item) => item.type !== 'Recipe' && normalizeText(item.title).includes(q))
+      .slice(0, 2)
+      .map((item) => ({
+        id: item.id,
+        type: item.type,
+        title: item.title,
+        to: item.to,
+      }));
+    return [...recipeMatches, ...otherMatches].slice(0, 6);
   }, [corpus, query]);
 
   const results = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const normQ = normalizeText(query);
+
+    const matchedRecipeSlugs = new Set(
+      searchRecipes({query, sortBy: 'relevance'}).map((r) => r.slug),
+    );
+    const recipeRank = new Map<string, number>();
+    searchRecipes({query, sortBy: 'relevance'}).forEach((r, idx) => {
+      recipeRank.set(`recipe-${r.slug}`, idx);
+    });
+
     const list = corpus.filter((item) => {
       const matchType = typeFilter === 'All' || item.type === typeFilter;
-      const matchQ = !q || item.searchableText.includes(q);
-      return matchType && matchQ;
+      if (!matchType) return false;
+      if (!normQ) return true;
+      if (item.type === 'Recipe') {
+        return matchedRecipeSlugs.has(item.id.replace(/^recipe-/, ''));
+      }
+      return normalizeText(item.searchableText).includes(normQ);
     });
 
     return [...list].sort((a, b) => {
@@ -178,11 +215,24 @@ export function SearchPage() {
       if (sortBy === 'cookTime') {
         return (a.cookTimeMinutes ?? 999) - (b.cookTimeMinutes ?? 999);
       }
-      const aExact = q && a.title.toLowerCase().includes(q) ? 0 : 1;
-      const bExact = q && b.title.toLowerCase().includes(q) ? 0 : 1;
+      if (sortBy === 'alphabetical') {
+        return a.title.localeCompare(b.title);
+      }
+      const aRank = recipeRank.get(a.id);
+      const bRank = recipeRank.get(b.id);
+      if (aRank !== undefined && bRank !== undefined) return aRank - bRank;
+      if (aRank !== undefined) return -1;
+      if (bRank !== undefined) return 1;
+      const aExact = normQ && normalizeText(a.title).includes(normQ) ? 0 : 1;
+      const bExact = normQ && normalizeText(b.title).includes(normQ) ? 0 : 1;
       return aExact - bExact;
     });
   }, [corpus, query, typeFilter, sortBy]);
+
+  const fallbackRecipes = useMemo(
+    () => (results.length === 0 ? getRelatedRecipeSuggestions(null, [], 3) : []),
+    [results.length],
+  );
 
   return (
     <div className="w-full max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14 min-w-0">
@@ -213,7 +263,7 @@ export function SearchPage() {
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Try 'tagliatelle', 'cardamom', 'grams to cups', or 'meal plan'..."
+              placeholder="Search dishes, recipes or ingredients..."
               aria-label="Global search query"
               className="w-full pl-10 sm:pl-11 pr-3 sm:pr-4 py-3.5 rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/25 dark:border-[#A9B99A]/25 text-sm text-[#354B3C] dark:text-[#FFF7EB] focus:outline-none focus:ring-2 focus:ring-[#F4A261]"
             />
@@ -320,36 +370,71 @@ export function SearchPage() {
 
         <select
           value={sortBy}
-          onChange={(e) => setSortBy(e.target.value as 'relevance' | 'newest' | 'cookTime')}
+          onChange={(e) => setSortBy(e.target.value as 'relevance' | 'newest' | 'cookTime' | 'alphabetical')}
           aria-label="Sort search results"
           className="px-3.5 py-2 rounded-xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/20 dark:border-[#A9B99A]/20 text-xs font-medium"
         >
           <option value="relevance">Sort: Best Match</option>
           <option value="newest">Sort: Newest</option>
           <option value="cookTime">Sort: Shortest Cook Time</option>
+          <option value="alphabetical">Sort: Alphabetical (A–Z)</option>
         </select>
       </div>
 
       {/* Results List */}
       {results.length === 0 ? (
-        <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-12 text-center">
-          <h2 className="font-serif-display text-2xl font-semibold mb-2">
-            No results matched "{query}"
-          </h2>
-          <p className="text-sm text-[#79543D] dark:text-[#C8C5B9] mb-5">
-            Try searching a broader keyword like "lentils", "breakfast", "oven", or "Indian".
-          </p>
-          <button
-            type="button"
-            onClick={() => {
-              setQuery('');
-              setTypeFilter('All');
-              setSearchParams({});
-            }}
-            className="px-5 py-2.5 rounded-xl bg-[#354B3C] dark:bg-[#F4A261] text-[#FFF8EF] dark:text-[#151A17] text-xs font-semibold cursor-pointer"
-          >
-            Reset Search
-          </button>
+        <div className="space-y-8">
+          <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-10 sm:p-12 text-center">
+            <h2 className="font-serif-display text-2xl sm:text-3xl font-semibold mb-2 text-[#354B3C] dark:text-[#FFF7EB]">
+              No recipes found.
+            </h2>
+            <p className="text-sm text-[#79543D] dark:text-[#C8C5B9] mb-6">
+              Try another dish name, ingredient or keyword.
+            </p>
+            <div className="flex flex-wrap items-center justify-center gap-3">
+              <button
+                type="button"
+                onClick={() => {
+                  setQuery('');
+                  setTypeFilter('All');
+                  setSearchParams({});
+                }}
+                className="px-5 py-2.5 rounded-xl bg-[#354B3C] dark:bg-[#F4A261] text-[#FFF8EF] dark:text-[#151A17] text-xs font-semibold cursor-pointer"
+              >
+                Clear Search
+              </button>
+              <Link
+                to="/recipes"
+                className="px-5 py-2.5 rounded-xl bg-[#FFF8EF] dark:bg-[#151A17] border border-[#79543D]/25 dark:border-[#A9B99A]/25 text-[#354B3C] dark:text-[#FFF7EB] text-xs font-semibold"
+              >
+                Browse All Recipes
+              </Link>
+            </div>
+          </div>
+
+          {fallbackRecipes.length > 0 && (
+            <div>
+              <h3 className="font-serif-display text-xl font-semibold mb-4 text-[#354B3C] dark:text-[#FFF7EB]">
+                Popular Recipes to Explore
+              </h3>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                {fallbackRecipes.map((r) => (
+                  <Link
+                    key={r.slug}
+                    to={`/recipes/${r.slug}`}
+                    className="rounded-xl bg-[#FFFFFF] dark:bg-[#242E27] border border-[#79543D]/12 dark:border-[#A9B99A]/15 p-4 hover:border-[#F4A261] transition-colors"
+                  >
+                    <p className="text-xs text-[#79543D] dark:text-[#F4A261] mb-1">
+                      {r.cuisine} &middot; {r.prepMinutes + r.cookMinutes}m
+                    </p>
+                    <p className="font-serif-display text-base font-semibold text-[#354B3C] dark:text-[#FFF7EB]">
+                      {r.title}
+                    </p>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
       ) : (
         <div className="space-y-3">

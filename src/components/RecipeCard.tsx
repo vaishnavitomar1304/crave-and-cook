@@ -29,14 +29,20 @@ export function RecipeCard({recipe}: {recipe: Recipe}) {
         </button>
       </div>
 
-      <div className="p-5 flex-1 flex flex-col">
-        {/* Zero-pill unboxed metadata */}
+      <div className="p-5 flex-1 flex flex-col min-w-0">
+        {/* Clean unboxed metadata */}
         <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-[#79543D] dark:text-[#C8C5B9] mb-2">
           <span>{recipe.cuisine}</span>
           <span aria-hidden="true">&middot;</span>
           <span>{recipe.difficulty}</span>
-          <span aria-hidden="true">&middot;</span>
-          <span className="font-mono-tabular">{totalMinutes} min</span>
+          {recipe.dietary.length > 0 && (
+            <>
+              <span aria-hidden="true">&middot;</span>
+              <span className="text-[#354B3C] dark:text-[#A9B99A] font-medium">
+                {recipe.dietary[0]}
+              </span>
+            </>
+          )}
         </div>
 
         <h3 className="font-serif-display text-lg font-semibold text-[#354B3C] dark:text-[#FFF7EB] leading-snug mb-2">
@@ -51,6 +57,18 @@ export function RecipeCard({recipe}: {recipe: Recipe}) {
         <p className="text-sm text-[#79543D] dark:text-[#C8C5B9] line-clamp-2 mb-4 flex-1 leading-relaxed">
           {recipe.summary}
         </p>
+
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-[#79543D] dark:text-[#C8C5B9] font-mono-tabular mb-3">
+          <span>Prep {recipe.prepMinutes}m</span>
+          <span aria-hidden="true">&middot;</span>
+          <span>Cook {recipe.cookMinutes}m</span>
+          {recipe.dietary.length > 1 && (
+            <>
+              <span aria-hidden="true">&middot;</span>
+              <span className="font-sans">{recipe.dietary.slice(1, 3).join(' · ')}</span>
+            </>
+          )}
+        </div>
 
         <div className="pt-3 border-t border-[#79543D]/10 dark:border-[#A9B99A]/15 flex items-center justify-between gap-3">
           <div className="flex items-center gap-3 text-xs text-[#79543D] dark:text-[#C8C5B9] font-mono-tabular">

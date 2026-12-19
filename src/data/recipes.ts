@@ -1,3 +1,5 @@
+import {ADDITIONAL_RECIPES} from './additionalRecipes';
+
 export interface RecipeIngredient {
   amount: number;
   unit: string;
@@ -32,6 +34,8 @@ export interface Recipe {
   servings: number;
   difficulty: 'Easy' | 'Medium' | 'Refined';
   cuisine: string;
+  foodType?: string;
+  keywords?: string[];
   dietary: string[];
   categories: string[];
   ingredients: RecipeIngredient[];
@@ -45,7 +49,7 @@ export interface Recipe {
   trending?: boolean;
 }
 
-export const RECIPES: Recipe[] = [
+const CORE_RECIPES: Recipe[] = [
   {
     slug: 'roasted-garlic-basil-tagliatelle',
     title: 'Roasted Garlic & Fresh Basil Tagliatelle',
@@ -581,3 +585,5 @@ export const RECIPES: Recipe[] = [
     faqs: [{question: 'Can I eat this cold?', answer: 'Yes, it makes a crisp meal-prep lunch straight from the fridge.'}],
   },
 ];
+
+export const RECIPES: Recipe[] = [...CORE_RECIPES, ...ADDITIONAL_RECIPES];
