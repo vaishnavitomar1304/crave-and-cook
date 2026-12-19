@@ -433,7 +433,8 @@ export const CATEGORIES: CategoryItem[] = [
     seoTitle: 'Salad & Bowl Recipes — Vibrant Grain Plates & Crisp Dressings',
     metaDescription:
       'Discover layered salads and nourish bowls on CRAVE & COOK with homemade dressings and nutrition estimates.',
-    image: '/src/assets/images/recipe_harvest_bowl_1797411768348.jpg',
+    image: '/assets/aistudio/IMG_20261219_234044_326_a4b33d10.jpg',
+    trimBorder: true,
     iconKey: 'salad',
     relatedSlugs: ['healthy', 'lunch', 'vegetarian', 'vegan'],
   },
