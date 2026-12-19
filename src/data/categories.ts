@@ -235,7 +235,8 @@ export const CATEGORIES: CategoryItem[] = [
     seoTitle: 'Cupcake & Muffin Recipes — Frosted Cupcakes & Bakery Muffins',
     metaDescription:
       'Bake fluffy chocolate cupcakes, vanilla cupcakes, blueberry muffins, and banana muffins on CRAVE & COOK.',
-    image: '/src/assets/images/hero_cupcake_berry_1797699372563.jpg',
+    image: '/assets/aistudio/IMG_20261220_002313_874_a6ac52f4.jpg',
+    trimBorder: true,
     iconKey: 'cupcake',
     featuredOnHome: true,
     relatedSlugs: ['cakes-baking', 'desserts', 'cookies', 'kids-friendly'],
