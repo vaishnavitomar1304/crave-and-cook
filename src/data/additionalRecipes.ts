@@ -153,7 +153,7 @@ export const ADDITIONAL_RECIPES: Recipe[] = [
     foodType: 'High Protein Sandwich',
     dietary: ['Vegetarian', 'High Protein'],
     keywords: ['sandwich', 'paneer sandwich', 'grilled sandwich', 'paneer', 'vegetable sandwich', 'high protein breakfast', 'quick breakfast', 'indian breakfast'],
-    categories: ['breakfast', 'lunch', 'snacks', 'indian', 'quick-meals', 'high-protein', 'vegetarian'],
+    categories: ['breakfast', 'lunch', 'indian', 'quick-meals', 'vegetarian'],
     ingredients: [
       {amount: 4, unit: 'slices', item: 'whole-grain or sourdough bread'},
       {amount: 150, unit: 'g', item: 'fresh paneer', note: 'crumbled or thinly sliced'},
@@ -325,7 +325,7 @@ export const ADDITIONAL_RECIPES: Recipe[] = [
     foodType: 'Indian Curry',
     dietary: ['Vegetarian', 'High Protein', 'Gluten-Free'],
     keywords: ['paneer butter masala', 'paneer', 'paneer curry', 'butter masala', 'indian dinner', 'family dinner', 'high protein', 'north indian'],
-    categories: ['indian', 'dinner', 'lunch', 'high-protein', 'vegetarian', 'gluten-free', 'festive'],
+    categories: ['indian', 'dinner', 'lunch', 'vegetarian', 'gluten-free'],
     trending: true,
     ingredients: [
       {amount: 300, unit: 'g', item: 'fresh paneer', note: 'cut into cubes'},
@@ -370,7 +370,7 @@ export const ADDITIONAL_RECIPES: Recipe[] = [
     foodType: 'Indian Starter & Snack',
     dietary: ['Vegetarian', 'High Protein', 'Gluten-Free'],
     keywords: ['paneer tikka', 'tandoori paneer', 'paneer', 'indian snacks', 'high protein dinner', 'street food', 'appetizer', 'grilled paneer'],
-    categories: ['indian', 'snacks', 'dinner', 'street-food', 'high-protein', 'vegetarian', 'gluten-free'],
+    categories: ['indian', 'dinner', 'street-food', 'vegetarian', 'gluten-free'],
     ingredients: [
       {amount: 280, unit: 'g', item: 'firm paneer', note: 'cut into 3 cm cubes'},
       {amount: 120, unit: 'g', item: 'thick hung curd or Greek yogurt'},
@@ -413,7 +413,7 @@ export const ADDITIONAL_RECIPES: Recipe[] = [
     foodType: 'Chocolate Dessert',
     dietary: ['Vegetarian'],
     keywords: ['chocolate cake', 'cake', 'dark chocolate cake', 'fudge cake', 'cakes', 'chocolate desserts', 'birthday cake', 'baking'],
-    categories: ['cakes-baking', 'festive', 'vegetarian'],
+    categories: ['cakes-baking', 'vegetarian'],
     ingredients: [
       {amount: 210, unit: 'g', item: 'all-purpose flour'},
       {amount: 75, unit: 'g', item: 'unsweetened cocoa powder'},
@@ -457,7 +457,7 @@ export const ADDITIONAL_RECIPES: Recipe[] = [
     foodType: 'Chocolate Dessert',
     dietary: ['Vegetarian'],
     keywords: ['brownies', 'chocolate brownies', 'fudge brownies', 'walnut brownies', 'chocolate desserts', 'baked snacks', 'baking'],
-    categories: ['brownies-bars', 'cakes-baking', 'snacks', 'vegetarian', 'kids-friendly'],
+    categories: ['brownies-bars', 'cakes-baking', 'vegetarian', 'kids-friendly'],
     ingredients: [
       {amount: 160, unit: 'g', item: 'dark chocolate (70%)', note: 'chopped'},
       {amount: 115, unit: 'g', item: 'unsalted butter'},
@@ -537,7 +537,7 @@ export const ADDITIONAL_RECIPES: Recipe[] = [
     foodType: 'Baked Cheesecake',
     dietary: ['Vegetarian'],
     keywords: ['cheesecake', 'vanilla cheesecake', 'baked cheesecake', 'cakes', 'cream cheese dessert', 'festive dessert'],
-    categories: ['cheesecakes', 'cakes-baking', 'festive', 'vegetarian'],
+    categories: ['cheesecakes', 'cakes-baking', 'vegetarian'],
     ingredients: [
       {amount: 180, unit: 'g', item: 'digestive biscuits', note: 'finely crushed'},
       {amount: 75, unit: 'g', item: 'melted unsalted butter'},
@@ -579,7 +579,7 @@ export const ADDITIONAL_RECIPES: Recipe[] = [
     foodType: 'Indian Sweet',
     dietary: ['Vegetarian'],
     keywords: ['gulab jamun', 'indian sweets', 'mithai', 'cardamom dessert', 'festive sweet', 'indian dessert', 'diwali sweet'],
-    categories: ['indian', 'festive', 'vegetarian'],
+    categories: ['indian', 'vegetarian'],
     ingredients: [
       {amount: 120, unit: 'g', item: 'full-cream milk powder'},
       {amount: 40, unit: 'g', item: 'all-purpose flour'},
@@ -621,7 +621,7 @@ export const ADDITIONAL_RECIPES: Recipe[] = [
     foodType: 'Healthy Pudding',
     dietary: ['Vegan', 'Vegetarian', 'Gluten-Free'],
     keywords: ['pudding', 'chocolate pudding', 'chia pudding', 'healthy dessert', 'chocolate desserts', 'healthy snacks', 'vegan dessert'],
-    categories: ['healthy', 'breakfast', 'snacks', 'vegan', 'vegetarian', 'gluten-free', 'quick-meals'],
+    categories: ['healthy', 'breakfast', 'vegan', 'vegetarian', 'gluten-free', 'quick-meals'],
     ingredients: [
       {amount: 40, unit: 'g', item: 'whole chia seeds'},
       {amount: 260, unit: 'ml', item: 'unsweetened almond or oat milk'},
@@ -660,7 +660,7 @@ export const ADDITIONAL_RECIPES: Recipe[] = [
     foodType: 'Indian Street Food',
     dietary: ['Vegan', 'Vegetarian'],
     keywords: ['pani puri', 'golgappa', 'puchka', 'indian snacks', 'street food', 'potato', 'quick snacks', 'chaat'],
-    categories: ['snacks', 'street-food', 'indian', 'vegan', 'vegetarian', 'quick-meals', 'budget-friendly'],
+    categories: ['street-food', 'indian', 'vegan', 'vegetarian', 'quick-meals', 'budget-friendly'],
     ingredients: [
       {amount: 24, unit: 'pieces', item: 'crisp hollow puris'},
       {amount: 1, unit: 'cup', item: 'fresh mint & coriander leaves'},

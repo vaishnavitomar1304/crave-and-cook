@@ -109,7 +109,7 @@ export const SAVORY_DINNER_RECIPES: Recipe[] = [
     foodType: 'Soup',
     dietary: ['High Protein'],
     keywords: ['chicken noodle soup', 'chicken soup', 'noodle soup', 'soup', 'comfort food', 'high protein'],
-    categories: ['soup', 'chicken', 'dinner', 'lunch', 'high-protein', 'kids-friendly'],
+    categories: ['soup', 'chicken', 'dinner', 'lunch', 'kids-friendly'],
     ingredients: [
       {amount: 400, unit: 'g', item: 'boneless skinless chicken breast or thighs'},
       {amount: 1.5, unit: 'tbsp', item: 'olive oil or butter'},
@@ -196,7 +196,7 @@ export const SAVORY_DINNER_RECIPES: Recipe[] = [
     foodType: 'Steak Dinner',
     dietary: ['High Protein', 'Gluten-Free'],
     keywords: ['garlic butter steak', 'steak', 'beef steak', 'skillet steak', 'dinner', 'high protein'],
-    categories: ['steak-beef-dinner', 'dinner', 'high-protein', 'gluten-free', 'quick-meals'],
+    categories: ['steak-beef-dinner', 'dinner', 'gluten-free', 'quick-meals'],
     trending: true,
     ingredients: [
       {amount: 450, unit: 'g', item: 'sirloin or strip beef steaks', note: '2.5 cm thick'},
@@ -238,7 +238,7 @@ export const SAVORY_DINNER_RECIPES: Recipe[] = [
     foodType: 'Grilled Steak',
     dietary: ['High Protein', 'Gluten-Free'],
     keywords: ['ribeye', 'grilled ribeye steak', 'steak', 'beef dinner', 'bbq steak', 'grill'],
-    categories: ['steak-beef-dinner', 'dinner', 'high-protein', 'gluten-free', 'festive'],
+    categories: ['steak-beef-dinner', 'dinner', 'gluten-free'],
     ingredients: [
       {amount: 550, unit: 'g', item: 'bone-in or boneless ribeye steaks'},
       {amount: 1.5, unit: 'tbsp', item: 'extra-virgin olive oil'},
@@ -278,7 +278,7 @@ export const SAVORY_DINNER_RECIPES: Recipe[] = [
     foodType: 'Complete Dinner',
     dietary: ['High Protein', 'Gluten-Free'],
     keywords: ['beef steak', 'roasted vegetables', 'steak dinner', 'baby potatoes', 'asparagus', 'beef'],
-    categories: ['steak-beef-dinner', 'dinner', 'high-protein', 'gluten-free', 'healthy'],
+    categories: ['steak-beef-dinner', 'dinner', 'gluten-free', 'healthy'],
     ingredients: [
       {amount: 420, unit: 'g', item: 'beef strip or flank steak'},
       {amount: 320, unit: 'g', item: 'baby potatoes', note: 'halved'},
@@ -319,7 +319,7 @@ export const SAVORY_DINNER_RECIPES: Recipe[] = [
     foodType: 'Skillet Beef',
     dietary: ['High Protein'],
     keywords: ['pepper steak', 'black pepper beef', 'beef stir fry', 'steak', 'bell peppers', 'dinner'],
-    categories: ['steak-beef-dinner', 'asian', 'dinner', 'high-protein', 'quick-meals'],
+    categories: ['steak-beef-dinner', 'asian', 'dinner', 'quick-meals'],
     ingredients: [
       {amount: 450, unit: 'g', item: 'flank or sirloin steak', note: 'sliced thin against the grain'},
       {amount: 2, unit: 'medium', item: 'red and green bell peppers', note: 'sliced'},
@@ -363,7 +363,7 @@ export const SAVORY_DINNER_RECIPES: Recipe[] = [
     foodType: 'Seafood Skillet',
     dietary: ['High Protein', 'Gluten-Free'],
     keywords: ['garlic butter shrimp', 'shrimp', 'prawns', 'seafood', 'lemon shrimp', 'quick dinner'],
-    categories: ['seafood', 'dinner', 'high-protein', 'gluten-free', 'quick-meals'],
+    categories: ['seafood', 'dinner', 'gluten-free', 'quick-meals'],
     trending: true,
     ingredients: [
       {amount: 450, unit: 'g', item: 'large raw shrimp or prawns', note: 'peeled and deveined'},
@@ -405,7 +405,7 @@ export const SAVORY_DINNER_RECIPES: Recipe[] = [
     foodType: 'Grilled Fish',
     dietary: ['High Protein', 'Gluten-Free'],
     keywords: ['grilled salmon', 'salmon', 'seafood', 'healthy fish', 'dill lemon salmon', 'dinner'],
-    categories: ['seafood', 'dinner', 'healthy', 'high-protein', 'gluten-free', 'quick-meals'],
+    categories: ['seafood', 'dinner', 'healthy', 'gluten-free', 'quick-meals'],
     ingredients: [
       {amount: 360, unit: 'g', item: 'skin-on salmon fillets', note: '2 even portions'},
       {amount: 1.5, unit: 'tbsp', item: 'olive oil'},
@@ -445,7 +445,7 @@ export const SAVORY_DINNER_RECIPES: Recipe[] = [
     foodType: 'Crispy Seafood',
     dietary: ['High Protein'],
     keywords: ['fish and chips', 'crispy fish', 'fried fish', 'seafood', 'cod', 'tartar sauce'],
-    categories: ['seafood', 'dinner', 'kids-friendly', 'high-protein'],
+    categories: ['seafood', 'dinner', 'kids-friendly'],
     ingredients: [
       {amount: 550, unit: 'g', item: 'firm white fish fillets (cod or haddock)', note: 'cut into portions'},
       {amount: 600, unit: 'g', item: 'starchy potatoes', note: 'cut into thick chips'},
@@ -486,7 +486,7 @@ export const SAVORY_DINNER_RECIPES: Recipe[] = [
     foodType: 'Pan-Seared Fish',
     dietary: ['High Protein', 'Gluten-Free'],
     keywords: ['lemon butter fish', 'fish', 'seafood', 'butter fish', 'quick seafood', 'healthy dinner'],
-    categories: ['seafood', 'dinner', 'healthy', 'high-protein', 'gluten-free', 'quick-meals'],
+    categories: ['seafood', 'dinner', 'healthy', 'gluten-free', 'quick-meals'],
     ingredients: [
       {amount: 340, unit: 'g', item: 'white fish fillets (sea bass, tilapia, or cod)'},
       {amount: 2.5, unit: 'tbsp', item: 'unsalted butter'},
@@ -529,7 +529,7 @@ export const SAVORY_DINNER_RECIPES: Recipe[] = [
     foodType: 'Baked Chicken',
     dietary: ['High Protein', 'Gluten-Free'],
     keywords: ['crispy baked chicken', 'baked chicken', 'chicken', 'roast chicken', 'oven chicken', 'dinner'],
-    categories: ['chicken', 'dinner', 'high-protein', 'gluten-free', 'kids-friendly'],
+    categories: ['chicken', 'dinner', 'gluten-free', 'kids-friendly'],
     trending: true,
     ingredients: [
       {amount: 800, unit: 'g', item: 'bone-in skin-on chicken thighs or drumsticks'},
@@ -571,7 +571,7 @@ export const SAVORY_DINNER_RECIPES: Recipe[] = [
     foodType: 'Skillet Chicken',
     dietary: ['High Protein', 'Gluten-Free'],
     keywords: ['garlic butter chicken', 'chicken', 'butter chicken skillet', 'quick chicken', 'dinner'],
-    categories: ['chicken', 'dinner', 'high-protein', 'gluten-free', 'quick-meals'],
+    categories: ['chicken', 'dinner', 'gluten-free', 'quick-meals'],
     ingredients: [
       {amount: 600, unit: 'g', item: 'boneless chicken breasts or thighs'},
       {amount: 3, unit: 'tbsp', item: 'unsalted butter'},
@@ -612,7 +612,7 @@ export const SAVORY_DINNER_RECIPES: Recipe[] = [
     foodType: 'Chicken Curry',
     dietary: ['High Protein', 'Gluten-Free'],
     keywords: ['chicken curry', 'indian chicken curry', 'chicken', 'curry', 'spiced chicken', 'dinner'],
-    categories: ['chicken', 'indian', 'dinner', 'high-protein', 'gluten-free'],
+    categories: ['chicken', 'indian', 'dinner', 'gluten-free'],
     ingredients: [
       {amount: 650, unit: 'g', item: 'chicken thighs or curry-cut pieces'},
       {amount: 2, unit: 'medium', item: 'onions', note: 'finely sliced'},
@@ -656,7 +656,7 @@ export const SAVORY_DINNER_RECIPES: Recipe[] = [
     foodType: 'Grilled Chicken',
     dietary: ['High Protein', 'Gluten-Free'],
     keywords: ['grilled chicken', 'herb chicken', 'chicken', 'healthy chicken', 'meal prep', 'dinner'],
-    categories: ['chicken', 'dinner', 'lunch', 'healthy', 'high-protein', 'gluten-free', 'quick-meals'],
+    categories: ['chicken', 'dinner', 'lunch', 'healthy', 'gluten-free', 'quick-meals'],
     ingredients: [
       {amount: 600, unit: 'g', item: 'boneless chicken breasts or thighs'},
       {amount: 2.5, unit: 'tbsp', item: 'extra-virgin olive oil'},
@@ -698,7 +698,7 @@ export const SAVORY_DINNER_RECIPES: Recipe[] = [
     foodType: 'Meatballs',
     dietary: ['High Protein'],
     keywords: ['beef meatballs', 'classic beef meatballs', 'meatballs', 'ground beef', 'italian meatballs', 'dinner'],
-    categories: ['ground-beef', 'italian', 'dinner', 'high-protein', 'kids-friendly'],
+    categories: ['italian', 'dinner', 'kids-friendly'],
     trending: true,
     ingredients: [
       {amount: 500, unit: 'g', item: 'ground beef (85/15 lean)'},
@@ -741,7 +741,7 @@ export const SAVORY_DINNER_RECIPES: Recipe[] = [
     foodType: 'Tacos',
     dietary: ['High Protein', 'Gluten-Free'],
     keywords: ['ground beef tacos', 'beef tacos', 'tacos', 'ground beef', 'mexican dinner', 'quick dinner'],
-    categories: ['ground-beef', 'mexican', 'dinner', 'high-protein', 'gluten-free', 'quick-meals', 'kids-friendly'],
+    categories: ['mexican', 'dinner', 'gluten-free', 'quick-meals', 'kids-friendly'],
     ingredients: [
       {amount: 450, unit: 'g', item: 'ground beef'},
       {amount: 1, unit: 'small', item: 'onion', note: 'finely diced'},
@@ -783,7 +783,7 @@ export const SAVORY_DINNER_RECIPES: Recipe[] = [
     foodType: 'Baked Dinner',
     dietary: ['High Protein', 'Gluten-Free'],
     keywords: ['beef stuffed peppers', 'stuffed peppers', 'ground beef', 'bell peppers', 'baked dinner'],
-    categories: ['ground-beef', 'dinner', 'healthy', 'high-protein', 'gluten-free'],
+    categories: ['dinner', 'healthy', 'gluten-free'],
     ingredients: [
       {amount: 4, unit: 'large', item: 'sweet bell peppers', note: 'halved or tops removed & seeded'},
       {amount: 450, unit: 'g', item: 'ground beef'},
@@ -824,7 +824,7 @@ export const SAVORY_DINNER_RECIPES: Recipe[] = [
     foodType: 'One-Pan Skillet',
     dietary: ['High Protein', 'Gluten-Free'],
     keywords: ['ground beef skillet', 'beef skillet', 'ground beef', 'one pan dinner', 'cheesy beef'],
-    categories: ['ground-beef', 'dinner', 'high-protein', 'gluten-free', 'quick-meals', 'budget-friendly'],
+    categories: ['dinner', 'gluten-free', 'quick-meals', 'budget-friendly'],
     ingredients: [
       {amount: 500, unit: 'g', item: 'ground beef'},
       {amount: 1, unit: 'medium', item: 'onion', note: 'diced'},

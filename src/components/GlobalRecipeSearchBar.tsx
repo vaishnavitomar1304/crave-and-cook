@@ -183,7 +183,9 @@ export function GlobalRecipeSearchBar({className = ''}: {className?: string}) {
               {label: 'Steak & Beef', to: '/categories/steak-beef-dinner'},
               {label: 'Seafood', to: '/categories/seafood'},
               {label: 'Chicken Recipes', to: '/categories/chicken'},
-              {label: 'Ground Beef', to: '/categories/ground-beef'},
+              {label: 'Pizza Recipe', to: '/categories/pizza'},
+              {label: 'Casserole Recipe', to: '/categories/casserole'},
+              {label: 'Air Fryer Recipe', to: '/categories/air-fryer'},
               {label: `All ${CATEGORIES.length} Categories`, to: '/categories'},
             ].map((item) => (
               <Link

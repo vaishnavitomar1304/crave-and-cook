@@ -44,7 +44,6 @@ export interface CategoryItem {
 }
 
 export const CATEGORIES: CategoryItem[] = [
-  // Group 1: Breakfast, Lunch & Dinner
   {
     slug: 'breakfast',
     name: 'Breakfast Recipes',
@@ -57,7 +56,7 @@ export const CATEGORIES: CategoryItem[] = [
     image: '/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg',
     iconKey: 'coffee',
     featuredOnHome: true,
-    relatedSlugs: ['healthy', 'smoothies-juices', 'quick-meals', 'high-protein'],
+    relatedSlugs: ['healthy', 'smoothies-juices', 'quick-meals'],
   },
   {
     slug: 'lunch',
@@ -103,7 +102,6 @@ export const CATEGORIES: CategoryItem[] = [
     iconKey: 'zap',
     relatedSlugs: ['dinner', 'lunch', 'budget-friendly', 'breakfast'],
   },
-  // Group 2: Non-Vegetarian Recipes
   {
     slug: 'chicken',
     name: 'Chicken Recipes',
@@ -116,21 +114,7 @@ export const CATEGORIES: CategoryItem[] = [
     image: '/src/assets/images/cat_chicken_roast_1797701571521.jpg',
     iconKey: 'drumstick',
     featuredOnHome: true,
-    relatedSlugs: ['dinner', 'high-protein', 'soup', 'steak-beef-dinner'],
-  },
-  {
-    slug: 'ground-beef',
-    name: 'Ground Beef Recipes',
-    shortDesc: 'Classic beef meatballs, spiced ground beef tacos, stuffed peppers, and one-pan skillets.',
-    intro:
-      'Hearty, budget-smart comfort classics using richly browned ground beef, warm pantry spices, herbs, and melted cheese—designed for effortless family dinners.',
-    seoTitle: 'Ground Beef Recipes — Meatballs, Tacos, Stuffed Peppers & Skillet Meals',
-    metaDescription:
-      'Cook hearty ground beef dinners on CRAVE & COOK including classic beef meatballs, ground beef tacos, stuffed bell peppers, and cheesy beef skillets.',
-    image: '/src/assets/images/cat_ground_beef_full_1797701599615.jpg',
-    iconKey: 'flame',
-    featuredOnHome: true,
-    relatedSlugs: ['steak-beef-dinner', 'dinner', 'mexican', 'quick-meals'],
+    relatedSlugs: ['dinner', 'healthy', 'soup', 'steak-beef-dinner'],
   },
   {
     slug: 'steak-beef-dinner',
@@ -144,7 +128,7 @@ export const CATEGORIES: CategoryItem[] = [
     image: '/src/assets/images/cat_steak_dinner_1797701571041.jpg',
     iconKey: 'beef',
     featuredOnHome: true,
-    relatedSlugs: ['dinner', 'ground-beef', 'high-protein', 'festive'],
+    relatedSlugs: ['dinner', 'healthy', 'cakes-baking'],
   },
   {
     slug: 'seafood',
@@ -158,9 +142,8 @@ export const CATEGORIES: CategoryItem[] = [
     image: '/src/assets/images/cat_seafood_platter_1797701570761.jpg',
     iconKey: 'fish',
     featuredOnHome: true,
-    relatedSlugs: ['dinner', 'high-protein', 'healthy', 'quick-meals'],
+    relatedSlugs: ['dinner', 'healthy', 'quick-meals'],
   },
-  // Group 3: Vegetarian & Special Diet Recipes
   {
     slug: 'vegetarian',
     name: 'Vegetarian Recipes',
@@ -217,20 +200,7 @@ export const CATEGORIES: CategoryItem[] = [
     trimBorder: true,
     iconKey: 'heart-pulse',
     featuredOnHome: true,
-    relatedSlugs: ['salads-bowls', 'high-protein', 'low-carb', 'breakfast'],
-  },
-  {
-    slug: 'high-protein',
-    name: 'High Protein Recipes',
-    shortDesc: 'Lentil-quinoa bowls, paneer & tofu skillets, Greek yogurt parfaits, and protein plates.',
-    intro:
-      'Satisfying meals centred around lentils, chickpeas, tofu, paneer, eggs, yogurt, and seeds to support steady fullness.',
-    seoTitle: 'High Protein Recipes — Lentil Bowls, Paneer Plates & More',
-    metaDescription:
-      'Browse high-protein vegetarian and plant-based recipes on CRAVE & COOK with estimated macro breakdowns.',
-    image: '/src/assets/images/recipe_harvest_bowl_1797411768348.jpg',
-    iconKey: 'dumbbell',
-    relatedSlugs: ['healthy', 'breakfast', 'lunch', 'salads-bowls'],
+    relatedSlugs: ['salads-bowls', 'low-carb', 'breakfast'],
   },
   {
     slug: 'gluten-free',
@@ -246,7 +216,6 @@ export const CATEGORIES: CategoryItem[] = [
     iconKey: 'wheat-off',
     relatedSlugs: ['vegan', 'healthy', 'indian', 'salads-bowls'],
   },
-  // Group 4: International & Popular Food
   {
     slug: 'mexican',
     name: 'Mexican Recipes',
@@ -287,7 +256,7 @@ export const CATEGORIES: CategoryItem[] = [
     image: '/assets/aistudio/IMG_20261220_000031_279_47b2765e.jpg',
     trimBorder: true,
     iconKey: 'soup',
-    relatedSlugs: ['asian', 'quick-meals', 'dinner', 'snacks'],
+    relatedSlugs: ['asian', 'quick-meals', 'dinner', 'street-food'],
   },
   {
     slug: 'italian',
@@ -315,23 +284,50 @@ export const CATEGORIES: CategoryItem[] = [
     image: '/src/assets/images/recipe_spiced_masala_1797411765767.jpg',
     iconKey: 'flame',
     featuredOnHome: true,
-    relatedSlugs: ['vegetarian', 'vegan', 'festive', 'street-food'],
+    relatedSlugs: ['vegetarian', 'vegan', 'cakes-baking', 'street-food'],
   },
-  // Group 5: Snacks, Starters & Meals
   {
-    slug: 'snacks',
-    name: 'Snacks Recipes',
-    shortDesc: 'Gourmet burgers, roasted chickpeas, crispy pani puri, grilled sandwiches, and bites.',
+    slug: 'pizza',
+    name: 'Pizza Recipe',
+    shortDesc: 'Hand-stretched crusts, bubbling mozzarella, tangy tomato sauce, and crisp oven-baked slices.',
     intro:
-      'Afternoon and evening snacks designed to bridge meals with bold crunch, savoury fillings, warm spices, and simple prep.',
-    seoTitle: 'Snacks Recipes — Burgers, Roasted Legumes & Wholesome Bites',
+      'From classic Margherita and pepperoni-style pies to crisp flatbreads and vegetable-loaded crusts, explore homemade pizza ideas crafted for chewy edges and golden bottoms.',
+    seoTitle: 'Pizza Recipe — Homemade Crusts, Sauces & Crispy Baked Slices',
     metaDescription:
-      'Find quick, satisfying snack recipes on CRAVE & COOK for study sessions, tea time, and gatherings.',
-    image: '/assets/aistudio/IMG_20261220_000333_081_383822b6.jpg',
+      'Explore homemade Pizza Recipe ideas on CRAVE & COOK with dough ratios, baking temperatures, and crisp oven techniques.',
+    image: '/assets/aistudio/IMG_20261220_223749_666_4a51f3f5.jpg',
     trimBorder: true,
-    iconKey: 'sandwich',
+    iconKey: 'pizza',
     featuredOnHome: true,
-    relatedSlugs: ['street-food', 'quick-meals', 'budget-friendly', 'kids-friendly'],
+    relatedSlugs: ['italian', 'bread-baking', 'dinner', 'casserole'],
+  },
+  {
+    slug: 'casserole',
+    name: 'Casserole Recipe',
+    shortDesc: 'Bubbling cheesy bakes, tender roasted vegetables, pasta gratins, and comforting one-dish dinners.',
+    intro:
+      'Gather everyone around a golden, bubbling baking dish. Casserole cooking layers tender vegetables, hearty grains or pasta, savoury sauces, and melted cheese for effortless oven-to-table comfort.',
+    seoTitle: 'Casserole Recipe — Comforting Cheesy Oven Bakes & One-Dish Meals',
+    metaDescription:
+      'Discover hearty Casserole Recipe ideas on CRAVE & COOK designed for simple oven prep, golden tops, and easy family dinners.',
+    image: '/assets/aistudio/IMG_20261220_224124_973_b6bb29d5.jpg',
+    iconKey: 'utensils',
+    featuredOnHome: true,
+    relatedSlugs: ['dinner', 'pizza', 'air-fryer', 'vegetarian'],
+  },
+  {
+    slug: 'air-fryer',
+    name: 'Air Fryer Recipe',
+    shortDesc: 'Crispy golden potatoes, roasted vegetables, quick weeknight bites, and low-oil favourites.',
+    intro:
+      'Rapid hot-air circulation delivers deeply crisp edges in a fraction of standard oven time using minimal oil. Explore fast vegetable roasts, golden potatoes, and easy weeknight mains.',
+    seoTitle: 'Air Fryer Recipe — Crispy Vegetables, Potatoes & Fast Weeknight Meals',
+    metaDescription:
+      'Cook crispy, fast Air Fryer Recipe dishes on CRAVE & COOK with practical timing, temperature tips, and simple pantry seasoning.',
+    image: '/assets/aistudio/IMG_20261220_224126_780_a10e8322.jpg',
+    iconKey: 'zap',
+    featuredOnHome: true,
+    relatedSlugs: ['quick-meals', 'casserole', 'pizza', 'healthy'],
   },
   {
     slug: 'soup',
@@ -373,7 +369,7 @@ export const CATEGORIES: CategoryItem[] = [
     image: '/assets/aistudio/IMG_20261220_001306_355_5f0529d6.jpg',
     trimBorder: true,
     iconKey: 'smile',
-    relatedSlugs: ['cupcakes-muffins', 'cookies', 'breakfast', 'snacks'],
+    relatedSlugs: ['cupcakes-muffins', 'cookies', 'breakfast', 'street-food'],
   },
   {
     slug: 'street-food',
@@ -386,7 +382,7 @@ export const CATEGORIES: CategoryItem[] = [
       'Recreate vibrant street food classics at home with CRAVE & COOK step-by-step recipes.',
     image: '/src/assets/images/cat_burger_snacks_1797699373512.jpg',
     iconKey: 'sparkles',
-    relatedSlugs: ['indian', 'snacks', 'mexican', 'quick-meals'],
+    relatedSlugs: ['indian', 'mexican', 'quick-meals'],
   },
   {
     slug: 'budget-friendly',
@@ -401,20 +397,6 @@ export const CATEGORIES: CategoryItem[] = [
     iconKey: 'wallet',
     relatedSlugs: ['quick-meals', 'indian', 'vegetarian', 'dinner'],
   },
-  {
-    slug: 'festive',
-    name: 'Festive Recipes',
-    shortDesc: 'Cardamom gulab jamun, layered cakes, cheesecakes, saffron mains, and mocktails.',
-    intro:
-      'Dishes made for sharing around a celebration table—fragrant with cardamom, berries, dark chocolate, roasted nuts, and bright citrus.',
-    seoTitle: 'Festive Recipes — Celebratory Mains, Sweets & Party Drinks',
-    metaDescription:
-      'Plan memorable gatherings with CRAVE & COOK festive recipes, serving scalers, and menu planning tools.',
-    image: '/src/assets/images/cat_cheesecake_berry_1797699373687.jpg',
-    iconKey: 'party',
-    relatedSlugs: ['indian', 'cakes-baking', 'mocktails-party-drinks'],
-  },
-  // Group 6: Cakes, Desserts & Baking
   {
     slug: 'cookies',
     name: 'Cookies Recipes',
@@ -484,7 +466,7 @@ export const CATEGORIES: CategoryItem[] = [
     image: '/src/assets/images/cat_cheesecake_berry_1797699373687.jpg',
     iconKey: 'cake',
     featuredOnHome: true,
-    relatedSlugs: ['cakes-baking', 'no-bake', 'festive'],
+    relatedSlugs: ['cakes-baking', 'no-bake'],
   },
   {
     slug: 'bread-baking',
@@ -529,7 +511,6 @@ export const CATEGORIES: CategoryItem[] = [
     iconKey: 'snowflake',
     relatedSlugs: ['cakes-baking', 'cheesecakes', 'ice-cream-frozen', 'quick-meals'],
   },
-  // Group 7: Drinks & Beverages
   {
     slug: 'smoothies-juices',
     name: 'Drinks, Coffee & Smoothie Recipes',
@@ -557,7 +538,7 @@ export const CATEGORIES: CategoryItem[] = [
     image: '/src/assets/images/cat_mocktail_drinks_1797699374516.jpg',
     iconKey: 'martini',
     featuredOnHome: true,
-    relatedSlugs: ['smoothies-juices', 'festive', 'quick-meals'],
+    relatedSlugs: ['smoothies-juices', 'cakes-baking', 'quick-meals'],
   },
 ];
 

@@ -127,7 +127,7 @@ const CORE_RECIPES: Recipe[] = [
     difficulty: 'Easy',
     cuisine: 'Indian',
     dietary: ['Vegan', 'Vegetarian', 'Gluten-Free', 'High Protein'],
-    categories: ['indian', 'dinner', 'lunch', 'vegan', 'vegetarian', 'high-protein', 'budget-friendly', 'gluten-free'],
+    categories: ['indian', 'dinner', 'lunch', 'vegan', 'vegetarian', 'budget-friendly', 'gluten-free'],
     trending: true,
     ingredients: [
       {amount: 100, unit: 'g', item: 'split red lentils (masoor dal)', note: 'rinsed well'},
@@ -191,7 +191,7 @@ const CORE_RECIPES: Recipe[] = [
     difficulty: 'Easy',
     cuisine: 'Mediterranean-Inspired',
     dietary: ['Vegan', 'Vegetarian', 'Gluten-Free', 'High Protein'],
-    categories: ['lunch', 'healthy', 'salads-bowls', 'vegan', 'vegetarian', 'gluten-free', 'high-protein', 'low-carb'],
+    categories: ['lunch', 'healthy', 'salads-bowls', 'vegan', 'vegetarian', 'gluten-free', 'low-carb'],
     trending: true,
     ingredients: [
       {amount: 320, unit: 'g', item: 'sweet potatoes', note: 'cut into 2 cm cubes'},
@@ -302,7 +302,7 @@ const CORE_RECIPES: Recipe[] = [
     difficulty: 'Medium',
     cuisine: 'European',
     dietary: ['Vegetarian'],
-    categories: ['cakes-baking', 'festive', 'vegetarian'],
+    categories: ['cakes-baking', 'vegetarian'],
     trending: true,
     ingredients: [
       {amount: 180, unit: 'g', item: 'all-purpose flour'},
@@ -449,7 +449,7 @@ const CORE_RECIPES: Recipe[] = [
     difficulty: 'Easy',
     cuisine: 'Indian',
     dietary: ['Vegan', 'Vegetarian', 'Gluten-Free', 'High Protein'],
-    categories: ['snacks', 'indian', 'street-food', 'vegan', 'vegetarian', 'gluten-free', 'high-protein', 'budget-friendly'],
+    categories: ['indian', 'street-food', 'vegan', 'vegetarian', 'gluten-free', 'budget-friendly'],
     ingredients: [
       {amount: 400, unit: 'g', item: 'cooked chickpeas', note: 'drained and patted very dry'},
       {amount: 1.5, unit: 'tbsp', item: 'olive or sunflower oil'},
@@ -523,7 +523,7 @@ const CORE_RECIPES: Recipe[] = [
     difficulty: 'Easy',
     cuisine: 'Bakery',
     dietary: ['Vegetarian'],
-    categories: ['cookies', 'cakes-baking', 'snacks', 'kids-friendly', 'vegetarian'],
+    categories: ['cookies', 'cakes-baking', 'kids-friendly', 'vegetarian'],
     ingredients: [
       {amount: 115, unit: 'g', item: 'unsalted butter'},
       {amount: 100, unit: 'g', item: 'light brown sugar'},

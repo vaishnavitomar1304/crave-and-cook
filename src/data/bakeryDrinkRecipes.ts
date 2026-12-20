@@ -25,7 +25,7 @@ export const BAKERY_AND_DRINK_RECIPES: Recipe[] = [
     foodType: 'Cake',
     dietary: ['Vegetarian'],
     keywords: ['vanilla cake', 'sponge cake', 'birthday cake', 'cakes', 'classic cake'],
-    categories: ['cakes-baking', 'festive', 'kids-friendly', 'vegetarian'],
+    categories: ['cakes-baking', 'kids-friendly', 'vegetarian'],
     ingredients: [
       {amount: 200, unit: 'g', item: 'all-purpose flour'},
       {amount: 180, unit: 'g', item: 'fine caster sugar'},
@@ -66,7 +66,7 @@ export const BAKERY_AND_DRINK_RECIPES: Recipe[] = [
     foodType: 'Cake',
     dietary: ['Vegetarian'],
     keywords: ['red velvet cake', 'velvet cake', 'cakes', 'party cake', 'cream cheese frosting'],
-    categories: ['cakes-baking', 'festive', 'vegetarian'],
+    categories: ['cakes-baking', 'vegetarian'],
     ingredients: [
       {amount: 240, unit: 'g', item: 'all-purpose flour'},
       {amount: 2, unit: 'tbsp', item: 'unsweetened cocoa powder'},
@@ -106,7 +106,7 @@ export const BAKERY_AND_DRINK_RECIPES: Recipe[] = [
     foodType: 'Cake',
     dietary: ['Vegetarian'],
     keywords: ['black forest cake', 'chocolate cherry cake', 'cakes', 'chocolate cake', 'festive'],
-    categories: ['cakes-baking', 'festive', 'vegetarian'],
+    categories: ['cakes-baking', 'vegetarian'],
     ingredients: [
       {amount: 200, unit: 'g', item: 'all-purpose flour'},
       {amount: 65, unit: 'g', item: 'unsweetened cocoa powder'},
@@ -148,7 +148,7 @@ export const BAKERY_AND_DRINK_RECIPES: Recipe[] = [
     foodType: 'Cupcake',
     dietary: ['Vegetarian'],
     keywords: ['chocolate cupcakes', 'cupcakes', 'pink frosting', 'berry cupcakes', 'muffins'],
-    categories: ['cupcakes-muffins', 'cakes-baking', 'kids-friendly', 'festive', 'vegetarian'],
+    categories: ['cupcakes-muffins', 'cakes-baking', 'kids-friendly', 'vegetarian'],
     trending: true,
     ingredients: [
       {amount: 140, unit: 'g', item: 'all-purpose flour'},
@@ -231,7 +231,7 @@ export const BAKERY_AND_DRINK_RECIPES: Recipe[] = [
     foodType: 'Muffin',
     dietary: ['Vegetarian'],
     keywords: ['blueberry muffins', 'muffins', 'cupcakes', 'breakfast muffins', 'berries'],
-    categories: ['cupcakes-muffins', 'breakfast', 'snacks', 'kids-friendly', 'vegetarian'],
+    categories: ['cupcakes-muffins', 'breakfast', 'kids-friendly', 'vegetarian'],
     ingredients: [
       {amount: 220, unit: 'g', item: 'all-purpose flour'},
       {amount: 140, unit: 'g', item: 'sugar'},
@@ -271,7 +271,7 @@ export const BAKERY_AND_DRINK_RECIPES: Recipe[] = [
     foodType: 'Muffin',
     dietary: ['Vegetarian'],
     keywords: ['banana muffins', 'muffins', 'cinnamon muffins', 'healthy snack', 'cupcakes'],
-    categories: ['cupcakes-muffins', 'breakfast', 'snacks', 'kids-friendly', 'vegetarian'],
+    categories: ['cupcakes-muffins', 'breakfast', 'kids-friendly', 'vegetarian'],
     ingredients: [
       {amount: 3, unit: 'medium', item: 'very ripe bananas', note: 'mashed'},
       {amount: 210, unit: 'g', item: 'flour or half whole-wheat'},
@@ -313,7 +313,7 @@ export const BAKERY_AND_DRINK_RECIPES: Recipe[] = [
     foodType: 'Dessert Bar',
     dietary: ['Vegetarian'],
     keywords: ['lemon bars', 'lemon dessert bars', 'dessert bars', 'brownies', 'citrus dessert'],
-    categories: ['brownies-bars', 'festive', 'vegetarian'],
+    categories: ['brownies-bars', 'vegetarian'],
     ingredients: [
       {amount: 150, unit: 'g', item: 'all-purpose flour'},
       {amount: 100, unit: 'g', item: 'melted butter'},
@@ -352,7 +352,7 @@ export const BAKERY_AND_DRINK_RECIPES: Recipe[] = [
     foodType: 'Dessert Bar',
     dietary: ['Vegetarian'],
     keywords: ['chocolate caramel bars', 'caramel bars', 'dessert bars', 'brownies', 'shortbread'],
-    categories: ['brownies-bars', 'cookies', 'festive', 'vegetarian'],
+    categories: ['brownies-bars', 'cookies', 'vegetarian'],
     ingredients: [
       {amount: 160, unit: 'g', item: 'all-purpose flour'},
       {amount: 110, unit: 'g', item: 'unsalted butter', note: 'for shortbread'},
@@ -392,7 +392,7 @@ export const BAKERY_AND_DRINK_RECIPES: Recipe[] = [
     foodType: 'Cheesecake',
     dietary: ['Vegetarian'],
     keywords: ['strawberry cheesecake', 'cheesecake', 'berry cheesecake', 'baked cheesecake'],
-    categories: ['cheesecakes', 'cakes-baking', 'festive', 'vegetarian'],
+    categories: ['cheesecakes', 'cakes-baking', 'vegetarian'],
     trending: true,
     ingredients: [
       {amount: 500, unit: 'g', item: 'full-fat cream cheese', note: 'room temperature'},
@@ -432,7 +432,7 @@ export const BAKERY_AND_DRINK_RECIPES: Recipe[] = [
     foodType: 'Cheesecake',
     dietary: ['Vegetarian'],
     keywords: ['blueberry cheesecake', 'cheesecake', 'berry cheesecake', 'baked cheesecake'],
-    categories: ['cheesecakes', 'festive', 'vegetarian'],
+    categories: ['cheesecakes', 'vegetarian'],
     ingredients: [
       {amount: 500, unit: 'g', item: 'cream cheese', note: 'softened'},
       {amount: 180, unit: 'g', item: 'fresh or frozen blueberries'},
@@ -551,7 +551,7 @@ export const BAKERY_AND_DRINK_RECIPES: Recipe[] = [
     foodType: 'Bread',
     dietary: ['Vegetarian'],
     keywords: ['garlic bread', 'bread', 'herb bread', 'italian bread', 'baking'],
-    categories: ['bread-baking', 'italian', 'snacks', 'quick-meals', 'vegetarian'],
+    categories: ['bread-baking', 'italian', 'quick-meals', 'vegetarian'],
     ingredients: [
       {amount: 1, unit: 'medium', item: 'crusty baguette or sourdough loaf'},
       {amount: 85, unit: 'g', item: 'softened unsalted butter'},
@@ -589,7 +589,7 @@ export const BAKERY_AND_DRINK_RECIPES: Recipe[] = [
     foodType: 'Pastry',
     dietary: ['Vegetarian'],
     keywords: ['croissants', 'butter croissants', 'bread', 'pastry', 'baking'],
-    categories: ['bread-baking', 'breakfast', 'festive', 'vegetarian'],
+    categories: ['bread-baking', 'breakfast', 'vegetarian'],
     ingredients: [
       {amount: 320, unit: 'g', item: 'bread or strong flour'},
       {amount: 190, unit: 'g', item: 'cold unsalted butter', note: 'for laminating'},
@@ -781,7 +781,7 @@ export const BAKERY_AND_DRINK_RECIPES: Recipe[] = [
     foodType: 'No-Bake Dessert',
     dietary: ['Vegetarian'],
     keywords: ['mango dessert cups', 'no bake', 'mango cups', 'chilled dessert'],
-    categories: ['no-bake', 'quick-meals', 'festive', 'vegetarian'],
+    categories: ['no-bake', 'quick-meals', 'vegetarian'],
     ingredients: [
       {amount: 2, unit: 'medium', item: 'ripe sweet mangoes', note: 'pureed + diced'},
       {amount: 200, unit: 'ml', item: 'cold whipping cream'},
@@ -1009,7 +1009,7 @@ export const BAKERY_AND_DRINK_RECIPES: Recipe[] = [
     foodType: 'Mocktail',
     dietary: ['Vegan', 'Vegetarian', 'Gluten-Free'],
     keywords: ['virgin mojito', 'mojito', 'mocktail', 'party drinks', 'mint cooler', 'summer drink'],
-    categories: ['mocktails-party-drinks', 'smoothies-juices', 'festive', 'quick-meals', 'vegan', 'vegetarian', 'gluten-free'],
+    categories: ['mocktails-party-drinks', 'smoothies-juices', 'quick-meals', 'vegan', 'vegetarian', 'gluten-free'],
     trending: true,
     ingredients: [
       {amount: 2, unit: 'medium', item: 'fresh limes', note: 'cut into wedges'},
@@ -1048,7 +1048,7 @@ export const BAKERY_AND_DRINK_RECIPES: Recipe[] = [
     foodType: 'Mocktail',
     dietary: ['Vegan', 'Vegetarian', 'Gluten-Free'],
     keywords: ['blue lagoon mocktail', 'blue lagoon', 'mocktail', 'party drinks', 'lemonade'],
-    categories: ['mocktails-party-drinks', 'smoothies-juices', 'festive', 'quick-meals', 'vegan', 'vegetarian', 'gluten-free'],
+    categories: ['mocktails-party-drinks', 'smoothies-juices', 'quick-meals', 'vegan', 'vegetarian', 'gluten-free'],
     ingredients: [
       {amount: 40, unit: 'ml', item: 'non-alcoholic blue curacao syrup'},
       {amount: 30, unit: 'ml', item: 'fresh lemon juice'},
@@ -1085,7 +1085,7 @@ export const BAKERY_AND_DRINK_RECIPES: Recipe[] = [
     foodType: 'Mocktail',
     dietary: ['Vegan', 'Vegetarian', 'Gluten-Free'],
     keywords: ['strawberry mocktail', 'pink mocktail', 'berry mocktail', 'mocktail', 'party drinks'],
-    categories: ['mocktails-party-drinks', 'smoothies-juices', 'festive', 'quick-meals', 'vegan', 'vegetarian', 'gluten-free'],
+    categories: ['mocktails-party-drinks', 'smoothies-juices', 'quick-meals', 'vegan', 'vegetarian', 'gluten-free'],
     ingredients: [
       {amount: 140, unit: 'g', item: 'fresh strawberries & raspberries'},
       {amount: 2, unit: 'tbsp', item: 'fresh lime juice'},
@@ -1122,7 +1122,7 @@ export const BAKERY_AND_DRINK_RECIPES: Recipe[] = [
     foodType: 'Mocktail',
     dietary: ['Vegan', 'Vegetarian', 'Gluten-Free'],
     keywords: ['tropical sunrise mocktail', 'sunrise mocktail', 'mocktail', 'party drinks', 'orange mocktail'],
-    categories: ['mocktails-party-drinks', 'smoothies-juices', 'festive', 'quick-meals', 'vegan', 'vegetarian', 'gluten-free'],
+    categories: ['mocktails-party-drinks', 'smoothies-juices', 'quick-meals', 'vegan', 'vegetarian', 'gluten-free'],
     ingredients: [
       {amount: 240, unit: 'ml', item: 'chilled fresh orange juice'},
       {amount: 120, unit: 'ml', item: 'chilled pineapple juice'},

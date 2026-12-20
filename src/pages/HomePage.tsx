@@ -73,7 +73,7 @@ const QUICK_NAV_ITEMS = [
   },
   {
     label: 'Snacks',
-    to: '/categories/snacks',
+    to: '/categories/street-food',
     svg: (
       <svg viewBox="0 0 56 56" className="w-11 h-11 sm:w-12 sm:h-12" fill="none" aria-hidden="true">
         <rect x="17" y="12" width="4.5" height="19" rx="2" transform="rotate(-12 17 12)" fill="#FBBF24" />

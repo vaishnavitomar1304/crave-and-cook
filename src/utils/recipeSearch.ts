@@ -253,7 +253,7 @@ export function getCategoryQuickFilters(categorySlug: string): CategoryQuickFilt
       {
         id: 'high-protein-breakfast',
         label: 'High Protein Breakfast',
-        match: (r) => r.dietary.includes('High Protein') || r.nutrition.proteinG >= 12 || r.categories.includes('high-protein'),
+        match: (r) => r.dietary.includes('High Protein') || r.nutrition.proteinG >= 12,
       },
     ],
     lunch: [
@@ -300,28 +300,6 @@ export function getCategoryQuickFilters(categorySlug: string): CategoryQuickFilt
         match: (r) => r.dietary.includes('High Protein') || r.nutrition.proteinG >= 16,
       },
     ],
-    snacks: [
-      {
-        id: 'indian-snacks',
-        label: 'Indian Snacks',
-        match: (r) => r.cuisine.toLowerCase().includes('indian') || r.categories.includes('indian'),
-      },
-      {
-        id: 'healthy-snacks',
-        label: 'Healthy Snacks',
-        match: (r) => r.categories.includes('healthy') || r.dietary.includes('High Protein') || r.nutrition.calories <= 220,
-      },
-      {
-        id: 'quick-snacks',
-        label: 'Quick Snacks',
-        match: (r) => r.prepMinutes + r.cookMinutes <= 25,
-      },
-      {
-        id: 'baked-snacks',
-        label: 'Baked Snacks',
-        match: (r) => r.categories.includes('cakes-baking') || recipeMatchesKeywords(r, ['roasted', 'baked', 'cookies', 'brownies']),
-      },
-    ],
     'smoothies-juices': [
       {
         id: 'smoothies',
@@ -358,7 +336,7 @@ export function getCategoryQuickFilters(categorySlug: string): CategoryQuickFilt
       {
         id: 'festive-cake',
         label: 'Celebration Cakes',
-        match: (r) => r.categories.includes('festive'),
+        match: (r) => recipeMatchesKeywords(r, ['layer cake', 'red velvet', 'black forest', 'fudge', 'celebration']),
       },
       {
         id: 'easy-cake',
@@ -546,23 +524,6 @@ export function getCategoryQuickFilters(categorySlug: string): CategoryQuickFilt
         id: 'soup-chicken',
         label: 'Chicken Soup',
         match: (r) => r.categories.includes('soup'),
-      },
-    ],
-    'ground-beef': [
-      {
-        id: 'meatballs',
-        label: 'Meatballs',
-        match: (r) => recipeMatchesKeywords(r, ['meatball']),
-      },
-      {
-        id: 'tacos',
-        label: 'Tacos',
-        match: (r) => recipeMatchesKeywords(r, ['taco']),
-      },
-      {
-        id: 'one-pan-beef',
-        label: 'Skillet & Baked',
-        match: (r) => recipeMatchesKeywords(r, ['skillet', 'stuffed pepper', 'baked']),
       },
     ],
   };
