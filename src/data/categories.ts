@@ -345,6 +345,21 @@ export const CATEGORIES: CategoryItem[] = [
     relatedSlugs: ['quick-meals', 'casserole', 'pizza', 'healthy'],
   },
   {
+    slug: 'crockpot',
+    name: 'Crockpot Recipes',
+    shortDesc: 'Slow-simmered stews, tender pot roasts, hearty soups, and effortless hands-off dinners.',
+    intro:
+      'Let gentle, steady heat do the work. Explore comforting slow-cooker meals—rich stews, tender vegetables, savoury broths, and easy set-and-forget family dinners.',
+    seoTitle: 'Crockpot Recipes — Slow-Cooked Stews, Soups & Effortless Dinners',
+    metaDescription:
+      'Discover comforting Crockpot Recipes on CRAVE & COOK crafted for simple prep, rich slow-simmered flavour, and hands-off weeknight dinners.',
+    image: '/assets/aistudio/IMG_20261220_231136_866_c2520971.jpg',
+    trimBorder: true,
+    iconKey: 'soup',
+    featuredOnHome: true,
+    relatedSlugs: ['soup', 'casserole', 'air-fryer', 'dinner'],
+  },
+  {
     slug: 'soup',
     name: 'Soup Recipes',
     shortDesc: 'Creamy tomato basil, classic mushroom, comforting chicken noodle, and sweet corn soup.',
