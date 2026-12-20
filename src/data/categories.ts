@@ -302,6 +302,21 @@ export const CATEGORIES: CategoryItem[] = [
     relatedSlugs: ['italian', 'bread-baking', 'dinner', 'casserole'],
   },
   {
+    slug: 'pasta',
+    name: 'Pasta Recipe',
+    shortDesc: 'Silky tomato penne, creamy herb sauces, roasted garlic tagliatelle, and comforting pasta bowls.',
+    intro:
+      'Explore approachable pasta dishes built on properly salted boiling water, glossy emulsified sauces, ripe cherry tomatoes, fresh basil, and crisp grated cheese.',
+    seoTitle: 'Pasta Recipe — Creamy Sauces, Tomato Penne & Weeknight Pasta Bowls',
+    metaDescription:
+      'Discover delicious Pasta Recipe ideas on CRAVE & COOK with clear boiling times, silky sauce tips, and serving scalers.',
+    image: '/assets/aistudio/IMG_20261220_230002_577_c627f2e2.jpg',
+    trimBorder: true,
+    iconKey: 'utensils',
+    featuredOnHome: true,
+    relatedSlugs: ['italian', 'pizza', 'dinner', 'casserole'],
+  },
+  {
     slug: 'casserole',
     name: 'Casserole Recipe',
     shortDesc: 'Bubbling cheesy bakes, tender roasted vegetables, pasta gratins, and comforting one-dish dinners.',
