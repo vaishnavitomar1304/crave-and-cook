@@ -5,7 +5,7 @@ import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
 
-export const SITE_URL = 'https://craveandcook.online';
+export const SITE_URL = 'https://www.craveandcook.online';
 export const MAX_URLS_PER_SITEMAP = 50000;
 
 export interface SitemapImage {

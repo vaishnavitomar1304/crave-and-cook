@@ -20,5 +20,5 @@ fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), sitemapXml, 'utf-8');
 fs.writeFileSync(path.join(publicDir, 'robots.txt'), robotsTxt, 'utf-8');
 
 console.log(
-  `Generated public/sitemap.xml (${entries.length} URLs) and public/robots.txt for https://craveandcook.online`,
+  `Generated public/sitemap.xml (${entries.length} URLs) and public/robots.txt for https://www.craveandcook.online`,
 );

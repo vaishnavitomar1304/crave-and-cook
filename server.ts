@@ -58,13 +58,15 @@ async function startServer() {
     res.status(200);
     res.setHeader('Content-Type', 'application/xml; charset=utf-8');
     res.setHeader('Cache-Control', 'public, max-age=0, must-revalidate');
+    res.setHeader('X-Content-Type-Options', 'nosniff');
     res.send(generateSitemapXml());
   });
 
   app.get('/robots.txt', (_req, res) => {
     res.status(200);
     res.setHeader('Content-Type', 'text/plain; charset=utf-8');
-    res.setHeader('Cache-Control', 'public, max-age=3600');
+    res.setHeader('Cache-Control', 'public, max-age=300, must-revalidate');
+    res.setHeader('X-Content-Type-Options', 'nosniff');
     res.send(generateRobotsTxt());
   });
 
@@ -174,6 +176,14 @@ export class ErrorOverlay extends HTMLElement {}
     app.get('*', (req, res) => {
       if (req.path.startsWith('/api/')) {
         res.status(404).json({error: 'Not found'});
+        return;
+      }
+      if (
+        req.path.startsWith('/assets/') ||
+        req.path.startsWith('/src/assets/') ||
+        /\.(xml|txt|json|ico|svg|png|jpg|jpeg|webp|css|js|map)$/i.test(req.path)
+      ) {
+        res.status(404).type('text/plain').send('Not found');
         return;
       }
       res.sendFile(path.join(distDir, 'index.html'));

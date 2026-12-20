@@ -40,7 +40,7 @@ export function SeoHead({
     setMeta('meta[name="twitter:description"]', 'name', 'twitter:description', description);
 
     const origin = window.location.hostname.endsWith('craveandcook.online')
-      ? 'https://craveandcook.online'
+      ? 'https://www.craveandcook.online'
       : window.location.origin;
     const rawPath = canonicalPath ?? window.location.pathname;
     const normalizedPath = rawPath === '/' ? '/' : rawPath.replace(/\/+$/, '');

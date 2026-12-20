@@ -1,4 +1,5 @@
 {
+  "trailingSlash": false,
   "headers": [
     {
       "source": "/sitemap.xml",
@@ -10,6 +11,10 @@
         {
           "key": "Cache-Control",
           "value": "public, max-age=0, must-revalidate"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
         }
       ]
     },
@@ -22,14 +27,18 @@
         },
         {
           "key": "Cache-Control",
-          "value": "public, max-age=3600"
+          "value": "public, max-age=300, s-maxage=300, must-revalidate"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
         }
       ]
     }
   ],
   "rewrites": [
     {
-      "source": "/((?!api/|sitemap\\.xml$|robots\\.txt$|favicon\\.svg$|assets/|src/assets/).*)",
+      "source": "/((?!api/|sitemap\\.xml$|robots\\.txt$|ads\\.txt$|app-ads\\.txt$|favicon\\.svg$|favicon\\.ico$|apple-touch-icon\\.png$|manifest\\.webmanifest$|manifest\\.json$|browserconfig\\.xml$|google[a-z0-9]+\\.html$|assets/|src/assets/).*)",
       "destination": "/index.html"
     }
   ]
