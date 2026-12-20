@@ -2,6 +2,7 @@ import {Link, useParams} from 'react-router-dom';
 import {SeoHead} from '../components/SeoHead';
 import {Breadcrumbs} from '../components/Breadcrumbs';
 import {FoodImage} from '../components/FoodImage';
+import {AdsterraBanner} from '../components/AdsterraBanner';
 import {ARTICLES} from '../data/articles';
 
 export function ArticleDetailPage() {
@@ -273,6 +274,9 @@ export function ArticleDetailPage() {
         </section>
       )}
 
+      {/* Mid-article Adsterra 300x250 placement (after intro and main article sections) */}
+      <AdsterraBanner unit="300x250" placementKey={article.slug} className="my-10" />
+
       {/* Practical Tips */}
       <section className="rounded-2xl bg-[#D9BEDF]/18 dark:bg-[#260E2E] border border-[#76127F]/15 dark:border-[#5E286D]/15 p-6 mb-10">
         <h2 className="font-display text-2xl font-semibold mb-3">Practical Kitchen Tips</h2>
@@ -299,6 +303,9 @@ export function ArticleDetailPage() {
           ))}
         </div>
       </section>
+
+      {/* Lower-article Adsterra 320x50 placement (near bottom of article) */}
+      <AdsterraBanner unit="320x50" placementKey={article.slug} className="mt-8 mb-2" />
     </article>
   );
 }

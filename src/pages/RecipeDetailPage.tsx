@@ -14,6 +14,7 @@ import {SeoHead} from '../components/SeoHead';
 import {Breadcrumbs} from '../components/Breadcrumbs';
 import {FoodImage} from '../components/FoodImage';
 import {RecipeCard} from '../components/RecipeCard';
+import {AdsterraBanner} from '../components/AdsterraBanner';
 import {RECIPES} from '../data/recipes';
 import {CATEGORIES} from '../data/categories';
 import {useFavourites} from '../context/FavouritesContext';
@@ -427,6 +428,9 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
             </ol>
           </div>
 
+          {/* Mid-article Adsterra 300x250 placement (after instructions) */}
+          <AdsterraBanner unit="300x250" placementKey={recipe.slug} className="my-2" />
+
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
             <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/15 dark:border-[#5E286D]/15 p-5">
               <h3 className="font-display text-lg font-semibold mb-3">Cooking Tips</h3>
@@ -482,6 +486,9 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
           )}
         </section>
       </div>
+
+      {/* Lower-article Adsterra 320x50 placement (before related recipes) */}
+      <AdsterraBanner unit="320x50" placementKey={recipe.slug} className="my-10" />
 
       {/* Related Recipes */}
       {relatedRecipes.length > 0 && (
