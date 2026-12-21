@@ -53,10 +53,10 @@ async function startServer() {
     const rawHost = (req.headers.host || '').split(':')[0].toLowerCase();
     const forwardedProto = String(req.headers['x-forwarded-proto'] || '').split(',')[0].trim().toLowerCase();
     if (
-      rawHost === 'www.craveandcook.online' ||
-      (rawHost === 'craveandcook.online' && forwardedProto === 'http')
+      rawHost === 'craveandcook.online' ||
+      (rawHost === 'www.craveandcook.online' && forwardedProto === 'http')
     ) {
-      res.redirect(301, `https://craveandcook.online${req.originalUrl}`);
+      res.redirect(301, `https://www.craveandcook.online${req.originalUrl}`);
       return;
     }
     next();

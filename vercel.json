@@ -2,11 +2,22 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "craveandcook.online"
+        }
+      ],
+      "destination": "https://www.craveandcook.online/$1",
+      "statusCode": 301
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.craveandcook.online"
         },
         {
           "type": "header",
@@ -14,7 +25,7 @@
           "value": "http"
         }
       ],
-      "destination": "https://craveandcook.online/:path*",
+      "destination": "https://www.craveandcook.online/$1",
       "statusCode": 301
     }
   ],

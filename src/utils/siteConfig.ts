@@ -1,4 +1,4 @@
-export const SITE_URL = 'https://craveandcook.online';
+export const SITE_URL = 'https://www.craveandcook.online';
 
 export function normalizeRoutePath(routePath: string): string {
   const withoutQueryOrHash = routePath.split('?')[0].split('#')[0].trim();
