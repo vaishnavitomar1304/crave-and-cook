@@ -3,6 +3,7 @@ import {SeoHead} from '../components/SeoHead';
 import {Breadcrumbs} from '../components/Breadcrumbs';
 import {FoodImage} from '../components/FoodImage';
 import {COOKING_GUIDES} from '../data/guides';
+import {toAbsoluteImageUrl, toCanonicalUrl} from '../utils/siteConfig';
 
 export function GuideDetailPage() {
   const {slug} = useParams();
@@ -11,7 +12,7 @@ export function GuideDetailPage() {
   if (!guide) {
     return (
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-20 text-center">
-        <SeoHead title="Guide Not Found" description="Requested cooking guide was not found." />
+        <SeoHead title="Guide Not Found" description="Requested cooking guide was not found." noIndex />
         <h1 className="font-display text-3xl font-semibold mb-3">Guide Not Found</h1>
         <Link
           to="/guides"
@@ -25,11 +26,16 @@ export function GuideDetailPage() {
 
   const related = COOKING_GUIDES.filter((g) => guide.relatedSlugs.includes(g.slug));
 
-  const howToSchema = {
+  const guideUrl = toCanonicalUrl(`/guides/${guide.slug}`);
+  const guideImageUrl = toAbsoluteImageUrl(guide.image);
+
+  const howToSchema: Record<string, unknown> = {
     '@context': 'https://schema.org',
     '@type': 'HowTo',
+    url: guideUrl,
     name: guide.title,
     description: guide.metaDescription,
+    ...(guideImageUrl ? {image: [guideImageUrl]} : {}),
     step: guide.steps.map((s, i) => ({
       '@type': 'HowToStep',
       position: i + 1,

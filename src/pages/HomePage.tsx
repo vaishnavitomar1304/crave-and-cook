@@ -20,6 +20,7 @@ import {RECIPES} from '../data/recipes';
 import {CALCULATORS} from '../data/calculators';
 import {COOKING_GUIDES} from '../data/guides';
 import {ARTICLES} from '../data/articles';
+import {SITE_URL} from '../utils/siteConfig';
 
 const QUICK_NAV_ITEMS = [
   {
@@ -131,6 +132,7 @@ export function HomePage() {
           '@context': 'https://schema.org',
           '@type': 'WebSite',
           name: 'CRAVE & COOK',
+          url: `${SITE_URL}/`,
           description: 'Discover Flavours. Create Cravings.',
         }}
       />

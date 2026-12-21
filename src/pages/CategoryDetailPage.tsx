@@ -19,6 +19,7 @@ export function CategoryDetailPage({overrideSlug}: {overrideSlug?: string}) {
         <SeoHead
           title="Category Not Found"
           description="The requested recipe category could not be found."
+          noIndex
         />
         <h1 className="font-display text-3xl font-extrabold text-[#241426] dark:text-[#FDF4FA] mb-3">
           Category Not Found
@@ -44,7 +45,7 @@ export function CategoryDetailPage({overrideSlug}: {overrideSlug?: string}) {
       <SeoHead
         title={category.seoTitle}
         description={category.metaDescription}
-        canonicalPath={`/categories/${category.slug}`}
+        canonicalPath={`/recipes/category/${category.slug}`}
       />
 
       <Breadcrumbs

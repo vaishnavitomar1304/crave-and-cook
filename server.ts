@@ -48,6 +48,35 @@ async function startServer() {
   const app = express();
   app.use(express.json());
 
+  // Canonical host/HTTPS enforcement (only applies to craveandcook.online domains)
+  app.use((req, res, next) => {
+    const rawHost = (req.headers.host || '').split(':')[0].toLowerCase();
+    const forwardedProto = String(req.headers['x-forwarded-proto'] || '').split(',')[0].trim().toLowerCase();
+    if (
+      rawHost === 'www.craveandcook.online' ||
+      (rawHost === 'craveandcook.online' && forwardedProto === 'http')
+    ) {
+      res.redirect(301, `https://craveandcook.online${req.originalUrl}`);
+      return;
+    }
+    next();
+  });
+
+  // Removed Festive Recipes category: return explicit 410 Gone
+  app.get(['/recipes/category/festive', '/recipes/category/festive/', '/categories/festive', '/categories/festive/'], (_req, res) => {
+    const distIndex = path.resolve(__dirname, 'dist', 'index.html');
+    res.status(410);
+    if (process.env.NODE_ENV === 'production' && fs.existsSync(distIndex)) {
+      res.sendFile(distIndex);
+      return;
+    }
+    res
+      .type('text/html; charset=utf-8')
+      .send(
+        '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><title>Category Removed | CRAVE &amp; COOK</title></head><body><h1>410 — Category Removed</h1><p>The Festive Recipes category has been removed from CRAVE &amp; COOK.</p><p><a href="/categories">Browse all recipe categories</a></p></body></html>',
+      );
+  });
+
   // Health endpoint
   app.get('/api/health', (_req, res) => {
     res.json({status: 'ok', brand: 'CRAVE & COOK'});

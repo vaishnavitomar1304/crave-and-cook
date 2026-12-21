@@ -4,6 +4,7 @@ import {Breadcrumbs} from '../components/Breadcrumbs';
 import {FoodImage} from '../components/FoodImage';
 import {AdsterraBanner} from '../components/AdsterraBanner';
 import {ARTICLES} from '../data/articles';
+import {toAbsoluteImageUrl, toCanonicalUrl} from '../utils/siteConfig';
 
 export function ArticleDetailPage() {
   const {slug} = useParams();
@@ -12,7 +13,7 @@ export function ArticleDetailPage() {
   if (!article) {
     return (
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-20 text-center">
-        <SeoHead title="Article Not Found" description="Requested article was not found." />
+        <SeoHead title="Article Not Found" description="Requested article was not found." noIndex />
         <h1 className="font-display text-3xl font-semibold mb-3">Article Not Found</h1>
         <Link
           to="/articles"
@@ -24,11 +25,20 @@ export function ArticleDetailPage() {
     );
   }
 
-  const articleSchema = {
+  const articleUrl = toCanonicalUrl(`/articles/${article.slug}`);
+  const articleImageUrl = toAbsoluteImageUrl(article.image);
+
+  const articleSchema: Record<string, unknown> = {
     '@context': 'https://schema.org',
     '@type': 'Article',
+    url: articleUrl,
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': articleUrl,
+    },
     headline: article.title,
     description: article.metaDescription,
+    ...(articleImageUrl ? {image: [articleImageUrl]} : {}),
     author: {
       '@type': 'Person',
       name: article.author,

@@ -14,7 +14,7 @@ export function KnowledgeDetailPage() {
   if (!topic) {
     return (
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-20 text-center">
-        <SeoHead title="Topic Not Found" description="Requested food knowledge topic was not found." />
+        <SeoHead title="Topic Not Found" description="Requested food knowledge topic was not found." noIndex />
         <h1 className="font-display text-3xl font-semibold mb-3">Topic Not Found</h1>
         <Link
           to="/knowledge"

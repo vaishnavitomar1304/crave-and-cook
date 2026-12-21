@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import {fileURLToPath} from 'url';
-import {generateRobotsTxt, generateSitemapXml, getSitemapEntries} from '../src/utils/sitemap';
+import {generateRobotsTxt, generateSitemapXml, getSitemapEntries, SITE_URL} from '../src/utils/sitemap';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -20,5 +20,5 @@ fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), sitemapXml, 'utf-8');
 fs.writeFileSync(path.join(publicDir, 'robots.txt'), robotsTxt, 'utf-8');
 
 console.log(
-  `Generated public/sitemap.xml (${entries.length} URLs) and public/robots.txt for https://www.craveandcook.online`,
+  `Generated public/sitemap.xml (${entries.length} URLs) and public/robots.txt for ${SITE_URL}`,
 );

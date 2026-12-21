@@ -1,5 +1,34 @@
 {
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.craveandcook.online"
+        }
+      ],
+      "destination": "https://craveandcook.online/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "craveandcook.online"
+        },
+        {
+          "type": "header",
+          "key": "x-forwarded-proto",
+          "value": "http"
+        }
+      ],
+      "destination": "https://craveandcook.online/:path*",
+      "statusCode": 301
+    }
+  ],
   "headers": [
     {
       "source": "/sitemap.xml",
@@ -38,7 +67,7 @@
   ],
   "rewrites": [
     {
-      "source": "/((?!api/|sitemap\\.xml$|robots\\.txt$|ads\\.txt$|app-ads\\.txt$|favicon\\.svg$|favicon\\.ico$|apple-touch-icon\\.png$|manifest\\.webmanifest$|manifest\\.json$|browserconfig\\.xml$|google[a-z0-9]+\\.html$|assets/|src/assets/).*)",
+      "source": "/((?!api/|sitemap\\.xml$|robots\\.txt$|ads\\.txt$|app-ads\\.txt$|favicon\\.svg$|favicon\\.ico$|apple-touch-icon\\.png$|manifest\\.webmanifest$|manifest\\.json$|browserconfig\\.xml$|google[a-z0-9]+\\.html$|assets/|src/assets/|recipes/category/festive/?$|categories/festive/?$).*)",
       "destination": "/index.html"
     }
   ]

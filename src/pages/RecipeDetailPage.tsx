@@ -18,6 +18,7 @@ import {AdsterraBanner} from '../components/AdsterraBanner';
 import {RECIPES} from '../data/recipes';
 import {CATEGORIES} from '../data/categories';
 import {useFavourites} from '../context/FavouritesContext';
+import {toAbsoluteImageUrl, toCanonicalUrl} from '../utils/siteConfig';
 
 function formatScaledAmount(amount: number): string {
   if (amount <= 0) return '0';
@@ -74,7 +75,7 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
   if (!recipe) {
     return (
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-20 text-center">
-        <SeoHead title="Recipe Not Found" description="Requested recipe was not found." />
+        <SeoHead title="Recipe Not Found" description="Requested recipe was not found." noIndex />
         <h1 className="font-display text-3xl font-semibold mb-3">Recipe Not Found</h1>
         <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] mb-6">
           Explore our full recipe archive to find dishes by cuisine, meal time, or dietary style.
@@ -126,12 +127,20 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
   };
 
   const primaryCategory = CATEGORIES.find((c) => c.slug === recipe.categories[0]);
+  const recipeUrl = toCanonicalUrl(`/recipes/${recipe.slug}`);
+  const recipeImageUrl = toAbsoluteImageUrl(recipe.image);
 
-  const recipeSchema = {
+  const recipeSchema: Record<string, unknown> = {
     '@context': 'https://schema.org',
     '@type': 'Recipe',
+    url: recipeUrl,
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': recipeUrl,
+    },
     name: recipe.title,
     description: recipe.summary,
+    ...(recipeImageUrl ? {image: [recipeImageUrl]} : {}),
     author: {
       '@type': 'Person',
       name: recipe.author,
@@ -143,17 +152,22 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
     recipeYield: `${recipe.servings} servings`,
     recipeCategory: primaryCategory?.name ?? 'Main Course',
     recipeCuisine: recipe.cuisine,
+    ...(recipe.keywords && recipe.keywords.length > 0
+      ? {keywords: recipe.keywords.join(', ')}
+      : {}),
     recipeIngredient: recipe.ingredients.map(
       (i) => `${formatScaledAmount(i.amount)} ${i.unit} ${i.item}${i.note ? ` (${i.note})` : ''}`,
     ),
     recipeInstructions: recipe.instructions.map((step, index) => ({
       '@type': 'HowToStep',
       position: index + 1,
+      name: `Step ${index + 1}`,
       text: step,
+      url: `${recipeUrl}#step-${index + 1}`,
     })),
     nutrition: {
       '@type': 'NutritionInformation',
-      calories: `${recipe.nutrition.calories} kcal (estimated)`,
+      calories: `${recipe.nutrition.calories} calories`,
       proteinContent: `${recipe.nutrition.proteinG} g`,
       carbohydrateContent: `${recipe.nutrition.carbsG} g`,
       fatContent: `${recipe.nutrition.fatG} g`,
@@ -415,6 +429,7 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
               {recipe.instructions.map((step, idx) => (
                 <li
                   key={idx}
+                  id={`step-${idx + 1}`}
                   className="flex gap-4 pb-5 border-b border-[#76127F]/10 dark:border-[#5E286D]/15 last:border-b-0"
                 >
                   <span className="w-8 h-8 rounded-full bg-[#F9DDF2] dark:bg-[#31123B] text-[#241426] dark:text-[#EC278F] font-mono-tabular text-sm font-semibold flex items-center justify-center shrink-0">

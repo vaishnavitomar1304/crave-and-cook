@@ -1,4 +1,5 @@
 import {useEffect} from 'react';
+import {normalizeRoutePath, SITE_URL} from '../utils/siteConfig';
 
 interface SeoHeadProps {
   title: string;
@@ -22,7 +23,11 @@ export function SeoHead({
     document.title = fullTitle;
 
     const setMeta = (selector: string, attrName: string, attrVal: string, content: string) => {
-      let el = document.querySelector(selector) as HTMLMetaElement | null;
+      const existing = document.querySelectorAll(selector);
+      let el = existing[0] as HTMLMetaElement | undefined;
+      for (let i = 1; i < existing.length; i += 1) {
+        existing[i].remove();
+      }
       if (!el) {
         el = document.createElement('meta');
         el.setAttribute(attrName, attrVal);
@@ -40,15 +45,19 @@ export function SeoHead({
     setMeta('meta[name="twitter:description"]', 'name', 'twitter:description', description);
 
     const origin = window.location.hostname.endsWith('craveandcook.online')
-      ? 'https://www.craveandcook.online'
+      ? SITE_URL
       : window.location.origin;
     const rawPath = canonicalPath ?? window.location.pathname;
-    const normalizedPath = rawPath === '/' ? '/' : rawPath.replace(/\/+$/, '');
+    const normalizedPath = normalizeRoutePath(rawPath);
     const url = `${origin}${normalizedPath}`;
 
     setMeta('meta[property="og:url"]', 'property', 'og:url', url);
 
-    let canonical = document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
+    const canonicalNodes = document.querySelectorAll('link[rel="canonical"]');
+    let canonical = canonicalNodes[0] as HTMLLinkElement | undefined;
+    for (let i = 1; i < canonicalNodes.length; i += 1) {
+      canonicalNodes[i].remove();
+    }
     if (!canonical) {
       canonical = document.createElement('link');
       canonical.setAttribute('rel', 'canonical');
