@@ -6,6 +6,7 @@ import {HomePage} from './pages/HomePage';
 import {RecipesPage} from './pages/RecipesPage';
 import {CategoriesPage} from './pages/CategoriesPage';
 import {CategoryDetailPage} from './pages/CategoryDetailPage';
+import {CakeSubcategoryPage} from './pages/CakeSubcategoryPage';
 import {RecipeDetailPage} from './pages/RecipeDetailPage';
 import {ArticlesPage} from './pages/ArticlesPage';
 import {ArticleDetailPage} from './pages/ArticleDetailPage';
@@ -55,7 +56,9 @@ export default function App() {
               <Route path="/" element={<HomePage />} />
               <Route path="/recipes" element={<RecipesPage />} />
               <Route path="/categories" element={<CategoriesPage />} />
+              <Route path="/categories/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/categories/:slug" element={<CategoryDetailPage />} />
+              <Route path="/recipes/category/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/recipes/category/:slug" element={<CategoryDetailPage />} />
               <Route path="/recipes/:slug" element={<RecipeOrCategoryResolver />} />
 

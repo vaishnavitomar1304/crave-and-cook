@@ -1,6 +1,7 @@
 import {ARTICLES} from '../data/articles';
 import {CALCULATORS} from '../data/calculators';
 import {CATEGORIES} from '../data/categories';
+import {CAKE_SUBCATEGORIES} from '../data/cakeSubcategories';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -83,6 +84,23 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: imgLoc,
               title: category.name,
               caption: category.shortDesc,
+            },
+          ]
+        : undefined,
+    });
+  }
+
+  // 2b. Cake Recipe subcategory pages (/recipes/category/cakes-baking/:subSlug)
+  for (const subcategory of CAKE_SUBCATEGORIES) {
+    const imgLoc = toAbsoluteImageUrl(subcategory.image);
+    pushEntry({
+      loc: toCanonicalUrl(`/recipes/category/cakes-baking/${subcategory.slug}`),
+      images: imgLoc
+        ? [
+            {
+              loc: imgLoc,
+              title: subcategory.name,
+              caption: subcategory.shortDesc,
             },
           ]
         : undefined,

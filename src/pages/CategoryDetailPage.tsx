@@ -4,7 +4,9 @@ import {Breadcrumbs} from '../components/Breadcrumbs';
 import {CategoryIcon} from '../components/CategoryIcon';
 import {CircularCategoryCard} from '../components/CircularCategoryCard';
 import {RecipeSearchPanel} from '../components/RecipeSearchPanel';
+import {CakeSubcategoryBrowser} from '../components/CakeSubcategoryBrowser';
 import {CATEGORIES} from '../data/categories';
+import {CAKE_SUBCATEGORIES} from '../data/cakeSubcategories';
 import {RECIPES} from '../data/recipes';
 
 export function CategoryDetailPage({overrideSlug}: {overrideSlug?: string}) {
@@ -82,7 +84,9 @@ export function CategoryDetailPage({overrideSlug}: {overrideSlug?: string}) {
             <p className="text-xs tracking-[0.18em] uppercase text-[#F9DDF2] font-bold mb-2">
               CRAVE &amp; COOK Category &middot;{' '}
               <span className="font-mono-tabular">
-                {totalCategoryCount} {totalCategoryCount === 1 ? 'recipe' : 'recipes'}
+                {category.slug === 'cakes-baking'
+                  ? `${CAKE_SUBCATEGORIES.length} subcategories`
+                  : `${totalCategoryCount} ${totalCategoryCount === 1 ? 'recipe' : 'recipes'}`}
               </span>
             </p>
             <h1 className="font-display text-3xl sm:text-5xl font-extrabold text-white mb-3">
@@ -95,8 +99,12 @@ export function CategoryDetailPage({overrideSlug}: {overrideSlug?: string}) {
         </div>
       </div>
 
-      {/* Category-Specific Search & Filters */}
-      <RecipeSearchPanel category={category} />
+      {/* Category Content: 18 circular subcategories for Cake Recipes, standard search panel for all other categories */}
+      {category.slug === 'cakes-baking' ? (
+        <CakeSubcategoryBrowser />
+      ) : (
+        <RecipeSearchPanel category={category} />
+      )}
 
       {/* Related Categories with Circular Thumbnails */}
       {related.length > 0 && (
