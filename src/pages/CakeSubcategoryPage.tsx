@@ -1,15 +1,11 @@
-import React, {useMemo, useState} from 'react';
+import React, {useState} from 'react';
 import {Link, useNavigate, useParams} from 'react-router-dom';
 import {RotateCcw, Search, SlidersHorizontal, X} from 'lucide-react';
 import {SeoHead} from '../components/SeoHead';
 import {Breadcrumbs} from '../components/Breadcrumbs';
 import {CategoryIcon} from '../components/CategoryIcon';
 import {CircularCategoryCard} from '../components/CircularCategoryCard';
-import {RecipeCard} from '../components/RecipeCard';
-import {
-  CAKE_SUBCATEGORIES,
-  getCakeSubcategoryRecipes,
-} from '../data/cakeSubcategories';
+import {CAKE_SUBCATEGORIES} from '../data/cakeSubcategories';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -25,51 +21,6 @@ export function CakeSubcategoryPage() {
   const [difficulty, setDifficulty] = useState<DifficultyFilter>('all');
   const [sortBy, setSortBy] = useState<SubRecipeSort>('default');
   const [showFilters, setShowFilters] = useState(false);
-
-  const baseRecipes = useMemo(
-    () => (subcategory ? getCakeSubcategoryRecipes(subcategory) : []),
-    [subcategory],
-  );
-
-  const filteredRecipes = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    const list = baseRecipes.filter((recipe) => {
-      if (q) {
-        const hit =
-          recipe.title.toLowerCase().includes(q) ||
-          recipe.summary.toLowerCase().includes(q) ||
-          (recipe.keywords ?? []).some((k) => k.toLowerCase().includes(q)) ||
-          recipe.ingredients.some((i) => i.item.toLowerCase().includes(q));
-        if (!hit) return false;
-      }
-      if (prepTime !== 'all') {
-        const total = recipe.prepMinutes + recipe.cookMinutes;
-        if (prepTime === '10' && total > 10) return false;
-        if (prepTime === '20' && total > 20) return false;
-        if (prepTime === '30' && total > 30) return false;
-        if (prepTime === 'over30' && total <= 30) return false;
-      }
-      if (dietary !== 'all') {
-        const target = dietary.toLowerCase();
-        if (!recipe.dietary.some((d) => d.toLowerCase() === target)) return false;
-      }
-      if (difficulty !== 'all' && recipe.difficulty !== difficulty) return false;
-      return true;
-    });
-
-    if (sortBy === 'name-asc') {
-      return [...list].sort((a, b) => a.title.localeCompare(b.title));
-    }
-    if (sortBy === 'fastest') {
-      return [...list].sort(
-        (a, b) => a.prepMinutes + a.cookMinutes - (b.prepMinutes + b.cookMinutes),
-      );
-    }
-    if (sortBy === 'calories-asc') {
-      return [...list].sort((a, b) => a.nutrition.calories - b.nutrition.calories);
-    }
-    return list;
-  }, [baseRecipes, query, prepTime, dietary, difficulty, sortBy]);
 
   if (!subcategory) {
     return (
@@ -153,10 +104,7 @@ export function CakeSubcategoryPage() {
 
           <div className="min-w-0 flex-1">
             <p className="text-xs tracking-[0.18em] uppercase text-[#F9DDF2] font-bold mb-2">
-              Cake Recipes Subcategory &middot;{' '}
-              <span className="font-mono-tabular">
-                {baseRecipes.length} {baseRecipes.length === 1 ? 'recipe' : 'recipes'}
-              </span>
+              Cake Recipes Subcategory
             </p>
             <h1 className="font-display text-3xl sm:text-5xl font-extrabold text-white mb-3">
               {subcategory.name}
@@ -278,55 +226,31 @@ export function CakeSubcategoryPage() {
         )}
       </div>
 
-      {/* Subcategory Recipes Grid */}
+      {/* Coming Soon Section (consistent across all 18 Cake subcategories) */}
       <section className="mb-12">
-        {filteredRecipes.length > 0 ? (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {filteredRecipes.map((recipe) => (
-              <RecipeCard key={recipe.slug} recipe={recipe} />
-            ))}
-          </div>
-        ) : baseRecipes.length === 0 ? (
-          <div className="rounded-[26px] border border-[#76127F]/14 bg-white/95 p-8 sm:p-10 text-center shadow-cc-card dark:border-[#5E286D] dark:bg-[#31123B]">
-            <h2 className="font-display text-2xl font-bold text-[#241426] dark:text-[#FDF4FA] mb-2">
-              More {subcategory.name} Coming Soon
-            </h2>
-            <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] max-w-xl mx-auto mb-6 leading-relaxed">
-              We have not published dedicated recipes in {subcategory.name} yet. Explore our other
-              cake subcategories or browse all CRAVE &amp; COOK baking recipes.
-            </p>
-            <div className="flex flex-wrap items-center justify-center gap-3">
-              <Link
-                to="/recipes/category/cakes-baking"
-                className="bg-cc-cta rounded-full px-6 py-2.5 text-sm font-bold text-white shadow-sm"
-              >
-                All {CAKE_SUBCATEGORIES.length} Cake Subcategories
-              </Link>
-              <Link
-                to="/recipes"
-                className="rounded-full border border-[#76127F]/25 px-6 py-2.5 text-sm font-bold text-[#76127F] hover:bg-[#F9DDF2]/40 dark:border-[#5E286D] dark:text-[#F9A8D4]"
-              >
-                Browse All Recipes
-              </Link>
-            </div>
-          </div>
-        ) : (
-          <div className="rounded-[26px] border border-[#76127F]/14 bg-white/95 p-8 sm:p-10 text-center shadow-cc-card dark:border-[#5E286D] dark:bg-[#31123B]">
-            <h2 className="font-display text-xl font-bold text-[#241426] dark:text-[#FDF4FA] mb-2">
-              No recipes match your filters
-            </h2>
-            <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] mb-5">
-              Clear your search or filters to view all {baseRecipes.length} {subcategory.name}.
-            </p>
-            <button
-              type="button"
-              onClick={resetFilters}
-              className="bg-cc-cta rounded-full px-6 py-2.5 text-sm font-bold text-white shadow-sm cursor-pointer"
+        <div className="rounded-[26px] border border-[#76127F]/14 bg-white/95 p-8 sm:p-10 text-center shadow-cc-card dark:border-[#5E286D] dark:bg-[#31123B]">
+          <h2 className="font-display text-2xl font-bold text-[#241426] dark:text-[#FDF4FA] mb-2">
+            More {subcategory.name} Coming Soon
+          </h2>
+          <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] max-w-xl mx-auto mb-6 leading-relaxed">
+            We have not published dedicated recipes in {subcategory.name} yet. Explore our other
+            cake subcategories or browse all CRAVE &amp; COOK baking recipes.
+          </p>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <Link
+              to="/recipes/category/cakes-baking"
+              className="bg-cc-cta rounded-full px-6 py-2.5 text-sm font-bold text-white shadow-sm"
             >
-              Reset Filters
-            </button>
+              All {CAKE_SUBCATEGORIES.length} Cake Subcategories
+            </Link>
+            <Link
+              to="/recipes"
+              className="rounded-full border border-[#76127F]/25 px-6 py-2.5 text-sm font-bold text-[#76127F] hover:bg-[#F9DDF2]/40 dark:border-[#5E286D] dark:text-[#F9A8D4]"
+            >
+              Browse All Recipes
+            </Link>
           </div>
-        )}
+        </div>
       </section>
 
       {/* Related Cake Subcategories */}
@@ -348,7 +272,8 @@ export function CakeSubcategoryPage() {
               <CircularCategoryCard
                 key={rel.slug}
                 category={rel}
-                recipeCount={rel.recipeSlugs.length}
+                recipeCount={0}
+                hideCount
                 onClick={() => navigate(`/recipes/category/cakes-baking/${rel.slug}`)}
                 size="sm"
                 className="h-full w-full"

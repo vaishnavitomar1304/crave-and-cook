@@ -10,7 +10,7 @@ import {
 } from '../data/cakeSubcategories';
 import {RECIPES} from '../data/recipes';
 
-type SubcategorySortOption = 'order' | 'name-asc' | 'name-desc' | 'most-recipes';
+type SubcategorySortOption = 'order' | 'name-asc' | 'name-desc';
 
 export function CakeSubcategoryBrowser() {
   const navigate = useNavigate();
@@ -20,7 +20,6 @@ export function CakeSubcategoryBrowser() {
   const [query, setQuery] = useState('');
   const [group, setGroup] = useState<CakeSubcategoryGroup>('all');
   const [sortBy, setSortBy] = useState<SubcategorySortOption>('order');
-  const [onlyWithRecipes, setOnlyWithRecipes] = useState(false);
   const [showFilters, setShowFilters] = useState(false);
   const [dropdownOpen, setDropdownOpen] = useState(false);
 
@@ -50,7 +49,6 @@ export function CakeSubcategoryBrowser() {
   const filteredSubcategories = useMemo<CakeSubcategory[]>(() => {
     const base = CAKE_SUBCATEGORIES.filter((sub) => {
       if (group !== 'all' && sub.group !== group) return false;
-      if (onlyWithRecipes && sub.recipeSlugs.length === 0) return false;
       if (!normalizedQuery) return true;
       const inName = sub.name.toLowerCase().includes(normalizedQuery);
       const inDesc = sub.shortDesc.toLowerCase().includes(normalizedQuery);
@@ -71,20 +69,15 @@ export function CakeSubcategoryBrowser() {
     if (sortBy === 'name-desc') {
       return [...base].sort((a, b) => b.name.localeCompare(a.name));
     }
-    if (sortBy === 'most-recipes') {
-      return [...base].sort((a, b) => b.recipeSlugs.length - a.recipeSlugs.length);
-    }
     return base;
-  }, [group, onlyWithRecipes, normalizedQuery, sortBy]);
+  }, [group, normalizedQuery, sortBy]);
 
-  const hasActiveFilters =
-    group !== 'all' || onlyWithRecipes || sortBy !== 'order' || Boolean(normalizedQuery);
+  const hasActiveFilters = group !== 'all' || sortBy !== 'order' || Boolean(normalizedQuery);
 
   const resetAll = () => {
     setQuery('');
     setGroup('all');
     setSortBy('order');
-    setOnlyWithRecipes(false);
     setDropdownOpen(false);
   };
 
@@ -151,8 +144,7 @@ export function CakeSubcategoryBrowser() {
                         {sub.name}
                       </p>
                       <p className="text-[11px] font-semibold text-[#76127F] dark:text-[#F9A8D4]">
-                        Cake Subcategory &middot; {sub.recipeSlugs.length}{' '}
-                        {sub.recipeSlugs.length === 1 ? 'Recipe' : 'Recipes'}
+                        Cake Subcategory
                       </p>
                     </div>
                     <ArrowRight className="h-4 w-4 shrink-0 text-[#795D7B]" />
@@ -202,7 +194,6 @@ export function CakeSubcategoryBrowser() {
               <option value="order">Sort: Featured Order</option>
               <option value="name-asc">Sort: Name A–Z</option>
               <option value="name-desc">Sort: Name Z–A</option>
-              <option value="most-recipes">Sort: Most Recipes</option>
             </select>
 
             <button
@@ -210,7 +201,7 @@ export function CakeSubcategoryBrowser() {
               onClick={() => setShowFilters((v) => !v)}
               aria-expanded={showFilters}
               className={`inline-flex items-center gap-2 rounded-full border px-4 py-3 text-xs font-bold transition-colors cursor-pointer ${
-                showFilters || group !== 'all' || onlyWithRecipes
+                showFilters || group !== 'all'
                   ? 'border-[#EC278F] bg-[#EC278F] text-white'
                   : 'border-[#76127F]/20 bg-[#FDF6FE] text-[#241426] hover:border-[#EC278F]/50 dark:border-[#5E286D] dark:bg-[#190920] dark:text-[#FDF4FA]'
               }`}
@@ -234,33 +225,21 @@ export function CakeSubcategoryBrowser() {
 
         {/* Filter Controls */}
         {showFilters && (
-          <div className="mt-4 pt-4 border-t border-[#76127F]/12 dark:border-[#5E286D] flex flex-wrap items-center justify-between gap-3">
-            <div className="flex flex-wrap items-center gap-2">
-              {CAKE_SUBCATEGORY_GROUPS.map((g) => (
-                <button
-                  key={g.id}
-                  type="button"
-                  onClick={() => setGroup(g.id)}
-                  className={`rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
-                    group === g.id
-                      ? 'bg-[#76127F] text-white dark:bg-[#EC278F]'
-                      : 'border border-[#76127F]/20 bg-[#FDF6FE] text-[#241426] hover:border-[#EC278F]/45 dark:border-[#5E286D] dark:bg-[#190920] dark:text-[#FDF4FA]'
-                  }`}
-                >
-                  {g.label}
-                </button>
-              ))}
-            </div>
-
-            <label className="inline-flex items-center gap-2 text-xs font-semibold text-[#241426] dark:text-[#FDF4FA] cursor-pointer select-none">
-              <input
-                type="checkbox"
-                checked={onlyWithRecipes}
-                onChange={(e) => setOnlyWithRecipes(e.target.checked)}
-                className="h-4 w-4 rounded accent-[#EC278F]"
-              />
-              Only show subcategories with recipes
-            </label>
+          <div className="mt-4 pt-4 border-t border-[#76127F]/12 dark:border-[#5E286D] flex flex-wrap items-center gap-2">
+            {CAKE_SUBCATEGORY_GROUPS.map((g) => (
+              <button
+                key={g.id}
+                type="button"
+                onClick={() => setGroup(g.id)}
+                className={`rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
+                  group === g.id
+                    ? 'bg-[#76127F] text-white dark:bg-[#EC278F]'
+                    : 'border border-[#76127F]/20 bg-[#FDF6FE] text-[#241426] hover:border-[#EC278F]/45 dark:border-[#5E286D] dark:bg-[#190920] dark:text-[#FDF4FA]'
+                }`}
+              >
+                {g.label}
+              </button>
+            ))}
           </div>
         )}
       </div>
@@ -288,7 +267,8 @@ export function CakeSubcategoryBrowser() {
             <CircularCategoryCard
               key={sub.slug}
               category={sub}
-              recipeCount={sub.recipeSlugs.length}
+              recipeCount={0}
+              hideCount
               onClick={() => navigate(`/recipes/category/cakes-baking/${sub.slug}`)}
               size="md"
               className="h-full w-full"

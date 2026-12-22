@@ -9,6 +9,7 @@ interface CircularCategoryCardProps {
   size?: 'sm' | 'md' | 'lg';
   active?: boolean;
   showDescription?: boolean;
+  hideCount?: boolean;
   className?: string;
 }
 
@@ -19,6 +20,7 @@ export const CircularCategoryCard: React.FC<CircularCategoryCardProps> = ({
   size = 'md',
   active = false,
   showDescription = false,
+  hideCount = false,
   className = '',
 }) => {
   const imageSizeClass =
@@ -73,9 +75,11 @@ export const CircularCategoryCard: React.FC<CircularCategoryCardProps> = ({
         {category.name}
       </h3>
 
-      <p className="mt-1 text-[11px] font-semibold text-[#76127F] dark:text-[#F9A8D4]">
-        {countLabel}
-      </p>
+      {!hideCount && (
+        <p className="mt-1 text-[11px] font-semibold text-[#76127F] dark:text-[#F9A8D4]">
+          {countLabel}
+        </p>
+      )}
 
       {showDescription && (
         <p className="mt-2 line-clamp-2 text-xs leading-relaxed text-[#795D7B] dark:text-[#D9BEDF]">
