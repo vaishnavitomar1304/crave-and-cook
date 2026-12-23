@@ -5,8 +5,14 @@ export const TRIPLE_CAKE_PATH =
 export const TRIPLE_CAKE_IMAGES = {
   hero: '/src/assets/images/triple_choc_hero_1798046269846.jpg',
   ingredients: '/src/assets/images/triple_choc_ingredients_1798046269837.jpg',
+  dryMix: '/src/assets/images/triple_step_dry_mix_1798046929213.jpg',
+  darkCoffee: '/src/assets/images/triple_step_dark_coffee_1798046929822.jpg',
   batterPans: '/src/assets/images/triple_choc_batter_pans_1798046275710.jpg',
+  bakeCheck: '/src/assets/images/triple_step_bake_check_1798046928496.jpg',
+  coolingRack: '/src/assets/images/triple_step_cooling_rack_1798046925833.jpg',
   milkFrosting: '/src/assets/images/triple_choc_milk_frosting_1798046270860.jpg',
+  whiteGanachePrep: '/src/assets/images/triple_step_white_ganache_prep_1798046930965.jpg',
+  stackMilkFrost: '/src/assets/images/triple_step_stack_milk_frost_1798046930071.jpg',
   whiteGanachePour: '/src/assets/images/triple_choc_white_ganache_pour_1798046275178.jpg',
   sliceServe: '/src/assets/images/triple_choc_slice_serve_1798046270512.jpg',
 } as const;
@@ -470,6 +476,10 @@ export const TRIPLE_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'In a large mixing bowl, sift together the all-purpose flour (280 g), Dutch-process cocoa powder (80 g), baking powder (2 tsp), and baking soda (1½ tsp). Whisk in granulated white sugar (250 g), packed light brown sugar (100 g), and fine sea salt (1 tsp) until uniform and lump-free.',
     durationHint: '3 min',
+    image: TRIPLE_CAKE_IMAGES.dryMix,
+    imageAlt:
+      'Whisking sifted all-purpose flour, Dutch-process cocoa powder, white sugar, and light brown sugar in a large clear glass bowl beside a cocoa-dusted fine-mesh sieve on white marble',
+    imageCaption: 'Sifting and whisking flour, cocoa powder, sugars, and leaveners until uniform.',
   },
   {
     stepNumber: 3,
@@ -479,6 +489,10 @@ export const TRIPLE_CAKE_STEPS: RecipeStep[] = [
       'Pour the hot freshly brewed coffee (240 ml) over the finely chopped dark bittersweet chocolate (60 g), wait 1 minute, and stir until melted and glossy. In a separate jug, whisk room-temperature eggs, whole milk, vegetable oil, slightly cooled melted butter, and vanilla. Pour wet ingredients into dry, mix just until combined, then stream in the warm dark chocolate coffee mixture until you have a thin, silky dark batter.',
     durationHint: '5 min',
     tip: 'Using real melted dark chocolate in the coffee creates unmistakably rich bittersweet cake layers rather than simple cocoa sponge.',
+    image: TRIPLE_CAKE_IMAGES.darkCoffee,
+    imageAlt:
+      'Steaming hot brewed dark coffee poured from a dark ceramic mug over finely chopped bittersweet dark chocolate chunks inside a clear glass bowl',
+    imageCaption: 'Melting real dark chocolate directly into hot brewed coffee for deep bittersweet sponge richness.',
   },
   {
     stepNumber: 4,
@@ -499,6 +513,10 @@ export const TRIPLE_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Bake on the centre rack at 175°C (350°F) for 26–30 minutes, rotating pans halfway if your oven has hot spots. Insert a wooden toothpick into the centre of each cake: it should come out clean or with a few moist crumbs, never wet batter.',
     durationHint: '26–30 min',
+    image: TRIPLE_CAKE_IMAGES.bakeCheck,
+    imageAlt:
+      'Testing a freshly baked dark chocolate cake layer inside a parchment-lined 8-inch round dark grey pan with a wooden toothpick showing tiny moist crumbs',
+    imageCaption: 'Remove the pans as soon as a wooden toothpick comes out with a few moist crumbs and no wet batter.',
   },
   {
     stepNumber: 6,
@@ -507,6 +525,10 @@ export const TRIPLE_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Rest the pans on a cooling rack for 12–15 minutes, then run a thin knife around each edge, invert onto the wire rack, peel away the parchment circles, and cool completely (45–60 minutes) before applying milk chocolate frosting.',
     durationHint: '60 min cool',
+    image: TRIPLE_CAKE_IMAGES.coolingRack,
+    imageAlt:
+      'Three freshly baked dark chocolate 8-inch round cake layers cooling on a black wire rack with peeled parchment circles beside them on white marble',
+    imageCaption: 'Cooling all three dark chocolate cake layers completely before stacking with milk chocolate frosting.',
   },
   {
     stepNumber: 7,
@@ -528,6 +550,10 @@ export const TRIPLE_CAKE_STEPS: RecipeStep[] = [
       'Place finely chopped real white chocolate (200 g) into a clean unbranded heatproof glass jug. Warm the heavy cream (80 ml) in a small saucepan until tiny simmer bubbles ring the edges—do not boil. Pour hot cream over the white chocolate, wait 2 full minutes undisturbed, then stir slowly from the centre outward until ivory-glossy and lump-free. Cool 12–18 minutes until pourable and slightly thickened.',
     durationHint: '18 min rest',
     tip: 'White chocolate scorches easily. Always rely on warm cream (never boiling) and gentle spatula stirring to prevent grainy oiliness.',
+    image: TRIPLE_CAKE_IMAGES.whiteGanachePrep,
+    imageAlt:
+      'Warm steaming heavy cream poured from a brushed stainless saucepan over finely chopped real ivory white chocolate chunks inside a clear glass jug',
+    imageCaption: 'Steeping real cocoa-butter white chocolate in warm cream for smooth ivory drip ganache.',
   },
   {
     stepNumber: 9,
@@ -536,6 +562,10 @@ export const TRIPLE_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Place the first cooled dark chocolate layer on a white ceramic pedestal cake stand. Spread a generous even layer of creamy milk chocolate frosting across it. Stack the second dark layer, spread another generous layer, top with the third layer upside-down for a crisp flat edge, and smoothly coat the top and sides with remaining milk chocolate frosting. Chill the assembled cake 25–30 minutes so the coating firms cleanly.',
     durationHint: '35 min (incl. chill)',
+    image: TRIPLE_CAKE_IMAGES.stackMilkFrost,
+    imageAlt:
+      'Spreading thick creamy warm milk-chocolate frosting across the first cooled dark chocolate cake layer on a white ceramic pedestal stand using an offset spatula',
+    imageCaption: 'Layering creamy milk chocolate frosting onto the cooled dark chocolate sponge before chilling.',
   },
   {
     stepNumber: 10,
