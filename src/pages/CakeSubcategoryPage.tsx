@@ -21,6 +21,11 @@ import {
   FUDGE_CAKE_META,
   FUDGE_CAKE_PATH,
 } from '../data/chocolateFudgeCakeArticle';
+import {
+  TRIPLE_CAKE_IMAGES,
+  TRIPLE_CAKE_META,
+  TRIPLE_CAKE_PATH,
+} from '../data/tripleChocolateCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -75,6 +80,19 @@ export function CakeSubcategoryPage() {
 
   const chocolateArticles = isChocolateSub
     ? [
+        {
+          id: 'triple-chocolate-cake-recipe',
+          path: TRIPLE_CAKE_PATH,
+          title: TRIPLE_CAKE_META.title,
+          summary: TRIPLE_CAKE_META.shortSummary,
+          image: TRIPLE_CAKE_IMAGES.hero,
+          tags: TRIPLE_CAKE_META.tags,
+          prepMinutes: TRIPLE_CAKE_META.prepMinutes,
+          cookMinutes: TRIPLE_CAKE_META.cookMinutes,
+          baseServings: TRIPLE_CAKE_META.baseServings,
+          difficulty: 'Medium' as const,
+          calories: 801,
+        },
         {
           id: 'best-chocolate-fudge-cake',
           path: FUDGE_CAKE_PATH,

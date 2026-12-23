@@ -17,6 +17,11 @@ import {
   FUDGE_CAKE_META,
   FUDGE_CAKE_PATH,
 } from '../data/chocolateFudgeCakeArticle';
+import {
+  TRIPLE_CAKE_IMAGES,
+  TRIPLE_CAKE_META,
+  TRIPLE_CAKE_PATH,
+} from '../data/tripleChocolateCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -172,6 +177,24 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: fudgeHeroLoc,
               title: FUDGE_CAKE_META.seoTitle,
               caption: FUDGE_CAKE_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+  {
+    const tripleHeroLoc = toAbsoluteImageUrl(TRIPLE_CAKE_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(TRIPLE_CAKE_PATH),
+      lastmod: isValidIsoDate(TRIPLE_CAKE_META.lastUpdated)
+        ? TRIPLE_CAKE_META.lastUpdated
+        : undefined,
+      images: tripleHeroLoc
+        ? [
+            {
+              loc: tripleHeroLoc,
+              title: TRIPLE_CAKE_META.seoTitle,
+              caption: TRIPLE_CAKE_META.shortSummary,
             },
           ]
         : undefined,
