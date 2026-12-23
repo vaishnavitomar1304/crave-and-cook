@@ -16,6 +16,11 @@ import {
   GERMAN_CAKE_META,
   GERMAN_CAKE_PATH,
 } from '../data/germanChocolateCakeArticle';
+import {
+  FUDGE_CAKE_IMAGES,
+  FUDGE_CAKE_META,
+  FUDGE_CAKE_PATH,
+} from '../data/chocolateFudgeCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -70,6 +75,19 @@ export function CakeSubcategoryPage() {
 
   const chocolateArticles = isChocolateSub
     ? [
+        {
+          id: 'best-chocolate-fudge-cake',
+          path: FUDGE_CAKE_PATH,
+          title: FUDGE_CAKE_META.title,
+          summary: FUDGE_CAKE_META.shortSummary,
+          image: FUDGE_CAKE_IMAGES.hero,
+          tags: FUDGE_CAKE_META.tags,
+          prepMinutes: FUDGE_CAKE_META.prepMinutes,
+          cookMinutes: FUDGE_CAKE_META.cookMinutes,
+          baseServings: FUDGE_CAKE_META.baseServings,
+          difficulty: 'Medium' as const,
+          calories: 807,
+        },
         {
           id: 'german-chocolate-cake',
           path: GERMAN_CAKE_PATH,

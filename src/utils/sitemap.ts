@@ -12,6 +12,11 @@ import {
   GERMAN_CAKE_META,
   GERMAN_CAKE_PATH,
 } from '../data/germanChocolateCakeArticle';
+import {
+  FUDGE_CAKE_IMAGES,
+  FUDGE_CAKE_META,
+  FUDGE_CAKE_PATH,
+} from '../data/chocolateFudgeCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -149,6 +154,24 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: germanHeroLoc,
               title: GERMAN_CAKE_META.seoTitle,
               caption: GERMAN_CAKE_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+  {
+    const fudgeHeroLoc = toAbsoluteImageUrl(FUDGE_CAKE_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(FUDGE_CAKE_PATH),
+      lastmod: isValidIsoDate(FUDGE_CAKE_META.lastUpdated)
+        ? FUDGE_CAKE_META.lastUpdated
+        : undefined,
+      images: fudgeHeroLoc
+        ? [
+            {
+              loc: fudgeHeroLoc,
+              title: FUDGE_CAKE_META.seoTitle,
+              caption: FUDGE_CAKE_META.shortSummary,
             },
           ]
         : undefined,

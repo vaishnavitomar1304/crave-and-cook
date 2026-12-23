@@ -9,9 +9,11 @@ import {CategoryDetailPage} from './pages/CategoryDetailPage';
 import {CakeSubcategoryPage} from './pages/CakeSubcategoryPage';
 import {EgglessChocolateCakePage} from './pages/EgglessChocolateCakePage';
 import {GermanChocolateCakePage} from './pages/GermanChocolateCakePage';
+import {ChocolateFudgeCakePage} from './pages/ChocolateFudgeCakePage';
 import {RecipeDetailPage} from './pages/RecipeDetailPage';
 import {EGGLESS_CAKE_PATH} from './data/egglessChocolateCakeArticle';
 import {GERMAN_CAKE_PATH} from './data/germanChocolateCakeArticle';
+import {FUDGE_CAKE_PATH} from './data/chocolateFudgeCakeArticle';
 import {ArticlesPage} from './pages/ArticlesPage';
 import {ArticleDetailPage} from './pages/ArticleDetailPage';
 import {GuidesPage} from './pages/GuidesPage';
@@ -62,10 +64,12 @@ export default function App() {
               <Route path="/categories" element={<CategoriesPage />} />
               <Route path="/categories/cakes-baking/chocolate-cakes/easy-homemade-eggless-chocolate-cake" element={<Navigate to={EGGLESS_CAKE_PATH} replace />} />
               <Route path="/categories/cakes-baking/chocolate-cakes/german-chocolate-cake" element={<Navigate to={GERMAN_CAKE_PATH} replace />} />
+              <Route path="/categories/cakes-baking/chocolate-cakes/best-chocolate-fudge-cake" element={<Navigate to={FUDGE_CAKE_PATH} replace />} />
               <Route path="/categories/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/categories/:slug" element={<CategoryDetailPage />} />
               <Route path={EGGLESS_CAKE_PATH} element={<EgglessChocolateCakePage />} />
               <Route path={GERMAN_CAKE_PATH} element={<GermanChocolateCakePage />} />
+              <Route path={FUDGE_CAKE_PATH} element={<ChocolateFudgeCakePage />} />
               <Route path="/recipes/category/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/recipes/category/:slug" element={<CategoryDetailPage />} />
               <Route path="/recipes/:slug" element={<RecipeOrCategoryResolver />} />
