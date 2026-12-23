@@ -2,6 +2,11 @@ import {ARTICLES} from '../data/articles';
 import {CALCULATORS} from '../data/calculators';
 import {CATEGORIES} from '../data/categories';
 import {CAKE_SUBCATEGORIES} from '../data/cakeSubcategories';
+import {
+  EGGLESS_CAKE_IMAGES,
+  EGGLESS_CAKE_META,
+  EGGLESS_CAKE_PATH,
+} from '../data/egglessChocolateCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -101,6 +106,26 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: imgLoc,
               title: subcategory.name,
               caption: subcategory.shortDesc,
+            },
+          ]
+        : undefined,
+    });
+  }
+
+  // 2c. Featured Chocolate Cake subcategory article
+  {
+    const heroImgLoc = toAbsoluteImageUrl(EGGLESS_CAKE_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(EGGLESS_CAKE_PATH),
+      lastmod: isValidIsoDate(EGGLESS_CAKE_META.lastUpdated)
+        ? EGGLESS_CAKE_META.lastUpdated
+        : undefined,
+      images: heroImgLoc
+        ? [
+            {
+              loc: heroImgLoc,
+              title: EGGLESS_CAKE_META.seoTitle,
+              caption: EGGLESS_CAKE_META.shortSummary,
             },
           ]
         : undefined,

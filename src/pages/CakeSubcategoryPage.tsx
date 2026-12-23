@@ -1,11 +1,16 @@
 import React, {useState} from 'react';
 import {Link, useNavigate, useParams} from 'react-router-dom';
-import {RotateCcw, Search, SlidersHorizontal, X} from 'lucide-react';
+import {ArrowRight, Clock, RotateCcw, Search, SlidersHorizontal, Users, X} from 'lucide-react';
 import {SeoHead} from '../components/SeoHead';
 import {Breadcrumbs} from '../components/Breadcrumbs';
 import {CategoryIcon} from '../components/CategoryIcon';
 import {CircularCategoryCard} from '../components/CircularCategoryCard';
 import {CAKE_SUBCATEGORIES} from '../data/cakeSubcategories';
+import {
+  EGGLESS_CAKE_IMAGES,
+  EGGLESS_CAKE_META,
+  EGGLESS_CAKE_PATH,
+} from '../data/egglessChocolateCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -54,6 +59,18 @@ export function CakeSubcategoryPage() {
     dietary !== 'all' ||
     difficulty !== 'all' ||
     sortBy !== 'default';
+
+  const isChocolateSub = subcategory.slug === 'chocolate-cakes';
+  const normalizedQuery = query.trim().toLowerCase();
+  const matchesChocolateArticle =
+    isChocolateSub &&
+    (!normalizedQuery ||
+      EGGLESS_CAKE_META.title.toLowerCase().includes(normalizedQuery) ||
+      EGGLESS_CAKE_META.shortSummary.toLowerCase().includes(normalizedQuery) ||
+      EGGLESS_CAKE_META.tags.some((t) => t.toLowerCase().includes(normalizedQuery))) &&
+    (prepTime === 'all' || prepTime === 'over30') &&
+    (dietary === 'all' || dietary === 'Vegetarian') &&
+    (difficulty === 'all' || difficulty === 'Easy');
 
   const resetFilters = () => {
     setQuery('');
@@ -226,6 +243,77 @@ export function CakeSubcategoryPage() {
         )}
       </div>
 
+      {/* Published featured article ONLY inside Chocolate Cakes; all other 17 remain Coming Soon */}
+      {isChocolateSub && matchesChocolateArticle && (
+        <section className="mb-8" aria-label="Featured chocolate cake recipe">
+          <article className="group rounded-[28px] border border-[#76127F]/14 bg-white/95 shadow-cc-card overflow-hidden transition-all duration-300 hover:-translate-y-0.5 hover:border-[#EC278F]/40 dark:border-[#5E286D] dark:bg-[#31123B]">
+            <div className="grid grid-cols-1 md:grid-cols-12 items-stretch">
+              <Link
+                to={EGGLESS_CAKE_PATH}
+                className="md:col-span-5 relative block min-h-[220px] sm:min-h-[260px] overflow-hidden"
+              >
+                <img
+                  src={EGGLESS_CAKE_IMAGES.hero}
+                  alt={EGGLESS_CAKE_META.title}
+                  referrerPolicy="no-referrer"
+                  className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                />
+              </Link>
+
+              <div className="md:col-span-7 p-6 sm:p-8 flex flex-col justify-center">
+                <div className="flex flex-wrap items-center gap-2 mb-3">
+                  {EGGLESS_CAKE_META.tags.map((tag) => (
+                    <span
+                      key={tag}
+                      className="rounded-full bg-[#F9DDF2] px-3 py-1 text-[11px] font-bold text-[#76127F] dark:bg-[#260E2E] dark:text-[#F9A8D4]"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+
+                <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#241426] dark:text-[#FDF4FA] mb-2">
+                  <Link
+                    to={EGGLESS_CAKE_PATH}
+                    className="hover:text-[#EC278F] dark:hover:text-[#F9A8D4] transition-colors"
+                  >
+                    {EGGLESS_CAKE_META.title}
+                  </Link>
+                </h2>
+
+                <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] leading-relaxed mb-5">
+                  {EGGLESS_CAKE_META.shortSummary}
+                </p>
+
+                <div className="flex flex-wrap items-center gap-4 text-xs font-mono-tabular text-[#795D7B] dark:text-[#D9BEDF] mb-5">
+                  <span className="inline-flex items-center gap-1.5">
+                    <Clock className="h-3.5 w-3.5 text-[#EC278F]" aria-hidden="true" />
+                    Prep {EGGLESS_CAKE_META.prepMinutes}m · Bake {EGGLESS_CAKE_META.cookMinutes}m
+                  </span>
+                  <span className="inline-flex items-center gap-1.5">
+                    <Users
+                      className="h-3.5 w-3.5 text-[#76127F] dark:text-[#F9A8D4]"
+                      aria-hidden="true"
+                    />
+                    {EGGLESS_CAKE_META.baseServings} servings (scalable 1–50)
+                  </span>
+                </div>
+
+                <div>
+                  <Link
+                    to={EGGLESS_CAKE_PATH}
+                    className="bg-cc-cta inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-bold text-white shadow-sm hover:opacity-95 transition"
+                  >
+                    Read Full Recipe &amp; Calculators
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+      )}
+
       {/* Coming Soon Section (consistent across all 18 Cake subcategories) */}
       <section className="mb-12">
         <div className="rounded-[26px] border border-[#76127F]/14 bg-white/95 p-8 sm:p-10 text-center shadow-cc-card dark:border-[#5E286D] dark:bg-[#31123B]">
@@ -233,8 +321,11 @@ export function CakeSubcategoryPage() {
             More {subcategory.name} Coming Soon
           </h2>
           <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] max-w-xl mx-auto mb-6 leading-relaxed">
-            We have not published dedicated recipes in {subcategory.name} yet. Explore our other
-            cake subcategories or browse all CRAVE &amp; COOK baking recipes.
+            {isChocolateSub
+              ? matchesChocolateArticle
+                ? 'More dedicated Chocolate Cakes recipes are on the way. In the meantime, explore our other cake subcategories or browse all CRAVE & COOK baking recipes.'
+                : 'No chocolate cake recipe matched your current filter. Reset filters above to view Easy Homemade Eggless Chocolate Cake, or browse all baking recipes.'
+              : `We have not published dedicated recipes in ${subcategory.name} yet. Explore our other cake subcategories or browse all CRAVE & COOK baking recipes.`}
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
             <Link

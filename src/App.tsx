@@ -7,7 +7,9 @@ import {RecipesPage} from './pages/RecipesPage';
 import {CategoriesPage} from './pages/CategoriesPage';
 import {CategoryDetailPage} from './pages/CategoryDetailPage';
 import {CakeSubcategoryPage} from './pages/CakeSubcategoryPage';
+import {EgglessChocolateCakePage} from './pages/EgglessChocolateCakePage';
 import {RecipeDetailPage} from './pages/RecipeDetailPage';
+import {EGGLESS_CAKE_PATH} from './data/egglessChocolateCakeArticle';
 import {ArticlesPage} from './pages/ArticlesPage';
 import {ArticleDetailPage} from './pages/ArticleDetailPage';
 import {GuidesPage} from './pages/GuidesPage';
@@ -56,8 +58,10 @@ export default function App() {
               <Route path="/" element={<HomePage />} />
               <Route path="/recipes" element={<RecipesPage />} />
               <Route path="/categories" element={<CategoriesPage />} />
+              <Route path="/categories/cakes-baking/chocolate-cakes/easy-homemade-eggless-chocolate-cake" element={<Navigate to={EGGLESS_CAKE_PATH} replace />} />
               <Route path="/categories/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/categories/:slug" element={<CategoryDetailPage />} />
+              <Route path={EGGLESS_CAKE_PATH} element={<EgglessChocolateCakePage />} />
               <Route path="/recipes/category/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/recipes/category/:slug" element={<CategoryDetailPage />} />
               <Route path="/recipes/:slug" element={<RecipeOrCategoryResolver />} />
