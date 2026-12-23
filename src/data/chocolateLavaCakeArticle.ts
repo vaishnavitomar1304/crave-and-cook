@@ -7,7 +7,10 @@ export const LAVA_CAKE_IMAGES = {
   ingredients: '/src/assets/images/lava_cake_ingredients_1798047698066.jpg',
   meltChoc: '/src/assets/images/lava_cake_melt_choc_1798047700429.jpg',
   whiskEggs: '/src/assets/images/lava_cake_whisk_eggs_1798047700869.jpg',
+  foldBatter: '/src/assets/images/lava_step_fold_batter_1798048247035.jpg',
   fillRamekins: '/src/assets/images/lava_cake_fill_ramekins_1798047698985.jpg',
+  bakeOven: '/src/assets/images/lava_step_bake_oven_1798048248901.jpg',
+  invertUnmould: '/src/assets/images/lava_step_invert_unmould_1798048248179.jpg',
   bakedCut: '/src/assets/images/lava_cake_baked_cut_1798047702484.jpg',
 } as const;
 
@@ -375,6 +378,10 @@ export const LAVA_CAKE_STEPS: RecipeStep[] = [
       'Pour the warm glossy melted chocolate-butter mixture gently into the whisked eggs and fold with a silicone spatula until streaked smoothly. Sift the all-purpose flour (60 g) and unsweetened cocoa powder (10 g) directly over the top, then fold gently just until no dry flour pockets remain. Stop mixing immediately—the batter should look thick, satin-smooth, and ribbony.',
     durationHint: '2 min',
     tip: 'Do not overmix once flour enters; gentle folding keeps the exterior walls impossibly tender and airy.',
+    image: LAVA_CAKE_IMAGES.foldBatter,
+    imageAlt:
+      'Gently folding warm glossy melted dark chocolate and sifted flour-cocoa mixture into pale whisked eggs in a clear glass bowl using a wooden-handled grey silicone spatula beside a fine-mesh sieve',
+    imageCaption: 'Folding warm melted chocolate and sifted dry ingredients gently until satin-smooth and ribbony.',
   },
   {
     stepNumber: 5,
@@ -396,6 +403,10 @@ export const LAVA_CAKE_STEPS: RecipeStep[] = [
       'Slide the baking tray onto the centre rack of the preheated 220°C (425°F) oven and bake for 11–13 minutes. Pull the tray out the exact moment the outer 1 cm rim looks puffed, matte, and firmly set while the very centre still looks slightly soft and gives a subtle jiggle when nudged gently.',
     durationHint: '11–13 min',
     tip: 'Start checking at 10½ minutes! Every oven runs differently, and 90 extra seconds turns molten lava into ordinary brownie cake.',
+    image: LAVA_CAKE_IMAGES.bakeOven,
+    imageAlt:
+      'Four white fluted ceramic 6 oz ramekins of chocolate lava cake baking on a dark rimmed tray inside an open oven, edges puffed and matte with soft glossy jiggling centres',
+    imageCaption: 'Checking the tray at 11–13 minutes: edges puffed and set, centres still softly glossy.',
   },
   {
     stepNumber: 7,
@@ -404,6 +415,10 @@ export const LAVA_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Let the baked ramekins rest on the counter for 1 full minute (not longer—they continue setting from residual heat). Slide a small thin offset knife gently around the top 1 cm edge only if clinging. Hold a warm dessert plate firmly over the top of a ramekin, protect your hands with a folded kitchen towel, invert smoothly in one confident motion, wait 5 seconds, and lift the ramekin straight up.',
     durationHint: '2 min',
+    image: LAVA_CAKE_IMAGES.invertUnmould,
+    imageAlt:
+      'Baker holding a warm white fluted ceramic 6 oz ramekin wrapped in a grey-beige linen kitchen towel and lifting it straight up to reveal a steaming freshly unmoulded chocolate lava cake on a white plate beside a small offset knife',
+    imageCaption: 'Resting 1 minute and lifting the warm ramekin straight up for a clean, intact release.',
   },
   {
     stepNumber: 8,
