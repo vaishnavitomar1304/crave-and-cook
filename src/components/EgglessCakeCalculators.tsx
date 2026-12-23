@@ -9,7 +9,7 @@ import {
   formatScaledQuantity,
 } from '../data/egglessChocolateCakeArticle';
 
-const QUICK_SERVINGS = [4, 8, 12, 24, 50];
+const QUICK_SERVINGS = [4, 8, 12, 16, 20];
 
 interface ServingCalculatorProps {
   servings: number;
@@ -18,16 +18,18 @@ interface ServingCalculatorProps {
 
 export function EgglessCakeServingCalculator({servings, onServingsChange}: ServingCalculatorProps) {
   const base = EGGLESS_CAKE_META.baseServings;
+  const min = EGGLESS_CAKE_META.minServings;
+  const max = EGGLESS_CAKE_META.maxServings;
   const factor = servings / base;
 
   const updateServings = (val: number) => {
     if (!Number.isFinite(val)) return;
-    onServingsChange(Math.max(1, Math.min(50, Math.round(val))));
+    onServingsChange(Math.max(min, Math.min(max, Math.round(val))));
   };
 
   return (
     <div className="rounded-[28px] border border-[#76127F]/14 bg-white/95 p-5 sm:p-8 shadow-cc-card dark:border-[#5E286D] dark:bg-[#31123B]">
-      <div className="flex flex-wrap items-start justify-between gap-4 mb-6">
+      <div className="flex flex-wrap items-start justify-between gap-4 mb-5">
         <div className="flex items-start gap-3">
           <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-[#EC278F] to-[#76127F] text-white shadow-md">
             <Calculator className="h-5 w-5" aria-hidden="true" />
@@ -37,8 +39,8 @@ export function EgglessCakeServingCalculator({servings, onServingsChange}: Servi
               Serving Calculator
             </h2>
             <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] mt-1">
-              Scale every ingredient proportionally from <strong>1 to 50 servings</strong>. Base
-              recipe yields {base} slices (one 8-inch round cake).
+              Adjust for <strong>{min} to {max} people</strong> to recalculate every ingredient
+              accurately.
             </p>
           </div>
         </div>
@@ -50,19 +52,19 @@ export function EgglessCakeServingCalculator({servings, onServingsChange}: Servi
           className="inline-flex items-center gap-1.5 rounded-full border border-[#76127F]/25 px-4 py-2 text-xs font-bold text-[#76127F] transition-colors hover:bg-[#F9DDF2]/50 disabled:opacity-45 disabled:cursor-not-allowed dark:border-[#5E286D] dark:text-[#F9A8D4] cursor-pointer"
         >
           <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
-          Reset to {base}
+          Reset ({base})
         </button>
       </div>
 
       {/* Controls */}
-      <div className="rounded-2xl bg-[#FDF6FE] border border-[#76127F]/12 p-4 sm:p-5 mb-6 dark:bg-[#260E2E] dark:border-[#5E286D]">
+      <div className="rounded-2xl bg-[#FDF6FE] border border-[#76127F]/12 p-4 sm:p-5 mb-5 dark:bg-[#260E2E] dark:border-[#5E286D]">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-4">
           <div className="flex items-center gap-3">
             <button
               type="button"
               onClick={() => updateServings(servings - 1)}
               aria-label="Decrease servings"
-              disabled={servings <= 1}
+              disabled={servings <= min}
               className="flex h-10 w-10 items-center justify-center rounded-full border border-[#76127F]/25 bg-white text-[#4D075B] shadow-sm transition hover:border-[#EC278F] hover:text-[#EC278F] disabled:opacity-40 dark:bg-[#31123B] dark:border-[#5E286D] dark:text-[#FDF4FA] cursor-pointer"
             >
               <Minus className="h-4 w-4" aria-hidden="true" />
@@ -70,19 +72,19 @@ export function EgglessCakeServingCalculator({servings, onServingsChange}: Servi
 
             <div className="flex items-baseline gap-2">
               <label htmlFor="cake-servings-input" className="sr-only">
-                Number of servings (1 to 50)
+                Number of servings ({min} to {max})
               </label>
               <input
                 id="cake-servings-input"
                 type="number"
-                min={1}
-                max={50}
+                min={min}
+                max={max}
                 value={servings}
                 onChange={(e) => updateServings(Number(e.target.value))}
                 className="w-20 rounded-xl border border-[#76127F]/25 bg-white px-3 py-2 text-center font-mono-tabular text-xl font-extrabold text-[#4D075B] focus:border-[#EC278F] focus:outline-none focus:ring-2 focus:ring-[#EC278F]/25 dark:bg-[#190920] dark:border-[#5E286D] dark:text-[#FDF4FA]"
               />
               <span className="text-sm font-semibold text-[#795D7B] dark:text-[#D9BEDF]">
-                {servings === 1 ? 'serving' : 'servings'} ({factor.toFixed(2).replace(/\.00$/, '')}x)
+                {servings === 1 ? 'person' : 'people'}
               </span>
             </div>
 
@@ -90,7 +92,7 @@ export function EgglessCakeServingCalculator({servings, onServingsChange}: Servi
               type="button"
               onClick={() => updateServings(servings + 1)}
               aria-label="Increase servings"
-              disabled={servings >= 50}
+              disabled={servings >= max}
               className="flex h-10 w-10 items-center justify-center rounded-full border border-[#76127F]/25 bg-white text-[#4D075B] shadow-sm transition hover:border-[#EC278F] hover:text-[#EC278F] disabled:opacity-40 dark:bg-[#31123B] dark:border-[#5E286D] dark:text-[#FDF4FA] cursor-pointer"
             >
               <Plus className="h-4 w-4" aria-hidden="true" />
@@ -117,32 +119,30 @@ export function EgglessCakeServingCalculator({servings, onServingsChange}: Servi
 
         <input
           type="range"
-          min={1}
-          max={50}
+          min={min}
+          max={max}
           value={servings}
-          aria-label="Adjust serving count slider"
+          aria-label="Adjust serving count slider (1 to 20)"
           onChange={(e) => updateServings(Number(e.target.value))}
           className="w-full accent-[#EC278F] cursor-pointer"
         />
         <div className="flex justify-between text-[11px] font-mono-tabular text-[#795D7B] dark:text-[#D9BEDF] mt-1">
-          <span>1</span>
-          <span>8 (Base Pan)</span>
-          <span>25</span>
-          <span>50</span>
+          <span>{min}</span>
+          <span>{base} (Default)</span>
+          <span>14</span>
+          <span>{max}</span>
         </div>
       </div>
 
-      {/* Responsive Table */}
+      {/* Responsive Table: Selected Servings ONLY (no original quantity alongside) */}
       <div className="overflow-x-auto rounded-2xl border border-[#76127F]/12 dark:border-[#5E286D]">
         <table className="w-full text-left border-collapse text-sm">
           <thead>
             <tr className="bg-[#F9DDF2]/55 text-[#4D075B] dark:bg-[#260E2E] dark:text-[#F9A8D4]">
               <th className="py-3 px-4 font-bold">Ingredient</th>
-              <th className="py-3 px-3 font-bold text-right whitespace-nowrap">Original ({base})</th>
-              <th className="py-3 px-3 font-bold text-right whitespace-nowrap">
-                Scaled ({servings})
+              <th className="py-3 px-4 font-bold text-right whitespace-nowrap">
+                Quantity ({servings} {servings === 1 ? 'person' : 'people'})
               </th>
-              <th className="py-3 px-4 font-bold">Unit</th>
             </tr>
           </thead>
           <tbody className="divide-y divide-[#76127F]/10 dark:divide-[#5E286D]">
@@ -154,22 +154,14 @@ export function EgglessCakeServingCalculator({servings, onServingsChange}: Servi
                 <td className="py-2.5 px-4 font-medium text-[#241426] dark:text-[#FDF4FA]">
                   {ing.name}
                 </td>
-                <td className="py-2.5 px-3 text-right font-mono-tabular text-[#795D7B] dark:text-[#D9BEDF]">
-                  {formatScaledQuantity(ing.amount)}
+                <td className="py-2.5 px-4 text-right font-mono-tabular font-extrabold text-[#EC278F] dark:text-[#F9A8D4] whitespace-nowrap">
+                  {formatScaledQuantity(ing.amount * factor)} {ing.unit}
                 </td>
-                <td className="py-2.5 px-3 text-right font-mono-tabular font-extrabold text-[#EC278F] dark:text-[#F9A8D4]">
-                  {formatScaledQuantity(ing.amount * factor)}
-                </td>
-                <td className="py-2.5 px-4 text-[#795D7B] dark:text-[#D9BEDF]">{ing.unit}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
-      <p className="text-xs text-[#795D7B] dark:text-[#D9BEDF] mt-3 leading-relaxed">
-        Pan note: When scaling above 16 servings, divide the batter between multiple pans of even
-        depth rather than overfilling one tin so the centres bake cleanly.
-      </p>
     </div>
   );
 }
@@ -227,7 +219,7 @@ export function EgglessCakeGramsToCupsConverter() {
 
   return (
     <div className="rounded-[28px] border border-[#76127F]/14 bg-white/95 p-5 sm:p-8 shadow-cc-card dark:border-[#5E286D] dark:bg-[#31123B]">
-      <div className="flex flex-wrap items-start justify-between gap-4 mb-6">
+      <div className="flex flex-wrap items-start justify-between gap-4 mb-5">
         <div className="flex items-start gap-3">
           <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-[#76127F] to-[#4D075B] text-white shadow-md">
             <Scale className="h-5 w-5" aria-hidden="true" />
@@ -237,8 +229,7 @@ export function EgglessCakeGramsToCupsConverter() {
               Grams to Cups Converter
             </h2>
             <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] mt-1">
-              Uses ingredient-specific baking densities (flour, cocoa, sugars, butter, yogurt, milk,
-              oil) rather than a generic 1:1 ratio.
+              Uses ingredient-specific baking densities for accurate weight and volume conversions.
             </p>
           </div>
         </div>
@@ -337,29 +328,36 @@ export function EgglessCakeNutritionCalculator({
   servings,
   onServingsChange,
 }: NutritionCalculatorProps) {
+  const min = EGGLESS_CAKE_META.minServings;
+  const max = EGGLESS_CAKE_META.maxServings;
   const stats = useMemo(() => calculateEgglessCakeNutrition(servings), [servings]);
 
-  const metrics = [
-    {label: 'Calories', value: `${stats.calories}`, unit: 'kcal', highlight: true},
-    {label: 'Protein', value: `${stats.proteinG}`, unit: 'g'},
-    {label: 'Carbohydrates', value: `${stats.carbsG}`, unit: 'g'},
-    {label: 'Total Fat', value: `${stats.fatG}`, unit: 'g'},
-    {label: 'Saturated Fat', value: `${stats.saturatedFatG}`, unit: 'g'},
-    {label: 'Total Sugar', value: `${stats.sugarG}`, unit: 'g'},
-    {label: 'Dietary Fibre', value: `${stats.fibreG}`, unit: 'g'},
-    {label: 'Sodium', value: `${stats.sodiumMg}`, unit: 'mg'},
+  const rows = [
+    {label: 'Calories', per: stats.perServing.calories, total: stats.batchTotal.calories, unit: 'kcal'},
+    {label: 'Protein', per: stats.perServing.proteinG, total: stats.batchTotal.proteinG, unit: 'g'},
+    {label: 'Carbohydrates', per: stats.perServing.carbsG, total: stats.batchTotal.carbsG, unit: 'g'},
+    {label: 'Total Fat', per: stats.perServing.fatG, total: stats.batchTotal.fatG, unit: 'g'},
+    {label: 'Saturated Fat', per: stats.perServing.saturatedFatG, total: stats.batchTotal.saturatedFatG, unit: 'g'},
+    {label: 'Sugar', per: stats.perServing.sugarG, total: stats.batchTotal.sugarG, unit: 'g'},
+    {label: 'Fibre', per: stats.perServing.fibreG, total: stats.batchTotal.fibreG, unit: 'g'},
+    {label: 'Sodium', per: stats.perServing.sodiumMg, total: stats.batchTotal.sodiumMg, unit: 'mg'},
   ];
+
+  const updateServings = (val: number) => {
+    if (!Number.isFinite(val)) return;
+    onServingsChange(Math.max(min, Math.min(max, Math.round(val))));
+  };
 
   return (
     <div className="rounded-[28px] border border-[#76127F]/14 bg-white/95 p-5 sm:p-8 shadow-cc-card dark:border-[#5E286D] dark:bg-[#31123B]">
-      <div className="flex flex-wrap items-start justify-between gap-4 mb-6">
+      <div className="flex flex-wrap items-start justify-between gap-4 mb-5">
         <div>
           <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#241426] dark:text-[#FDF4FA]">
             Nutrition &amp; Calorie Calculator
           </h2>
           <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] mt-1">
-            Per-serving estimate for the <strong>plain, unfrosted</strong> eggless chocolate cake
-            based on the actual recipe ingredient quantities. Updates live with your serving count.
+            Estimated nutrition for the <strong>plain, unfrosted</strong> cake ({min}–{max} people),
+            showing both per serving and total batch.
           </p>
         </div>
 
@@ -367,9 +365,10 @@ export function EgglessCakeNutritionCalculator({
           <span className="text-xs font-bold text-[#795D7B] dark:text-[#D9BEDF]">Servings:</span>
           <button
             type="button"
-            onClick={() => onServingsChange(Math.max(1, servings - 1))}
+            onClick={() => updateServings(servings - 1)}
+            disabled={servings <= min}
             aria-label="Decrease nutrition servings"
-            className="h-7 w-7 rounded-full flex items-center justify-center bg-white text-[#4D075B] border border-[#76127F]/20 hover:border-[#EC278F] dark:bg-[#31123B] dark:text-[#FDF4FA] cursor-pointer"
+            className="h-7 w-7 rounded-full flex items-center justify-center bg-white text-[#4D075B] border border-[#76127F]/20 hover:border-[#EC278F] disabled:opacity-40 dark:bg-[#31123B] dark:text-[#FDF4FA] cursor-pointer"
           >
             <Minus className="h-3.5 w-3.5" aria-hidden="true" />
           </button>
@@ -378,53 +377,77 @@ export function EgglessCakeNutritionCalculator({
           </span>
           <button
             type="button"
-            onClick={() => onServingsChange(Math.min(50, servings + 1))}
+            onClick={() => updateServings(servings + 1)}
+            disabled={servings >= max}
             aria-label="Increase nutrition servings"
-            className="h-7 w-7 rounded-full flex items-center justify-center bg-white text-[#4D075B] border border-[#76127F]/20 hover:border-[#EC278F] dark:bg-[#31123B] dark:text-[#FDF4FA] cursor-pointer"
+            className="h-7 w-7 rounded-full flex items-center justify-center bg-white text-[#4D075B] border border-[#76127F]/20 hover:border-[#EC278F] disabled:opacity-40 dark:bg-[#31123B] dark:text-[#FDF4FA] cursor-pointer"
           >
             <Plus className="h-3.5 w-3.5" aria-hidden="true" />
           </button>
         </div>
       </div>
 
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
-        {metrics.map((m) => (
-          <div
-            key={m.label}
-            className={`rounded-2xl border p-4 text-center ${
-              m.highlight
-                ? 'bg-cc-hero border-white/15 text-white shadow-md'
-                : 'bg-[#FDF6FE] border-[#76127F]/12 text-[#241426] dark:bg-[#260E2E] dark:border-[#5E286D] dark:text-[#FDF4FA]'
-            }`}
-          >
-            <p
-              className={`text-[11px] font-bold uppercase tracking-wider ${
-                m.highlight ? 'text-[#F9DDF2]' : 'text-[#795D7B] dark:text-[#D9BEDF]'
-              }`}
-            >
-              {m.label}
-            </p>
-            <p className="font-mono-tabular text-2xl sm:text-3xl font-extrabold mt-1">
-              {m.value}
-              <span
-                className={`text-xs font-semibold ml-1 ${
-                  m.highlight ? 'text-[#F9DDF2]' : 'text-[#795D7B] dark:text-[#D9BEDF]'
-                }`}
+      {/* Headline Summary Cards */}
+      <div className="grid grid-cols-2 gap-3 mb-5">
+        <div className="rounded-2xl bg-cc-hero border border-white/15 p-4 text-white shadow-md">
+          <p className="text-[11px] font-bold uppercase tracking-wider text-[#F9DDF2]">
+            Per Serving
+          </p>
+          <p className="font-mono-tabular text-2xl sm:text-3xl font-extrabold mt-0.5">
+            {stats.perServing.calories}
+            <span className="text-xs font-semibold ml-1 text-[#F9DDF2]">kcal</span>
+          </p>
+        </div>
+        <div className="rounded-2xl bg-[#FDF6FE] border border-[#EC278F]/25 p-4 text-[#4D075B] dark:bg-[#260E2E] dark:border-[#EC278F]/35 dark:text-[#FDF4FA]">
+          <p className="text-[11px] font-bold uppercase tracking-wider text-[#EC278F] dark:text-[#F9A8D4]">
+            Batch Total ({stats.servings} {stats.servings === 1 ? 'person' : 'people'})
+          </p>
+          <p className="font-mono-tabular text-2xl sm:text-3xl font-extrabold mt-0.5">
+            {stats.batchTotal.calories}
+            <span className="text-xs font-semibold ml-1 text-[#795D7B] dark:text-[#D9BEDF]">
+              kcal
+            </span>
+          </p>
+        </div>
+      </div>
+
+      {/* Full Nutrition Comparison Table */}
+      <div className="overflow-x-auto rounded-2xl border border-[#76127F]/12 dark:border-[#5E286D]">
+        <table className="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr className="bg-[#F9DDF2]/55 text-[#4D075B] dark:bg-[#260E2E] dark:text-[#F9A8D4]">
+              <th className="py-3 px-4 font-bold">Nutrient</th>
+              <th className="py-3 px-3 font-bold text-right whitespace-nowrap">Per Serving</th>
+              <th className="py-3 px-4 font-bold text-right whitespace-nowrap">
+                Total Batch ({stats.servings})
+              </th>
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-[#76127F]/10 dark:divide-[#5E286D]">
+            {rows.map((row) => (
+              <tr
+                key={row.label}
+                className="bg-white hover:bg-[#FDF6FE]/80 dark:bg-[#31123B] dark:hover:bg-[#3B1847]"
               >
-                {m.unit}
-              </span>
-            </p>
-          </div>
-        ))}
+                <td className="py-2.5 px-4 font-medium text-[#241426] dark:text-[#FDF4FA]">
+                  {row.label}
+                </td>
+                <td className="py-2.5 px-3 text-right font-mono-tabular font-bold text-[#4D075B] dark:text-[#FDF4FA] whitespace-nowrap">
+                  {row.per} {row.unit}
+                </td>
+                <td className="py-2.5 px-4 text-right font-mono-tabular font-extrabold text-[#EC278F] dark:text-[#F9A8D4] whitespace-nowrap">
+                  {row.total} {row.unit}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
       </div>
 
       <p className="text-xs text-[#795D7B] dark:text-[#D9BEDF] mt-4 leading-relaxed border-t border-[#76127F]/10 pt-3 dark:border-[#5E286D]">
-        <strong>Nutritional estimate notice:</strong> These figures are calculated estimates based
-        on standard ingredient nutrition profiles (USDA FoodData Central baselines) for the base
-        unfrosted sponge divided evenly into {stats.servings}{' '}
-        {stats.servings === 1 ? 'slice' : 'slices'}. Actual values vary depending on specific brands,
-        optional espresso powder, frosting chosen, and exact slice size. They are not
-        laboratory-verified measurements or medical/dietary advice.
+        <strong>Estimate only:</strong> Calculated from standard USDA FoodData Central ingredient
+        profiles for the plain, unfrosted eggless sponge. Actual values vary by ingredient brand,
+        frosting choice, and exact slice size. Not laboratory-verified or medical advice.
       </p>
     </div>
   );

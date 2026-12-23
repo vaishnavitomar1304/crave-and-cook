@@ -295,7 +295,7 @@ export function CakeSubcategoryPage() {
                       className="h-3.5 w-3.5 text-[#76127F] dark:text-[#F9A8D4]"
                       aria-hidden="true"
                     />
-                    {EGGLESS_CAKE_META.baseServings} servings (scalable 1–50)
+                    {EGGLESS_CAKE_META.baseServings} servings (scalable 1–20)
                   </span>
                 </div>
 
