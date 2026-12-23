@@ -7,6 +7,11 @@ import {
   EGGLESS_CAKE_META,
   EGGLESS_CAKE_PATH,
 } from '../data/egglessChocolateCakeArticle';
+import {
+  GERMAN_CAKE_IMAGES,
+  GERMAN_CAKE_META,
+  GERMAN_CAKE_PATH,
+} from '../data/germanChocolateCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -112,7 +117,7 @@ export function getSitemapEntries(): SitemapEntry[] {
     });
   }
 
-  // 2c. Featured Chocolate Cake subcategory article
+  // 2c. Featured Chocolate Cake subcategory articles
   {
     const heroImgLoc = toAbsoluteImageUrl(EGGLESS_CAKE_IMAGES.hero);
     pushEntry({
@@ -126,6 +131,24 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: heroImgLoc,
               title: EGGLESS_CAKE_META.seoTitle,
               caption: EGGLESS_CAKE_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+  {
+    const germanHeroLoc = toAbsoluteImageUrl(GERMAN_CAKE_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(GERMAN_CAKE_PATH),
+      lastmod: isValidIsoDate(GERMAN_CAKE_META.lastUpdated)
+        ? GERMAN_CAKE_META.lastUpdated
+        : undefined,
+      images: germanHeroLoc
+        ? [
+            {
+              loc: germanHeroLoc,
+              title: GERMAN_CAKE_META.seoTitle,
+              caption: GERMAN_CAKE_META.shortSummary,
             },
           ]
         : undefined,

@@ -11,6 +11,11 @@ import {
   EGGLESS_CAKE_META,
   EGGLESS_CAKE_PATH,
 } from '../data/egglessChocolateCakeArticle';
+import {
+  GERMAN_CAKE_IMAGES,
+  GERMAN_CAKE_META,
+  GERMAN_CAKE_PATH,
+} from '../data/germanChocolateCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -62,15 +67,54 @@ export function CakeSubcategoryPage() {
 
   const isChocolateSub = subcategory.slug === 'chocolate-cakes';
   const normalizedQuery = query.trim().toLowerCase();
-  const matchesChocolateArticle =
-    isChocolateSub &&
-    (!normalizedQuery ||
-      EGGLESS_CAKE_META.title.toLowerCase().includes(normalizedQuery) ||
-      EGGLESS_CAKE_META.shortSummary.toLowerCase().includes(normalizedQuery) ||
-      EGGLESS_CAKE_META.tags.some((t) => t.toLowerCase().includes(normalizedQuery))) &&
-    (prepTime === 'all' || prepTime === 'over30') &&
-    (dietary === 'all' || dietary === 'Vegetarian') &&
-    (difficulty === 'all' || difficulty === 'Easy');
+
+  const chocolateArticles = isChocolateSub
+    ? [
+        {
+          id: 'german-chocolate-cake',
+          path: GERMAN_CAKE_PATH,
+          title: GERMAN_CAKE_META.title,
+          summary: GERMAN_CAKE_META.shortSummary,
+          image: GERMAN_CAKE_IMAGES.hero,
+          tags: GERMAN_CAKE_META.tags,
+          prepMinutes: GERMAN_CAKE_META.prepMinutes,
+          cookMinutes: GERMAN_CAKE_META.cookMinutes,
+          baseServings: GERMAN_CAKE_META.baseServings,
+          difficulty: 'Medium' as const,
+          calories: 716,
+        },
+        {
+          id: 'easy-homemade-eggless-chocolate-cake',
+          path: EGGLESS_CAKE_PATH,
+          title: EGGLESS_CAKE_META.title,
+          summary: EGGLESS_CAKE_META.shortSummary,
+          image: EGGLESS_CAKE_IMAGES.hero,
+          tags: EGGLESS_CAKE_META.tags,
+          prepMinutes: EGGLESS_CAKE_META.prepMinutes,
+          cookMinutes: EGGLESS_CAKE_META.cookMinutes,
+          baseServings: EGGLESS_CAKE_META.baseServings,
+          difficulty: 'Easy' as const,
+          calories: 308,
+        },
+      ]
+        .filter((a) => {
+          const matchText =
+            !normalizedQuery ||
+            a.title.toLowerCase().includes(normalizedQuery) ||
+            a.summary.toLowerCase().includes(normalizedQuery) ||
+            a.tags.some((t) => t.toLowerCase().includes(normalizedQuery));
+          const matchTime = prepTime === 'all' || prepTime === 'over30';
+          const matchDiet = dietary === 'all' || dietary === 'Vegetarian';
+          const matchDiff = difficulty === 'all' || difficulty === a.difficulty;
+          return matchText && matchTime && matchDiet && matchDiff;
+        })
+        .sort((a, b) => {
+          if (sortBy === 'name-asc') return a.title.localeCompare(b.title);
+          if (sortBy === 'fastest') return a.prepMinutes + a.cookMinutes - (b.prepMinutes + b.cookMinutes);
+          if (sortBy === 'calories-asc') return a.calories - b.calories;
+          return 0;
+        })
+    : [];
 
   const resetFilters = () => {
     setQuery('');
@@ -243,74 +287,79 @@ export function CakeSubcategoryPage() {
         )}
       </div>
 
-      {/* Published featured article ONLY inside Chocolate Cakes; all other 17 remain Coming Soon */}
-      {isChocolateSub && matchesChocolateArticle && (
-        <section className="mb-8" aria-label="Featured chocolate cake recipe">
-          <article className="group rounded-[28px] border border-[#76127F]/14 bg-white/95 shadow-cc-card overflow-hidden transition-all duration-300 hover:-translate-y-0.5 hover:border-[#EC278F]/40 dark:border-[#5E286D] dark:bg-[#31123B]">
-            <div className="grid grid-cols-1 md:grid-cols-12 items-stretch">
-              <Link
-                to={EGGLESS_CAKE_PATH}
-                className="md:col-span-5 relative block min-h-[220px] sm:min-h-[260px] overflow-hidden"
-              >
-                <img
-                  src={EGGLESS_CAKE_IMAGES.hero}
-                  alt={EGGLESS_CAKE_META.title}
-                  referrerPolicy="no-referrer"
-                  className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                />
-              </Link>
+      {/* Published featured articles ONLY inside Chocolate Cakes; all other 17 remain Coming Soon */}
+      {isChocolateSub && chocolateArticles.length > 0 && (
+        <section className="mb-8 space-y-6" aria-label="Featured chocolate cake recipes">
+          {chocolateArticles.map((article) => (
+            <article
+              key={article.id}
+              className="group rounded-[28px] border border-[#76127F]/14 bg-white/95 shadow-cc-card overflow-hidden transition-all duration-300 hover:-translate-y-0.5 hover:border-[#EC278F]/40 dark:border-[#5E286D] dark:bg-[#31123B]"
+            >
+              <div className="grid grid-cols-1 md:grid-cols-12 items-stretch">
+                <Link
+                  to={article.path}
+                  className="md:col-span-5 relative block min-h-[220px] sm:min-h-[260px] overflow-hidden"
+                >
+                  <img
+                    src={article.image}
+                    alt={article.title}
+                    referrerPolicy="no-referrer"
+                    className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  />
+                </Link>
 
-              <div className="md:col-span-7 p-6 sm:p-8 flex flex-col justify-center">
-                <div className="flex flex-wrap items-center gap-2 mb-3">
-                  {EGGLESS_CAKE_META.tags.map((tag) => (
-                    <span
-                      key={tag}
-                      className="rounded-full bg-[#F9DDF2] px-3 py-1 text-[11px] font-bold text-[#76127F] dark:bg-[#260E2E] dark:text-[#F9A8D4]"
+                <div className="md:col-span-7 p-6 sm:p-8 flex flex-col justify-center">
+                  <div className="flex flex-wrap items-center gap-2 mb-3">
+                    {article.tags.map((tag) => (
+                      <span
+                        key={tag}
+                        className="rounded-full bg-[#F9DDF2] px-3 py-1 text-[11px] font-bold text-[#76127F] dark:bg-[#260E2E] dark:text-[#F9A8D4]"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+
+                  <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#241426] dark:text-[#FDF4FA] mb-2">
+                    <Link
+                      to={article.path}
+                      className="hover:text-[#EC278F] dark:hover:text-[#F9A8D4] transition-colors"
                     >
-                      {tag}
+                      {article.title}
+                    </Link>
+                  </h2>
+
+                  <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] leading-relaxed mb-5">
+                    {article.summary}
+                  </p>
+
+                  <div className="flex flex-wrap items-center gap-4 text-xs font-mono-tabular text-[#795D7B] dark:text-[#D9BEDF] mb-5">
+                    <span className="inline-flex items-center gap-1.5">
+                      <Clock className="h-3.5 w-3.5 text-[#EC278F]" aria-hidden="true" />
+                      Prep {article.prepMinutes}m · Bake {article.cookMinutes}m
                     </span>
-                  ))}
-                </div>
+                    <span className="inline-flex items-center gap-1.5">
+                      <Users
+                        className="h-3.5 w-3.5 text-[#76127F] dark:text-[#F9A8D4]"
+                        aria-hidden="true"
+                      />
+                      {article.baseServings} servings (scalable 1–20)
+                    </span>
+                  </div>
 
-                <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#241426] dark:text-[#FDF4FA] mb-2">
-                  <Link
-                    to={EGGLESS_CAKE_PATH}
-                    className="hover:text-[#EC278F] dark:hover:text-[#F9A8D4] transition-colors"
-                  >
-                    {EGGLESS_CAKE_META.title}
-                  </Link>
-                </h2>
-
-                <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] leading-relaxed mb-5">
-                  {EGGLESS_CAKE_META.shortSummary}
-                </p>
-
-                <div className="flex flex-wrap items-center gap-4 text-xs font-mono-tabular text-[#795D7B] dark:text-[#D9BEDF] mb-5">
-                  <span className="inline-flex items-center gap-1.5">
-                    <Clock className="h-3.5 w-3.5 text-[#EC278F]" aria-hidden="true" />
-                    Prep {EGGLESS_CAKE_META.prepMinutes}m · Bake {EGGLESS_CAKE_META.cookMinutes}m
-                  </span>
-                  <span className="inline-flex items-center gap-1.5">
-                    <Users
-                      className="h-3.5 w-3.5 text-[#76127F] dark:text-[#F9A8D4]"
-                      aria-hidden="true"
-                    />
-                    {EGGLESS_CAKE_META.baseServings} servings (scalable 1–20)
-                  </span>
-                </div>
-
-                <div>
-                  <Link
-                    to={EGGLESS_CAKE_PATH}
-                    className="bg-cc-cta inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-bold text-white shadow-sm hover:opacity-95 transition"
-                  >
-                    Read Full Recipe &amp; Calculators
-                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                  </Link>
+                  <div>
+                    <Link
+                      to={article.path}
+                      className="bg-cc-cta inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-bold text-white shadow-sm hover:opacity-95 transition"
+                    >
+                      Read Full Recipe &amp; Calculators
+                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    </Link>
+                  </div>
                 </div>
               </div>
-            </div>
-          </article>
+            </article>
+          ))}
         </section>
       )}
 
@@ -322,9 +371,9 @@ export function CakeSubcategoryPage() {
           </h2>
           <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] max-w-xl mx-auto mb-6 leading-relaxed">
             {isChocolateSub
-              ? matchesChocolateArticle
+              ? chocolateArticles.length > 0
                 ? 'More dedicated Chocolate Cakes recipes are on the way. In the meantime, explore our other cake subcategories or browse all CRAVE & COOK baking recipes.'
-                : 'No chocolate cake recipe matched your current filter. Reset filters above to view Easy Homemade Eggless Chocolate Cake, or browse all baking recipes.'
+                : 'No chocolate cake recipe matched your current filter. Reset filters above to view our published Chocolate Cakes recipes, or browse all baking recipes.'
               : `We have not published dedicated recipes in ${subcategory.name} yet. Explore our other cake subcategories or browse all CRAVE & COOK baking recipes.`}
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
