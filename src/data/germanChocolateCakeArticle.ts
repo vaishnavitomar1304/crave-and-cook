@@ -18,8 +18,8 @@ export const GERMAN_CAKE_IMAGES = {
 } as const;
 
 export const GERMAN_CAKE_META = {
-  title: 'German Chocolate Cake',
-  seoTitle: 'German Chocolate Cake Recipe – Moist Layers & Coconut Pecan Frosting',
+  title: 'German Chocolate Cake Recipe – Moist Chocolate Cake with Coconut Pecan Frosting',
+  seoTitle: 'German Chocolate Cake Recipe – Moist Chocolate Cake with Coconut Pecan Frosting',
   metaDescription:
     'Bake an authentic-style homemade German Chocolate Cake with soft, moist chocolate layers and traditional cooked coconut-pecan frosting. Includes 1–20 serving calculator, grams-to-cups converter, USDA-based nutrition estimates, storage safety guide, and FAQs.',
   shortSummary:
