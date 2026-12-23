@@ -505,18 +505,6 @@ export function ChocolateFudgeCakePage() {
             </button>
           </div>
 
-          <figure className="mb-6 overflow-hidden rounded-2xl border border-[#76127F]/12 dark:border-[#5E286D]">
-            <img
-              src={FUDGE_CAKE_IMAGES.ingredients}
-              alt="Overhead flat-lay of all measured Best Chocolate Fudge Cake ingredients on white marble including flour, cocoa, sugars, chopped dark chocolate, eggs, milk, cream, butter, oil, and brewed coffee"
-              referrerPolicy="no-referrer"
-              className="w-full aspect-[16/9] object-cover object-center"
-            />
-            <figcaption className="bg-[#FDF6FE] px-4 py-2.5 text-xs text-[#795D7B] dark:bg-[#260E2E] dark:text-[#D9BEDF]">
-              All measured dry, wet, frosting, and ganache ingredients prepped before mixing.
-            </figcaption>
-          </figure>
-
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {ingredientGroups.map(({key, items}) => (
               <div key={key}>
@@ -627,53 +615,87 @@ export function ChocolateFudgeCakePage() {
                 id={`step-${step.stepNumber}`}
                 className="rounded-2xl border border-[#76127F]/12 bg-[#FDF6FE] p-5 dark:border-[#5E286D] dark:bg-[#260E2E]"
               >
-                <div className="flex items-start gap-4">
-                  <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-cc-cta font-mono-tabular text-base font-extrabold text-white shadow-sm">
-                    {step.stepNumber}
-                  </span>
-                  <div className="min-w-0 flex-1">
-                    <div className="flex flex-wrap items-center gap-2 mb-1">
-                      <span className="text-[11px] font-bold uppercase tracking-wider text-[#EC278F] dark:text-[#F9A8D4]">
-                        {step.stageLabel}
+                <div
+                  className={
+                    step.image
+                      ? 'grid grid-cols-1 lg:grid-cols-12 gap-5 items-start'
+                      : 'block'
+                  }
+                >
+                  {/* Step heading block (always first on mobile; top-left on desktop) */}
+                  <div
+                    className={
+                      step.image
+                        ? 'lg:col-span-7 flex flex-col min-w-0'
+                        : 'flex flex-col min-w-0'
+                    }
+                  >
+                    <div className="flex items-start gap-3.5 mb-3">
+                      <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-cc-cta font-mono-tabular text-base font-extrabold text-white shadow-sm">
+                        {step.stepNumber}
                       </span>
-                      {step.durationHint && (
-                        <span className="inline-flex items-center gap-1 rounded-full bg-white px-2.5 py-0.5 text-[11px] font-mono-tabular font-semibold text-[#76127F] border border-[#76127F]/15 dark:bg-[#31123B] dark:border-[#5E286D] dark:text-[#F9A8D4]">
-                          <Clock className="h-3 w-3" aria-hidden="true" />
-                          {step.durationHint}
-                        </span>
-                      )}
+                      <div className="min-w-0 flex-1">
+                        <div className="flex flex-wrap items-center gap-2 mb-1">
+                          <span className="text-[11px] font-bold uppercase tracking-wider text-[#EC278F] dark:text-[#F9A8D4]">
+                            {step.stageLabel}
+                          </span>
+                          {step.durationHint && (
+                            <span className="inline-flex items-center gap-1 rounded-full bg-white px-2.5 py-0.5 text-[11px] font-mono-tabular font-semibold text-[#76127F] border border-[#76127F]/15 dark:bg-[#31123B] dark:border-[#5E286D] dark:text-[#F9A8D4]">
+                              <Clock className="h-3 w-3" aria-hidden="true" />
+                              {step.durationHint}
+                            </span>
+                          )}
+                        </div>
+                        <h3 className="font-display text-lg sm:text-xl font-bold text-[#241426] dark:text-[#FDF4FA] leading-snug">
+                          {step.title}
+                        </h3>
+                      </div>
                     </div>
 
-                    <h3 className="font-display text-lg sm:text-xl font-bold text-[#241426] dark:text-[#FDF4FA] mb-2">
-                      {step.title}
-                    </h3>
-
-                    <p className="text-sm sm:text-[15px] text-[#241426]/90 dark:text-[#FDF4FA]/90 leading-relaxed">
-                      {step.instruction}
-                    </p>
-
-                    {step.tip && (
-                      <p className="mt-3 rounded-xl bg-white/90 border border-[#76127F]/12 px-3.5 py-2.5 text-xs sm:text-sm text-[#4D075B] dark:bg-[#31123B] dark:border-[#5E286D] dark:text-[#F9DDF2] leading-relaxed">
-                        <strong>Tip:</strong> {step.tip}
-                      </p>
-                    )}
-
+                    {/* Mobile photo placed directly under step heading & before instructions */}
                     {step.image && (
-                      <figure className="mt-4 overflow-hidden rounded-2xl border border-[#76127F]/12 bg-white dark:border-[#5E286D] dark:bg-[#31123B]">
+                      <figure className="lg:hidden mb-3.5 overflow-hidden rounded-2xl border border-[#76127F]/12 bg-white dark:border-[#5E286D] dark:bg-[#31123B]">
                         <img
                           src={step.image}
                           alt={step.imageAlt || step.title}
                           referrerPolicy="no-referrer"
-                          className="w-full max-w-2xl aspect-[4/3] object-cover object-center mx-auto"
+                          className="w-full aspect-[4/3] object-cover object-center"
                         />
                         {step.imageCaption && (
-                          <figcaption className="px-4 py-2 text-xs text-[#795D7B] dark:text-[#D9BEDF]">
+                          <figcaption className="px-3.5 py-2 text-xs text-[#795D7B] dark:text-[#D9BEDF]">
                             {step.imageCaption}
                           </figcaption>
                         )}
                       </figure>
                     )}
+
+                    <p className="lg:pl-[54px] text-sm sm:text-[15px] text-[#241426]/90 dark:text-[#FDF4FA]/90 leading-relaxed">
+                      {step.instruction}
+                    </p>
+
+                    {step.tip && (
+                      <p className="lg:ml-[54px] mt-3 rounded-xl bg-white/90 border border-[#76127F]/12 px-3.5 py-2.5 text-xs sm:text-sm text-[#4D075B] dark:bg-[#31123B] dark:border-[#5E286D] dark:text-[#F9DDF2] leading-relaxed">
+                        <strong>Tip:</strong> {step.tip}
+                      </p>
+                    )}
                   </div>
+
+                  {/* Desktop side-by-side photograph immediately beside instructions */}
+                  {step.image && (
+                    <figure className="hidden lg:block lg:col-span-5 overflow-hidden rounded-2xl border border-[#76127F]/12 bg-white shadow-sm dark:border-[#5E286D] dark:bg-[#31123B]">
+                      <img
+                        src={step.image}
+                        alt={step.imageAlt || step.title}
+                        referrerPolicy="no-referrer"
+                        className="w-full aspect-[4/3] object-cover object-center"
+                      />
+                      {step.imageCaption && (
+                        <figcaption className="px-3.5 py-2 text-xs text-[#795D7B] dark:text-[#D9BEDF] leading-snug">
+                          {step.imageCaption}
+                        </figcaption>
+                      )}
+                    </figure>
+                  )}
                 </div>
               </li>
             ))}

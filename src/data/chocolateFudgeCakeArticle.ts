@@ -5,8 +5,14 @@ export const FUDGE_CAKE_PATH =
 export const FUDGE_CAKE_IMAGES = {
   hero: '/src/assets/images/fudge_cake_hero_1798044409160.jpg',
   ingredients: '/src/assets/images/fudge_cake_ingredients_1798044409104.jpg',
+  dryMix: '/src/assets/images/fudge_step_dry_mix_1798045236511.jpg',
+  wetBatter: '/src/assets/images/fudge_step_wet_batter_1798045238070.jpg',
   batterPans: '/src/assets/images/fudge_cake_batter_pans_1798044411010.jpg',
+  bakeCheck: '/src/assets/images/fudge_step_bake_check_1798045237918.jpg',
+  coolingRack: '/src/assets/images/fudge_step_cooling_rack_1798045237904.jpg',
   fudgeFilling: '/src/assets/images/fudge_cake_fudge_filling_1798044411260.jpg',
+  ganacheStir: '/src/assets/images/fudge_step_ganache_stir_1798045238983.jpg',
+  stackFrost: '/src/assets/images/fudge_step_stack_frost_1798045239826.jpg',
   ganachePour: '/src/assets/images/fudge_cake_ganache_pour_1798044410461.jpg',
   sliceServe: '/src/assets/images/fudge_cake_slice_serve_1798044409616.jpg',
 } as const;
@@ -427,6 +433,10 @@ export const FUDGE_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Preheat your oven to 175°C (350°F) with the rack positioned in the centre. Grease three 8-inch (20 cm) round cake pans lightly with butter or oil, line the bottoms with fitted parchment circles, and dust lightly with cocoa powder so the dark edges release cleanly without white flour residue. Measure out all ingredients and ensure eggs, whole milk, softened butter, and frosting cream are at room temperature.',
     durationHint: '8 min',
+    image: FUDGE_CAKE_IMAGES.ingredients,
+    imageAlt:
+      'Overhead flat-lay of all measured Best Chocolate Fudge Cake ingredients arranged neatly on white Carrara marble before mixing',
+    imageCaption: 'All measured cake, fudge frosting, and ganache ingredients prepped at room temperature.',
   },
   {
     stepNumber: 2,
@@ -435,6 +445,10 @@ export const FUDGE_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'In a large mixing bowl, sift together the all-purpose flour (280 g), unsweetened cocoa powder (85 g), baking powder (2 tsp), and baking soda (1½ tsp) to eliminate every cocoa lump. Add the granulated sugar (350 g) and fine sea salt (1 tsp), then whisk thoroughly for 30 seconds until evenly blended.',
     durationHint: '3 min',
+    image: FUDGE_CAKE_IMAGES.dryMix,
+    imageAlt:
+      'Whisking sifted all-purpose flour, unsweetened cocoa powder, sugar, and leaveners together in a clear glass bowl beside a fine-mesh sieve on white marble',
+    imageCaption: 'Sifting and whisking flour, cocoa powder, sugar, and leaveners until uniform.',
   },
   {
     stepNumber: 3,
@@ -444,6 +458,10 @@ export const FUDGE_CAKE_STEPS: RecipeStep[] = [
       'In a medium bowl or jug, whisk together the room-temperature eggs, whole milk, neutral vegetable oil, melted slightly cooled butter, and vanilla extract until glossy and smooth. Pour the wet mixture into the dry ingredients and whisk gently until just combined. Slowly stream in the hot freshly brewed coffee (or hot water) and whisk smoothly until you have a uniform, silky, pourable chocolate batter—do not overmix.',
     durationHint: '4 min',
     tip: 'The batter will look noticeably thinner than vanilla sponge batter. That fluidity is the secret to ultra-soft, velvety fudge layers.',
+    image: FUDGE_CAKE_IMAGES.wetBatter,
+    imageAlt:
+      'Pouring steaming hot brewed coffee from a ceramic cup into glossy dark chocolate cake batter while whisking in a clear glass bowl',
+    imageCaption: 'Streaming hot brewed coffee into the chocolate batter to bloom the cocoa for deep richness.',
   },
   {
     stepNumber: 4,
@@ -465,6 +483,10 @@ export const FUDGE_CAKE_STEPS: RecipeStep[] = [
       'Bake all three pans on the centre rack at 175°C (350°F) for 26–30 minutes (rotate pans halfway if your oven heats unevenly). Check doneness by inserting a wooden skewer into the centre of each cake: it should come out clean or with a few moist fudgy crumbs—never wet batter—and the top should spring back gently when pressed.',
     durationHint: '26–30 min',
     tip: 'Start checking at 25 minutes. Even 3 extra minutes of overbaking can turn a fudgy chocolate sponge noticeably dry.',
+    image: FUDGE_CAKE_IMAGES.bakeCheck,
+    imageAlt:
+      'Testing a freshly baked dark chocolate cake layer in an 8-inch round dark grey pan with a wooden toothpick showing tiny moist chocolate crumbs',
+    imageCaption: 'Pull the pans as soon as a skewer returns with a few moist crumbs and no wet batter.',
   },
   {
     stepNumber: 6,
@@ -473,6 +495,10 @@ export const FUDGE_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Set the baked pans on a wire cooling rack for 12–15 minutes until comfortable to handle. Run a thin butter knife around each edge, invert gently onto the cooling rack, peel away the parchment circles, and allow the layers to cool completely to room temperature (about 45–60 minutes) before filling or frosting so the butter-rich fudge never melts.',
     durationHint: '60 min cool',
+    image: FUDGE_CAKE_IMAGES.coolingRack,
+    imageAlt:
+      'Three freshly baked dark chocolate 8-inch round cake layers cooling side by side on a black wire rack with parchment circles peeled off nearby',
+    imageCaption: 'Cooling all three dark chocolate sponge layers completely on a wire rack before assembly.',
   },
   {
     stepNumber: 7,
@@ -494,6 +520,10 @@ export const FUDGE_CAKE_STEPS: RecipeStep[] = [
       'Place the finely chopped dark chocolate (150 g) into a clean heatproof jug or bowl. Warm the heavy cream (150 ml) in a small saucepan over medium-low heat until tiny bubbles just form around the edges—do not boil. Pour the hot cream directly over the chocolate, let it sit undisturbed for 2 minutes, then stir slowly from the centre outward until completely smooth and mirror-glossy. Cool at room temperature for 15–20 minutes until thickened enough to coat a spoon and drip gently down chilled sides.',
     durationHint: '20 min rest',
     tip: 'Stir gently with a spatula rather than whisking vigorously to avoid trapping tiny air bubbles in your glossy ganache.',
+    image: FUDGE_CAKE_IMAGES.ganacheStir,
+    imageAlt:
+      'Steaming hot heavy cream poured from a brushed stainless saucepan over finely chopped dark chocolate in a clear heatproof glass jug',
+    imageCaption: 'Pouring steaming heavy cream over finely chopped dark chocolate to form silky 1:1 ganache.',
   },
   {
     stepNumber: 9,
@@ -502,6 +532,10 @@ export const FUDGE_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Place the first completely cooled chocolate layer on a white ceramic pedestal stand or cake board. Spread a generous even layer of chocolate fudge frosting (about ¾ cup) across the top using an offset spatula. Place the second layer upside-down for a level finish, add another generous layer of fudge filling, and top with the final layer. Apply a smooth coat of the remaining fudge frosting over the top and sides, then chill the assembled cake in the refrigerator for 25–30 minutes so the coating firms cleanly before pouring ganache.',
     durationHint: '35 min (incl. chill)',
+    image: FUDGE_CAKE_IMAGES.stackFrost,
+    imageAlt:
+      'Spreading rich dark chocolate fudge frosting evenly across the first cooled dark chocolate cake layer on a white ceramic pedestal stand using an offset spatula',
+    imageCaption: 'Spreading thick velvety fudge frosting between cooled layers before chilling and glazing.',
   },
   {
     stepNumber: 10,
