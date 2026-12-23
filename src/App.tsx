@@ -11,11 +11,13 @@ import {EgglessChocolateCakePage} from './pages/EgglessChocolateCakePage';
 import {GermanChocolateCakePage} from './pages/GermanChocolateCakePage';
 import {ChocolateFudgeCakePage} from './pages/ChocolateFudgeCakePage';
 import {TripleChocolateCakePage} from './pages/TripleChocolateCakePage';
+import {ChocolateLavaCakePage} from './pages/ChocolateLavaCakePage';
 import {RecipeDetailPage} from './pages/RecipeDetailPage';
 import {EGGLESS_CAKE_PATH} from './data/egglessChocolateCakeArticle';
 import {GERMAN_CAKE_PATH} from './data/germanChocolateCakeArticle';
 import {FUDGE_CAKE_PATH} from './data/chocolateFudgeCakeArticle';
 import {TRIPLE_CAKE_PATH} from './data/tripleChocolateCakeArticle';
+import {LAVA_CAKE_PATH} from './data/chocolateLavaCakeArticle';
 import {ArticlesPage} from './pages/ArticlesPage';
 import {ArticleDetailPage} from './pages/ArticleDetailPage';
 import {GuidesPage} from './pages/GuidesPage';
@@ -68,12 +70,14 @@ export default function App() {
               <Route path="/categories/cakes-baking/chocolate-cakes/german-chocolate-cake" element={<Navigate to={GERMAN_CAKE_PATH} replace />} />
               <Route path="/categories/cakes-baking/chocolate-cakes/best-chocolate-fudge-cake" element={<Navigate to={FUDGE_CAKE_PATH} replace />} />
               <Route path="/categories/cakes-baking/chocolate-cakes/triple-chocolate-cake-recipe" element={<Navigate to={TRIPLE_CAKE_PATH} replace />} />
+              <Route path="/categories/cakes-baking/chocolate-cakes/easy-homemade-chocolate-lava-cake" element={<Navigate to={LAVA_CAKE_PATH} replace />} />
               <Route path="/categories/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/categories/:slug" element={<CategoryDetailPage />} />
               <Route path={EGGLESS_CAKE_PATH} element={<EgglessChocolateCakePage />} />
               <Route path={GERMAN_CAKE_PATH} element={<GermanChocolateCakePage />} />
               <Route path={FUDGE_CAKE_PATH} element={<ChocolateFudgeCakePage />} />
               <Route path={TRIPLE_CAKE_PATH} element={<TripleChocolateCakePage />} />
+              <Route path={LAVA_CAKE_PATH} element={<ChocolateLavaCakePage />} />
               <Route path="/recipes/category/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/recipes/category/:slug" element={<CategoryDetailPage />} />
               <Route path="/recipes/:slug" element={<RecipeOrCategoryResolver />} />

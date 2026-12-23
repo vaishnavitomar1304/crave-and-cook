@@ -26,6 +26,11 @@ import {
   TRIPLE_CAKE_META,
   TRIPLE_CAKE_PATH,
 } from '../data/tripleChocolateCakeArticle';
+import {
+  LAVA_CAKE_IMAGES,
+  LAVA_CAKE_META,
+  LAVA_CAKE_PATH,
+} from '../data/chocolateLavaCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -80,6 +85,19 @@ export function CakeSubcategoryPage() {
 
   const chocolateArticles = isChocolateSub
     ? [
+        {
+          id: 'easy-homemade-chocolate-lava-cake',
+          path: LAVA_CAKE_PATH,
+          title: LAVA_CAKE_META.title,
+          summary: LAVA_CAKE_META.shortSummary,
+          image: LAVA_CAKE_IMAGES.hero,
+          tags: LAVA_CAKE_META.tags,
+          prepMinutes: LAVA_CAKE_META.prepMinutes,
+          cookMinutes: LAVA_CAKE_META.cookMinutes,
+          baseServings: LAVA_CAKE_META.baseServings,
+          difficulty: 'Easy' as const,
+          calories: 700,
+        },
         {
           id: 'triple-chocolate-cake-recipe',
           path: TRIPLE_CAKE_PATH,
