@@ -4,10 +4,15 @@ export const GANACHE_CAKE_PATH =
 
 export const GANACHE_CAKE_IMAGES = {
   hero: '/src/assets/images/ganache_cake_hero_1798048921953.jpg',
-  ingredients: '/src/assets/images/ganache_step_ingredients_1798048922227.jpg',
+  ingredients: '/src/assets/images/ganache_step1_ingredients_v2_1798049400658.jpg',
+  dryMix: '/src/assets/images/ganache_step2_dry_mix_1798049399637.jpg',
   batterMix: '/src/assets/images/ganache_step_batter_mix_1798048921255.jpg',
+  fillPans: '/src/assets/images/ganache_step4_fill_pans_1798049400495.jpg',
   panBake: '/src/assets/images/ganache_step_pan_bake_1798048924630.jpg',
+  chopCream: '/src/assets/images/ganache_step6_chop_cream_1798049401227.jpg',
   makeGanache: '/src/assets/images/ganache_step_make_ganache_1798048926060.jpg',
+  emulsifyGanache: '/src/assets/images/ganache_step8_emulsify_ganache_1798049403838.jpg',
+  decorateSquare: '/src/assets/images/ganache_step9_decorate_square_1798049402766.jpg',
   sliceServe: '/src/assets/images/ganache_step_slice_serve_1798048927727.jpg',
 } as const;
 
@@ -396,11 +401,10 @@ export const GANACHE_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Preheat your oven to 175°C (350°F) with the rack in the middle. Bring eggs, milk, and buttermilk to room temperature. Lightly grease two 8-inch (20 cm) square baking pans and line the bottoms with parchment paper leaving small side overhang tabs for easy lifting. Weigh out all sponge and ganache ingredients so everything flows smoothly.',
     durationHint: '8 min',
-    tip: 'The overhead prep guide shows our sponge batch plus base chocolate/cream prep; for full thick filling and crisp coating across the 8-inch square cake, use the full 400 g chocolate, 360 ml cream, and 45 g butter listed in the Ingredients panel.',
     image: GANACHE_CAKE_IMAGES.ingredients,
     imageAlt:
-      'Overhead flat-lay of measured Easy Chocolate Ganache Cake ingredients on pale travertine stone beside two parchment-lined 8-inch square aluminium baking pans',
-    imageCaption: 'Every cake sponge ingredient neatly measured beside two parchment-lined 8-inch square pans.',
+      'Overhead flat-lay of all Easy Chocolate Ganache Cake ingredients in stoneware and glass bowls on pale travertine stone beside chopped dark chocolate, cream, butter, cacao nibs, and two parchment-lined 8-inch square aluminium baking pans',
+    imageCaption: 'All sponge and ganache ingredients neatly arranged beside two parchment-lined 8-inch square pans.',
   },
   {
     stepNumber: 2,
@@ -409,6 +413,10 @@ export const GANACHE_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Set a fine-mesh sieve over a large mixing bowl and sift together the all-purpose flour (250 g), dark Dutch-process cocoa powder (100 g), baking powder (1 tsp), and baking soda (1 tsp). Add the granulated white sugar (300 g), light brown sugar (150 g), and fine sea salt (½ tsp), then whisk thoroughly for 20 seconds so leaveners and sugars distribute evenly.',
     durationHint: '3 min',
+    image: GANACHE_CAKE_IMAGES.dryMix,
+    imageAlt:
+      'Baker in charcoal linen apron sifting all-purpose flour and dark Dutch-process cocoa powder through a fine-mesh sieve into a matte cream stoneware mixing bowl beside small bowls of sugars, leaveners, salt, a digital scale, and brass measuring spoons',
+    imageCaption: 'Measuring and sifting flour and Dutch-process cocoa directly into the stoneware bowl.',
   },
   {
     stepNumber: 3,
@@ -430,6 +438,10 @@ export const GANACHE_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Divide the batter evenly between the two prepared 8-inch square pans (around 720 g per pan for crisp, level layers) and tap each pan once firmly on the counter to pop large air bubbles. Slide onto the centre oven rack and bake 30–36 minutes, rotating pans halfway if your oven has hot spots, until the tops spring back gently and a wooden skewer inserted in the centre comes out with a few moist crumbs.',
     durationHint: '30–36 min',
+    image: GANACHE_CAKE_IMAGES.fillPans,
+    imageAlt:
+      'Baker in charcoal linen apron pouring silky dark chocolate cake batter from a clear glass jug into two parchment-lined 8-inch square aluminium baking pans on warm travertine stone',
+    imageCaption: 'Dividing silky batter evenly between two parchment-lined 8-inch square pans before baking.',
   },
   {
     stepNumber: 5,
@@ -451,6 +463,10 @@ export const GANACHE_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Finely chop the bittersweet dark chocolate bar (400 g) into small, even pieces on a dry cutting board so it melts effortlessly without scorching, and place it into a matte heatproof ceramic mixing bowl along with cubed unsalted butter (45 g) and a pinch of fine sea salt. Pour heavy whipping cream (360 ml) into a small saucepan and heat over medium-low just until tiny bubbles form around the rim and gentle steam rises—never let it reach a rolling boil.',
     durationHint: '5 min',
+    image: GANACHE_CAKE_IMAGES.chopCream,
+    imageAlt:
+      'Baker hands finely chopping dark bittersweet chocolate bars on a pale oak board beside a small stainless saucepan of gently steaming heavy cream and a dish of cubed unsalted butter',
+    imageCaption: 'Finely chopping dark chocolate bars while heating heavy cream just until gentle rim bubbles appear.',
   },
   {
     stepNumber: 7,
@@ -472,6 +488,10 @@ export const GANACHE_CAKE_STEPS: RecipeStep[] = [
       'Using a silicone spatula, stir very slowly in small concentric circles starting from the centre of the bowl and gradually widening outward until the ganache transforms into a completely smooth, mirror-glossy dark emulsion with zero streaks. Cover the surface lightly and leave at cool room temperature 45–60 minutes (stirring gently every 15 minutes) until thickened to the consistency of soft satin peanut butter—creamy, spreadable, and holding clean ridges.',
     durationHint: '45–60 min',
     tip: 'If ganache accidentally splits or looks oily from overheated cream, whisk in 1 tablespoon of warm milk gently until glossy again.',
+    image: GANACHE_CAKE_IMAGES.emulsifyGanache,
+    imageAlt:
+      'Close-up of baker hand slowly stirring mirror-glossy satin-smooth dark bittersweet chocolate ganache in gentle concentric circles inside a matte cream stoneware bowl with a black-and-wood silicone spatula',
+    imageCaption: 'Slow concentric stirring creates a glossy, lump-free, velvety bittersweet ganache.',
   },
   {
     stepNumber: 9,
@@ -480,6 +500,10 @@ export const GANACHE_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Place the first cooled square sponge layer flat on a square serving stand and spread a generous even layer of creamy ganache right out to the edges. Top gently with the second square layer, apply a thin crumb coat across all four vertical sides and the top, and chill 15 minutes. Apply the final smooth coating of satin ganache, pulling an offset bench scraper cleanly along the four vertical sides for crisp geometric edges. Using the rounded tip of an offset spatula, comb soft curved wave-ribbon swirls across the top. Finish one diagonal corner asymmetrically with thin feathered dark-chocolate fans, delicate curls, and crushed roasted cacao nibs.',
     durationHint: '20 min',
+    image: GANACHE_CAKE_IMAGES.decorateSquare,
+    imageAlt:
+      'Baker combing delicate curved wave-ribbon swirls across an 8-inch square two-layer Easy Chocolate Ganache Cake on a matte sage-stone square pedestal stand with feathered dark-chocolate fans, ribbons, and roasted cacao nibs resting beside it',
+    imageCaption: 'Combing delicate wave-ribbon swirls across the square cake before placing feathered chocolate fans and cacao nibs.',
   },
   {
     stepNumber: 10,
