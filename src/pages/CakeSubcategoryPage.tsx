@@ -31,6 +31,11 @@ import {
   LAVA_CAKE_META,
   LAVA_CAKE_PATH,
 } from '../data/chocolateLavaCakeArticle';
+import {
+  GANACHE_CAKE_IMAGES,
+  GANACHE_CAKE_META,
+  GANACHE_CAKE_PATH,
+} from '../data/chocolateGanacheCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -85,6 +90,19 @@ export function CakeSubcategoryPage() {
 
   const chocolateArticles = isChocolateSub
     ? [
+        {
+          id: 'easy-chocolate-ganache-cake',
+          path: GANACHE_CAKE_PATH,
+          title: GANACHE_CAKE_META.title,
+          summary: GANACHE_CAKE_META.shortSummary,
+          image: GANACHE_CAKE_IMAGES.hero,
+          tags: GANACHE_CAKE_META.tags,
+          prepMinutes: GANACHE_CAKE_META.prepMinutes,
+          cookMinutes: GANACHE_CAKE_META.cookMinutes,
+          baseServings: GANACHE_CAKE_META.baseServings,
+          difficulty: 'Easy' as const,
+          calories: 672,
+        },
         {
           id: 'easy-homemade-chocolate-lava-cake',
           path: LAVA_CAKE_PATH,

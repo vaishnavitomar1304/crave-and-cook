@@ -12,12 +12,14 @@ import {GermanChocolateCakePage} from './pages/GermanChocolateCakePage';
 import {ChocolateFudgeCakePage} from './pages/ChocolateFudgeCakePage';
 import {TripleChocolateCakePage} from './pages/TripleChocolateCakePage';
 import {ChocolateLavaCakePage} from './pages/ChocolateLavaCakePage';
+import {ChocolateGanacheCakePage} from './pages/ChocolateGanacheCakePage';
 import {RecipeDetailPage} from './pages/RecipeDetailPage';
 import {EGGLESS_CAKE_PATH} from './data/egglessChocolateCakeArticle';
 import {GERMAN_CAKE_PATH} from './data/germanChocolateCakeArticle';
 import {FUDGE_CAKE_PATH} from './data/chocolateFudgeCakeArticle';
 import {TRIPLE_CAKE_PATH} from './data/tripleChocolateCakeArticle';
 import {LAVA_CAKE_PATH} from './data/chocolateLavaCakeArticle';
+import {GANACHE_CAKE_PATH} from './data/chocolateGanacheCakeArticle';
 import {ArticlesPage} from './pages/ArticlesPage';
 import {ArticleDetailPage} from './pages/ArticleDetailPage';
 import {GuidesPage} from './pages/GuidesPage';
@@ -71,6 +73,8 @@ export default function App() {
               <Route path="/categories/cakes-baking/chocolate-cakes/best-chocolate-fudge-cake" element={<Navigate to={FUDGE_CAKE_PATH} replace />} />
               <Route path="/categories/cakes-baking/chocolate-cakes/triple-chocolate-cake-recipe" element={<Navigate to={TRIPLE_CAKE_PATH} replace />} />
               <Route path="/categories/cakes-baking/chocolate-cakes/easy-homemade-chocolate-lava-cake" element={<Navigate to={LAVA_CAKE_PATH} replace />} />
+              <Route path="/categories/cakes-baking/chocolate-cakes/easy-chocolate-ganache-cake" element={<Navigate to={GANACHE_CAKE_PATH} replace />} />
+              <Route path="/recipes/cake-recipes/chocolate-cakes/easy-chocolate-ganache-cake" element={<Navigate to={GANACHE_CAKE_PATH} replace />} />
               <Route path="/categories/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/categories/:slug" element={<CategoryDetailPage />} />
               <Route path={EGGLESS_CAKE_PATH} element={<EgglessChocolateCakePage />} />
@@ -78,6 +82,7 @@ export default function App() {
               <Route path={FUDGE_CAKE_PATH} element={<ChocolateFudgeCakePage />} />
               <Route path={TRIPLE_CAKE_PATH} element={<TripleChocolateCakePage />} />
               <Route path={LAVA_CAKE_PATH} element={<ChocolateLavaCakePage />} />
+              <Route path={GANACHE_CAKE_PATH} element={<ChocolateGanacheCakePage />} />
               <Route path="/recipes/category/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/recipes/category/:slug" element={<CategoryDetailPage />} />
               <Route path="/recipes/:slug" element={<RecipeOrCategoryResolver />} />

@@ -27,6 +27,11 @@ import {
   LAVA_CAKE_META,
   LAVA_CAKE_PATH,
 } from '../data/chocolateLavaCakeArticle';
+import {
+  GANACHE_CAKE_IMAGES,
+  GANACHE_CAKE_META,
+  GANACHE_CAKE_PATH,
+} from '../data/chocolateGanacheCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -218,6 +223,24 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: lavaHeroLoc,
               title: LAVA_CAKE_META.seoTitle,
               caption: LAVA_CAKE_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+  {
+    const ganacheHeroLoc = toAbsoluteImageUrl(GANACHE_CAKE_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(GANACHE_CAKE_PATH),
+      lastmod: isValidIsoDate(GANACHE_CAKE_META.lastUpdated)
+        ? GANACHE_CAKE_META.lastUpdated
+        : undefined,
+      images: ganacheHeroLoc
+        ? [
+            {
+              loc: ganacheHeroLoc,
+              title: GANACHE_CAKE_META.seoTitle,
+              caption: GANACHE_CAKE_META.shortSummary,
             },
           ]
         : undefined,
