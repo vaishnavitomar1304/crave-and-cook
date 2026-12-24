@@ -12,6 +12,7 @@ export const RV_CHEESECAKE_IMAGES = {
   beatCreamCheese: '/src/assets/images/rv_cc_step06_beat_cream_cheese_1798130198039.jpg',
   cocoaSourCream: '/src/assets/images/rv_cc_step07_cocoa_sour_cream_1798130197111.jpg',
   velvetBatter: '/src/assets/images/rv_cheesecake_step_filling_1798128721067.jpg',
+  panInRoaster: '/src/assets/images/rv_cc_step09_pan_in_roaster_1798130602467.jpg',
   pourWaterBath: '/src/assets/images/rv_cheesecake_step_pour_pan_1798128721864.jpg',
   bakedCooling: '/src/assets/images/rv_cc_step11_baked_cooling_1798130201552.jpg',
   sliceServe: '/src/assets/images/rv_cheesecake_step_slice_serve_1798128723227.jpg',
@@ -631,6 +632,10 @@ export const RV_CHEESECAKE_STEPS: RecipeStep[] = [
     instruction:
       'Ensure the outer foil seal around your cooled Oreo-crusted springform pan is intact with zero tears. Place the springform pan squarely in the centre of a large deep roasting pan so hot water can later surround it evenly without touching the top rim.',
     durationHint: '2 min',
+    image: RV_CHEESECAKE_IMAGES.panInRoaster,
+    imageAlt:
+      'Baker hands carefully placing a foil-wrapped 9-inch silver springform pan holding a cooled empty dark Oreo biscuit crust squarely in the centre of a deep stainless-steel roasting pan prepared for a water bath',
+    imageCaption: 'Set the intact foil-wrapped springform pan in the centre of a deep roasting pan before filling.',
   },
   {
     stepNumber: 10,
