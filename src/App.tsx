@@ -16,6 +16,7 @@ import {ChocolateGanacheCakePage} from './pages/ChocolateGanacheCakePage';
 import {RedVelvetCakePage} from './pages/RedVelvetCakePage';
 import {RedVelvetCheesecakePage} from './pages/RedVelvetCheesecakePage';
 import {EgglessRedVelvetCakePage} from './pages/EgglessRedVelvetCakePage';
+import {CarrotCakePage} from './pages/CarrotCakePage';
 import {RecipeDetailPage} from './pages/RecipeDetailPage';
 import {EGGLESS_CAKE_PATH} from './data/egglessChocolateCakeArticle';
 import {GERMAN_CAKE_PATH} from './data/germanChocolateCakeArticle';
@@ -26,6 +27,7 @@ import {GANACHE_CAKE_PATH} from './data/chocolateGanacheCakeArticle';
 import {RED_VELVET_PATH} from './data/redVelvetCakeArticle';
 import {RV_CHEESECAKE_PATH} from './data/redVelvetCheesecakeArticle';
 import {EGGLESS_RV_PATH} from './data/egglessRedVelvetCakeArticle';
+import {CARROT_CAKE_PATH} from './data/carrotCakeArticle';
 import {ArticlesPage} from './pages/ArticlesPage';
 import {ArticleDetailPage} from './pages/ArticleDetailPage';
 import {GuidesPage} from './pages/GuidesPage';
@@ -90,6 +92,8 @@ export default function App() {
               <Route path="/recipes/cakes/red-velvet-cakes/easy-red-velvet-cheesecake" element={<Navigate to={RV_CHEESECAKE_PATH} replace />} />
               <Route path="/categories/cakes-baking/red-velvet-cakes/eggless-red-velvet-cake" element={<Navigate to={EGGLESS_RV_PATH} replace />} />
               <Route path="/recipes/cakes/red-velvet-cakes/eggless-red-velvet-cake" element={<Navigate to={EGGLESS_RV_PATH} replace />} />
+              <Route path="/categories/cakes-baking/carrot-cakes/best-homemade-carrot-cake" element={<Navigate to={CARROT_CAKE_PATH} replace />} />
+              <Route path="/recipes/cakes/carrot-cakes/best-homemade-carrot-cake" element={<Navigate to={CARROT_CAKE_PATH} replace />} />
               <Route path="/categories/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/categories/:slug" element={<CategoryDetailPage />} />
               <Route path={EGGLESS_CAKE_PATH} element={<EgglessChocolateCakePage />} />
@@ -101,6 +105,7 @@ export default function App() {
               <Route path={RED_VELVET_PATH} element={<RedVelvetCakePage />} />
               <Route path={RV_CHEESECAKE_PATH} element={<RedVelvetCheesecakePage />} />
               <Route path={EGGLESS_RV_PATH} element={<EgglessRedVelvetCakePage />} />
+              <Route path={CARROT_CAKE_PATH} element={<CarrotCakePage />} />
               <Route path="/recipes/category/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/recipes/category/:slug" element={<CategoryDetailPage />} />
               <Route path="/recipes/:slug" element={<RecipeOrCategoryResolver />} />

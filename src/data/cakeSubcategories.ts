@@ -74,7 +74,7 @@ export const CAKE_SUBCATEGORIES: CakeSubcategory[] = [
     name: 'Carrot Cakes',
     shortDesc: 'Warm spiced carrot sponges studded with walnuts and creamy frosting.',
     intro:
-      'Moist, warmly spiced carrot cakes layered with crunchy toasted walnuts and velvety cream cheese frosting. New recipes coming soon.',
+      'Moist, warmly spiced carrot cakes layered with crunchy toasted walnuts and velvety cream cheese frosting.',
     seoTitle: 'Carrot Cakes — Spiced Walnut Carrot Cake Recipes',
     metaDescription:
       'Browse the Carrot Cakes subcategory on CRAVE & COOK for moist spiced carrot cakes topped with walnuts and cream cheese frosting.',

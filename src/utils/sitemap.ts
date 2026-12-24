@@ -47,6 +47,11 @@ import {
   EGGLESS_RV_META,
   EGGLESS_RV_PATH,
 } from '../data/egglessRedVelvetCakeArticle';
+import {
+  CARROT_CAKE_IMAGES,
+  CARROT_CAKE_META,
+  CARROT_CAKE_PATH,
+} from '../data/carrotCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -310,6 +315,24 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: egglessRvHeroLoc,
               title: EGGLESS_RV_META.seoTitle,
               caption: EGGLESS_RV_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+  {
+    const carrotHeroLoc = toAbsoluteImageUrl(CARROT_CAKE_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(CARROT_CAKE_PATH),
+      lastmod: isValidIsoDate(CARROT_CAKE_META.lastUpdated)
+        ? CARROT_CAKE_META.lastUpdated
+        : undefined,
+      images: carrotHeroLoc
+        ? [
+            {
+              loc: carrotHeroLoc,
+              title: CARROT_CAKE_META.seoTitle,
+              caption: CARROT_CAKE_META.shortSummary,
             },
           ]
         : undefined,

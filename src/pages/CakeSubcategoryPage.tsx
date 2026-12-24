@@ -51,6 +51,11 @@ import {
   EGGLESS_RV_META,
   EGGLESS_RV_PATH,
 } from '../data/egglessRedVelvetCakeArticle';
+import {
+  CARROT_CAKE_IMAGES,
+  CARROT_CAKE_META,
+  CARROT_CAKE_PATH,
+} from '../data/carrotCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -102,7 +107,8 @@ export function CakeSubcategoryPage() {
 
   const isChocolateSub = subcategory.slug === 'chocolate-cakes';
   const isRedVelvetSub = subcategory.slug === 'red-velvet-cakes';
-  const hasPublishedSubArticles = isChocolateSub || isRedVelvetSub;
+  const isCarrotSub = subcategory.slug === 'carrot-cakes';
+  const hasPublishedSubArticles = isChocolateSub || isRedVelvetSub || isCarrotSub;
   const normalizedQuery = query.trim().toLowerCase();
 
   const rawSubArticles = isChocolateSub
@@ -228,7 +234,23 @@ export function CakeSubcategoryPage() {
             calories: 831,
           },
         ]
-      : [];
+      : isCarrotSub
+        ? [
+            {
+              id: 'best-homemade-carrot-cake',
+              path: CARROT_CAKE_PATH,
+              title: CARROT_CAKE_META.title,
+              summary: CARROT_CAKE_META.shortSummary,
+              image: CARROT_CAKE_IMAGES.hero,
+              tags: CARROT_CAKE_META.tags,
+              prepMinutes: CARROT_CAKE_META.prepMinutes,
+              cookMinutes: CARROT_CAKE_META.cookMinutes,
+              baseServings: CARROT_CAKE_META.baseServings,
+              difficulty: 'Easy' as const,
+              calories: 800,
+            },
+          ]
+        : [];
 
   const chocolateArticles = rawSubArticles
     .filter((a) => {
