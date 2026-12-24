@@ -26,6 +26,12 @@ export const CARROT_CAKE_IMAGES = {
   beatingBase: '/src/assets/images/carrot-cake-step-20-beating-cream-cheese.jpg',
   addingSugar: '/src/assets/images/carrot-cake-step-21-adding-powdered-sugar.jpg',
   finishFrosting: '/src/assets/images/carrot-cake-step-22-finishing-frosting.jpg',
+  levelLayers: '/src/assets/images/carrot-cake-step-23-leveling-cake-layers.jpg',
+  firstFrosting: '/src/assets/images/carrot-cake-step-24-first-frosting-layer.jpg',
+  stackSecond: '/src/assets/images/carrot-cake-step-25-stacking-second-layer.jpg',
+  finalFrosting: '/src/assets/images/carrot-cake-step-26-final-cake-frosting.jpg',
+  decorateCake: '/src/assets/images/carrot-cake-step-27-decorating-carrot-cake.jpg',
+  finalPresentation: '/src/assets/images/carrot-cake-step-28-final-carrot-cake-presentation.jpg',
   sliceServe: '/src/assets/images/carrot_cake_step_29_slice_serve_1798135100396.jpg',
 } as const;
 
@@ -958,6 +964,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Once completely cooled, use a long serrated cake knife held level to gently trim any subtle dome off the tops of both 8-inch layers so they stack cleanly. Finely crumble the saved golden trimmings into a small bowl if desired for garnish.',
     durationHint: '3 min',
+    image: CARROT_CAKE_IMAGES.levelLayers,
+    imageAlt:
+      'Baker in a flax-grey linen apron using a long serrated stainless cake knife to trim the uneven dome off a completely cooled 8-inch golden-spiced carrot cake layer on a wooden board beside the second layer and trimmed dome',
+    imageCaption: 'Trimming both cooled layers flat gives your stacked carrot cake crisp, even proportions.',
   },
   {
     stepNumber: 24,
@@ -966,6 +976,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Dab a teaspoon of frosting onto a matte-white pedestal cake stand so the cake stays anchored. Centre the first levelled carrot cake layer on top and spread an even, generous blanket of cream cheese frosting across the surface with an offset spatula.',
     durationHint: '2 min',
+    image: CARROT_CAKE_IMAGES.firstFrosting,
+    imageAlt:
+      'Baker using a stainless steel offset spatula to spread an even blanket of velvety ivory cream cheese frosting across the top of the first levelled carrot cake layer resting on a matte-white ceramic pedestal stand',
+    imageCaption: 'Spread a generous, even layer of cream cheese frosting over the first cooled carrot sponge.',
   },
   {
     stepNumber: 25,
@@ -974,6 +988,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Carefully align and place the second levelled carrot cake layer upside-down (flat baked bottom facing up) right on top of the frosted first layer. Press softly with flat palms so both layers sit straight and snug.',
     durationHint: '1 min',
+    image: CARROT_CAKE_IMAGES.stackSecond,
+    imageAlt:
+      'Baker hands carefully lifting and lowering the second levelled 8-inch golden-spiced carrot cake layer directly onto the frosted first layer resting on a matte-white ceramic pedestal cake stand',
+    imageCaption: 'Place the second layer gently on top so the thick frosting filling stays even and aligned.',
   },
   {
     stepNumber: 26,
@@ -982,6 +1000,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Smooth a thin crumb coat over the top and sides of the assembled cake and chill 15–20 minutes to lock in crumbs. Coat evenly with the remaining velvety cream cheese frosting using calm horizontal spatula sweeps, saving a spoonful to pipe optional top-rim swirls.',
     durationHint: '5 min',
+    image: CARROT_CAKE_IMAGES.finalFrosting,
+    imageAlt:
+      'Baker using a stainless steel offset spatula to spread velvety ivory cream cheese frosting smoothly over the sides and top edge of the assembled two-layer carrot cake on a matte-white ceramic pedestal stand',
+    imageCaption: 'Use calm horizontal spatula sweeps for smooth, bakery-clean cream cheese sides.',
   },
   {
     stepNumber: 27,
@@ -990,6 +1012,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Sprinkle finely chopped toasted walnuts or pecans (40 g) gracefully around the top border along with optional delicate golden carrot cake crumbs while leaving plenty of smooth white cream cheese frosting clearly visible.',
     durationHint: '2 min',
+    image: CARROT_CAKE_IMAGES.decorateCake,
+    imageAlt:
+      'Baker hand delicately sprinkling finely chopped toasted walnuts and golden carrot cake crumbs around the top border rim of the smoothly frosted two-layer carrot cake on a matte-white pedestal stand',
+    imageCaption: 'Border with toasted walnuts and light golden crumbs while letting the smooth frosting shine.',
   },
   {
     stepNumber: 28,
@@ -998,6 +1024,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Chill the decorated cake 20–30 minutes so the cream cheese swirls and sides set neatly into crisp bakery edges on the pedestal cake stand.',
     durationHint: '25 min chill',
+    image: CARROT_CAKE_IMAGES.finalPresentation,
+    imageAlt:
+      'Finished decorated two-layer homemade carrot cake on a matte-white ceramic pedestal cake stand with smooth ivory cream cheese frosting, delicate piped swirls, toasted walnuts, and a neatly cut slice revealing the moist golden-orange interior',
+    imageCaption: 'Chilling sets the cream cheese swirls cleanly for crisp, bakery-neat slices.',
   },
   {
     stepNumber: 29,
