@@ -12,7 +12,13 @@ export const CARROT_CAKE_IMAGES = {
   combineWet: '/src/assets/images/carrot_cake_step_06_combining_wet_ingredients_1798136086572.jpg',
   mixWet: '/src/assets/images/carrot_cake_step_07_mixing_wet_ingredients_1798136084387.jpg',
   combineWetDry: '/src/assets/images/carrot_cake_step_08_combining_wet_and_dry_1798136084870.jpg',
+  foldingCarrots: '/src/assets/images/carrot-cake-step-10-folding-grated-carrots.jpg',
+  addingNuts: '/src/assets/images/carrot-cake-step-11-adding-chopped-nuts.jpg',
   batterCheck: '/src/assets/images/carrot_cake_step_12_batter_check_1798135099351.jpg',
+  dividingBatter: '/src/assets/images/carrot-cake-step-13-dividing-batter.jpg',
+  smoothingBatter: '/src/assets/images/carrot-cake-step-14-smoothing-batter.jpg',
+  bakingLayers: '/src/assets/images/carrot-cake-step-15-baking-cake-layers.jpg',
+  testingDoneness: '/src/assets/images/carrot-cake-step-16-testing-cake-doneness.jpg',
   coolingLayers: '/src/assets/images/carrot_cake_step_18_cooling_layers_1798135101131.jpg',
   sliceServe: '/src/assets/images/carrot_cake_step_29_slice_serve_1798135100396.jpg',
 } as const;
@@ -785,6 +791,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Add all 260 g of freshly grated carrots over the batter and fold gently with your spatula until bright orange shreds weave evenly throughout every scoop.',
     durationHint: '1 min',
+    image: CARROT_CAKE_IMAGES.foldingCarrots,
+    imageAlt:
+      'Hands wearing a natural flax-grey linen apron using a white-and-wood silicone spatula to gently fold freshly finely grated bright-orange carrot shreds into golden-spiced carrot cake batter inside a clear glass bowl',
+    imageCaption: 'Fold freshly grated carrots gently so bright orange shreds weave evenly through the spiced batter.',
   },
   {
     stepNumber: 11,
@@ -793,6 +803,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Fold in 90 g (¾ cup) lightly toasted, cooled chopped walnuts or pecans until evenly distributed. For a nut-free homemade carrot cake, simply skip this step without changing any other measurement.',
     durationHint: '1 min',
+    image: CARROT_CAKE_IMAGES.addingNuts,
+    imageAlt:
+      'Baker pouring lightly toasted chopped walnuts from a small speckled ceramic bowl into carrot-flecked spiced cake batter inside a clear glass mixing bowl while holding a silicone spatula',
+    imageCaption: 'Lightly toasted chopped walnuts add gentle crunch—skip easily for a nut-free carrot cake.',
   },
   {
     stepNumber: 12,
@@ -813,6 +827,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Pour and divide the carrot cake batter evenly between both parchment-lined 8-inch round cake pans (about 560–575 g per pan with nuts, or ~520 g without) so both layers bake at the same speed and height.',
     durationHint: '2 min',
+    image: CARROT_CAKE_IMAGES.dividingBatter,
+    imageAlt:
+      'Baker pouring thick golden-spiced carrot cake batter studded with orange carrot shreds and walnuts from a clear glass bowl into the second of two parchment-lined 8-inch brushed silver round cake pans beside the first filled pan',
+    imageCaption: 'Divide the batter evenly between both parchment-lined pans so the two layers rise uniformly.',
   },
   {
     stepNumber: 14,
@@ -821,6 +839,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Spread the batter gently outward toward the pan edges with an offset spatula or spoon, then tap each pan twice softly on the counter to settle large air bubbles without losing loft.',
     durationHint: '1 min',
+    image: CARROT_CAKE_IMAGES.smoothingBatter,
+    imageAlt:
+      'Baker hands using a stainless steel offset spatula to smooth and level carrot cake batter inside one of two parchment-lined 8-inch brushed silver round cake pans beside the levelled second pan',
+    imageCaption: 'Smoothing toward the edges helps both carrot cake layers bake evenly with minimal doming.',
   },
   {
     stepNumber: 15,
@@ -829,6 +851,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Place both pans side by side on the centre rack of your preheated 175°C (350°F) oven leaving a slight gap between them for even heat flow. Bake for 30–34 minutes, keeping the oven door closed during the first 25 minutes.',
     durationHint: '30–34 min',
+    image: CARROT_CAKE_IMAGES.bakingLayers,
+    imageAlt:
+      'Baker wearing quilted oatmeal-grey oven mitts placing the second filled 8-inch round carrot cake pan onto the centre wire rack of a preheated stainless steel oven beside the first filled pan',
+    imageCaption: 'Space both round pans slightly apart on the centre rack for even golden baking.',
   },
   {
     stepNumber: 16,
@@ -837,6 +863,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Start checking at minute 30 by inserting a clean wooden toothpick into the centre of each carrot cake layer. It should come out clean or carrying just a few moist golden crumbs—never wet batter. Bake 2–4 minutes more if needed.',
     durationHint: '1 min',
+    image: CARROT_CAKE_IMAGES.testingDoneness,
+    imageAlt:
+      'Close-up of a baker inserting a clean wooden toothpick straight into the centre of a freshly baked golden-spiced carrot cake layer inside its 8-inch silver cake pan resting on a wire rack',
+    imageCaption: 'A clean toothpick with a few moist crumbs confirms tender, fully baked layers.',
   },
   {
     stepNumber: 17,
