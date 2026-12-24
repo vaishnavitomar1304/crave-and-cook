@@ -5,7 +5,13 @@ export const CARROT_CAKE_PATH =
 export const CARROT_CAKE_IMAGES = {
   hero: '/src/assets/images/carrot_cake_hero_1798135098672.jpg',
   ingredients: '/src/assets/images/carrot_cake_step_01_ingredients_1798135099062.jpg',
+  panPrep: '/src/assets/images/carrot_cake_step_02_pan_preparation_1798136081699.jpg',
   grateCarrots: '/src/assets/images/carrot_cake_step_03_grate_carrots_1798135098772.jpg',
+  dryIngredients: '/src/assets/images/carrot_cake_step_04_dry_ingredients_1798136084238.jpg',
+  mixDry: '/src/assets/images/carrot_cake_step_05_mixing_dry_ingredients_1798136081945.jpg',
+  combineWet: '/src/assets/images/carrot_cake_step_06_combining_wet_ingredients_1798136086572.jpg',
+  mixWet: '/src/assets/images/carrot_cake_step_07_mixing_wet_ingredients_1798136084387.jpg',
+  combineWetDry: '/src/assets/images/carrot_cake_step_08_combining_wet_and_dry_1798136084870.jpg',
   batterCheck: '/src/assets/images/carrot_cake_step_12_batter_check_1798135099351.jpg',
   coolingLayers: '/src/assets/images/carrot_cake_step_18_cooling_layers_1798135101131.jpg',
   sliceServe: '/src/assets/images/carrot_cake_step_29_slice_serve_1798135100396.jpg',
@@ -686,6 +692,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Lightly grease two 8-inch (20 cm) round cake pans with neutral oil or softened butter. Fit a trimmed circle of parchment paper neatly across the bottom of each pan so both moist carrot sponges lift out cleanly.',
     durationHint: '2 min',
+    image: CARROT_CAKE_IMAGES.panPrep,
+    imageAlt:
+      'Baker hands fitting a trimmed round circle of parchment paper into the bottom of a greased 8-inch silver cake pan beside a second prepared round pan, butter dish, pastry brush, and scissors',
+    imageCaption: 'Greased pans lined with parchment circles guarantee clean, intact carrot cake layers.',
   },
   {
     stepNumber: 3,
@@ -707,6 +717,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Place a fine-mesh sieve over a large mixing bowl. Measure 250 g (2 cups, spooned and levelled) all-purpose flour, baking powder (2 tsp), baking soda (1 tsp), ground cinnamon (2 tsp), ground nutmeg (½ tsp), and fine sea salt (½ tsp), then sift them cleanly into the bowl to aerate and clear any spice clumps.',
     durationHint: '2 min',
+    image: CARROT_CAKE_IMAGES.dryIngredients,
+    imageAlt:
+      'All-purpose flour, warm ground cinnamon, nutmeg, baking powder, baking soda, and fine sea salt being sifted through a fine-mesh stainless sieve into a clear glass mixing bowl',
+    imageCaption: 'Sifting aerates the flour and clears tiny spice lumps before mixing.',
   },
   {
     stepNumber: 5,
@@ -715,6 +729,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Use a balloon whisk to gently stir the sifted flour, leaveners, warm cinnamon, nutmeg, and salt together for 15–20 seconds so every spice fleck is distributed evenly.',
     durationHint: '1 min',
+    image: CARROT_CAKE_IMAGES.mixDry,
+    imageAlt:
+      'Baker gently whisking sifted cinnamon-speckled flour, nutmeg, leaveners, and salt together in a clear glass bowl using a stainless steel balloon whisk',
+    imageCaption: 'Whisking distributes the warm spices and leaveners evenly through the flour.',
   },
   {
     stepNumber: 6,
@@ -723,6 +741,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'In a separate large bowl, add granulated white sugar (150 g), packed light brown sugar (150 g), neutral vegetable oil (180 ml / 166 g), 3 room-temperature large eggs, and pure vanilla extract (2 tsp).',
     durationHint: '2 min',
+    image: CARROT_CAKE_IMAGES.combineWet,
+    imageAlt:
+      'Golden neutral vegetable oil being poured into a clear glass mixing bowl containing granulated sugar, packed light brown sugar, three cracked eggs, and vanilla extract',
+    imageCaption: 'Oil keeps homemade carrot cake noticeably softer and moister than butter alone.',
   },
   {
     stepNumber: 7,
@@ -731,6 +753,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Whisk the oil, both sugars, eggs, and vanilla vigorously by hand for about 60 seconds until glossy, emulsified, pale golden-caramel, and completely free of brown sugar lumps.',
     durationHint: '1 min',
+    image: CARROT_CAKE_IMAGES.mixWet,
+    imageAlt:
+      'Whisking oil, granulated sugar, brown sugar, eggs, and vanilla together in a clear glass bowl until glossy, smooth, and pale golden-caramel',
+    imageCaption: 'Whisk until glossy and smooth so no brown sugar lumps remain.',
   },
   {
     stepNumber: 8,
@@ -739,6 +765,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Create a shallow well in the centre of your spiced dry ingredient bowl and pour the glossy wet sugar-oil-egg mixture steadily right into the bowl.',
     durationHint: '1 min',
+    image: CARROT_CAKE_IMAGES.combineWetDry,
+    imageAlt:
+      'Glossy pale golden-caramel wet egg, sugar, and oil mixture being poured steadily from a glass pouring jug into a center well of cinnamon-speckled dry ingredients',
+    imageCaption: 'Pouring into a shallow well helps the dry and wet mixtures blend smoothly without overmixing.',
   },
   {
     stepNumber: 9,
