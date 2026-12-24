@@ -32,6 +32,11 @@ import {
   GANACHE_CAKE_META,
   GANACHE_CAKE_PATH,
 } from '../data/chocolateGanacheCakeArticle';
+import {
+  RED_VELVET_IMAGES,
+  RED_VELVET_META,
+  RED_VELVET_PATH,
+} from '../data/redVelvetCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -241,6 +246,24 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: ganacheHeroLoc,
               title: GANACHE_CAKE_META.seoTitle,
               caption: GANACHE_CAKE_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+  {
+    const redVelvetHeroLoc = toAbsoluteImageUrl(RED_VELVET_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(RED_VELVET_PATH),
+      lastmod: isValidIsoDate(RED_VELVET_META.lastUpdated)
+        ? RED_VELVET_META.lastUpdated
+        : undefined,
+      images: redVelvetHeroLoc
+        ? [
+            {
+              loc: redVelvetHeroLoc,
+              title: RED_VELVET_META.seoTitle,
+              caption: RED_VELVET_META.shortSummary,
             },
           ]
         : undefined,

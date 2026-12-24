@@ -36,6 +36,11 @@ import {
   GANACHE_CAKE_META,
   GANACHE_CAKE_PATH,
 } from '../data/chocolateGanacheCakeArticle';
+import {
+  RED_VELVET_IMAGES,
+  RED_VELVET_META,
+  RED_VELVET_PATH,
+} from '../data/redVelvetCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -86,9 +91,11 @@ export function CakeSubcategoryPage() {
     sortBy !== 'default';
 
   const isChocolateSub = subcategory.slug === 'chocolate-cakes';
+  const isRedVelvetSub = subcategory.slug === 'red-velvet-cakes';
+  const hasPublishedSubArticles = isChocolateSub || isRedVelvetSub;
   const normalizedQuery = query.trim().toLowerCase();
 
-  const chocolateArticles = isChocolateSub
+  const rawSubArticles = isChocolateSub
     ? [
         {
           id: 'easy-chocolate-ganache-cake',
@@ -169,24 +176,42 @@ export function CakeSubcategoryPage() {
           calories: 308,
         },
       ]
-        .filter((a) => {
-          const matchText =
-            !normalizedQuery ||
-            a.title.toLowerCase().includes(normalizedQuery) ||
-            a.summary.toLowerCase().includes(normalizedQuery) ||
-            a.tags.some((t) => t.toLowerCase().includes(normalizedQuery));
-          const matchTime = prepTime === 'all' || prepTime === 'over30';
-          const matchDiet = dietary === 'all' || dietary === 'Vegetarian';
-          const matchDiff = difficulty === 'all' || difficulty === a.difficulty;
-          return matchText && matchTime && matchDiet && matchDiff;
-        })
-        .sort((a, b) => {
-          if (sortBy === 'name-asc') return a.title.localeCompare(b.title);
-          if (sortBy === 'fastest') return a.prepMinutes + a.cookMinutes - (b.prepMinutes + b.cookMinutes);
-          if (sortBy === 'calories-asc') return a.calories - b.calories;
-          return 0;
-        })
-    : [];
+    : isRedVelvetSub
+      ? [
+          {
+            id: 'homemade-red-velvet-cake',
+            path: RED_VELVET_PATH,
+            title: RED_VELVET_META.title,
+            summary: RED_VELVET_META.shortSummary,
+            image: RED_VELVET_IMAGES.hero,
+            tags: RED_VELVET_META.tags,
+            prepMinutes: RED_VELVET_META.prepMinutes,
+            cookMinutes: RED_VELVET_META.cookMinutes,
+            baseServings: RED_VELVET_META.baseServings,
+            difficulty: 'Medium' as const,
+            calories: 831,
+          },
+        ]
+      : [];
+
+  const chocolateArticles = rawSubArticles
+    .filter((a) => {
+      const matchText =
+        !normalizedQuery ||
+        a.title.toLowerCase().includes(normalizedQuery) ||
+        a.summary.toLowerCase().includes(normalizedQuery) ||
+        a.tags.some((t) => t.toLowerCase().includes(normalizedQuery));
+      const matchTime = prepTime === 'all' || prepTime === 'over30';
+      const matchDiet = dietary === 'all' || dietary === 'Vegetarian';
+      const matchDiff = difficulty === 'all' || difficulty === a.difficulty;
+      return matchText && matchTime && matchDiet && matchDiff;
+    })
+    .sort((a, b) => {
+      if (sortBy === 'name-asc') return a.title.localeCompare(b.title);
+      if (sortBy === 'fastest') return a.prepMinutes + a.cookMinutes - (b.prepMinutes + b.cookMinutes);
+      if (sortBy === 'calories-asc') return a.calories - b.calories;
+      return 0;
+    });
 
   const resetFilters = () => {
     setQuery('');
@@ -359,9 +384,9 @@ export function CakeSubcategoryPage() {
         )}
       </div>
 
-      {/* Published featured articles ONLY inside Chocolate Cakes; all other 17 remain Coming Soon */}
-      {isChocolateSub && chocolateArticles.length > 0 && (
-        <section className="mb-8 space-y-6" aria-label="Featured chocolate cake recipes">
+      {/* Published featured articles inside Chocolate Cakes & Red Velvet Cakes; all other 16 remain Coming Soon */}
+      {hasPublishedSubArticles && chocolateArticles.length > 0 && (
+        <section className="mb-8 space-y-6" aria-label={`Featured ${subcategory.name.toLowerCase()} recipes`}>
           {chocolateArticles.map((article) => (
             <article
               key={article.id}
@@ -442,10 +467,10 @@ export function CakeSubcategoryPage() {
             More {subcategory.name} Coming Soon
           </h2>
           <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] max-w-xl mx-auto mb-6 leading-relaxed">
-            {isChocolateSub
+            {hasPublishedSubArticles
               ? chocolateArticles.length > 0
-                ? 'More dedicated Chocolate Cakes recipes are on the way. In the meantime, explore our other cake subcategories or browse all CRAVE & COOK baking recipes.'
-                : 'No chocolate cake recipe matched your current filter. Reset filters above to view our published Chocolate Cakes recipes, or browse all baking recipes.'
+                ? `More dedicated ${subcategory.name} recipes are on the way. In the meantime, explore our other cake subcategories or browse all CRAVE & COOK baking recipes.`
+                : `No ${subcategory.name.toLowerCase()} recipe matched your current filter. Reset filters above to view published ${subcategory.name} recipes, or browse all baking recipes.`
               : `We have not published dedicated recipes in ${subcategory.name} yet. Explore our other cake subcategories or browse all CRAVE & COOK baking recipes.`}
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
