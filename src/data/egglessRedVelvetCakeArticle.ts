@@ -26,6 +26,9 @@ export const EGGLESS_RV_IMAGES = {
   finishFrosting: '/src/assets/images/eggless_red_velvet_step_20_1798133061505.jpg',
   levelLayers: '/src/assets/images/eggless_red_velvet_step_21_1798133062258.jpg',
   firstFrosting: '/src/assets/images/eggless_red_velvet_step_22_1798133062602.jpg',
+  assembleSecond: '/src/assets/images/eggless_red_velvet_step_23_1798134009070.jpg',
+  finalFrosting: '/src/assets/images/eggless_red_velvet_step_24_1798134008895.jpg',
+  decorateCrumbs: '/src/assets/images/eggless_red_velvet_step_25_1798134010025.jpg',
   sliceServe: '/src/assets/images/eggless_rv_step26_slice_serve_1798131371454.jpg',
 } as const;
 
@@ -676,6 +679,10 @@ export const EGGLESS_RV_STEPS: RecipeStep[] = [
     instruction:
       'Carefully centre the second levelled red velvet cake layer upside-down on top of the frosted first layer (so its flat baked bottom creates a crisp upper edge). Press gently with flat palms to settle evenly.',
     durationHint: '1 min',
+    image: EGGLESS_RV_IMAGES.assembleSecond,
+    imageAlt:
+      'Baker using both hands to carefully align and place the second cooled 8-inch deep-red eggless red velvet cake layer directly onto the first frosted layer on a matte-white ceramic pedestal stand with smooth white cream cheese filling clearly visible between them',
+    imageCaption: 'Centre the second levelled sponge upside-down for a crisp, flat upper cake edge.',
   },
   {
     stepNumber: 24,
@@ -684,6 +691,10 @@ export const EGGLESS_RV_STEPS: RecipeStep[] = [
     instruction:
       'Spread a thin crumb coat over the top and sides of the two-layer cake and chill 15–20 minutes. Finish with the remaining smooth cream cheese frosting using soft horizontal spatula sweeps, reserving a spoonful to pipe optional delicate border swirls.',
     durationHint: '5 min',
+    image: EGGLESS_RV_IMAGES.finalFrosting,
+    imageAlt:
+      'Baker actively spreading smooth ivory cream cheese frosting over the sides and top of the assembled two-layer eggless red velvet cake on a white ceramic pedestal stand using a stainless offset spatula',
+    imageCaption: 'Apply a smooth final coat of cream cheese frosting over the top and sides with gentle spatula sweeps.',
   },
   {
     stepNumber: 25,
@@ -692,6 +703,10 @@ export const EGGLESS_RV_STEPS: RecipeStep[] = [
     instruction:
       'Sprinkle the reserved fine deep-red velvet cake crumbs gracefully across the top rim and center while keeping smooth white cream cheese frosting clearly visible so the classic white-and-crimson contrast stands out cleanly.',
     durationHint: '2 min',
+    image: EGGLESS_RV_IMAGES.decorateCrumbs,
+    imageAlt:
+      'Baker gently sprinkling fine deep-red velvet cake crumbs from fingertips onto the top rim and lower sides of a fully cream-cheese-frosted two-layer eggless red velvet cake with delicate piped border swirls on a white pedestal stand',
+    imageCaption: 'Scatter fine deep-red crumbs lightly so the smooth ivory frosting contrast shines.',
   },
   {
     stepNumber: 26,
