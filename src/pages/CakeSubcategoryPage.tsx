@@ -46,6 +46,11 @@ import {
   RV_CHEESECAKE_META,
   RV_CHEESECAKE_PATH,
 } from '../data/redVelvetCheesecakeArticle';
+import {
+  EGGLESS_RV_IMAGES,
+  EGGLESS_RV_META,
+  EGGLESS_RV_PATH,
+} from '../data/egglessRedVelvetCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -183,6 +188,19 @@ export function CakeSubcategoryPage() {
       ]
     : isRedVelvetSub
       ? [
+          {
+            id: 'eggless-red-velvet-cake',
+            path: EGGLESS_RV_PATH,
+            title: EGGLESS_RV_META.title,
+            summary: EGGLESS_RV_META.shortSummary,
+            image: EGGLESS_RV_IMAGES.hero,
+            tags: EGGLESS_RV_META.tags,
+            prepMinutes: EGGLESS_RV_META.prepMinutes,
+            cookMinutes: EGGLESS_RV_META.cookMinutes,
+            baseServings: EGGLESS_RV_META.baseServings,
+            difficulty: 'Easy' as const,
+            calories: 622,
+          },
           {
             id: 'easy-red-velvet-cheesecake',
             path: RV_CHEESECAKE_PATH,
