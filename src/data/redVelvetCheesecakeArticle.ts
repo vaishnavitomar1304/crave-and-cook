@@ -5,9 +5,15 @@ export const RV_CHEESECAKE_PATH =
 export const RV_CHEESECAKE_IMAGES = {
   hero: '/src/assets/images/rv_cheesecake_hero_1798128719096.jpg',
   ingredients: '/src/assets/images/rv_cheesecake_step_ingredients_1798128718829.jpg',
+  foilPan: '/src/assets/images/rv_cc_step02_foil_pan_1798130194550.jpg',
+  crushOreos: '/src/assets/images/rv_cc_step03_crush_oreos_1798130195973.jpg',
   pressCrust: '/src/assets/images/rv_cheesecake_step_crust_1798128720512.jpg',
+  prebakeCrust: '/src/assets/images/rv_cc_step05_prebake_crust_1798130194946.jpg',
+  beatCreamCheese: '/src/assets/images/rv_cc_step06_beat_cream_cheese_1798130198039.jpg',
+  cocoaSourCream: '/src/assets/images/rv_cc_step07_cocoa_sour_cream_1798130197111.jpg',
   velvetBatter: '/src/assets/images/rv_cheesecake_step_filling_1798128721067.jpg',
   pourWaterBath: '/src/assets/images/rv_cheesecake_step_pour_pan_1798128721864.jpg',
+  bakedCooling: '/src/assets/images/rv_cc_step11_baked_cooling_1798130201552.jpg',
   sliceServe: '/src/assets/images/rv_cheesecake_step_slice_serve_1798128723227.jpg',
 } as const;
 
@@ -539,6 +545,10 @@ export const RV_CHEESECAKE_STEPS: RecipeStep[] = [
       'Preheat your oven to 175°C (350°F) for baking the crust. Line the base of a 9-inch (23 cm) springform pan with a parchment paper circle and lightly grease the inner rim (or wrap the inside edge with a parchment collar). Wrap the exterior bottom and sides tightly in two overlapping layers of heavy-duty aluminium foil to seal out water during the later water bath.',
     durationHint: '4 min',
     tip: 'Avoid seams directly under the base—two wide criss-crossed foil sheets prevent leaks far better than small strips.',
+    image: RV_CHEESECAKE_IMAGES.foilPan,
+    imageAlt:
+      'Baker hands wrapping the exterior bottom and sides of a parchment-lined 9-inch silver springform cheesecake pan snugly in heavy-duty aluminium foil on a light honed quartz countertop',
+    imageCaption: 'Line the springform base with parchment and wrap the exterior snugly in heavy-duty foil for the water bath.',
   },
   {
     stepNumber: 3,
@@ -547,6 +557,10 @@ export const RV_CHEESECAKE_STEPS: RecipeStep[] = [
     instruction:
       'Pulse the whole Oreo sandwich biscuits (270 g, cream filling included) in a food processor—or place inside a sturdy zip-top bag and crush with a rolling pin—until finely ground into sand-like crumbs. Transfer to a bowl, pour in slightly cooled melted unsalted butter (70 g), and toss thoroughly until every crumb feels evenly moistened like damp beach sand.',
     durationHint: '4 min',
+    image: RV_CHEESECAKE_IMAGES.crushOreos,
+    imageAlt:
+      'Baker crushing dark chocolate Oreo sandwich cookies inside a clear zip-top bag with a wooden rolling pin beside a glass bowl of finely crushed buttered Oreo crumbs and silicone spatula',
+    imageCaption: 'Crush whole Oreo biscuits finely and toss with melted butter until evenly damp like beach sand.',
   },
   {
     stepNumber: 4,
@@ -567,6 +581,10 @@ export const RV_CHEESECAKE_STEPS: RecipeStep[] = [
     instruction:
       'Bake the pressed Oreo crust at 175°C (350°F) for 8–10 minutes until lightly crisp and aromatic, then set on a wire rack to cool completely while you make the filling. Immediately lower the oven temperature to 160°C (325°F) and bring a kettle of water to a gentle boil for the water bath.',
     durationHint: '10 min',
+    image: RV_CHEESECAKE_IMAGES.prebakeCrust,
+    imageAlt:
+      'Pre-baked dark chocolate Oreo biscuit crust inside a foil-wrapped 9-inch silver springform pan cooling on a silver wire rack beside a linen oven mitt on a bright quartz counter',
+    imageCaption: 'Pre-bake the compacted Oreo crust until lightly crisp, then cool on a wire rack.',
   },
   {
     stepNumber: 6,
@@ -576,6 +594,10 @@ export const RV_CHEESECAKE_STEPS: RecipeStep[] = [
       'In a large mixing bowl, beat the softened full-fat brick cream cheese (680 g) with an electric hand or stand mixer on low-medium speed for 2 minutes until completely lump-free, velvety, and glossy. Scrape down the sides and bottom of the bowl thoroughly with a silicone spatula.',
     durationHint: '3 min',
     tip: 'Room-temperature brick cream cheese blends smoothly without requiring high speed, keeping air bubbles out of the batter.',
+    image: RV_CHEESECAKE_IMAGES.beatCreamCheese,
+    imageAlt:
+      'Electric hand mixer beating softened full-fat brick cream cheese inside a clear glass bowl until velvety, pale ivory, and completely lump-free beside a folded silver foil wrapper',
+    imageCaption: 'Beat softened brick cream cheese alone on low-medium speed until glossy and lump-free.',
   },
   {
     stepNumber: 7,
@@ -584,6 +606,10 @@ export const RV_CHEESECAKE_STEPS: RecipeStep[] = [
     instruction:
       'Add granulated white sugar (200 g), sifted natural cocoa powder (20 g), all-purpose flour (16 g), and fine sea salt (¼ tsp). Mix on low speed just until smooth. Blend in room-temperature sour cream (180 g) and pure vanilla extract (2 tsp), scraping the bowl again so no white cream cheese pockets remain.',
     durationHint: '3 min',
+    image: RV_CHEESECAKE_IMAGES.cocoaSourCream,
+    imageAlt:
+      'Baker using a white-and-wood silicone spatula to gently incorporate sifted natural cocoa powder, granulated sugar, and thick sour cream into smooth cream cheese in a clear glass bowl beside vanilla extract',
+    imageCaption: 'Blend in sugar, sifted cocoa, flour, salt, sour cream, and vanilla before adding the eggs.',
   },
   {
     stepNumber: 8,
@@ -626,6 +652,10 @@ export const RV_CHEESECAKE_STEPS: RecipeStep[] = [
       'Bake at 160°C (325°F) for 55–65 minutes until the outer 5 cm (2 inches) looks set and slightly puffed while the very centre still holds a gentle gelatin-like wobble when nudged. Turn off the oven, crack the door open 5 cm, and let the cheesecake cool inside for 45–60 minutes. Lift carefully out of the water bath, remove foil, cool completely on a rack, cover loosely, and chill in the refrigerator at least 6 hours (ideally overnight).',
     durationHint: '6+ hrs chill',
     tip: 'Gradual cooling in the turned-off oven plus overnight chilling prevents temperature-shock cracks and locks in dense velvety slices.',
+    image: RV_CHEESECAKE_IMAGES.bakedCooling,
+    imageAlt:
+      'Freshly baked crack-free deep cocoa-crimson red velvet cheesecake inside a foil-wrapped 9-inch silver springform pan resting on a wire cooling rack beside a natural linen kitchen towel',
+    imageCaption: 'Cool the freshly baked, crack-free red velvet cheesecake gradually before chilling overnight.',
   },
   {
     stepNumber: 12,
