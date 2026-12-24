@@ -6,6 +6,12 @@ export const EGGLESS_RV_IMAGES = {
   hero: '/src/assets/images/eggless_rv_hero_1798131367142.jpg',
   ingredients: '/src/assets/images/eggless_rv_step01_ingredients_1798131367896.jpg',
   buttermilk: '/src/assets/images/eggless_rv_step02_buttermilk_1798131369909.jpg',
+  siftDry: '/src/assets/images/eggless_rv_step03_sift_dry_1798132186428.jpg',
+  mixDry: '/src/assets/images/eggless_rv_step04_mix_dry_1798132187371.jpg',
+  wetMix: '/src/assets/images/eggless_rv_step05_wet_mix_1798132187667.jpg',
+  redColour: '/src/assets/images/eggless_rv_step06_red_colour_1798132188245.jpg',
+  combine: '/src/assets/images/eggless_rv_step07_combine_1798132188909.jpg',
+  mixBatter: '/src/assets/images/eggless_rv_step08_mix_batter_1798132185778.jpg',
   batterCheck: '/src/assets/images/eggless_rv_step09_batter_1798131369773.jpg',
   coolingLayers: '/src/assets/images/eggless_rv_step16_cooling_layers_1798131370977.jpg',
   sliceServe: '/src/assets/images/eggless_rv_step26_slice_serve_1798131371454.jpg',
@@ -416,6 +422,10 @@ export const EGGLESS_RV_STEPS: RecipeStep[] = [
     instruction:
       'Set a fine-mesh sieve over a large mixing bowl. Sift together all-purpose flour (250 g), unsweetened natural cocoa powder (10 g), baking powder (1 tsp), baking soda (1 tsp), and fine sea salt (¼ tsp) to remove every cocoa lump and aerate the flour for a tender eggless crumb.',
     durationHint: '2 min',
+    image: EGGLESS_RV_IMAGES.siftDry,
+    imageAlt:
+      'Baker in a flax-grey linen apron sifting all-purpose flour, natural cocoa powder, baking powder, baking soda, and salt through a fine-mesh stainless steel sieve into a clear glass mixing bowl',
+    imageCaption: 'Sifting aerates the flour and clears out cocoa lumps before mixing.',
   },
   {
     stepNumber: 4,
@@ -424,6 +434,10 @@ export const EGGLESS_RV_STEPS: RecipeStep[] = [
     instruction:
       'Add the granulated white sugar (200 g) into the sifted dry bowl and whisk gently for 20 seconds so the sugar, mild cocoa, baking powder, baking soda, and salt are evenly distributed throughout the flour.',
     durationHint: '1 min',
+    image: EGGLESS_RV_IMAGES.mixDry,
+    imageAlt:
+      'Baker in a flax-grey linen apron gently whisking together sifted flour, granulated sugar, mild natural cocoa, baking powder, baking soda, and salt in a clear glass bowl with a stainless balloon whisk',
+    imageCaption: 'Whisk gently so sugar, mild cocoa, and leaveners distribute evenly.',
   },
   {
     stepNumber: 5,
@@ -432,6 +446,10 @@ export const EGGLESS_RV_STEPS: RecipeStep[] = [
     instruction:
       'In a separate medium bowl or large jug, pour in the rested homemade buttermilk, neutral vegetable oil (120 ml), and pure vanilla extract (2 tsp). Whisk smoothly until combined with no heavy oil streaks sitting on top.',
     durationHint: '2 min',
+    image: EGGLESS_RV_IMAGES.wetMix,
+    imageAlt:
+      'Baker pouring pure vanilla extract from a stainless teaspoon into lightly curdled homemade buttermilk and neutral oil inside a clear glass bowl with a whisk and measuring jug beside it',
+    imageCaption: 'Combine rested homemade buttermilk, neutral oil, and vanilla extract smoothly.',
   },
   {
     stepNumber: 6,
@@ -441,6 +459,10 @@ export const EGGLESS_RV_STEPS: RecipeStep[] = [
       'Add deep-red gel food colouring (1–1½ tsp; start with 1 tsp and adjust gently) into the wet buttermilk mixture. Whisk thoroughly until the liquid develops an even, rich deep cocoa-crimson colour with zero unmixed pigment dots.',
     durationHint: '1 min',
     tip: 'Gel food colouring achieves rich red velvet colour without watering down your eggless batter.',
+    image: EGGLESS_RV_IMAGES.redColour,
+    imageAlt:
+      'Baker whisking concentrated deep-red gel food colouring into creamy buttermilk, oil, and vanilla inside a clear glass bowl showing vivid crimson swirls blending evenly',
+    imageCaption: 'Whisk deep-red gel colouring evenly into the wet buttermilk mixture.',
   },
   {
     stepNumber: 7,
@@ -449,6 +471,10 @@ export const EGGLESS_RV_STEPS: RecipeStep[] = [
     instruction:
       'Create a shallow well in the centre of the dry ingredient bowl and pour the deep-red wet buttermilk mixture in slowly while holding the bowl steady.',
     durationHint: '1 min',
+    image: EGGLESS_RV_IMAGES.combine,
+    imageAlt:
+      'Baker pouring vivid deep cocoa-crimson red velvet wet buttermilk mixture from a clear glass jug into the center well of sifted dry ingredients in a large glass bowl',
+    imageCaption: 'Pour the deep-red wet mixture steadily into the well of the dry bowl.',
   },
   {
     stepNumber: 8,
@@ -457,6 +483,10 @@ export const EGGLESS_RV_STEPS: RecipeStep[] = [
     instruction:
       'Using a hand whisk or silicone spatula, gently fold and mix the batter in calm circular motions just until all white flour streaks disappear and no dry lumps remain at the bottom. Stop mixing immediately once smooth—overmixing eggless batter makes the cake dense instead of pillowy.',
     durationHint: '2 min',
+    image: EGGLESS_RV_IMAGES.mixBatter,
+    imageAlt:
+      'Baker gently folding velvety deep-red eggless red velvet cake batter with a white-and-wood silicone spatula in a large clear glass mixing bowl until smooth with faint flour streaks fading',
+    imageCaption: 'Fold gently just until flour streaks disappear—avoid overmixing.',
   },
   {
     stepNumber: 9,
