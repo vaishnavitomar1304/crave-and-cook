@@ -12,6 +12,7 @@ export const CARROT_CAKE_IMAGES = {
   combineWet: '/src/assets/images/carrot_cake_step_06_combining_wet_ingredients_1798136086572.jpg',
   mixWet: '/src/assets/images/carrot_cake_step_07_mixing_wet_ingredients_1798136084387.jpg',
   combineWetDry: '/src/assets/images/carrot_cake_step_08_combining_wet_and_dry_1798136084870.jpg',
+  mixBatter: '/src/assets/images/carrot-cake-step-09-mixing-carrot-cake-batter.jpg',
   foldingCarrots: '/src/assets/images/carrot-cake-step-10-folding-grated-carrots.jpg',
   addingNuts: '/src/assets/images/carrot-cake-step-11-adding-chopped-nuts.jpg',
   batterCheck: '/src/assets/images/carrot_cake_step_12_batter_check_1798135099351.jpg',
@@ -19,7 +20,12 @@ export const CARROT_CAKE_IMAGES = {
   smoothingBatter: '/src/assets/images/carrot-cake-step-14-smoothing-batter.jpg',
   bakingLayers: '/src/assets/images/carrot-cake-step-15-baking-cake-layers.jpg',
   testingDoneness: '/src/assets/images/carrot-cake-step-16-testing-cake-doneness.jpg',
+  removingCakes: '/src/assets/images/carrot-cake-step-17-removing-cakes-from-oven.jpg',
   coolingLayers: '/src/assets/images/carrot_cake_step_18_cooling_layers_1798135101131.jpg',
+  frostingPrep: '/src/assets/images/carrot-cake-step-19-frosting-ingredients.jpg',
+  beatingBase: '/src/assets/images/carrot-cake-step-20-beating-cream-cheese.jpg',
+  addingSugar: '/src/assets/images/carrot-cake-step-21-adding-powdered-sugar.jpg',
+  finishFrosting: '/src/assets/images/carrot-cake-step-22-finishing-frosting.jpg',
   sliceServe: '/src/assets/images/carrot_cake_step_29_slice_serve_1798135100396.jpg',
 } as const;
 
@@ -783,6 +789,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Using a silicone or rubber spatula, gently fold the wet and dry ingredients together in slow curving strokes just until almost all flour streaks disappear. Avoid vigorous beating so the crumb stays plush and tender.',
     durationHint: '1 min',
+    image: CARROT_CAKE_IMAGES.mixBatter,
+    imageAlt:
+      'Baker in a natural flax-grey linen apron gently folding thick, glossy golden-spiced carrot cake batter together inside a clear glass mixing bowl using a white-and-wood silicone spatula',
+    imageCaption: 'Fold gently just until flour streaks disappear so the finished crumb stays plush and tender.',
   },
   {
     stepNumber: 10,
@@ -875,6 +885,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Slip on oven mitts and carefully lift both golden-spiced carrot cake pans from the oven onto a heatproof wire cooling rack. The tops should feel springy when touched lightly.',
     durationHint: '1 min',
+    image: CARROT_CAKE_IMAGES.removingCakes,
+    imageAlt:
+      'Baker wearing quilted oatmeal-grey cotton oven mitts and a flax-grey linen apron carefully removing freshly baked golden-spiced carrot cake layers in brushed silver pans from the preheated oven',
+    imageCaption: 'Lift freshly baked golden carrot layers carefully from the oven while the tops feel lightly springy.',
   },
   {
     stepNumber: 18,
@@ -896,6 +910,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Arrange softened full-fat brick cream cheese (340 g), softened unsalted butter (115 g), sifted powdered sugar (320 g), pure vanilla extract (1½ tsp), and a fine pinch of salt (⅛ tsp) in separate bowls.',
     durationHint: '3 min',
+    image: CARROT_CAKE_IMAGES.frostingPrep,
+    imageAlt:
+      'Cream cheese frosting ingredients arranged neatly in separate ceramic and glass dishes on a honed quartz counter including softened brick cream cheese, cubed unsalted butter, sifted powdered sugar, pure vanilla extract, and fine sea salt',
+    imageCaption: 'Room-soft cream cheese and butter whip into a smooth, lump-free frosting.',
   },
   {
     stepNumber: 20,
@@ -904,6 +922,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'In a large clean mixing bowl, beat the softened cream cheese and unsalted butter together with an electric hand mixer on medium speed for 2 minutes until completely lump-free, pale ivory, and glossy.',
     durationHint: '2 min',
+    image: CARROT_CAKE_IMAGES.beatingBase,
+    imageAlt:
+      'Baker beating softened cream cheese and unsalted butter together in a clear glass bowl using a matte-white and brushed-steel electric hand mixer until pale ivory and silky smooth',
+    imageCaption: 'Beat cream cheese and butter first until glossy and completely free of lumps.',
   },
   {
     stepNumber: 21,
@@ -912,6 +934,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Switch the mixer to low speed and gradually add the sifted powdered sugar half a cup at a time, scraping the bowl sides between additions so the sugar blends seamlessly without dusting the kitchen.',
     durationHint: '2 min',
+    image: CARROT_CAKE_IMAGES.addingSugar,
+    imageAlt:
+      'Baker using a stainless half-cup measuring scoop to gradually pour fine sifted powdered sugar into a clear glass bowl of smoothly beaten cream cheese and butter mixture beside the electric hand mixer',
+    imageCaption: 'Add sifted powdered sugar gradually on low speed for a neat, velvety blend.',
   },
   {
     stepNumber: 22,
@@ -920,6 +946,10 @@ export const CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Blend in pure vanilla extract (1½ tsp) and the pinch of salt (⅛ tsp), then whip on medium speed for 1–2 minutes until silky, thick, fluffy, and spreadable. Stop as soon as soft peaks hold—overbeating thins cream cheese frosting.',
     durationHint: '2 min',
+    image: CARROT_CAKE_IMAGES.finishFrosting,
+    imageAlt:
+      'Baker lifting stainless steel electric hand mixer beaters above a clear glass bowl filled with finished smooth, thick, fluffy ivory cream cheese frosting holding plush soft peaks',
+    imageCaption: 'Stop whipping as soon as thick, glossy soft peaks hold on the beaters.',
   },
   {
     stepNumber: 23,
