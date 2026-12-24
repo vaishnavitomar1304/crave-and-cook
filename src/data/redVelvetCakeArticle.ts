@@ -3,14 +3,16 @@ export const RED_VELVET_PATH =
   '/recipes/category/cakes-baking/red-velvet-cakes/homemade-red-velvet-cake';
 
 export const RED_VELVET_IMAGES = {
-  hero: '/src/assets/images/red_velvet_hero_v2_1798088228213.jpg',
+  hero: '/src/assets/images/red_velvet_hero_v3_1798088644644.jpg',
   ingredients: '/src/assets/images/red_velvet_step_ingredients_1798087585215.jpg',
   dryMix: '/src/assets/images/red_velvet_step02_dry_mix_1798088229971.jpg',
   wetBase: '/src/assets/images/red_velvet_step03_wet_base_1798088228699.jpg',
   redButtermilk: '/src/assets/images/red_velvet_step04_red_buttermilk_1798088231121.jpg',
   batter: '/src/assets/images/red_velvet_step_batter_1798087585524.jpg',
   fillPans: '/src/assets/images/red_velvet_step06_fill_pans_1798088232018.jpg',
+  toothpickTest: '/src/assets/images/red_velvet_step07_toothpick_1798088644116.jpg',
   bakedLayers: '/src/assets/images/red_velvet_step_baked_layers_1798087588597.jpg',
+  frostingBase: '/src/assets/images/red_velvet_step09_frosting_base_1798088645278.jpg',
   frosting: '/src/assets/images/red_velvet_step_frosting_1798087588284.jpg',
   decorateCrumbs: '/src/assets/images/red_velvet_step11_decorate_crumbs_1798088231440.jpg',
   sliceServe: '/src/assets/images/red_velvet_step_slice_serve_1798087586480.jpg',
@@ -447,6 +449,10 @@ export const RED_VELVET_STEPS: RecipeStep[] = [
     instruction:
       'Test the centre of each cake with a wooden toothpick—it should emerge clean or carrying a few soft moist red crumbs (never wet raw batter). Transfer pans to a cooling rack and let rest 10–12 minutes until safe to handle.',
     durationHint: '12 min',
+    image: RED_VELVET_IMAGES.toothpickTest,
+    imageAlt:
+      'Baker testing the centre of a freshly baked 8-inch deep-red velvet cake inside an aluminium pan on a wire cooling rack with a wooden toothpick carrying moist red crumbs',
+    imageCaption: 'Insert a wooden toothpick into the centre—it should come out with a few soft moist red crumbs and no wet batter.',
   },
   {
     stepNumber: 8,
@@ -467,6 +473,10 @@ export const RED_VELVET_STEPS: RecipeStep[] = [
     instruction:
       'In a clean large bowl, beat the cool full-fat brick cream cheese (450 g) and softened unsalted butter (170 g) on medium speed for 2 minutes until completely lump-free, pale ivory, and creamy.',
     durationHint: '2 min',
+    image: RED_VELVET_IMAGES.frostingBase,
+    imageAlt:
+      'Electric hand mixer beating brick cream cheese and softened unsalted butter in a clear glass bowl until pale ivory, lump-free, and silky smooth beside a folded silver foil wrapper',
+    imageCaption: 'Beat cool brick cream cheese and softened butter until pale, silky, and completely lump-free.',
   },
   {
     stepNumber: 10,
