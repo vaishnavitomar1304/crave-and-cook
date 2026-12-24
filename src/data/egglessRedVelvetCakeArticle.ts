@@ -20,6 +20,12 @@ export const EGGLESS_RV_IMAGES = {
   toothpickTest: '/src/assets/images/eggless_rv_step14_toothpick_test_1798132697854.jpg',
   removeOven: '/src/assets/images/eggless_rv_step15_remove_oven_1798132698404.jpg',
   coolingLayers: '/src/assets/images/eggless_rv_step16_cooling_layers_1798131370977.jpg',
+  frostingPrep: '/src/assets/images/eggless_red_velvet_step_17_1798133058454.jpg',
+  beatBase: '/src/assets/images/eggless_red_velvet_step_18_1798133060040.jpg',
+  addSugar: '/src/assets/images/eggless_red_velvet_step_19_1798133060325.jpg',
+  finishFrosting: '/src/assets/images/eggless_red_velvet_step_20_1798133061505.jpg',
+  levelLayers: '/src/assets/images/eggless_red_velvet_step_21_1798133062258.jpg',
+  firstFrosting: '/src/assets/images/eggless_red_velvet_step_22_1798133062602.jpg',
   sliceServe: '/src/assets/images/eggless_rv_step26_slice_serve_1798131371454.jpg',
 } as const;
 
@@ -598,6 +604,10 @@ export const EGGLESS_RV_STEPS: RecipeStep[] = [
     instruction:
       'Measure softened full-fat brick cream cheese (340 g), softened unsalted butter (115 g), sifted powdered sugar (320 g), pure vanilla extract (1½ tsp), a tiny pinch of fine sea salt (⅛ tsp), and cold heavy whipping cream (30 ml, optional for silkier spreading).',
     durationHint: '4 min',
+    image: EGGLESS_RV_IMAGES.frostingPrep,
+    imageAlt:
+      'Separate bowls of softened cubed cream cheese, sliced unsalted butter, sifted powdered sugar, pure vanilla extract, fine sea salt, and a small pitcher of cold heavy cream arranged beside a hand mixer on a light quartz counter',
+    imageCaption: 'Bring cream cheese and butter to soft room temperature before mixing for a lump-free frosting.',
   },
   {
     stepNumber: 18,
@@ -606,6 +616,10 @@ export const EGGLESS_RV_STEPS: RecipeStep[] = [
     instruction:
       'In a clean large bowl, beat the softened brick cream cheese (340 g) and unsalted butter (115 g) together on medium speed for 2 minutes until completely lump-free, pale ivory, and satiny smooth.',
     durationHint: '2 min',
+    image: EGGLESS_RV_IMAGES.beatBase,
+    imageAlt:
+      'Baker in a flax-grey linen apron beating softened cream cheese and unsalted butter together in a clear glass bowl using an electric hand mixer until creamy and smooth',
+    imageCaption: 'Beat softened cream cheese and butter first until satiny and completely lump-free.',
   },
   {
     stepNumber: 19,
@@ -614,6 +628,10 @@ export const EGGLESS_RV_STEPS: RecipeStep[] = [
     instruction:
       'Turn mixer speed to low and gradually add the sifted powdered sugar (320 g) half a cup at a time, scraping down the bowl between additions so sugar incorporates smoothly without clouding the kitchen.',
     durationHint: '2 min',
+    image: EGGLESS_RV_IMAGES.addSugar,
+    imageAlt:
+      'Baker pouring sifted white powdered sugar from a brushed stainless half-cup measure into a clear glass bowl of creamy beaten cream cheese and butter beside an electric hand mixer',
+    imageCaption: 'Add sifted powdered sugar half a cup at a time on low speed for smooth incorporation.',
   },
   {
     stepNumber: 20,
@@ -622,6 +640,10 @@ export const EGGLESS_RV_STEPS: RecipeStep[] = [
     instruction:
       'Mix in pure vanilla extract (1½ tsp) and the pinch of salt (⅛ tsp), then whip on medium speed for 1–2 minutes until fluffy, creamy, tangy, and spreadable. Add 1–2 tablespoons of cold heavy cream only if the frosting feels overly stiff.',
     durationHint: '2 min',
+    image: EGGLESS_RV_IMAGES.finishFrosting,
+    imageAlt:
+      'Close-up of thick, silky-smooth, fluffy ivory cream cheese frosting holding soft peaks on a stainless electric mixer beater and silicone spatula above a clear glass bowl',
+    imageCaption: 'Whip just until fluffy and spreadable with soft velvety peaks.',
   },
   {
     stepNumber: 21,
@@ -630,6 +652,10 @@ export const EGGLESS_RV_STEPS: RecipeStep[] = [
     instruction:
       'Using a long serrated bread knife held horizontally, gently trim any slight domed crown off both completely cooled 8-inch cake layers so they stack cleanly and flat. Finely crumble the saved crimson trimmings into a small bowl to decorate the cake.',
     durationHint: '3 min',
+    image: EGGLESS_RV_IMAGES.levelLayers,
+    imageAlt:
+      'Baker carefully using a long serrated bread knife horizontally to level one of two cooled 8-inch deep-red eggless red velvet cake layers on a wooden board while fine red cake crumbs sit reserved in a small white bowl',
+    imageCaption: 'Trim slight domes flat and crumble the saved trimmings for decoration.',
   },
   {
     stepNumber: 22,
@@ -638,6 +664,10 @@ export const EGGLESS_RV_STEPS: RecipeStep[] = [
     instruction:
       'Set a dab of frosting on a white pedestal cake stand so the cake stays steady. Place the first levelled eggless red velvet layer on top and spread an even, generous layer of ivory cream cheese frosting across the surface with an offset spatula.',
     durationHint: '2 min',
+    image: EGGLESS_RV_IMAGES.firstFrosting,
+    imageAlt:
+      'Baker spreading an even generous layer of smooth ivory cream cheese frosting over the first levelled 8-inch deep-red eggless red velvet cake layer on a white ceramic pedestal stand using a stainless offset spatula',
+    imageCaption: 'Spread an even, generous layer of ivory cream cheese frosting over the first sponge.',
   },
   {
     stepNumber: 23,
