@@ -3,11 +3,16 @@ export const RED_VELVET_PATH =
   '/recipes/category/cakes-baking/red-velvet-cakes/homemade-red-velvet-cake';
 
 export const RED_VELVET_IMAGES = {
-  hero: '/src/assets/images/red_velvet_hero_1798087584549.jpg',
+  hero: '/src/assets/images/red_velvet_hero_v2_1798088228213.jpg',
   ingredients: '/src/assets/images/red_velvet_step_ingredients_1798087585215.jpg',
+  dryMix: '/src/assets/images/red_velvet_step02_dry_mix_1798088229971.jpg',
+  wetBase: '/src/assets/images/red_velvet_step03_wet_base_1798088228699.jpg',
+  redButtermilk: '/src/assets/images/red_velvet_step04_red_buttermilk_1798088231121.jpg',
   batter: '/src/assets/images/red_velvet_step_batter_1798087585524.jpg',
+  fillPans: '/src/assets/images/red_velvet_step06_fill_pans_1798088232018.jpg',
   bakedLayers: '/src/assets/images/red_velvet_step_baked_layers_1798087588597.jpg',
   frosting: '/src/assets/images/red_velvet_step_frosting_1798087588284.jpg',
+  decorateCrumbs: '/src/assets/images/red_velvet_step11_decorate_crumbs_1798088231440.jpg',
   sliceServe: '/src/assets/images/red_velvet_step_slice_serve_1798087586480.jpg',
 } as const;
 
@@ -380,6 +385,10 @@ export const RED_VELVET_STEPS: RecipeStep[] = [
     instruction:
       'In a large mixing bowl, sift together the all-purpose flour (360 g) and unsweetened natural cocoa powder (20 g). Add baking soda (1 tsp) and fine sea salt (1 tsp), then whisk for 20 seconds so the mild cocoa and leavener distribute evenly without any dry pockets.',
     durationHint: '3 min',
+    image: RED_VELVET_IMAGES.dryMix,
+    imageAlt:
+      'Whisking all-purpose flour, light natural cocoa powder, baking soda, and fine sea salt together in a clear glass mixing bowl beside brass measuring spoons on a light honed quartz countertop',
+    imageCaption: 'Whisk flour, natural cocoa, baking soda, and salt until evenly blended with no dry pockets.',
   },
   {
     stepNumber: 3,
@@ -388,6 +397,10 @@ export const RED_VELVET_STEPS: RecipeStep[] = [
     instruction:
       'In a separate large bowl, beat softened butter (113 g), neutral oil (180 ml), and granulated white sugar (350 g) for 2 minutes until pale, smooth, and glossy. Add room-temperature large eggs (3) one at a time, mixing well after each addition, then beat in pure vanilla extract (2 tsp) and scrape down the bowl sides.',
     durationHint: '4 min',
+    image: RED_VELVET_IMAGES.wetBase,
+    imageAlt:
+      'White electric hand mixer creaming softened butter, neutral oil, granulated sugar, and eggs in a clear glass bowl beside cracked eggshells and an amber vanilla extract bottle on a bright quartz counter',
+    imageCaption: 'Cream butter, oil, and sugar until glossy, then beat in room-temperature eggs and vanilla.',
   },
   {
     stepNumber: 4,
@@ -397,6 +410,10 @@ export const RED_VELVET_STEPS: RecipeStep[] = [
       'In a small jug, whisk together room-temperature buttermilk (240 ml), white distilled vinegar (1 tsp), and deep-red gel food colouring (1½–2 tsp, starting gently and adding slightly more until you achieve a rich cocoa-crimson hue rather than neon bright red).',
     durationHint: '2 min',
     tip: 'Deep-red gel colouring adds rich velvety colour with far less liquid than standard watery bottles.',
+    image: RED_VELVET_IMAGES.redButtermilk,
+    imageAlt:
+      'Glass dropper releasing deep crimson-red gel food colouring into creamy buttermilk and white vinegar inside a clear measuring jug on a bright quartz kitchen counter',
+    imageCaption: 'Stir deep-red gel colouring and vinegar into room-temperature buttermilk for a rich crimson base.',
   },
   {
     stepNumber: 5,
@@ -418,6 +435,10 @@ export const RED_VELVET_STEPS: RecipeStep[] = [
     instruction:
       'Divide the finished red velvet batter evenly among the three parchment-lined 8-inch round pans (about 470 g per pan for even layers). Smooth the tops gently and tap each pan once firmly on the counter. Slide onto the centre rack of the preheated 175°C (350°F) oven and bake for 24–28 minutes.',
     durationHint: '24–28 min',
+    image: RED_VELVET_IMAGES.fillPans,
+    imageAlt:
+      'Baker pouring silky unbaked deep-red velvet cake batter into the third of three parchment-lined 8-inch round aluminium cake pans on a bright honed quartz countertop',
+    imageCaption: 'Divide the velvety batter evenly across three parchment-lined 8-inch round cake pans.',
   },
   {
     stepNumber: 7,
@@ -467,6 +488,10 @@ export const RED_VELVET_STEPS: RecipeStep[] = [
     instruction:
       'Trim any slight domes flat with a serrated knife and finely crumble the saved trimmings into a small bowl for garnish. Place layer 1 on a pedestal cake stand, spread a generous even layer of cream cheese frosting, add layer 2, frost again, and top with layer 3. Apply a thin crumb coat around the sides and top and chill 20 minutes. Coat with the remaining smooth ivory frosting, draw soft horizontal spatula lines around the sides, pipe neat rosettes around the top rim, and scatter soft deep-red velvet crumbs cleanly beside the rosettes.',
     durationHint: '20 min',
+    image: RED_VELVET_IMAGES.decorateCrumbs,
+    imageAlt:
+      'Baker sprinkling soft deep-crimson red velvet cake crumbs around piped ivory cream cheese rosettes atop a tall frosted three-layer cake on a scalloped cream porcelain pedestal stand',
+    imageCaption: 'Finish the frosted three-layer cake with piped cream cheese rosettes and soft crimson cake crumbs.',
   },
   {
     stepNumber: 12,
