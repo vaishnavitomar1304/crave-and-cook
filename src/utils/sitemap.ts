@@ -37,6 +37,11 @@ import {
   RED_VELVET_META,
   RED_VELVET_PATH,
 } from '../data/redVelvetCakeArticle';
+import {
+  RV_CHEESECAKE_IMAGES,
+  RV_CHEESECAKE_META,
+  RV_CHEESECAKE_PATH,
+} from '../data/redVelvetCheesecakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -264,6 +269,24 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: redVelvetHeroLoc,
               title: RED_VELVET_META.seoTitle,
               caption: RED_VELVET_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+  {
+    const rvCheesecakeHeroLoc = toAbsoluteImageUrl(RV_CHEESECAKE_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(RV_CHEESECAKE_PATH),
+      lastmod: isValidIsoDate(RV_CHEESECAKE_META.lastUpdated)
+        ? RV_CHEESECAKE_META.lastUpdated
+        : undefined,
+      images: rvCheesecakeHeroLoc
+        ? [
+            {
+              loc: rvCheesecakeHeroLoc,
+              title: RV_CHEESECAKE_META.seoTitle,
+              caption: RV_CHEESECAKE_META.shortSummary,
             },
           ]
         : undefined,
