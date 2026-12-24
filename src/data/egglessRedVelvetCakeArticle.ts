@@ -13,6 +13,12 @@ export const EGGLESS_RV_IMAGES = {
   combine: '/src/assets/images/eggless_rv_step07_combine_1798132188909.jpg',
   mixBatter: '/src/assets/images/eggless_rv_step08_mix_batter_1798132185778.jpg',
   batterCheck: '/src/assets/images/eggless_rv_step09_batter_1798131369773.jpg',
+  prepPans: '/src/assets/images/eggless_rv_step10_prep_pans_1798132694621.jpg',
+  divideBatter: '/src/assets/images/eggless_rv_step11_divide_batter_1798132695708.jpg',
+  smoothBatter: '/src/assets/images/eggless_rv_step12_smooth_batter_1798132696413.jpg',
+  bakeOven: '/src/assets/images/eggless_rv_step13_bake_oven_1798132697173.jpg',
+  toothpickTest: '/src/assets/images/eggless_rv_step14_toothpick_test_1798132697854.jpg',
+  removeOven: '/src/assets/images/eggless_rv_step15_remove_oven_1798132698404.jpg',
   coolingLayers: '/src/assets/images/eggless_rv_step16_cooling_layers_1798131370977.jpg',
   sliceServe: '/src/assets/images/eggless_rv_step26_slice_serve_1798131371454.jpg',
 } as const;
@@ -507,6 +513,10 @@ export const EGGLESS_RV_STEPS: RecipeStep[] = [
     instruction:
       'Lightly grease two 8-inch (20 cm) round cake pans with neutral oil or softened butter and fit a trimmed parchment paper circle neatly onto the bottom of each pan. Dust sides very lightly with flour or cocoa if desired for effortless release.',
     durationHint: '3 min',
+    image: EGGLESS_RV_IMAGES.prepPans,
+    imageAlt:
+      'Baker in a flax-grey linen apron fitting a trimmed parchment paper circle into a greased 8-inch silver round cake pan beside a second prepared round pan, softened butter dish, pastry brush, and scissors',
+    imageCaption: 'Grease both 8-inch pans and line bases neatly with parchment paper circles.',
   },
   {
     stepNumber: 11,
@@ -515,6 +525,10 @@ export const EGGLESS_RV_STEPS: RecipeStep[] = [
     instruction:
       'Divide the finished eggless red velvet batter evenly between both parchment-lined 8-inch round pans (about 415–425 g per pan if weighing on a kitchen scale) so both layers bake at the exact same rate and height.',
     durationHint: '2 min',
+    image: EGGLESS_RV_IMAGES.divideBatter,
+    imageAlt:
+      'Baker in a flax-grey linen apron pouring silky deep-red eggless red velvet cake batter from a large glass bowl evenly into two side-by-side parchment-lined 8-inch silver round cake pans',
+    imageCaption: 'Split the batter evenly between both pans so the layers bake level and tall.',
   },
   {
     stepNumber: 12,
@@ -523,6 +537,10 @@ export const EGGLESS_RV_STEPS: RecipeStep[] = [
     instruction:
       'Gently tilt and level the surface of both pans with an offset spatula or the back of a spoon, then tap each filled pan twice firmly against the countertop to release large trapped air pockets.',
     durationHint: '1 min',
+    image: EGGLESS_RV_IMAGES.smoothBatter,
+    imageAlt:
+      'Baker levelling velvety deep-red eggless red velvet cake batter evenly inside two side-by-side 8-inch brushed silver round cake pans using a slim stainless offset spatula',
+    imageCaption: 'Smooth both pans flat and tap gently twice to release large air bubbles.',
   },
   {
     stepNumber: 13,
@@ -531,6 +549,10 @@ export const EGGLESS_RV_STEPS: RecipeStep[] = [
     instruction:
       'Place both pans side by side on the middle rack of the preheated 175°C (350°F) oven with a small gap between them for even heat circulation. Bake for 25–30 minutes without opening the oven door during the first 20 minutes so the eggless sponges rise steadily and stay fluffy.',
     durationHint: '25–30 min',
+    image: EGGLESS_RV_IMAGES.bakeOven,
+    imageAlt:
+      'Baker wearing oatmeal-grey oven mitts sliding two parchment-lined 8-inch round cake pans filled with deep-red eggless red velvet batter side by side onto the middle rack of a preheated oven',
+    imageCaption: 'Bake both layers together on the middle rack at 175°C (350°F) for even rise.',
   },
   {
     stepNumber: 14,
@@ -539,6 +561,10 @@ export const EGGLESS_RV_STEPS: RecipeStep[] = [
     instruction:
       'Around minute 25, insert a clean wooden toothpick into the centre of each red velvet cake layer. It should emerge clean or carrying just a few soft moist red crumbs—never wet raw batter. If needed, bake 2–4 minutes more.',
     durationHint: '1 min',
+    image: EGGLESS_RV_IMAGES.toothpickTest,
+    imageAlt:
+      'Baker inserting a clean wooden toothpick straight into the plush deep-red center of a freshly baked 8-inch eggless red velvet cake layer resting on a silver cooling rack',
+    imageCaption: 'A toothpick inserted in the center should emerge clean or with a few moist crumbs.',
   },
   {
     stepNumber: 15,
@@ -547,6 +573,10 @@ export const EGGLESS_RV_STEPS: RecipeStep[] = [
     instruction:
       'Put on oven mitts and lift both freshly baked red velvet cake layers carefully from the oven onto a heatproof wire rack. The edges should feel springy and just begin pulling slightly away from the pan rims.',
     durationHint: '1 min',
+    image: EGGLESS_RV_IMAGES.removeOven,
+    imageAlt:
+      'Baker wearing quilted oatmeal-grey oven mitts carefully lifting freshly baked deep-red eggless red velvet cake layers in 8-inch silver pans from the oven toward a heatproof wire cooling rack',
+    imageCaption: 'Lift both baked layers onto a wire rack immediately with oven mitts.',
   },
   {
     stepNumber: 16,
