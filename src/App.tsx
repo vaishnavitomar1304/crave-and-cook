@@ -81,8 +81,11 @@ export default function App() {
               <Route path="/recipes/cake-recipes/chocolate-cakes/easy-chocolate-ganache-cake" element={<Navigate to={GANACHE_CAKE_PATH} replace />} />
               <Route path="/categories/cakes-baking/red-velvet-cakes/homemade-red-velvet-cake" element={<Navigate to={RED_VELVET_PATH} replace />} />
               <Route path="/recipes/cakes/red-velvet-cakes/homemade-red-velvet-cake" element={<Navigate to={RED_VELVET_PATH} replace />} />
+              <Route path="/recipes/cheesecake-recipes/easy-red-velvet-cheesecake" element={<Navigate to={RV_CHEESECAKE_PATH} replace />} />
               <Route path="/recipes/category/cheesecakes/easy-red-velvet-cheesecake" element={<Navigate to={RV_CHEESECAKE_PATH} replace />} />
               <Route path="/categories/cheesecakes/easy-red-velvet-cheesecake" element={<Navigate to={RV_CHEESECAKE_PATH} replace />} />
+              <Route path="/categories/cakes-baking/red-velvet-cakes/easy-red-velvet-cheesecake" element={<Navigate to={RV_CHEESECAKE_PATH} replace />} />
+              <Route path="/recipes/cakes/red-velvet-cakes/easy-red-velvet-cheesecake" element={<Navigate to={RV_CHEESECAKE_PATH} replace />} />
               <Route path="/categories/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/categories/:slug" element={<CategoryDetailPage />} />
               <Route path={EGGLESS_CAKE_PATH} element={<EgglessChocolateCakePage />} />

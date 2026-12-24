@@ -1,5 +1,6 @@
 export const RV_CHEESECAKE_SLUG = 'easy-red-velvet-cheesecake';
-export const RV_CHEESECAKE_PATH = '/recipes/cheesecake-recipes/easy-red-velvet-cheesecake';
+export const RV_CHEESECAKE_PATH =
+  '/recipes/category/cakes-baking/red-velvet-cakes/easy-red-velvet-cheesecake';
 
 export const RV_CHEESECAKE_IMAGES = {
   hero: '/src/assets/images/rv_cheesecake_hero_1798128719096.jpg',
@@ -17,8 +18,10 @@ export const RV_CHEESECAKE_META = {
     'Bake an Easy Red Velvet Cheesecake from scratch with a firm chocolate Oreo crust, velvety deep-red cream cheese filling, tangy white cream cheese topping, and red velvet crumbs. Includes 1–20 serving calculator, density-based converter, USDA-derived nutrition calculator, water-bath tips, storage guide, and FAQs.',
   shortSummary:
     'A rich, dense yet silky baked deep-red velvet cheesecake with subtle cocoa and vanilla notes set over a crisp dark Oreo biscuit crust, finished with smooth white cream cheese topping, delicate edge swirls, and fine red velvet cake crumbs.',
-  categoryMainName: 'Cheesecake Recipes',
-  categoryMainSlug: 'cheesecakes',
+  categoryMainName: 'Cake Recipes',
+  categoryMainSlug: 'cakes-baking',
+  subcategoryName: 'Red Velvet Cakes',
+  subcategorySlug: 'red-velvet-cakes',
   authorName: 'Vaishnavi Tomar',
   authorRole: 'Founder & Editor — CRAVE & COOK',
   authorEducation: 'BA Honours in Philosophy — Final Year',

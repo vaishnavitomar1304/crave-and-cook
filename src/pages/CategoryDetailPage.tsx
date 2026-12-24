@@ -8,11 +8,6 @@ import {CakeSubcategoryBrowser} from '../components/CakeSubcategoryBrowser';
 import {CATEGORIES} from '../data/categories';
 import {CAKE_SUBCATEGORIES} from '../data/cakeSubcategories';
 import {RECIPES} from '../data/recipes';
-import {
-  RV_CHEESECAKE_IMAGES,
-  RV_CHEESECAKE_META,
-  RV_CHEESECAKE_PATH,
-} from '../data/redVelvetCheesecakeArticle';
 
 export function CategoryDetailPage({overrideSlug}: {overrideSlug?: string}) {
   const params = useParams();
@@ -108,53 +103,7 @@ export function CategoryDetailPage({overrideSlug}: {overrideSlug?: string}) {
       {category.slug === 'cakes-baking' ? (
         <CakeSubcategoryBrowser />
       ) : (
-        <>
-          {category.slug === 'cheesecakes' && (
-            <section className="mb-8 rounded-[26px] border border-[#76127F]/14 bg-white/95 shadow-cc-card overflow-hidden dark:border-[#5E286D] dark:bg-[#31123B]">
-              <div className="grid grid-cols-1 md:grid-cols-12 items-stretch">
-                <Link to={RV_CHEESECAKE_PATH} className="md:col-span-5 block overflow-hidden">
-                  <img
-                    src={RV_CHEESECAKE_IMAGES.hero}
-                    alt="Easy Red Velvet Cheesecake with Oreo crust, smooth white cream cheese topping, and red velvet crumbs"
-                    referrerPolicy="no-referrer"
-                    className="h-full w-full min-h-[220px] object-cover object-center transition-transform duration-500 hover:scale-105"
-                  />
-                </Link>
-                <div className="md:col-span-7 p-6 sm:p-7 flex flex-col justify-center">
-                  <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#EC278F] dark:text-[#F9A8D4] mb-1.5">
-                    Featured Cheesecake Article
-                  </p>
-                  <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#241426] dark:text-[#FDF4FA] leading-tight mb-2">
-                    <Link
-                      to={RV_CHEESECAKE_PATH}
-                      className="hover:text-[#EC278F] dark:hover:text-[#F9A8D4] transition-colors"
-                    >
-                      {RV_CHEESECAKE_META.title}
-                    </Link>
-                  </h2>
-                  <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] leading-relaxed mb-4">
-                    {RV_CHEESECAKE_META.shortSummary}
-                  </p>
-                  <div className="flex flex-wrap items-center gap-4 text-xs font-mono-tabular text-[#795D7B] dark:text-[#D9BEDF] mb-5">
-                    <span>Prep {RV_CHEESECAKE_META.prepMinutes} min</span>
-                    <span>Bake {RV_CHEESECAKE_META.cookMinutes} min</span>
-                    <span>Chill 6+ hrs</span>
-                    <span>Serves {RV_CHEESECAKE_META.baseServings} (1–20)</span>
-                  </div>
-                  <div>
-                    <Link
-                      to={RV_CHEESECAKE_PATH}
-                      className="bg-cc-cta inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold text-white shadow-sm hover:opacity-95 transition"
-                    >
-                      View Full Recipe &rarr;
-                    </Link>
-                  </div>
-                </div>
-              </div>
-            </section>
-          )}
-          <RecipeSearchPanel category={category} />
-        </>
+        <RecipeSearchPanel category={category} />
       )}
 
       {/* Related Categories with Circular Thumbnails */}

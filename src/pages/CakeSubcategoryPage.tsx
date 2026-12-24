@@ -41,6 +41,11 @@ import {
   RED_VELVET_META,
   RED_VELVET_PATH,
 } from '../data/redVelvetCakeArticle';
+import {
+  RV_CHEESECAKE_IMAGES,
+  RV_CHEESECAKE_META,
+  RV_CHEESECAKE_PATH,
+} from '../data/redVelvetCheesecakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -178,6 +183,19 @@ export function CakeSubcategoryPage() {
       ]
     : isRedVelvetSub
       ? [
+          {
+            id: 'easy-red-velvet-cheesecake',
+            path: RV_CHEESECAKE_PATH,
+            title: RV_CHEESECAKE_META.title,
+            summary: RV_CHEESECAKE_META.shortSummary,
+            image: RV_CHEESECAKE_IMAGES.hero,
+            tags: RV_CHEESECAKE_META.tags,
+            prepMinutes: RV_CHEESECAKE_META.prepMinutes,
+            cookMinutes: RV_CHEESECAKE_META.cookMinutes,
+            baseServings: RV_CHEESECAKE_META.baseServings,
+            difficulty: 'Medium' as const,
+            calories: 612,
+          },
           {
             id: 'homemade-red-velvet-cake',
             path: RED_VELVET_PATH,

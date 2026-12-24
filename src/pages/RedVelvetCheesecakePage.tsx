@@ -150,11 +150,17 @@ export function RedVelvetCheesecakePage() {
             '@type': 'ListItem',
             position: 3,
             name: RV_CHEESECAKE_META.categoryMainName,
-            item: toCanonicalUrl('/recipes/category/cheesecakes'),
+            item: toCanonicalUrl('/recipes/category/cakes-baking'),
           },
           {
             '@type': 'ListItem',
             position: 4,
+            name: RV_CHEESECAKE_META.subcategoryName,
+            item: toCanonicalUrl('/recipes/category/cakes-baking/red-velvet-cakes'),
+          },
+          {
+            '@type': 'ListItem',
+            position: 5,
             name: RV_CHEESECAKE_META.title,
             item: canonicalUrl,
           },
@@ -297,7 +303,11 @@ export function RedVelvetCheesecakePage() {
         <Breadcrumbs
           items={[
             {label: 'Categories', to: '/categories'},
-            {label: RV_CHEESECAKE_META.categoryMainName, to: '/recipes/category/cheesecakes'},
+            {label: RV_CHEESECAKE_META.categoryMainName, to: '/recipes/category/cakes-baking'},
+            {
+              label: RV_CHEESECAKE_META.subcategoryName,
+              to: '/recipes/category/cakes-baking/red-velvet-cakes',
+            },
             {label: RV_CHEESECAKE_META.title},
           ]}
         />
@@ -682,7 +692,7 @@ export function RedVelvetCheesecakePage() {
 
         {/* Non-intrusive mid-article Adsterra placement */}
         <div className="no-print">
-          <AdsterraBanner unit="300x250" placementKey={RV_CHEESECAKE_META.categoryMainSlug} />
+          <AdsterraBanner unit="300x250" placementKey={RV_CHEESECAKE_META.subcategorySlug} />
         </div>
 
         {/* CREAM CHEESE TOPPING & DECORATION */}
@@ -840,7 +850,7 @@ export function RedVelvetCheesecakePage() {
 
         {/* Lower Adsterra placement */}
         <div className="no-print">
-          <AdsterraBanner unit="320x50" placementKey={RV_CHEESECAKE_META.categoryMainSlug} />
+          <AdsterraBanner unit="320x50" placementKey={RV_CHEESECAKE_META.subcategorySlug} />
         </div>
 
         {/* RELATED RECIPES */}
@@ -850,10 +860,10 @@ export function RedVelvetCheesecakePage() {
               Related Recipes
             </h2>
             <Link
-              to="/recipes/category/cheesecakes"
+              to="/recipes/category/cakes-baking/red-velvet-cakes"
               className="text-sm font-bold text-[#76127F] hover:text-[#EC278F] dark:text-[#F9A8D4]"
             >
-              Browse Cheesecake Recipes &rarr;
+              Browse Red Velvet Cakes &rarr;
             </Link>
           </div>
 
