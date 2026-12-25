@@ -56,6 +56,11 @@ import {
   CARROT_CAKE_META,
   CARROT_CAKE_PATH,
 } from '../data/carrotCakeArticle';
+import {
+  MOIST_CARROT_CAKE_IMAGES,
+  MOIST_CARROT_CAKE_META,
+  MOIST_CARROT_CAKE_PATH,
+} from '../data/moistCarrotCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -236,6 +241,19 @@ export function CakeSubcategoryPage() {
         ]
       : isCarrotSub
         ? [
+            {
+              id: 'best-moist-carrot-cake',
+              path: MOIST_CARROT_CAKE_PATH,
+              title: MOIST_CARROT_CAKE_META.title,
+              summary: MOIST_CARROT_CAKE_META.shortSummary,
+              image: MOIST_CARROT_CAKE_IMAGES.hero,
+              tags: MOIST_CARROT_CAKE_META.tags,
+              prepMinutes: MOIST_CARROT_CAKE_META.prepMinutes,
+              cookMinutes: MOIST_CARROT_CAKE_META.cookMinutes,
+              baseServings: MOIST_CARROT_CAKE_META.baseServings,
+              difficulty: 'Easy' as const,
+              calories: 620,
+            },
             {
               id: 'best-homemade-carrot-cake',
               path: CARROT_CAKE_PATH,
