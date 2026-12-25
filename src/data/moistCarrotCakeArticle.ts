@@ -11,7 +11,10 @@ export const MOIST_CARROT_CAKE_IMAGES = {
   dryIngredients: '/src/assets/images/pineapple-carrot-cake-step-05-mixing-dry-ingredients.jpg',
   whiskDry: '/src/assets/images/pineapple-carrot-cake-step-06-whisking-dry-ingredients.jpg',
   wetIngredients: '/src/assets/images/pineapple-carrot-cake-step-07-preparing-wet-ingredients.jpg',
+  whiskWet: '/src/assets/images/pineapple-carrot-cake-step-08-whisking-wet-ingredients.jpg',
+  mixBatter: '/src/assets/images/pineapple-carrot-cake-step-10-mixing-batter.jpg',
   foldCoconut: '/src/assets/images/pineapple-carrot-cake-step-13-folding-coconut.jpg',
+  addWalnuts: '/src/assets/images/pineapple-carrot-cake-step-14-adding-walnuts.jpg',
   frostingPrep: '/src/assets/images/pineapple-carrot-cake-step-22-frosting-ingredients.jpg',
   sliceServe: '/src/assets/images/pineapple-carrot-cake-step-31-cut-slice-serve.jpg',
 } as const;
@@ -815,6 +818,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Whisk vigorously by hand for about 60 seconds until the sugars, oil, eggs, and vanilla turn glossy, emulsified, pale golden-amber, and completely free of brown sugar lumps.',
     durationHint: '1 min',
+    image: MOIST_CARROT_CAKE_IMAGES.whiskWet,
+    imageAlt:
+      'Baker whisking eggs, white and brown sugars, oil, and vanilla inside a clear glass bowl with a wooden-handled stainless balloon whisk until glossy and pale golden-amber',
+    imageCaption: 'Whisking vigorously emulsifies the oil, sugars, and eggs into a smooth golden-amber mixture.',
   },
   {
     stepNumber: 9,
@@ -831,6 +838,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Using a silicone spatula, gently fold the wet and dry ingredients together in slow curving strokes until almost all flour streaks disappear. Avoid overmixing.',
     durationHint: '1 min',
+    image: MOIST_CARROT_CAKE_IMAGES.mixBatter,
+    imageAlt:
+      'Baker gently folding wet and spiced dry cake mixtures together inside a clear glass bowl with a white-and-wood silicone spatula leaving light flour streaks around the rim',
+    imageCaption: 'Gentle folding prevents tough gluten strands so the finished cake crumb stays plush and tender.',
   },
   {
     stepNumber: 11,
@@ -867,6 +878,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Fold in 80 g (⅔ cup) cooled toasted chopped walnuts until evenly distributed. Omit completely if baking a nut-free cake without changing any other measurement.',
     durationHint: '1 min',
+    image: MOIST_CARROT_CAKE_IMAGES.addWalnuts,
+    imageAlt:
+      'Baker pouring chopped lightly toasted walnuts from a small white ceramic bowl onto thick golden Pineapple Carrot Cake batter filled with grated carrots, crushed pineapple, and shredded coconut',
+    imageCaption: 'Toasted walnuts bring warm crunch and nutty aroma to every moist spiced bite.',
   },
   {
     stepNumber: 15,
