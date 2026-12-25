@@ -66,6 +66,11 @@ import {
   EGGLESS_CARROT_META,
   EGGLESS_CARROT_PATH,
 } from '../data/egglessCarrotCakeArticle';
+import {
+  VANILLA_SPONGE_IMAGES,
+  VANILLA_SPONGE_META,
+  VANILLA_SPONGE_PATH,
+} from '../data/vanillaSpongeCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -118,7 +123,9 @@ export function CakeSubcategoryPage() {
   const isChocolateSub = subcategory.slug === 'chocolate-cakes';
   const isRedVelvetSub = subcategory.slug === 'red-velvet-cakes';
   const isCarrotSub = subcategory.slug === 'carrot-cakes';
-  const hasPublishedSubArticles = isChocolateSub || isRedVelvetSub || isCarrotSub;
+  const isVanillaSpongeSub = subcategory.slug === 'vanilla-and-sponge-cakes';
+  const hasPublishedSubArticles =
+    isChocolateSub || isRedVelvetSub || isCarrotSub || isVanillaSpongeSub;
   const normalizedQuery = query.trim().toLowerCase();
 
   const rawSubArticles = isChocolateSub
@@ -286,7 +293,23 @@ export function CakeSubcategoryPage() {
               calories: 800,
             },
           ]
-        : [];
+        : isVanillaSpongeSub
+          ? [
+              {
+                id: 'best-vanilla-sponge-cake-recipe',
+                path: VANILLA_SPONGE_PATH,
+                title: VANILLA_SPONGE_META.title,
+                summary: VANILLA_SPONGE_META.shortSummary,
+                image: VANILLA_SPONGE_IMAGES.hero,
+                tags: VANILLA_SPONGE_META.tags,
+                prepMinutes: VANILLA_SPONGE_META.prepMinutes,
+                cookMinutes: VANILLA_SPONGE_META.cookMinutes,
+                baseServings: VANILLA_SPONGE_META.baseServings,
+                difficulty: 'Easy' as const,
+                calories: 199,
+              },
+            ]
+          : [];
 
   const chocolateArticles = rawSubArticles
     .filter((a) => {
