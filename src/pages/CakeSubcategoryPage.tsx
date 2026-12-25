@@ -86,6 +86,11 @@ import {
   MARBLE_CAKE_META,
   MARBLE_CAKE_PATH,
 } from '../data/marbleCakeArticle';
+import {
+  EGGLESS_VANILLA_IMAGES,
+  EGGLESS_VANILLA_META,
+  EGGLESS_VANILLA_PATH,
+} from '../data/egglessVanillaCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -313,6 +318,19 @@ export function CakeSubcategoryPage() {
           ]
         : isVanillaSpongeSub
           ? [
+              {
+                id: 'eggless-vanilla-cake-recipe',
+                path: EGGLESS_VANILLA_PATH,
+                title: EGGLESS_VANILLA_META.title,
+                summary: EGGLESS_VANILLA_META.shortSummary,
+                image: EGGLESS_VANILLA_IMAGES.hero,
+                tags: EGGLESS_VANILLA_META.tags,
+                prepMinutes: EGGLESS_VANILLA_META.prepMinutes,
+                cookMinutes: EGGLESS_VANILLA_META.cookMinutes,
+                baseServings: EGGLESS_VANILLA_META.baseServings,
+                difficulty: 'Easy' as const,
+                calories: 280,
+              },
               {
                 id: 'marble-cake-recipe',
                 path: MARBLE_CAKE_PATH,

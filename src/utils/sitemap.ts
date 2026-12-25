@@ -82,6 +82,11 @@ import {
   MARBLE_CAKE_META,
   MARBLE_CAKE_PATH,
 } from '../data/marbleCakeArticle';
+import {
+  EGGLESS_VANILLA_IMAGES,
+  EGGLESS_VANILLA_META,
+  EGGLESS_VANILLA_PATH,
+} from '../data/egglessVanillaCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -471,6 +476,24 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: marbleCakeHeroLoc,
               title: MARBLE_CAKE_META.seoTitle,
               caption: MARBLE_CAKE_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+  {
+    const egglessVanillaHeroLoc = toAbsoluteImageUrl(EGGLESS_VANILLA_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(EGGLESS_VANILLA_PATH),
+      lastmod: isValidIsoDate(EGGLESS_VANILLA_META.lastUpdated)
+        ? EGGLESS_VANILLA_META.lastUpdated
+        : undefined,
+      images: egglessVanillaHeroLoc
+        ? [
+            {
+              loc: egglessVanillaHeroLoc,
+              title: EGGLESS_VANILLA_META.seoTitle,
+              caption: EGGLESS_VANILLA_META.shortSummary,
             },
           ]
         : undefined,
