@@ -101,6 +101,11 @@ import {
   EGGLESS_MARBLE_META,
   EGGLESS_MARBLE_PATH,
 } from '../data/egglessMarbleCakeArticle';
+import {
+  LEMON_DRIZZLE_IMAGES,
+  LEMON_DRIZZLE_META,
+  LEMON_DRIZZLE_PATH,
+} from '../data/lemonDrizzleCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -154,11 +159,13 @@ export function CakeSubcategoryPage() {
   const isRedVelvetSub = subcategory.slug === 'red-velvet-cakes';
   const isCarrotSub = subcategory.slug === 'carrot-cakes';
   const isVanillaSpongeSub = subcategory.slug === 'vanilla-and-sponge-cakes';
+  const isLemonCitrusSub = subcategory.slug === 'lemon-and-citrus-cakes';
   const hasPublishedSubArticles =
     isChocolateSub ||
     isRedVelvetSub ||
     isCarrotSub ||
-    isVanillaSpongeSub;
+    isVanillaSpongeSub ||
+    isLemonCitrusSub;
   const normalizedQuery = query.trim().toLowerCase();
 
   const rawSubArticles = isChocolateSub
@@ -420,7 +427,23 @@ export function CakeSubcategoryPage() {
                 calories: 199,
               },
             ]
-          : [];
+          : isLemonCitrusSub
+            ? [
+                {
+                  id: 'easy-lemon-drizzle-cake',
+                  path: LEMON_DRIZZLE_PATH,
+                  title: LEMON_DRIZZLE_META.title,
+                  summary: LEMON_DRIZZLE_META.shortSummary,
+                  image: LEMON_DRIZZLE_IMAGES.hero as string,
+                  tags: LEMON_DRIZZLE_META.tags,
+                  prepMinutes: LEMON_DRIZZLE_META.prepMinutes,
+                  cookMinutes: LEMON_DRIZZLE_META.cookMinutes,
+                  baseServings: LEMON_DRIZZLE_META.baseServings,
+                  difficulty: 'Easy' as const,
+                  calories: 399,
+                },
+              ]
+            : [];
 
   const chocolateArticles = rawSubArticles
     .filter((a) => {

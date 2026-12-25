@@ -110,7 +110,7 @@ export const CAKE_SUBCATEGORIES: CakeSubcategory[] = [
     name: 'Lemon and Citrus Cakes',
     shortDesc: 'Bright lemon zest, sunny citrus sponges, and silky tangy buttercream.',
     intro:
-      'Refreshing citrus-infused cakes scented with fresh lemon and lime zest for lively, lightly sweet teatime slices. New recipes coming soon.',
+      'Refreshing citrus-infused cakes scented with fresh lemon and lime zest for lively, lightly sweet teatime slices.',
     seoTitle: 'Lemon and Citrus Cakes — Zesty Lemon Cake Recipes',
     metaDescription:
       'Discover the Lemon and Citrus Cakes subcategory on CRAVE & COOK for bright lemon sponges, citrus glazes, and refreshing cakes.',

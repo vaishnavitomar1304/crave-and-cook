@@ -97,6 +97,11 @@ import {
   EGGLESS_MARBLE_META,
   EGGLESS_MARBLE_PATH,
 } from '../data/egglessMarbleCakeArticle';
+import {
+  LEMON_DRIZZLE_IMAGES,
+  LEMON_DRIZZLE_META,
+  LEMON_DRIZZLE_PATH,
+} from '../data/lemonDrizzleCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -540,6 +545,24 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: egglessMarbleHeroLoc,
               title: EGGLESS_MARBLE_META.seoTitle,
               caption: EGGLESS_MARBLE_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+  {
+    const lemonDrizzleHeroLoc = toAbsoluteImageUrl(LEMON_DRIZZLE_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(LEMON_DRIZZLE_PATH),
+      lastmod: isValidIsoDate(LEMON_DRIZZLE_META.lastUpdated)
+        ? LEMON_DRIZZLE_META.lastUpdated
+        : undefined,
+      images: lemonDrizzleHeroLoc
+        ? [
+            {
+              loc: lemonDrizzleHeroLoc,
+              title: LEMON_DRIZZLE_META.seoTitle,
+              caption: LEMON_DRIZZLE_META.shortSummary,
             },
           ]
         : undefined,

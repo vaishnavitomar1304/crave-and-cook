@@ -26,6 +26,7 @@ import {MarbleCakePage} from './pages/MarbleCakePage';
 import {EgglessVanillaCakePage} from './pages/EgglessVanillaCakePage';
 import {EgglessSpongeCakePage} from './pages/EgglessSpongeCakePage';
 import {EgglessMarbleCakePage} from './pages/EgglessMarbleCakePage';
+import {LemonDrizzleCakePage} from './pages/LemonDrizzleCakePage';
 import {RecipeDetailPage} from './pages/RecipeDetailPage';
 import {EGGLESS_CAKE_PATH} from './data/egglessChocolateCakeArticle';
 import {GERMAN_CAKE_PATH} from './data/germanChocolateCakeArticle';
@@ -46,6 +47,7 @@ import {MARBLE_CAKE_PATH} from './data/marbleCakeArticle';
 import {EGGLESS_VANILLA_PATH} from './data/egglessVanillaCakeArticle';
 import {EGGLESS_SPONGE_PATH} from './data/egglessSpongeCakeArticle';
 import {EGGLESS_MARBLE_PATH} from './data/egglessMarbleCakeArticle';
+import {LEMON_DRIZZLE_PATH} from './data/lemonDrizzleCakeArticle';
 import {ArticlesPage} from './pages/ArticlesPage';
 import {ArticleDetailPage} from './pages/ArticleDetailPage';
 import {GuidesPage} from './pages/GuidesPage';
@@ -155,6 +157,11 @@ export default function App() {
               <Route path="/recipes/cakes/vanilla-cakes/super-easy-eggless-marble-cake" element={<Navigate to={EGGLESS_MARBLE_PATH} replace />} />
               <Route path="/categories/cakes-baking/vanilla-and-sponge-cakes/super-easy-eggless-marble-cake" element={<Navigate to={EGGLESS_MARBLE_PATH} replace />} />
               <Route path="/categories/cakes-baking/vanilla-cakes/super-easy-eggless-marble-cake" element={<Navigate to={EGGLESS_MARBLE_PATH} replace />} />
+              <Route path="/recipes/category/cakes-baking/lemon-citrus-cakes/easy-lemon-drizzle-cake" element={<Navigate to={LEMON_DRIZZLE_PATH} replace />} />
+              <Route path="/recipes/cake-recipes/lemon-citrus-cakes/easy-lemon-drizzle-cake" element={<Navigate to={LEMON_DRIZZLE_PATH} replace />} />
+              <Route path="/recipes/cake-recipes/lemon-and-citrus-cakes/easy-lemon-drizzle-cake" element={<Navigate to={LEMON_DRIZZLE_PATH} replace />} />
+              <Route path="/recipes/cakes/lemon-and-citrus-cakes/easy-lemon-drizzle-cake" element={<Navigate to={LEMON_DRIZZLE_PATH} replace />} />
+              <Route path="/categories/cakes-baking/lemon-and-citrus-cakes/easy-lemon-drizzle-cake" element={<Navigate to={LEMON_DRIZZLE_PATH} replace />} />
               <Route path="/categories/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/categories/:slug" element={<CategoryDetailPage />} />
               <Route path={EGGLESS_CAKE_PATH} element={<EgglessChocolateCakePage />} />
@@ -176,6 +183,7 @@ export default function App() {
               <Route path={EGGLESS_VANILLA_PATH} element={<EgglessVanillaCakePage />} />
               <Route path={EGGLESS_SPONGE_PATH} element={<EgglessSpongeCakePage />} />
               <Route path={EGGLESS_MARBLE_PATH} element={<EgglessMarbleCakePage />} />
+              <Route path={LEMON_DRIZZLE_PATH} element={<LemonDrizzleCakePage />} />
               <Route path="/recipes/category/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/recipes/category/:slug" element={<CategoryDetailPage />} />
               <Route path="/recipes/:slug" element={<RecipeOrCategoryResolver />} />
