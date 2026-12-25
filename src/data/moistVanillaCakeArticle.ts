@@ -3,10 +3,15 @@ export const MOIST_VANILLA_PATH =
   '/recipes/category/cakes-baking/vanilla-and-sponge-cakes/moist-vanilla-cake-recipe';
 
 export const MOIST_VANILLA_IMAGES = {
-  hero: '/src/assets/images/moist-vanilla-cake-hero.jpg',
+  hero: '/src/assets/images/moist-vanilla-cake-premium-hero.jpg',
   ingredients: '/src/assets/images/moist-vanilla-cake-step-01-ingredients.jpg',
+  preparePans: '/src/assets/images/moist-vanilla-cake-step-02-prepare-pans.jpg',
   creamingButter: '/src/assets/images/moist-vanilla-cake-step-03-creaming-butter.jpg',
+  eggsVanilla: '/src/assets/images/moist-vanilla-cake-step-04-eggs-vanilla.jpg',
   alternatingBatter: '/src/assets/images/moist-vanilla-cake-step-05-alternating-batter.jpg',
+  fillPans: '/src/assets/images/moist-vanilla-cake-step-06-fill-pans.jpg',
+  bakingOven: '/src/assets/images/moist-vanilla-cake-step-07-baking-oven.jpg',
+  testAndCool: '/src/assets/images/moist-vanilla-cake-step-08-test-and-cool.jpg',
   whipButtercream: '/src/assets/images/moist-vanilla-cake-step-09-whip-buttercream.jpg',
   frostingCake: '/src/assets/images/moist-vanilla-cake-step-10-frosting-cake.jpg',
 } as const;
@@ -633,6 +638,10 @@ export const MOIST_VANILLA_STEPS: RecipeStep[] = [
     instruction:
       'Lightly grease the bottoms and inner sides of two 8-inch (20 cm) round cake pans with softened butter or neutral oil. Press a neatly trimmed round sheet of baking parchment flat onto the bottom of each pan, then lightly brush the top of the parchment too so the tender buttery layers release effortlessly.',
     durationHint: '3 min',
+    image: MOIST_VANILLA_IMAGES.preparePans,
+    imageAlt:
+      'Home baker brushing softened butter lightly over a neatly trimmed white parchment paper circle pressed into a greased 8-inch silver round cake pan beside the matching second prepared pan, butter ramekin, and kitchen scissors on honeyed oak',
+    imageCaption: 'Greasing both the pans and the parchment circles ensures clean, intact cake layers.',
   },
   {
     stepNumber: 3,
@@ -655,6 +664,10 @@ export const MOIST_VANILLA_STEPS: RecipeStep[] = [
       'Reduce the mixer to medium speed and add the 3 room-temperature whole eggs and 1 extra egg yolk one at a time, mixing about 25–30 seconds after each addition until fully incorporated before adding the next. Beat in 1 tablespoon (15 ml) of pure vanilla extract (or vanilla bean paste) and scrape the bowl thoroughly so no unmixed butter remains at the bottom.',
     durationHint: '3 min',
     tip: 'Adding eggs gradually lets the butter hold all the liquid cleanly without separating.',
+    image: MOIST_VANILLA_IMAGES.eggsVanilla,
+    imageAlt:
+      'Home baker pouring a golden room-temperature egg yolk into pale fluffy creamed butter and sugar inside a glossy cream ceramic bowl beside a bottle of pure vanilla extract and stainless tablespoon measure on honeyed oak',
+    imageCaption: 'Adding room-temperature eggs and the extra yolk gradually builds a rich, silky emulsion.',
   },
   {
     stepNumber: 5,
@@ -676,6 +689,10 @@ export const MOIST_VANILLA_STEPS: RecipeStep[] = [
     instruction:
       'Divide the velvety vanilla batter equally between your two prepared 8-inch pans (for precision, weigh about 550–560 g of batter into each pan). Gently smooth the tops flat with an offset spatula or back of a spoon and tap each pan once lightly on the counter to settle any large air gaps.',
     durationHint: '2 min',
+    image: MOIST_VANILLA_IMAGES.fillPans,
+    imageAlt:
+      'Home baker smoothing velvety vanilla-speckled cake batter evenly flat inside two parchment-lined 8-inch round brushed-silver cake pans with a stainless steel offset spatula beside the emptied cream ceramic bowl on honeyed oak',
+    imageCaption: 'Dividing and levelling the batter evenly helps both golden layers bake at the exact same pace.',
   },
   {
     stepNumber: 7,
@@ -684,6 +701,10 @@ export const MOIST_VANILLA_STEPS: RecipeStep[] = [
     instruction:
       'Place both pans on the centre oven rack with at least 2 inches (5 cm) of space between them so warm air circulates evenly. Bake for 26–30 minutes without opening the oven door during the first 22 minutes, until the tops turn a soft, warm golden colour and the edges barely begin to pull away from the pan walls.',
     durationHint: '26–30 min',
+    image: MOIST_VANILLA_IMAGES.bakingOven,
+    imageAlt:
+      'Two matching 8-inch round brushed-silver cake pans spaced evenly on the centre wire oven rack holding Moist Vanilla Cake layers baking and rising into warm golden-amber level tops',
+    imageCaption: 'Leaving space between pans on the centre rack lets steady oven heat circulate evenly.',
   },
   {
     stepNumber: 8,
@@ -693,6 +714,10 @@ export const MOIST_VANILLA_STEPS: RecipeStep[] = [
       'Begin checking at minute 26: lightly touch the centre of each cake (it should spring back softly) and insert a clean wooden toothpick—it should come out clean or with one or two moist golden crumbs (never wet batter). Rest both pans on wire racks for 12 minutes, run a thin knife around the edges, invert gently onto the wire racks, peel off the parchment circles, turn right-side up, and cool completely to room temperature (about 60 minutes) before frosting.',
     durationHint: '60 min cool',
     tip: 'Pulling the cake right on time—when 1–2 moist crumbs cling to the tester—is the easiest way to guarantee a moist crumb rather than a dry exterior.',
+    image: MOIST_VANILLA_IMAGES.testAndCool,
+    imageAlt:
+      'Two freshly baked warm golden 8-inch Moist Vanilla Cake layers resting upright on a stainless wire cooling rack while the baker holds a tested wooden toothpick showing a couple of moist golden crumbs beside peeled parchment circles and empty pans',
+    imageCaption: 'Cool both golden layers completely upright on wire racks so frosting glides on cleanly.',
   },
   {
     stepNumber: 9,

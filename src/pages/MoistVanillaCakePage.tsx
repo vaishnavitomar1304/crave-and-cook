@@ -415,7 +415,7 @@ export function MoistVanillaCakePage() {
           <div className="lg:col-span-5 relative min-h-[260px] lg:min-h-[390px]">
             <img
               src={MOIST_VANILLA_IMAGES.hero}
-              alt="Close-up slice of freshly baked two-layer Moist Vanilla Cake on a scalloped white porcelain plate beside a brushed-gold fork, revealing its soft golden buttery crumb and silky vanilla bean buttercream filling with the frosted cake on a milk-glass stand behind"
+              alt="Tall homemade two-layer Moist Vanilla Butter Cake frosted in smooth vanilla bean buttercream on a cream ceramic pedestal cake stand beside two neatly cut slices on a matching plate showcasing the soft, moist, fine-pored golden buttery crumb, delicate cake crumbs, brushed-brass fork, and split vanilla bean pod"
               referrerPolicy="no-referrer"
               className="h-full w-full object-cover object-center"
             />
