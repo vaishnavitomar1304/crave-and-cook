@@ -67,6 +67,11 @@ import {
   VANILLA_SPONGE_META,
   VANILLA_SPONGE_PATH,
 } from '../data/vanillaSpongeCakeArticle';
+import {
+  MOIST_VANILLA_IMAGES,
+  MOIST_VANILLA_META,
+  MOIST_VANILLA_PATH,
+} from '../data/moistVanillaCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -402,6 +407,24 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: vanillaSpongeHeroLoc,
               title: VANILLA_SPONGE_META.seoTitle,
               caption: VANILLA_SPONGE_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+  {
+    const moistVanillaHeroLoc = toAbsoluteImageUrl(MOIST_VANILLA_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(MOIST_VANILLA_PATH),
+      lastmod: isValidIsoDate(MOIST_VANILLA_META.lastUpdated)
+        ? MOIST_VANILLA_META.lastUpdated
+        : undefined,
+      images: moistVanillaHeroLoc
+        ? [
+            {
+              loc: moistVanillaHeroLoc,
+              title: MOIST_VANILLA_META.seoTitle,
+              caption: MOIST_VANILLA_META.shortSummary,
             },
           ]
         : undefined,

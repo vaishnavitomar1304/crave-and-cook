@@ -71,6 +71,11 @@ import {
   VANILLA_SPONGE_META,
   VANILLA_SPONGE_PATH,
 } from '../data/vanillaSpongeCakeArticle';
+import {
+  MOIST_VANILLA_IMAGES,
+  MOIST_VANILLA_META,
+  MOIST_VANILLA_PATH,
+} from '../data/moistVanillaCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -295,6 +300,19 @@ export function CakeSubcategoryPage() {
           ]
         : isVanillaSpongeSub
           ? [
+              {
+                id: 'moist-vanilla-cake-recipe',
+                path: MOIST_VANILLA_PATH,
+                title: MOIST_VANILLA_META.title,
+                summary: MOIST_VANILLA_META.shortSummary,
+                image: MOIST_VANILLA_IMAGES.hero,
+                tags: MOIST_VANILLA_META.tags,
+                prepMinutes: MOIST_VANILLA_META.prepMinutes,
+                cookMinutes: MOIST_VANILLA_META.cookMinutes,
+                baseServings: MOIST_VANILLA_META.baseServings,
+                difficulty: 'Easy' as const,
+                calories: 585,
+              },
               {
                 id: 'best-vanilla-sponge-cake-recipe',
                 path: VANILLA_SPONGE_PATH,
