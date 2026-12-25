@@ -5,8 +5,13 @@ export const VICTORIA_SPONGE_PATH =
 export const VICTORIA_SPONGE_IMAGES = {
   hero: '/src/assets/images/victoria-sponge-cake-hero.jpg',
   ingredients: '/src/assets/images/victoria-sponge-cake-step-01-ingredients.jpg',
+  prepareTins: '/src/assets/images/victoria-sponge-cake-step-02-prepare-tins.jpg',
   creamingButter: '/src/assets/images/victoria-sponge-cake-step-03-creaming-butter.jpg',
+  eggsVanilla: '/src/assets/images/victoria-sponge-cake-step-04-eggs-vanilla.jpg',
   foldingFlour: '/src/assets/images/victoria-sponge-cake-step-05-folding-flour.jpg',
+  fillTins: '/src/assets/images/victoria-sponge-cake-step-06-fill-tins.jpg',
+  bakingOven: '/src/assets/images/victoria-sponge-cake-step-07-baking-oven.jpg',
+  testAndCool: '/src/assets/images/victoria-sponge-cake-step-08-test-and-cool.jpg',
   jamAndCream: '/src/assets/images/victoria-sponge-cake-step-09-jam-and-cream.jpg',
   assembleDustSugar: '/src/assets/images/victoria-sponge-cake-step-10-assemble-dust-sugar.jpg',
 } as const;
@@ -523,6 +528,10 @@ export const VICTORIA_SPONGE_STEPS: RecipeStep[] = [
       'Lightly butter the bases and inner rims of two matching 8-inch (20 cm) round sandwich tins. Press a neatly trimmed round of baking parchment flat onto the bottom of each tin so both golden sponge layers turn out cleanly with crisp, intact edges.',
     durationHint: '3 min',
     tip: 'Using two matching tins of the same metal weight and diameter ensures both sponges rise to the exact same height and finish baking together.',
+    image: VICTORIA_SPONGE_IMAGES.prepareTins,
+    imageAlt:
+      'Home baker in a soft chambray-blue linen apron pressing a neatly cut white baking parchment circle flat onto the lightly buttered base of one of two matching 8-inch round silver sandwich tins beside a butter dish, pastry brush, and scissors on a cream cottage table',
+    imageCaption: 'Butter and base-line both matching 8-inch sandwich tins so the sponges release cleanly.',
   },
   {
     stepNumber: 3,
@@ -545,6 +554,10 @@ export const VICTORIA_SPONGE_STEPS: RecipeStep[] = [
       'Crack the 4 room-temperature eggs into a jug and add them one at a time on medium speed, beating about 25 seconds after each egg until fully emulsified before adding the next. If the batter looks slightly loose or close to curdling on the third or fourth egg, add 1 tablespoon of your measured self-raising flour right along with the egg. Beat in 1½ teaspoons of pure vanilla extract and scrape down the sides cleanly.',
     durationHint: '3 min',
     tip: 'Room-temperature eggs prevent cold-shock curdling and keep the emulsion satin-smooth.',
+    image: VICTORIA_SPONGE_IMAGES.eggsVanilla,
+    imageAlt:
+      'Home baker in a chambray-blue linen apron pouring a room-temperature egg from a white porcelain jug into pale fluffy creamed butter and caster sugar inside a cream stoneware bowl beside a bottle of pure vanilla extract and measuring teaspoon on a cottage table',
+    imageCaption: 'Add room-temperature eggs gradually from a jug so the creamed butter stays smooth and emulsified.',
   },
   {
     stepNumber: 5,
@@ -566,6 +579,10 @@ export const VICTORIA_SPONGE_STEPS: RecipeStep[] = [
     instruction:
       'Spoon the silky sponge batter evenly into the two lined 8-inch tins (weigh about 400–415 g per tin if using a digital scale). Gently level the surface of each tin with the back of a spoon or small offset spatula, making a barely perceptible dip in the very centre so the cakes bake level instead of peaking.',
     durationHint: '2 min',
+    image: VICTORIA_SPONGE_IMAGES.fillTins,
+    imageAlt:
+      'Home baker in a chambray-blue linen apron gently levelling pale-golden Victoria Sponge batter evenly inside two parchment-lined 8-inch round silver sandwich tins with a small offset spatula beside the emptied stoneware bowl and silicone spatula',
+    imageCaption: 'Level both tins evenly so both sponge layers bake to the same height at the same pace.',
   },
   {
     stepNumber: 7,
@@ -574,6 +591,10 @@ export const VICTORIA_SPONGE_STEPS: RecipeStep[] = [
     instruction:
       'Place both tins side-by-side on the centre shelf of the preheated oven with a small gap between them so heat circulates evenly. Bake for 22–25 minutes—resist opening the oven door during the first 18 minutes so cool air cannot collapse the rising sponges—until the tops are evenly warm golden-brown and the edges are just starting to pull away from the tin sides.',
     durationHint: '22–25 min',
+    image: VICTORIA_SPONGE_IMAGES.bakingOven,
+    imageAlt:
+      'Two matching 8-inch round silver sandwich cake tins spaced side-by-side on the centre metal wire oven rack holding classic Victoria Sponge layers baking and rising into even warm golden-brown tops',
+    imageCaption: 'Spacing both tins on the centre rack ensures steady heat circulation and an even golden rise.',
   },
   {
     stepNumber: 8,
@@ -583,6 +604,10 @@ export const VICTORIA_SPONGE_STEPS: RecipeStep[] = [
       'Test at minute 22: lightly press the centre of each sponge with a clean fingertip (it should spring back gently with no dent) and confirm a wooden skewer inserted into the centre comes out completely clean. Cool the sponges in their tins for 5–10 minutes to firm up, run a thin palette knife around the rims, turn out gently onto a wire cooling rack, peel away the parchment circles, turn right-side up, and cool completely to room temperature (about 45 minutes) before adding jam and fresh cream.',
     durationHint: '45 min cool',
     tip: 'Even slight lingering warmth inside the sponge will melt freshly whipped cream on contact—patience here guarantees crisp, clean sandwich layers.',
+    image: VICTORIA_SPONGE_IMAGES.testAndCool,
+    imageAlt:
+      'Two freshly baked warm golden 8-inch Victoria Sponge layers resting upright side-by-side on a stainless wire cooling rack while the baker checks the centre with a clean wooden skewer, with peeled parchment and empty tins behind on a cream cottage table',
+    imageCaption: 'Confirm a spotless skewer and cool both golden layers fully on a wire rack before filling.',
   },
   {
     stepNumber: 9,
@@ -717,27 +742,27 @@ export const VICTORIA_SPONGE_FAQS: FaqItem[] = [
   {
     question: 'What is the difference between a sponge cake and a Victoria sponge?',
     answer:
-      'A classic foam sponge cake (such as a Genoese or whisked sponge) gets almost all of its rise from whipping whole eggs or separated egg whites with sugar to a thick ribbon stage and contains little or no butter or chemical leavening. A British Victoria sponge—also called a Victoria sandwich—is actually a butter-creamed pound-style sponge made from equal weights of softened butter, caster sugar, eggs, and self-raising flour. Because of the butter, a Victoria sponge has a richer, more tender crumb than a fatless whisked sponge, and it is traditionally baked in two shallow 8-inch round tins, sandwiched with strawberry or raspberry jam (and often freshly whipped cream or vanilla buttercream), left completely unfrosted on the sides, and finished simply with a light dusting of icing or caster sugar.',
+      'Sponge cake is a broad category of light, airy cakes made using several different recipes and methods—including fatless whisked sponges (like Genoese or ribbon-stage whole-egg sponges) that rely mainly on whipped eggs for lift. A traditional Victoria Sponge (also called a Victoria sandwich) is a specific British cake made with two rich yet light vanilla butter-sponge layers baked in shallow 8-inch round tins, sandwiched with strawberry or raspberry jam and commonly freshly whipped cream (or vanilla buttercream). Its hallmark presentation leaves the golden sponge sides completely unfrosted so the jam and cream filling shows cleanly between the layers, finished simply with a light dusting of icing or caster sugar on top.',
   },
   {
-    question: 'What is a Vicky sponge cake?',
+    question: 'What is Victoria sponge?',
     answer:
-      '"Vicky sponge" is simply an affectionate, informal British nickname for a classic Victoria Sponge Cake (Victoria sandwich). Whether a recipe or café menu calls it a Victoria sponge, Victoria sandwich, or Vicky sponge, it refers to the same iconic two-layer British vanilla butter sponge filled with berry jam and fresh whipped cream or buttercream and dusted lightly on top with sugar.',
+      'Victoria Sponge is a classic traditional British afternoon-tea cake made of two soft, golden vanilla sponge layers sandwiched together with fruity berry jam—most often strawberry or raspberry—and usually a generous layer of freshly whipped cream. Instead of covering the exterior in thick icing, it is presented with bare golden sides and a delicate dusting of icing sugar lightly sifted over the top.',
   },
   {
-    question: 'What do Americans call a Victoria sponge cake?',
+    question: 'What are the ingredients for Victoria Sponge Cake?',
     answer:
-      'In the United States, there is no single exact everyday equivalent under a different name—most American bakeries and recipe writers still call it a "Victoria sponge cake" or "Victoria sandwich cake." When describing it to US bakers unfamiliar with the British name, it is closest to a classic two-layer yellow or vanilla butter cake (specifically a lightened pound-cake ratio) assembled as an unfrosted-side layer cake with fruit preserves and whipped cream—somewhat resembling a structured sponge version of strawberry shortcake, though made with tender creamed cake layers rather than biscuits.',
+      'This recipe uses traditional equal-weight British sponge ingredients: softened unsalted butter (200 g) for rich flavour and aeration, caster sugar (200 g) to sweeten and lighten the creamed butter, 4 room-temperature large eggs (~200 g) for structure and lift, sifted self-raising flour (200 g) with ½ teaspoon extra baking powder for an even, tender rise, pure vanilla extract (1½ tsp) for warm aroma, and 2 tablespoons of whole milk to bring the batter to a soft dropping consistency. For the classic filling and finish, it uses strawberry or raspberry jam (150 g), cold double or heavy whipping cream (250 ml) whipped lightly with 20 g sifted icing sugar and ½ teaspoon pure vanilla extract, plus 10 g icing sugar for dusting the top (with optional fresh berries on the side).',
   },
   {
-    question: "What's special about Victoria's sponge cake?",
+    question: 'What is the secret to a good Victoria sponge?',
     answer:
-      'Victoria Sponge Cake holds a treasured place in British baking because of its elegant simplicity, reliable equal-weight proportions, and timeless association with Queen Victoria and nineteenth-century British afternoon tea. Rather than relying on heavy frostings or elaborate piping, every element stands out cleanly in each slice: two fragrant, golden butter-vanilla sponge layers with bare edges, a bright jewel-like layer of strawberry or raspberry jam, a generous cloud of softly whipped fresh cream, and a crisp snowy dusting of sugar on top.',
+      'Great Victoria Sponge comes down to precision and gentle technique: weigh your butter, sugar, eggs, and flour accurately on a kitchen scale; use cool room-temperature butter and eggs so they emulsify cleanly without curdling; cream the butter and caster sugar thoroughly for 3–4 minutes until very pale and fluffy; beat the eggs in gradually one at a time; sift and gently fold the self-raising flour in by hand without overmixing; and bake at 180°C (160°C fan / 350°F) without opening the oven door early or overbaking past 22–25 minutes. Finally, always cool both golden sponge layers completely on a wire rack (about 45 minutes) before adding jam and whipped cream—even faint residual warmth will melt fresh dairy cream on contact.',
   },
   {
-    question: 'How do you make a classic Victoria Sponge Cake soft, light and fluffy?',
+    question: 'How do you make a classic Victoria Sponge Cake with jam and cream?',
     answer:
-      'Five straightforward habits make a homemade Victoria Sponge noticeably soft, light, and fluffy: weigh your butter, caster sugar, shelled eggs, and self-raising flour equally (200 g each) with a kitchen scale; bring butter, eggs, and milk to cool room temperature so they emulsify cleanly; cream the softened butter and caster sugar for a full 3–4 minutes until very pale and airy; sift the self-raising flour and fold it in gently by hand with a spatula (adding 1–2 tablespoons of milk only if needed for a soft dropping consistency) instead of overbeating; and bake at 180°C (160°C fan / 350°F) without opening the oven door early, pulling the tins the moment the golden tops spring back cleanly.',
+      'Start by preheating the oven to 180°C (160°C fan / 350°F), buttering and parchment-lining two 8-inch (20 cm) round sandwich tins, and weighing your room-temperature ingredients accurately. Cream the butter and caster sugar until pale and airy, beat in the eggs one at a time with vanilla extract, then gently fold in the sifted self-raising flour and baking powder (adding 1–2 tablespoons of milk if needed for dropping consistency). Divide the batter equally between both tins, bake 22–25 minutes until golden and a centre skewer comes out clean, and cool both sponges completely on a wire rack. Once cold, spread stirred strawberry or raspberry jam over the bottom sponge, top generously with softly whipped sweetened cream, set the second sponge gently on top, and finish with a light dusting of icing sugar—following the exact quantities and timings in the recipe card for reliable results.',
   },
 ];
 
