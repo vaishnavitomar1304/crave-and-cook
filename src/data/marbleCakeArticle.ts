@@ -13,6 +13,7 @@ export const MARBLE_CAKE_IMAGES = {
   layerBatters: '/src/assets/images/marble-cake-step-07-layer-batters.jpg',
   marbleSwirl: '/src/assets/images/marble-cake-step-08-marble-swirl.jpg',
   bakingOven: '/src/assets/images/marble-cake-step-09-baking-oven.jpg',
+  toothpickTest: '/src/assets/images/marble-cake-step-10-toothpick-test.jpg',
   coolingRack: '/src/assets/images/marble-cake-step-11-cooling-rack.jpg',
   slicingMarble: '/src/assets/images/marble-cake-step-12-slicing-marble.jpg',
 } as const;
@@ -558,6 +559,10 @@ export const MARBLE_CAKE_STEPS: RecipeStep[] = [
       'Start checking at minute 50: insert a clean wooden toothpick or cake skewer deep into the thickest centre part of the loaf. It should come out completely clean or with just one or two moist crumbs clinging to it—never wet raw batter. If wet batter remains, bake 3–5 minutes longer and retest.',
     durationHint: '2 min',
     tip: 'Avoid baking past a clean toothpick test; extra minutes in a hot oven are the main reason homemade loaf cakes dry out.',
+    image: MARBLE_CAKE_IMAGES.toothpickTest,
+    imageAlt:
+      'Home baker in a dark-taupe linen apron pulling a clean wooden toothpick with just one or two moist crumbs from the thickest centre of a freshly baked golden-brown Marble Loaf Cake inside its parchment-lined 9x5-inch silver loaf pan on a matte-black wire rack',
+    imageCaption: 'Pull the loaf as soon as a centre wooden toothpick emerges clean or with just one or two moist crumbs.',
   },
   {
     stepNumber: 11,
