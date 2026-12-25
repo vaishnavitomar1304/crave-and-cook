@@ -771,7 +771,7 @@ export function EgglessSpongeCakePage() {
           <EgglessSpongeNutritionCalculator servings={servings} onServingsChange={setServings} />
         </section>
 
-        {/* EXACTLY 5 EGGLESS SPONGE CAKE FAQs */}
+        {/* EXACTLY 10 EGGLESS SPONGE CAKE FAQs */}
         <section
           id="faqs"
           className="scroll-mt-24 rounded-[28px] border border-[#76127F]/14 bg-white/95 p-5 sm:p-8 shadow-cc-card dark:border-[#5E286D] dark:bg-[#31123B]"
