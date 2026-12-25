@@ -61,6 +61,11 @@ import {
   MOIST_CARROT_CAKE_META,
   MOIST_CARROT_CAKE_PATH,
 } from '../data/moistCarrotCakeArticle';
+import {
+  EGGLESS_CARROT_IMAGES,
+  EGGLESS_CARROT_META,
+  EGGLESS_CARROT_PATH,
+} from '../data/egglessCarrotCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -241,6 +246,19 @@ export function CakeSubcategoryPage() {
         ]
       : isCarrotSub
         ? [
+            {
+              id: 'easy-eggless-carrot-cake',
+              path: EGGLESS_CARROT_PATH,
+              title: EGGLESS_CARROT_META.title,
+              summary: EGGLESS_CARROT_META.shortSummary,
+              image: EGGLESS_CARROT_IMAGES.hero,
+              tags: EGGLESS_CARROT_META.tags,
+              prepMinutes: EGGLESS_CARROT_META.prepMinutes,
+              cookMinutes: EGGLESS_CARROT_META.cookMinutes,
+              baseServings: EGGLESS_CARROT_META.baseServings,
+              difficulty: 'Easy' as const,
+              calories: 428,
+            },
             {
               id: 'best-moist-carrot-cake',
               path: MOIST_CARROT_CAKE_PATH,
