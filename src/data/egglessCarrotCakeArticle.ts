@@ -5,9 +5,15 @@ export const EGGLESS_CARROT_PATH =
 export const EGGLESS_CARROT_IMAGES = {
   hero: '/src/assets/images/eggless-carrot-cake-hero.jpg',
   ingredients: '/src/assets/images/eggless-carrot-cake-step-01-ingredients.jpg',
+  preparePan: '/src/assets/images/eggless-carrot-cake-step-02-preparing-pan.jpg',
   grateCarrots: '/src/assets/images/eggless-carrot-cake-step-03-grating-carrots.jpg',
+  dryIngredients: '/src/assets/images/eggless-carrot-cake-step-04-mixing-dry-ingredients.jpg',
+  wetYogurt: '/src/assets/images/eggless-carrot-cake-step-05-whisking-wet-yogurt.jpg',
   foldCarrots: '/src/assets/images/eggless-carrot-cake-step-06-folding-carrots.jpg',
+  pourBatter: '/src/assets/images/eggless-carrot-cake-step-07-pouring-batter-pan.jpg',
+  bakingCake: '/src/assets/images/eggless-carrot-cake-step-08-baking-cake.jpg',
   coolingCake: '/src/assets/images/eggless-carrot-cake-step-09-cooling-cake.jpg',
+  whipFrosting: '/src/assets/images/eggless-carrot-cake-step-10-whipping-frosting.jpg',
   applyFrosting: '/src/assets/images/eggless-carrot-cake-step-11-applying-frosting.jpg',
 } as const;
 
@@ -686,6 +692,10 @@ export const EGGLESS_CARROT_STEPS: RecipeStep[] = [
     instruction:
       'Brush the bottom and sides of one deep 8-inch (20 cm) round cake pan lightly with neutral oil or softened butter. Press a neatly trimmed round sheet of parchment paper across the bottom so the tender eggless sponge releases cleanly.',
     durationHint: '2 min',
+    image: EGGLESS_CARROT_IMAGES.preparePan,
+    imageAlt:
+      'Baker pressing a neatly trimmed parchment paper circle into one greased deep brushed-silver 8-inch round cake pan beside softened butter, pastry brush, and scissors on cream travertine',
+    imageCaption: 'Lining the bottom with parchment ensures the tender eggless cake lifts out smoothly.',
   },
   {
     stepNumber: 3,
@@ -707,6 +717,10 @@ export const EGGLESS_CARROT_STEPS: RecipeStep[] = [
     instruction:
       'Sift spooned-and-levelled all-purpose flour (200 g), baking powder (1½ tsp), baking soda (¾ tsp), ground cinnamon (1½ tsp), ground nutmeg (¼ tsp), and fine sea salt (½ tsp) into a medium bowl, then whisk gently for 15 seconds so leaveners and spices distribute evenly.',
     durationHint: '2 min',
+    image: EGGLESS_CARROT_IMAGES.dryIngredients,
+    imageAlt:
+      'Baker whisking sifted all-purpose flour, cinnamon, nutmeg, baking powder, baking soda, and fine sea salt inside a speckled stoneware bowl beside a fine-mesh sieve on cream travertine',
+    imageCaption: 'Sifting and whisking together distributes leaveners and warm spices evenly through the flour.',
   },
   {
     stepNumber: 5,
@@ -716,6 +730,10 @@ export const EGGLESS_CARROT_STEPS: RecipeStep[] = [
       'In a large mixing bowl, whisk thick plain yogurt (180 g), packed light brown sugar (100 g), and granulated white sugar (65 g) until smooth and glossy. Whisk in neutral vegetable oil (100 ml), room-temperature whole milk (90 ml), apple cider vinegar (1 tsp), and pure vanilla extract (1½ tsp) until completely blended and lump-free.',
     durationHint: '2 min',
     tip: 'Whisking sugar into yogurt and oil thoroughly dissolves brown sugar crystals before flour goes in.',
+    image: EGGLESS_CARROT_IMAGES.wetYogurt,
+    imageAlt:
+      'Baker whisking egg-free thick plain yogurt, brown and white sugars, vegetable oil, whole milk, apple cider vinegar, and vanilla inside a speckled stoneware bowl until smooth, glossy, and pale golden-caramel',
+    imageCaption: 'Whisking the yogurt, sugars, oil, and milk into a glossy emulsion creates a velvety egg-free base.',
   },
   {
     stepNumber: 6,
@@ -736,6 +754,10 @@ export const EGGLESS_CARROT_STEPS: RecipeStep[] = [
     instruction:
       'Scrape the finished glossy eggless carrot cake batter right into your parchment-lined 8-inch round pan. Smooth the top gently with your spatula and tap the pan twice softly on the counter to release trapped air bubbles.',
     durationHint: '1 min',
+    image: EGGLESS_CARROT_IMAGES.pourBatter,
+    imageAlt:
+      'Baker scraping glossy golden-amber eggless carrot cake batter flecked with orange grated carrots from a speckled stoneware bowl into one parchment-lined brushed-silver 8-inch round cake pan using a silicone spatula',
+    imageCaption: 'Pouring the smooth carrot batter into one deep 8-inch pan creates a plush tall sponge.',
   },
   {
     stepNumber: 8,
@@ -744,6 +766,10 @@ export const EGGLESS_CARROT_STEPS: RecipeStep[] = [
     instruction:
       'Slide the filled pan onto the centre rack of your preheated 175°C (350°F) oven and bake for 36–42 minutes without opening the door during the first 30 minutes. Egg-free yogurt cakes need steady, undisturbed heat so the moist centre rises cleanly and does not dip.',
     durationHint: '36–42 min',
+    image: EGGLESS_CARROT_IMAGES.bakingCake,
+    imageAlt:
+      'One deep brushed-silver 8-inch round pan of homemade Eggless Carrot Cake baking and rising into a tall golden-amber dome flecked with carrot shreds on the centre oven rack',
+    imageCaption: 'Undisturbed steady oven heat helps the egg-free yogurt crumb rise tall and evenly.',
   },
   {
     stepNumber: 9,
@@ -766,6 +792,10 @@ export const EGGLESS_CARROT_STEPS: RecipeStep[] = [
       'Beat softened full-fat brick cream cheese (200 g) and softened unsalted butter (60 g) in a clean bowl with an electric hand mixer on medium speed for 2 minutes until pale ivory and silky. Lower the speed, gradually blend in sifted powdered sugar (180 g), pure vanilla extract (1 tsp), and a tiny pinch of fine sea salt (⅛ tsp), then whip briefly on medium until smooth and spreadable—stop promptly so it stays thick.',
     durationHint: '4 min',
     tip: 'If your kitchen feels warm, chill the whipped frosting 15 minutes before spreading.',
+    image: EGGLESS_CARROT_IMAGES.whipFrosting,
+    imageAlt:
+      'Baker whipping softened cream cheese, unsalted butter, sifted powdered sugar, vanilla, and fine salt into silky pale ivory cream cheese frosting inside a speckled stoneware bowl with a matte-white electric hand mixer',
+    imageCaption: 'Stop whipping as soon as silky soft swirls form so the cream cheese frosting stays thick.',
   },
   {
     stepNumber: 11,
