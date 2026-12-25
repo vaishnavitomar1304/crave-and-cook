@@ -96,6 +96,11 @@ import {
   EGGLESS_SPONGE_META,
   EGGLESS_SPONGE_PATH,
 } from '../data/egglessSpongeCakeArticle';
+import {
+  EGGLESS_MARBLE_IMAGES,
+  EGGLESS_MARBLE_META,
+  EGGLESS_MARBLE_PATH,
+} from '../data/egglessMarbleCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -323,6 +328,19 @@ export function CakeSubcategoryPage() {
           ]
         : isVanillaSpongeSub
           ? [
+              {
+                id: 'super-easy-eggless-marble-cake',
+                path: EGGLESS_MARBLE_PATH,
+                title: EGGLESS_MARBLE_META.title,
+                summary: EGGLESS_MARBLE_META.shortSummary,
+                image: EGGLESS_MARBLE_IMAGES.hero as string,
+                tags: EGGLESS_MARBLE_META.tags,
+                prepMinutes: EGGLESS_MARBLE_META.prepMinutes,
+                cookMinutes: EGGLESS_MARBLE_META.cookMinutes,
+                baseServings: EGGLESS_MARBLE_META.baseServings,
+                difficulty: 'Easy' as const,
+                calories: 275,
+              },
               {
                 id: 'eggless-sponge-cake-recipe',
                 path: EGGLESS_SPONGE_PATH,

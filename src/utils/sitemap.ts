@@ -88,9 +88,15 @@ import {
   EGGLESS_VANILLA_PATH,
 } from '../data/egglessVanillaCakeArticle';
 import {
+  EGGLESS_SPONGE_IMAGES,
   EGGLESS_SPONGE_META,
   EGGLESS_SPONGE_PATH,
 } from '../data/egglessSpongeCakeArticle';
+import {
+  EGGLESS_MARBLE_IMAGES,
+  EGGLESS_MARBLE_META,
+  EGGLESS_MARBLE_PATH,
+} from '../data/egglessMarbleCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -504,10 +510,38 @@ export function getSitemapEntries(): SitemapEntry[] {
     });
   }
   {
+    const egglessSpongeHeroLoc = toAbsoluteImageUrl(EGGLESS_SPONGE_IMAGES.hero);
     pushEntry({
       loc: toCanonicalUrl(EGGLESS_SPONGE_PATH),
       lastmod: isValidIsoDate(EGGLESS_SPONGE_META.lastUpdated)
         ? EGGLESS_SPONGE_META.lastUpdated
+        : undefined,
+      images: egglessSpongeHeroLoc
+        ? [
+            {
+              loc: egglessSpongeHeroLoc,
+              title: EGGLESS_SPONGE_META.seoTitle,
+              caption: EGGLESS_SPONGE_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+  {
+    const egglessMarbleHeroLoc = toAbsoluteImageUrl(EGGLESS_MARBLE_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(EGGLESS_MARBLE_PATH),
+      lastmod: isValidIsoDate(EGGLESS_MARBLE_META.lastUpdated)
+        ? EGGLESS_MARBLE_META.lastUpdated
+        : undefined,
+      images: egglessMarbleHeroLoc
+        ? [
+            {
+              loc: egglessMarbleHeroLoc,
+              title: EGGLESS_MARBLE_META.seoTitle,
+              caption: EGGLESS_MARBLE_META.shortSummary,
+            },
+          ]
         : undefined,
     });
   }
