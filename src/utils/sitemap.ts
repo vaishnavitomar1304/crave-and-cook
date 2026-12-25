@@ -72,6 +72,11 @@ import {
   MOIST_VANILLA_META,
   MOIST_VANILLA_PATH,
 } from '../data/moistVanillaCakeArticle';
+import {
+  VICTORIA_SPONGE_IMAGES,
+  VICTORIA_SPONGE_META,
+  VICTORIA_SPONGE_PATH,
+} from '../data/victoriaSpongeCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -425,6 +430,24 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: moistVanillaHeroLoc,
               title: MOIST_VANILLA_META.seoTitle,
               caption: MOIST_VANILLA_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+  {
+    const victoriaSpongeHeroLoc = toAbsoluteImageUrl(VICTORIA_SPONGE_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(VICTORIA_SPONGE_PATH),
+      lastmod: isValidIsoDate(VICTORIA_SPONGE_META.lastUpdated)
+        ? VICTORIA_SPONGE_META.lastUpdated
+        : undefined,
+      images: victoriaSpongeHeroLoc
+        ? [
+            {
+              loc: victoriaSpongeHeroLoc,
+              title: VICTORIA_SPONGE_META.seoTitle,
+              caption: VICTORIA_SPONGE_META.shortSummary,
             },
           ]
         : undefined,

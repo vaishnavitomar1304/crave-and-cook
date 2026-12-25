@@ -76,6 +76,11 @@ import {
   MOIST_VANILLA_META,
   MOIST_VANILLA_PATH,
 } from '../data/moistVanillaCakeArticle';
+import {
+  VICTORIA_SPONGE_IMAGES,
+  VICTORIA_SPONGE_META,
+  VICTORIA_SPONGE_PATH,
+} from '../data/victoriaSpongeCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -300,6 +305,19 @@ export function CakeSubcategoryPage() {
           ]
         : isVanillaSpongeSub
           ? [
+              {
+                id: 'victoria-sponge-cake-recipe',
+                path: VICTORIA_SPONGE_PATH,
+                title: VICTORIA_SPONGE_META.title,
+                summary: VICTORIA_SPONGE_META.shortSummary,
+                image: VICTORIA_SPONGE_IMAGES.hero,
+                tags: VICTORIA_SPONGE_META.tags,
+                prepMinutes: VICTORIA_SPONGE_META.prepMinutes,
+                cookMinutes: VICTORIA_SPONGE_META.cookMinutes,
+                baseServings: VICTORIA_SPONGE_META.baseServings,
+                difficulty: 'Easy' as const,
+                calories: 463,
+              },
               {
                 id: 'moist-vanilla-cake-recipe',
                 path: MOIST_VANILLA_PATH,

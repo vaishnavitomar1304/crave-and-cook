@@ -1,623 +1,1610 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://craveandcook.online/</loc>
+    <loc>https://www.craveandcook.online/</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes</loc>
+    <loc>https://www.craveandcook.online/recipes</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/categories</loc>
+    <loc>https://www.craveandcook.online/categories</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/guides</loc>
+    <loc>https://www.craveandcook.online/guides</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/knowledge</loc>
+    <loc>https://www.craveandcook.online/knowledge</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/articles</loc>
+    <loc>https://www.craveandcook.online/articles</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators</loc>
+    <loc>https://www.craveandcook.online/calculators</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/meal-planner</loc>
+    <loc>https://www.craveandcook.online/meal-planner</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/about</loc>
+    <loc>https://www.craveandcook.online/about</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/contact</loc>
+    <loc>https://www.craveandcook.online/contact</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/privacy-policy</loc>
+    <loc>https://www.craveandcook.online/privacy-policy</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/terms</loc>
+    <loc>https://www.craveandcook.online/terms</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/disclaimer</loc>
+    <loc>https://www.craveandcook.online/disclaimer</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/category/indian</loc>
+    <loc>https://www.craveandcook.online/recipes/category/breakfast</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
-      <image:title>Indian Recipes</image:title>
-      <image:caption>Aromatic dals, slow-simmered curries, spice-tempered flatbreads, and regional classics.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://craveandcook.online/recipes/category/breakfast</loc>
-    <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
       <image:title>Breakfast Recipes</image:title>
-      <image:caption>Warm oat bowls, savoury herb scrambles, spiced parathas, and bright morning plates.</image:caption>
+      <image:caption>Warm oat bowls, fluffy pancakes, poha, idli, masala dosa, and bright morning plates.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/category/lunch</loc>
+    <loc>https://www.craveandcook.online/recipes/category/lunch</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG_20261220_003140_601_7f857826.jpg</image:loc>
       <image:title>Lunch Recipes</image:title>
       <image:caption>Balanced grain bowls, vibrant salads, warm wraps, and midday pasta plates.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/category/dinner</loc>
+    <loc>https://www.craveandcook.online/recipes/category/dinner</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_truffle_pasta_1797411767425.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG_20261220_003515_735_b817a5a4.jpg</image:loc>
       <image:title>Dinner Recipes</image:title>
       <image:caption>Weeknight pastas, comforting curries, roasted traybakes, and unhurried suppers.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/category/vegetarian</loc>
+    <loc>https://www.craveandcook.online/recipes/category/quick-meals</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG_20261220_000911_395_64428811.jpg</image:loc>
+      <image:title>Quick Meal Recipes</image:title>
+      <image:caption>20-minute weeknight pastas, 15-minute grain bowls, and pantry rescue skillets.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/chicken</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_chicken_roast_1797701571521.jpg</image:loc>
+      <image:title>Chicken Recipes</image:title>
+      <image:caption>Crispy baked chicken, garlic butter skillet chicken, homestyle curry, and herb-grilled plates.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/steak-beef-dinner</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_steak_dinner_1797701571041.jpg</image:loc>
+      <image:title>Steak &amp; Beef Dinner Recipes</image:title>
+      <image:caption>Garlic butter steak, grilled ribeye, roasted vegetable plates, and black pepper steak.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/seafood</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_seafood_platter_1797701570761.jpg</image:loc>
+      <image:title>Seafood Recipes</image:title>
+      <image:caption>Garlic butter shrimp, grilled salmon, crispy fish and chips, and lemon butter fish.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/vegetarian</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG_20261220_002906_863_b8f9c3c5.jpg</image:loc>
       <image:title>Vegetarian Recipes</image:title>
       <image:caption>Plant-forward mains, lentil stews, herb pastas, and seasonal vegetable feasts.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/category/vegan</loc>
+    <loc>https://www.craveandcook.online/recipes/category/vegan</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
-      <image:title>Vegan Food</image:title>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
+      <image:title>Vegan Recipes</image:title>
       <image:caption>100% plant-based curries, tahini bowls, oat bakes, and dairy-free desserts.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/category/healthy</loc>
+    <loc>https://www.craveandcook.online/recipes/category/low-carb</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
-      <image:title>Healthy Food</image:title>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG_20261220_000600_308_b25bae45.jpg</image:loc>
+      <image:title>Low Carb Recipes</image:title>
+      <image:caption>Herb-roasted vegetables, cauliflower bowls, leafy salads, and light soups.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/healthy</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG_20261220_010632_460_1adea3a9.jpg</image:loc>
+      <image:title>Healthy Recipes</image:title>
       <image:caption>Nutrient-dense bowls, fibre-rich breakfasts, light broths, and balanced plates.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/category/italian</loc>
+    <loc>https://www.craveandcook.online/recipes/category/gluten-free</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_truffle_pasta_1797411767425.jpg</image:loc>
-      <image:title>Italian Cuisine</image:title>
-      <image:caption>Silky emulsions, handmade-style pasta, olive-oil roasted vegetables, and citrus tarts.</image:caption>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG_20261220_010424_195_98131c7b.jpg</image:loc>
+      <image:title>Gluten-Free Recipes</image:title>
+      <image:caption>Naturally gluten-free rice bowls, lentil stews, sorbets, and herb salads.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/category/chinese</loc>
+    <loc>https://www.craveandcook.online/recipes/category/mexican</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/hero_editorial_table_1797411767401.jpg</image:loc>
-      <image:title>Chinese Recipes</image:title>
-      <image:caption>High-heat wok stir-fries, fragrant sesame noodles, and ginger-scallion broths.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://craveandcook.online/recipes/category/mexican</loc>
-    <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG_20261219_234859_715_f01cd664.jpg</image:loc>
       <image:title>Mexican Recipes</image:title>
       <image:caption>Charred bean bowls, lime-bright salsas, spiced corn tacos, and vibrant sides.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/category/asian</loc>
+    <loc>https://www.craveandcook.online/recipes/category/asian</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/hero_editorial_table_1797411767401.jpg</image:loc>
-      <image:title>Asian Cuisine</image:title>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG_20261219_235450_341_581cef15.jpg</image:loc>
+      <image:title>Asian Recipes</image:title>
       <image:caption>Noodle bowls, miso-glazed greens, fragrant curries, and crisp ginger dressings.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/category/desserts</loc>
+    <loc>https://www.craveandcook.online/recipes/category/chinese</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_artisan_tart_1797411767281.jpg</image:loc>
-      <image:title>Desserts</image:title>
-      <image:caption>Fruit tarts, spiced almond bakes, dark chocolate mousse, and citrus puddings.</image:caption>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG_20261220_000031_279_47b2765e.jpg</image:loc>
+      <image:title>Chinese Recipes</image:title>
+      <image:caption>High-heat wok stir-fries, fragrant sesame noodles, and ginger-scallion broths.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/category/cakes-baking</loc>
+    <loc>https://www.craveandcook.online/recipes/category/italian</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_artisan_tart_1797411767281.jpg</image:loc>
-      <image:title>Cakes &amp; Baking</image:title>
-      <image:caption>Reliable loaf cakes, flaky tart shells, focaccia, and warm weekend bakes.</image:caption>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_truffle_pasta_1797411767425.jpg</image:loc>
+      <image:title>Italian Recipes</image:title>
+      <image:caption>Silky emulsions, handmade-style pasta, olive-oil roasted vegetables, and citrus tarts.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/category/cookies</loc>
+    <loc>https://www.craveandcook.online/recipes/category/indian</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_artisan_tart_1797411767281.jpg</image:loc>
-      <image:title>Cookies</image:title>
-      <image:caption>Crisp-edged oat cookies, almond biscotti, and spiced brown-butter rounds.</image:caption>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
+      <image:title>Indian Recipes</image:title>
+      <image:caption>Aromatic dals, slow-simmered curries, spice-tempered flatbreads, and regional classics.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/category/snacks</loc>
+    <loc>https://www.craveandcook.online/recipes/category/pizza</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
-      <image:title>Snacks</image:title>
-      <image:caption>Spiced roasted chickpeas, crisp flatbread bites, energy oat squares, and dips.</image:caption>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG_20261220_223749_666_4a51f3f5.jpg</image:loc>
+      <image:title>Pizza Recipe</image:title>
+      <image:caption>Hand-stretched crusts, bubbling mozzarella, tangy tomato sauce, and crisp oven-baked slices.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/category/street-food</loc>
+    <loc>https://www.craveandcook.online/recipes/category/pasta</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
-      <image:title>Street Food</image:title>
-      <image:caption>Tangy chaat bowls, crispy skillet wraps, and bold market-inspired favourites.</image:caption>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG_20261220_230002_577_c627f2e2.jpg</image:loc>
+      <image:title>Pasta Recipe</image:title>
+      <image:caption>Silky tomato penne, creamy herb sauces, roasted garlic tagliatelle, and comforting pasta bowls.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/category/smoothies-juices</loc>
+    <loc>https://www.craveandcook.online/recipes/category/casserole</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
-      <image:title>Drinks &amp; Smoothies</image:title>
-      <image:caption>Citrus-ginger coolers, creamy berry smoothies, spiced chai, and herbal infusions.</image:caption>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG_20261220_224124_973_b6bb29d5.jpg</image:loc>
+      <image:title>Casserole Recipe</image:title>
+      <image:caption>Bubbling cheesy bakes, tender roasted vegetables, pasta gratins, and comforting one-dish dinners.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/category/high-protein</loc>
+    <loc>https://www.craveandcook.online/recipes/category/air-fryer</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
-      <image:title>High Protein Food</image:title>
-      <image:caption>Lentil-quinoa bowls, paneer &amp; tofu skillets, Greek yogurt parfaits, and egg dishes.</image:caption>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG_20261220_224126_780_a10e8322.jpg</image:loc>
+      <image:title>Air Fryer Recipe</image:title>
+      <image:caption>Crispy golden potatoes, roasted vegetables, quick weeknight bites, and low-oil favourites.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/category/low-carb</loc>
+    <loc>https://www.craveandcook.online/recipes/category/crockpot</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
-      <image:title>Low Carb Recipes</image:title>
-      <image:caption>Herb-roasted vegetables, cauliflower rice skillets, leafy salads, and light soups.</image:caption>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG_20261220_231136_866_c2520971.jpg</image:loc>
+      <image:title>Crockpot Recipes</image:title>
+      <image:caption>Slow-simmered stews, tender pot roasts, hearty soups, and effortless hands-off dinners.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/category/quick-meals</loc>
+    <loc>https://www.craveandcook.online/recipes/category/soup</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_truffle_pasta_1797411767425.jpg</image:loc>
-      <image:title>Quick Meals</image:title>
-      <image:caption>20-minute weeknight pastas, 15-minute grain bowls, and pantry rescue skillets.</image:caption>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_soup_bowl_1797701569632.jpg</image:loc>
+      <image:title>Soup Recipes</image:title>
+      <image:caption>Creamy tomato basil, classic mushroom, comforting chicken noodle, and sweet corn soup.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/category/budget-friendly</loc>
+    <loc>https://www.craveandcook.online/recipes/category/salads-bowls</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
-      <image:title>Budget Meals</image:title>
-      <image:caption>Pantry-smart lentil curries, seasonal vegetable pastas, and thrifty oat bakes.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://craveandcook.online/recipes/category/kids-friendly</loc>
-    <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
-      <image:title>Kids-Friendly Recipes</image:title>
-      <image:caption>Mild creamy pastas, fruit oat cups, crispy baked bites, and gentle flavours.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://craveandcook.online/recipes/category/festive</loc>
-    <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_artisan_tart_1797411767281.jpg</image:loc>
-      <image:title>Festive Recipes</image:title>
-      <image:caption>Cardamom tarts, saffron rice pilafs, celebratory curries, and table centrepieces.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://craveandcook.online/recipes/category/gluten-free</loc>
-    <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
-      <image:title>Gluten-Free Recipes</image:title>
-      <image:caption>Naturally gluten-free rice bowls, lentil stews, nut tarts, and herb salads.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://craveandcook.online/recipes/category/salads-bowls</loc>
-    <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
-      <image:title>Salads &amp; Bowls</image:title>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG_20261219_234044_326_a4b33d10.jpg</image:loc>
+      <image:title>Salad &amp; Bowl Recipes</image:title>
       <image:caption>Layered harvest bowls, citrus-herb salads, warm quinoa plates, and dressings.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/roasted-garlic-basil-tagliatelle</loc>
+    <loc>https://www.craveandcook.online/recipes/category/kids-friendly</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG_20261220_001306_355_5f0529d6.jpg</image:loc>
+      <image:title>Kids Recipes</image:title>
+      <image:caption>Mild creamy pastas, fluffy pancakes, cupcakes, fruit cups, and gentle flavours.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/street-food</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_burger_snacks_1797699373512.jpg</image:loc>
+      <image:title>Street Food Recipes</image:title>
+      <image:caption>Tangy chaat bowls, crispy pani puri, skillet tacos, and bold market favourites.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/budget-friendly</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
+      <image:title>Budget Recipes</image:title>
+      <image:caption>Pantry-smart lentil curries, seasonal vegetable pastas, and thrifty oat bakes.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cookies</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG_20261219_231743_063_4b4b56c7.jpg</image:loc>
+      <image:title>Cookies Recipes</image:title>
+      <image:caption>Crisp-edged oat cookies, almond biscotti, and spiced brown-butter rounds.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_chocolate_cake_1797699375057.jpg</image:loc>
+      <image:title>Cake Recipes</image:title>
+      <image:caption>Rich chocolate fudge, classic vanilla sponge, red velvet layers, and Black Forest cake.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cupcakes-muffins</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG_20261220_002313_874_a6ac52f4.jpg</image:loc>
+      <image:title>Cupcake &amp; Muffin Recipes</image:title>
+      <image:caption>Frosted chocolate and vanilla cupcakes, blueberry crumb muffins, and tender banana bakes.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/brownies-bars</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG_20261219_232306_014_2596b062.jpg</image:loc>
+      <image:title>Brownie &amp; Dessert Bar Recipes</image:title>
+      <image:caption>Fudgy dark chocolate brownies, toasted walnut squares, lemon bars, and caramel layers.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cheesecakes</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_cheesecake_berry_1797699373687.jpg</image:loc>
+      <image:title>Cheesecake Recipes</image:title>
+      <image:caption>Creamy New York baked, strawberry swirl, blueberry compote, and no-bake cheesecakes.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/bread-baking</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_bakery_bread_1797699374669.jpg</image:loc>
+      <image:title>Bread &amp; Baking Recipes</image:title>
+      <image:caption>Homemade sandwich loaves, crisp garlic herb bread, flaky croissants, and cinnamon rolls.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/ice-cream-frozen</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG_20261219_231859_880_8c743c7a.jpg</image:loc>
+      <image:title>Ice Cream &amp; Frozen Dessert Recipes</image:title>
+      <image:caption>Creamy chocolate &amp; vanilla ice cream, bright mango sorbet, and berry frozen yogurt.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/no-bake</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG_20261219_232226_796_a1eff4c5.jpg</image:loc>
+      <image:title>No-Bake Recipes</image:title>
+      <image:caption>Layered mango cups, fruit cream bowls, chocolate biscuit cake, and quick chilled treats.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/smoothies-juices</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/file_000000001ca882118a30d6c4ba3d3697_4e1f8941.png</image:loc>
+      <image:title>Drinks, Coffee &amp; Smoothie Recipes</image:title>
+      <image:caption>Mango and blueberry smoothies, iced coffee, fresh citrus juices, and milkshakes.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/mocktails-party-drinks</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_mocktail_drinks_1797699374516.jpg</image:loc>
+      <image:title>Mocktail &amp; Party Drinks Recipes</image:title>
+      <image:caption>Virgin mojito, blue lagoon mocktail, strawberry fizz, and tropical sunrise coolers.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/chocolate-cakes</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG-20261222-WA0013_f6beb753.jpg</image:loc>
+      <image:title>Chocolate Cakes</image:title>
+      <image:caption>Rich cocoa sponges, silky ganache drips, chocolate curls, and deep fudgy layers.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/red-velvet-cakes</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG-20261222-WA0014_20151849.jpg</image:loc>
+      <image:title>Red Velvet Cakes</image:title>
+      <image:caption>Crimson cocoa layers paired with tangy whipped cream cheese frosting.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/carrot-cakes</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG-20261222-WA0015_c19c7f2a.jpg</image:loc>
+      <image:title>Carrot Cakes</image:title>
+      <image:caption>Warm spiced carrot sponges studded with walnuts and creamy frosting.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/vanilla-and-sponge-cakes</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG-20261222-WA0016_61afb2ae.jpg</image:loc>
+      <image:title>Vanilla and Sponge Cakes</image:title>
+      <image:caption>Airy golden sponges, pure vanilla aroma, whipped cream, and berry finishes.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/lemon-and-citrus-cakes</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG-20261222-WA0017_16251f78.jpg</image:loc>
+      <image:title>Lemon and Citrus Cakes</image:title>
+      <image:caption>Bright lemon zest, sunny citrus sponges, and silky tangy buttercream.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/fruit-cakes</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG-20261222-WA0018_fcc8f670.jpg</image:loc>
+      <image:title>Fruit Cakes</image:title>
+      <image:caption>Fresh fruit-topped cream cakes and jewel-bright seasonal orchard bakes.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/oreo-and-cookies-cakes</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG-20261222-WA0019_b80f2881.jpg</image:loc>
+      <image:title>Oreo and Cookies Cakes</image:title>
+      <image:caption>Cookies-and-cream frosting, chocolate cookie layers, and playful ganache drips.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/coffee-and-tiramisu-cakes</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG-20261222-WA0020_ac5438a3.jpg</image:loc>
+      <image:title>Coffee and Tiramisu Cakes</image:title>
+      <image:caption>Espresso-soaked layers, mascarpone cream, and cocoa-dusted coffee bakes.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/european-and-classic-cakes</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG-20261222-WA0021_5e792478.jpg</image:loc>
+      <image:title>European and Classic Cakes</image:title>
+      <image:caption>Timeless Black Forest, hazelnut mirror-glaze tortes, and patisserie favourites.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/trending-flavour-cakes</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG-20261222-WA0022_73bbcab0.jpg</image:loc>
+      <image:title>Trending Flavour Cakes</image:title>
+      <image:caption>Modern pistachio-rose, floral infusions, and bakery-inspired flavour pairings.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/birthday-cakes</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG-20261222-WA0023_6fc1a530.jpg</image:loc>
+      <image:title>Birthday Cakes</image:title>
+      <image:caption>Show-stopping layered celebration cakes made for candles, slicing, and sharing.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/holiday-and-christmas-cakes</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG-20261222-WA0024_868175b9.jpg</image:loc>
+      <image:title>Holiday &amp; Christmas Cakes</image:title>
+      <image:caption>Seasonal celebration bakes decorated with winter motifs, berries, and warm spice.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/pound-and-bundt-cakes</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG-20261222-WA0025_8fd4ee5e.jpg</image:loc>
+      <image:title>Pound and Bundt Cakes</image:title>
+      <image:caption>Golden glazed loaf cakes and fluted bundt cakes made for teatime slicing.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/no-bake-cakes</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG-20261222-WA0026_9ed36c74.jpg</image:loc>
+      <image:title>No Bake Cakes</image:title>
+      <image:caption>Oven-free chilled biscuit cakes, creamy ganache sets, and crisp cookie bases.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/vegan-cakes</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG-20261222-WA0027_c9d803b7.jpg</image:loc>
+      <image:title>Vegan Cakes</image:title>
+      <image:caption>Plant-based sponges and almond-glazed bakes made with dairy-free ingredients.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/air-fryer-cakes</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG-20261222-WA0028_37e82fcc.jpg</image:loc>
+      <image:title>Air Fryer Cakes</image:title>
+      <image:caption>Compact golden cakes baked quickly in small tins inside your air fryer.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/easy-homemade-cakes</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG-20261222-WA0029_b0495368.jpg</image:loc>
+      <image:title>Easy Homemade Cakes</image:title>
+      <image:caption>Simple everyday marble loaves and pantry-friendly cakes for any baker.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/gluten-free-cakes</loc>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/assets/aistudio/IMG-20261222-WA0030_39dcf538.jpg</image:loc>
+      <image:title>Gluten Free Cakes</image:title>
+      <image:caption>Tender nut-flour and wheat-free cakes crowned with berries and pistachio cream.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/chocolate-cakes/easy-homemade-eggless-chocolate-cake</loc>
+    <lastmod>2026-12-22</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/eggless_choc_cake_hero_1798009512834.jpg</image:loc>
+      <image:title>Easy Homemade Eggless Chocolate Cake Recipe – Soft, Moist &amp; Rich</image:title>
+      <image:caption>A soft, moist, deeply chocolatey eggless sponge made in two bowls with pantry staples—complete with step-by-step photos, 1–20 serving scaling, grams-to-cups conversion, nutrition estimates, and frosting guides.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/chocolate-cakes/german-chocolate-cake</loc>
+    <lastmod>2026-12-23</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/german_choc_cake_hero_1798030087033.jpg</image:loc>
+      <image:title>German Chocolate Cake Recipe – Moist Chocolate Cake with Coconut Pecan Frosting</image:title>
+      <image:caption>An authentic-style American classic featuring three tender sweet-chocolate cake layers filled and topped with rich, cooked golden coconut-pecan frosting—complete with 1–20 serving scaling, grams-to-cups conversion, and nutrition estimates.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/chocolate-cakes/best-chocolate-fudge-cake</loc>
+    <lastmod>2026-12-23</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/fudge_cake_hero_1798044409160.jpg</image:loc>
+      <image:title>Best Chocolate Fudge Cake – Rich, Soft &amp; Delicious</image:title>
+      <image:caption>Three deeply moist, tender dark chocolate cake layers stacked with velvety homemade fudge frosting and crowned with a mirror-glossy 1:1 dark chocolate ganache—balanced, rich, and never dry or overly sweet.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/chocolate-cakes/triple-chocolate-cake-recipe</loc>
+    <lastmod>2026-12-23</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/triple_choc_hero_1798046269846.jpg</image:loc>
+      <image:title>Triple Chocolate Cake Recipe – Simple, Rich &amp; Decadent</image:title>
+      <image:caption>Three genuinely distinct chocolate elements in every slice—deep dark chocolate cake layers, silky whipped milk chocolate frosting, and a glossy ivory white chocolate ganache drip topped with triple chocolate curls.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/chocolate-cakes/easy-homemade-chocolate-lava-cake</loc>
+    <lastmod>2026-12-23</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/lava_cake_hero_1798047698042.jpg</image:loc>
+      <image:title>Easy Homemade Chocolate Lava Cake – Gooey, Rich &amp; Delicious</image:title>
+      <image:caption>Restaurant-style individual molten chocolate cakes baked in 6 oz ramekins—soft, delicate outer edges giving way to a warm, glossy, genuinely flowing dark chocolate centre the moment your spoon breaks in.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/chocolate-cakes/easy-chocolate-ganache-cake</loc>
+    <lastmod>2026-12-23</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/ganache_cake_hero_1798048921953.jpg</image:loc>
+      <image:title>Easy Chocolate Ganache Cake – Rich, Creamy &amp; Soft</image:title>
+      <image:caption>An unmistakable 8-inch square two-layer chocolate cake coated in glossy satin-dark bittersweet ganache with sculpted wave-ribbon swirls, thin feathered dark-chocolate fans, and crushed roasted cacao nibs—wrapping tender, velvety sponge inside.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/red-velvet-cakes/homemade-red-velvet-cake</loc>
+    <lastmod>2026-12-23</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/red_velvet_hero_v3_1798088644644.jpg</image:loc>
+      <image:title>Homemade Red Velvet Cake – Soft, Moist &amp; Creamy</image:title>
+      <image:caption>Three plush, tender deep-red velvet cake layers with mild cocoa warmth and subtle vanilla, frosted in smooth ivory-white tangy cream cheese frosting and crowned with delicate piped rosettes and soft crimson cake crumbs.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/red-velvet-cakes/easy-red-velvet-cheesecake</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/rv_cheesecake_hero_1798128719096.jpg</image:loc>
+      <image:title>Easy Red Velvet Cheesecake – Rich, Creamy &amp; Velvety</image:title>
+      <image:caption>A rich, dense yet silky baked deep-red velvet cheesecake with subtle cocoa and vanilla notes set over a crisp dark Oreo biscuit crust, finished with smooth white cream cheese topping, delicate edge swirls, and fine red velvet cake crumbs.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/red-velvet-cakes/eggless-red-velvet-cake</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/eggless_rv_hero_1798131367142.jpg</image:loc>
+      <image:title>Eggless Red Velvet Cake Recipe – Soft, Moist &amp; Easy Homemade Cake</image:title>
+      <image:caption>Two light, tender, genuinely eggless deep-red velvet cake layers made with homemade buttermilk, gentle cocoa warmth, and pure vanilla—frosted in smooth ivory cream cheese frosting and finished with fine red velvet crumbs.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/carrot-cakes/best-homemade-carrot-cake</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/carrot_cake_hero_1798135098672.jpg</image:loc>
+      <image:title>Best Homemade Carrot Cake Recipe – Super Moist, Soft &amp; Delicious</image:title>
+      <image:caption>Two plush, super moist, golden-spiced carrot cake layers made with freshly grated carrots, warm cinnamon and nutmeg, brown sugar warmth, optional toasted walnuts, and silky cream cheese frosting.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/carrot-cakes/best-moist-carrot-cake</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/pineapple-carrot-cake-hero-v2.jpg</image:loc>
+      <image:title>Pineapple Carrot Cake Recipe – Moist Homemade Cake with Coconut &amp; Walnuts</image:title>
+      <image:caption>Two plush, super moist homemade Pineapple Carrot Cake layers packed with freshly grated carrots, drained crushed pineapple, shredded coconut, and toasted walnuts—finished with tangy cream cheese frosting.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/carrot-cakes/easy-eggless-carrot-cake</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/eggless-carrot-cake-hero-v2.jpg</image:loc>
+      <image:title>Easy Eggless Carrot Cake Recipe (Moist, Soft &amp; Homemade)</image:title>
+      <image:caption>A soft, moist, beginner-friendly homemade carrot cake made completely without eggs—combining thick plain yogurt, freshly grated carrots, warm cinnamon, and silky cream cheese frosting in one simple 8-inch pan.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/vanilla-and-sponge-cakes/best-vanilla-sponge-cake-recipe</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/vanilla-sponge-cake-hero.jpg</image:loc>
+      <image:title>Best Vanilla Sponge Cake Recipe – Light, Airy &amp; Fluffy</image:title>
+      <image:caption>A classic homemade vanilla sponge cake built on whipped whole eggs at ribbon stage, cake-soft flour and cornstarch, and gently tempered warm milk and butter for a feather-light, airy, fluffy golden crumb.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/vanilla-and-sponge-cakes/moist-vanilla-cake-recipe</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/moist-vanilla-cake-premium-hero.jpg</image:loc>
+      <image:title>Moist Vanilla Cake Recipe (Soft, Rich &amp; Buttery)</image:title>
+      <image:caption>A classic two-layer homemade vanilla cake crafted with real creamed butter, full-fat sour cream, whole milk, an extra egg yolk, and silky whipped vanilla bean buttercream for a soft, moist, rich, and buttery bakery-style crumb.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/category/cakes-baking/vanilla-and-sponge-cakes/victoria-sponge-cake-recipe</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/victoria-sponge-cake-hero.jpg</image:loc>
+      <image:title>Victoria Sponge Cake Recipe (Classic British Cake with Jam &amp; Cream)</image:title>
+      <image:caption>A classic British afternoon-tea Victoria Sponge Cake built on the traditional equal-weight butter, caster sugar, egg, and self-raising flour method—sandwiched generously with ruby berry jam and softly whipped fresh cream, then finished simply with a snowy dusting of icing sugar.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/roasted-garlic-basil-tagliatelle</loc>
     <lastmod>2026-12-10</lastmod>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_truffle_pasta_1797411767425.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_truffle_pasta_1797411767425.jpg</image:loc>
       <image:title>Roasted Garlic &amp; Fresh Basil Tagliatelle</image:title>
       <image:caption>Tagliatelle pasta swirled on stoneware plate with roasted garlic, basil leaves, and parmesan shavings</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/spiced-chickpea-red-lentil-masala</loc>
+    <loc>https://www.craveandcook.online/recipes/spiced-chickpea-red-lentil-masala</loc>
     <lastmod>2026-12-12</lastmod>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
       <image:title>Spiced Chickpea &amp; Red Lentil Masala</image:title>
       <image:caption>Ceramic bowl of rich spiced chickpea and red lentil masala with fresh coriander and flatbread</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/citrus-tahini-sweet-potato-harvest-bowl</loc>
+    <loc>https://www.craveandcook.online/recipes/citrus-tahini-sweet-potato-harvest-bowl</loc>
     <lastmod>2026-12-14</lastmod>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
       <image:title>Citrus Tahini &amp; Roasted Sweet Potato Harvest Bowl</image:title>
       <image:caption>Harvest grain bowl with avocado, roasted sweet potato, quinoa, blood orange, and tahini drizzle</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/strawberry-fig-cardamom-oat-bowl</loc>
+    <loc>https://www.craveandcook.online/recipes/strawberry-fig-cardamom-oat-bowl</loc>
     <lastmod>2026-12-13</lastmod>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
       <image:title>Strawberry, Fig &amp; Cardamom Morning Oat Bowl</image:title>
       <image:caption>Morning oat bowl with strawberries, sliced figs, yogurt, toasted almonds, and mint leaves</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/blood-orange-pistachio-almond-tart</loc>
+    <loc>https://www.craveandcook.online/recipes/blood-orange-pistachio-almond-tart</loc>
     <lastmod>2026-12-09</lastmod>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_artisan_tart_1797411767281.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_artisan_tart_1797411767281.jpg</image:loc>
       <image:title>Blood Orange &amp; Pistachio Almond Tart</image:title>
       <image:caption>Golden baked almond and blood orange tart garnished with crushed pistachios and fresh mint</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/sesame-ginger-crispy-tofu-noodles</loc>
+    <loc>https://www.craveandcook.online/recipes/sesame-ginger-crispy-tofu-noodles</loc>
     <lastmod>2026-12-11</lastmod>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/hero_editorial_table_1797411767401.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/hero_editorial_table_1797411767401.jpg</image:loc>
       <image:title>Sesame Ginger Crispy Noodle Bowl</image:title>
       <image:caption>Sunlit dining table featuring fresh herb noodles and crisp green vegetables</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/charred-corn-black-bean-lime-tacos</loc>
+    <loc>https://www.craveandcook.online/recipes/charred-corn-black-bean-lime-tacos</loc>
     <lastmod>2026-12-08</lastmod>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
       <image:title>Charred Corn &amp; Black Bean Lime Tacos</image:title>
       <image:caption>Colourful roasted vegetables, avocado, greens, and citrus inspired Mexican harvest</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/crispy-spiced-masala-chickpea-snack</loc>
+    <loc>https://www.craveandcook.online/recipes/crispy-spiced-masala-chickpea-snack</loc>
     <lastmod>2026-12-07</lastmod>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
       <image:title>Crispy Roasted Masala Chickpeas</image:title>
       <image:caption>Spiced roasted chickpeas and warm Indian seasonings</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/citrus-ginger-berry-sunrise-smoothie</loc>
+    <loc>https://www.craveandcook.online/recipes/citrus-ginger-berry-sunrise-smoothie</loc>
     <lastmod>2026-12-06</lastmod>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
       <image:title>Citrus Ginger &amp; Strawberry Morning Smoothie</image:title>
       <image:caption>Fresh morning strawberries, citrus, and creamy oat yogurt inspiration</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/spiced-oat-almond-crunch-cookies</loc>
+    <loc>https://www.craveandcook.online/recipes/spiced-oat-almond-crunch-cookies</loc>
     <lastmod>2026-12-05</lastmod>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_artisan_tart_1797411767281.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_artisan_tart_1797411767281.jpg</image:loc>
       <image:title>Brown-Butter Oat &amp; Almond Spice Cookies</image:title>
       <image:caption>Golden baked almond and nut patisserie</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/recipes/herb-roasted-cauliflower-lemon-bowl</loc>
+    <loc>https://www.craveandcook.online/recipes/herb-roasted-cauliflower-lemon-bowl</loc>
     <lastmod>2026-12-04</lastmod>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
       <image:title>Herb-Roasted Cauliflower &amp; Lemon Quinoa Salad</image:title>
       <image:caption>Vibrant herb roasted bowl with crisp greens and lemon dressing</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/articles/15-easy-healthy-breakfast-ideas</loc>
+    <loc>https://www.craveandcook.online/recipes/classic-kanda-poha</loc>
+    <lastmod>2026-12-18</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
+      <image:title>Classic Kanda Poha</image:title>
+      <image:caption>Warm bowl of golden spiced Indian breakfast poha with coriander and lemon</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/crispy-aloo-paratha</loc>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
+      <image:title>Crispy Punjabi Aloo Paratha</image:title>
+      <image:caption>Golden spiced Indian breakfast flatbread with savoury seasoning</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/fluffy-vanilla-oat-pancakes</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
+      <image:title>Fluffy Vanilla Buttermilk Pancakes</image:title>
+      <image:caption>Bright breakfast plate with berries, yogurt, and warm vanilla accents</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/herb-paneer-veggie-sandwich</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
+      <image:title>Grilled Herb Paneer &amp; Veggie Sandwich</image:title>
+      <image:caption>Fresh crisp vegetables and high-protein herb toppings</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/soft-rava-idli-coconut-chutney</loc>
     <lastmod>2026-12-15</lastmod>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
+      <image:title>Soft Steamed Idli with Coconut Chutney</image:title>
+      <image:caption>Wholesome light morning breakfast bowl presentation</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/crispy-masala-dosa</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
+      <image:title>Crispy South Indian Masala Dosa</image:title>
+      <image:caption>Golden spiced Indian dosa potato masala filling</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/savory-vegetable-rava-upma</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
+      <image:title>Savoury Vegetable Rava Upma</image:title>
+      <image:caption>Wholesome warm vegetable grain breakfast bowl</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/creamy-paneer-butter-masala</loc>
+    <lastmod>2026-12-18</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
+      <image:title>Creamy Paneer Butter Masala</image:title>
+      <image:caption>Rich velvety orange Indian paneer butter masala curry in ceramic bowl</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/smoky-tandoori-paneer-tikka</loc>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
+      <image:title>Smoky Tandoori Paneer Tikka</image:title>
+      <image:caption>Spiced smoky Indian tandoori paneer tikka with vibrant herbs</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/rich-dark-chocolate-fudge-cake</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_artisan_tart_1797411767281.jpg</image:loc>
+      <image:title>Rich Dark Chocolate Fudge Cake</image:title>
+      <image:caption>Artisan bakery dark chocolate dessert presentation</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/chewy-walnut-chocolate-brownies</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_artisan_tart_1797411767281.jpg</image:loc>
+      <image:title>Chewy Dark Chocolate Walnut Brownies</image:title>
+      <image:caption>Baked artisan nut and chocolate patisserie square</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/no-churn-vanilla-bean-ice-cream</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
+      <image:title>No-Churn Vanilla Bean Ice Cream</image:title>
+      <image:caption>Creamy vanilla dessert inspiration garnished with mint and fruit</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/classic-baked-vanilla-cheesecake</loc>
+    <lastmod>2026-12-13</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_artisan_tart_1797411767281.jpg</image:loc>
+      <image:title>Classic Baked Vanilla Cheesecake</image:title>
+      <image:caption>Golden baked patisserie tart and cheesecake presentation</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/warm-cardamom-gulab-jamun</loc>
+    <lastmod>2026-12-12</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_artisan_tart_1797411767281.jpg</image:loc>
+      <image:title>Warm Cardamom Gulab Jamun</image:title>
+      <image:caption>Golden festive sweet garnish with crushed pistachios</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/silky-dark-chocolate-chia-pudding</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
+      <image:title>Silky Dark Chocolate Chia Pudding</image:title>
+      <image:caption>Healthy chilled pudding jar garnished with fresh fruit</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/crispy-street-style-pani-puri</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
+      <image:title>Crispy Street-Style Pani Puri</image:title>
+      <image:caption>Vibrant Indian street food spices, chickpeas, and fresh herbs</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/fresh-orange-carrot-ginger-juice</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
+      <image:title>Fresh Orange, Carrot &amp; Ginger Juice</image:title>
+      <image:caption>Bright fresh citrus breakfast fruit and refreshing herbs</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/classic-chocolate-almond-milkshake</loc>
+    <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
+      <image:title>Classic Chocolate &amp; Almond Milkshake</image:title>
+      <image:caption>Chilled creamy dessert shake garnished with toasted nuts</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/green-spinach-mango-wellness-drink</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
+      <image:title>Green Spinach &amp; Mango Wellness Drink</image:title>
+      <image:caption>Fresh vibrant green leafy herbs and bright fruit ingredients</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/classic-vanilla-celebration-cake</loc>
+    <lastmod>2026-12-18</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/hero_cupcake_berry_1797699372563.jpg</image:loc>
+      <image:title>Classic Vanilla Sponge Cake</image:title>
+      <image:caption>Classic vanilla sponge cake with pink buttercream swirl and fresh berries</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/velvety-red-velvet-cake</loc>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_cheesecake_berry_1797699373687.jpg</image:loc>
+      <image:title>Red Velvet Layer Cake</image:title>
+      <image:caption>Crimson berry and cream velvet cake slice on white plate</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/classic-black-forest-cake</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_chocolate_cake_1797699375057.jpg</image:loc>
+      <image:title>Black Forest Cherry Cake</image:title>
+      <image:caption>Decadent layered dark chocolate Black Forest cake with glossy drip</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/berry-pink-chocolate-cupcakes</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/hero_cupcake_berry_1797699372563.jpg</image:loc>
+      <image:title>Chocolate Cupcakes with Pink Berry Frosting</image:title>
+      <image:caption>Chocolate cupcake swirled with pink frosting topped with raspberry, blueberries, and mint</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/fluffy-vanilla-cupcakes</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/hero_cupcake_berry_1797699372563.jpg</image:loc>
+      <image:title>Classic Vanilla Cupcakes</image:title>
+      <image:caption>Swirled frosted vanilla cupcake with fresh fruit garnish</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/bakery-blueberry-muffins</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
+      <image:title>Soft Bakery Blueberry Muffins</image:title>
+      <image:caption>Fresh bright berries and morning yogurt muffin inspiration</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/warm-banana-cinnamon-muffins</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_bakery_bread_1797699374669.jpg</image:loc>
+      <image:title>Warm Banana Cinnamon Muffins</image:title>
+      <image:caption>Warm golden bakery muffins and cinnamon baked goods</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/bright-lemon-dessert-bars</loc>
+    <lastmod>2026-12-13</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_artisan_tart_1797411767281.jpg</image:loc>
+      <image:title>Tangy Lemon Shortbread Bars</image:title>
+      <image:caption>Bright citrus baked shortbread tart and dessert bar</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/chocolate-caramel-layered-bars</loc>
+    <lastmod>2026-12-12</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_chocolate_cake_1797699375057.jpg</image:loc>
+      <image:title>Chocolate Caramel Millionaire Bars</image:title>
+      <image:caption>Rich dark chocolate and caramel layered dessert bar</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/strawberry-swirl-cheesecake</loc>
+    <lastmod>2026-12-18</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_cheesecake_berry_1797699373687.jpg</image:loc>
+      <image:title>Strawberry Glazed Cheesecake</image:title>
+      <image:caption>Baked vanilla cheesecake slice topped with glossy strawberry glaze and mint</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/blueberry-compote-cheesecake</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_cheesecake_berry_1797699373687.jpg</image:loc>
+      <image:title>Blueberry Compote Cheesecake</image:title>
+      <image:caption>Berry glazed creamy cheesecake slice on white porcelain plate</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/easy-no-bake-berry-cheesecake</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_cheesecake_berry_1797699373687.jpg</image:loc>
+      <image:title>No-Bake Creamy Vanilla Cheesecake</image:title>
+      <image:caption>Smooth chilled no-bake berry cheesecake slice</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/soft-homemade-sandwich-bread</loc>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_bakery_bread_1797699374669.jpg</image:loc>
+      <image:title>Soft Homemade Sandwich Bread</image:title>
+      <image:caption>Freshly baked golden breads, croissants, and rolls</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/crispy-herb-garlic-bread</loc>
+    <lastmod>2026-12-18</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_bakery_bread_1797699374669.jpg</image:loc>
+      <image:title>Crispy Herb Garlic Bread</image:title>
+      <image:caption>Sliced golden garlic herb bread with melted butter and rosemary</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/flaky-butter-croissants</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_bakery_bread_1797699374669.jpg</image:loc>
+      <image:title>Golden Flaky Butter Croissants</image:title>
+      <image:caption>Two golden flaky butter croissants on ceramic dish</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/glazed-cinnamon-rolls</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_bakery_bread_1797699374669.jpg</image:loc>
+      <image:title>Soft Glazed Cinnamon Rolls</image:title>
+      <image:caption>Warm swirled cinnamon roll glazed with white vanilla icing</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/velvety-chocolate-ice-cream</loc>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_chocolate_cake_1797699375057.jpg</image:loc>
+      <image:title>Rich Dark Chocolate Ice Cream</image:title>
+      <image:caption>Rich dark chocolate dessert scoop inspiration</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/golden-mango-sorbet</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
+      <image:title>Fresh Mango Citrus Sorbet</image:title>
+      <image:caption>Bright fresh golden fruit sorbet bowl with mint leaves</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/strawberry-frozen-yogurt</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
+      <image:title>Strawberry Frozen Yogurt</image:title>
+      <image:caption>Fresh strawberries and creamy yogurt frozen dessert bowl</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/mango-cream-dessert-cups</loc>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
+      <image:title>Layered Mango Dessert Cups</image:title>
+      <image:caption>Bright fruit cream dessert bowl garnish</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/fresh-fruit-cream-cups</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
+      <image:title>Chilled Fruit Cream Cups</image:title>
+      <image:caption>Colourful fresh berries and soft cream dessert cups</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/no-bake-chocolate-biscuit-cake</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_chocolate_cake_1797699375057.jpg</image:loc>
+      <image:title>No-Bake Chocolate Biscuit Cake</image:title>
+      <image:caption>Glossy dark chocolate no-bake biscuit cake slice</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/creamy-mango-smoothie</loc>
+    <lastmod>2026-12-18</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_mocktail_drinks_1797699374516.jpg</image:loc>
+      <image:title>Creamy Golden Mango Smoothie</image:title>
+      <image:caption>Vibrant golden tropical mango drink garnished with mint and citrus</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/velvet-blueberry-smoothie</loc>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_mocktail_drinks_1797699374516.jpg</image:loc>
+      <image:title>Purple Blueberry Banana Smoothie</image:title>
+      <image:caption>Purple berry sparkling smoothie and drink garnished with fresh berries</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/cafe-frothy-iced-coffee</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_mocktail_drinks_1797699374516.jpg</image:loc>
+      <image:title>Café-Style Frothy Iced Coffee</image:title>
+      <image:caption>Chilled frosted iced café beverage with crisp condensation</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/sparkling-virgin-mojito</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_mocktail_drinks_1797699374516.jpg</image:loc>
+      <image:title>Sparkling Mint Virgin Mojito</image:title>
+      <image:caption>Sparkling fresh mint and lime mocktail glasses with condensation</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/blue-lagoon-party-mocktail</loc>
+    <lastmod>2026-12-18</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_mocktail_drinks_1797699374516.jpg</image:loc>
+      <image:title>Electric Blue Lagoon Mocktail</image:title>
+      <image:caption>Sparkling jewel-toned citrus party mocktails with mint garnish</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/sparkling-strawberry-mocktail</loc>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_mocktail_drinks_1797699374516.jpg</image:loc>
+      <image:title>Sparkling Strawberry Berry Mocktail</image:title>
+      <image:caption>Sparkling pink berry mocktail in crystal glass with lime and mint</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/tropical-sunrise-mocktail</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_mocktail_drinks_1797699374516.jpg</image:loc>
+      <image:title>Tropical Sunrise Mocktail</image:title>
+      <image:caption>Golden orange-red layered tropical sunrise mocktail with lime and strawberry</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/creamy-tomato-soup</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_soup_bowl_1797701569632.jpg</image:loc>
+      <image:title>Creamy Tomato Soup</image:title>
+      <image:caption>Ceramic bowl of creamy roasted tomato soup swirled with fresh cream, basil leaves, and toasted croutons</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/classic-mushroom-soup</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_soup_bowl_1797701569632.jpg</image:loc>
+      <image:title>Classic Mushroom Soup</image:title>
+      <image:caption>Rich rustic bowl of creamy mushroom and herb soup with warm toasted bread</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/chicken-noodle-soup</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_soup_bowl_1797701569632.jpg</image:loc>
+      <image:title>Chicken Noodle Soup</image:title>
+      <image:caption>Warm bowl of soothing chicken noodle soup with herbs and golden broth</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/sweet-corn-soup</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_soup_bowl_1797701569632.jpg</image:loc>
+      <image:title>Sweet Corn Soup</image:title>
+      <image:caption>Golden bowl of silky sweet corn soup with spring onions and crisp croutons</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/garlic-butter-steak</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_steak_dinner_1797701571041.jpg</image:loc>
+      <image:title>Garlic Butter Steak</image:title>
+      <image:caption>Seared juicy garlic butter steak sliced on dark plate with thyme and herb butter</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/grilled-ribeye-steak</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_steak_dinner_1797701571041.jpg</image:loc>
+      <image:title>Grilled Ribeye Steak</image:title>
+      <image:caption>Grilled ribeye steak plated with rosemary, baby potatoes, and charred asparagus</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/beef-steak-roasted-vegetables</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_steak_dinner_1797701571041.jpg</image:loc>
+      <image:title>Beef Steak with Roasted Vegetables</image:title>
+      <image:caption>Beef steak dinner served with golden roasted baby potatoes and charred asparagus</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/pepper-steak</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_steak_dinner_1797701571041.jpg</image:loc>
+      <image:title>Pepper Steak</image:title>
+      <image:caption>Glossy savoury black pepper beef steak plated with crisp herbs</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/garlic-butter-shrimp</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_seafood_platter_1797701570761.jpg</image:loc>
+      <image:title>Garlic Butter Shrimp</image:title>
+      <image:caption>Plump garlic butter shrimp prawns on slate platter with lemon wedges and fresh herbs</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/grilled-salmon</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_seafood_platter_1797701570761.jpg</image:loc>
+      <image:title>Grilled Salmon</image:title>
+      <image:caption>Golden grilled salmon fillets garnished with fresh dill and bright lemon slices</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/fish-and-chips</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_seafood_platter_1797701570761.jpg</image:loc>
+      <image:title>Fish and Chips</image:title>
+      <image:caption>Crispy golden fish bites paired with creamy tartar dip and bright lemon wedges</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/lemon-butter-fish</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_seafood_platter_1797701570761.jpg</image:loc>
+      <image:title>Lemon Butter Fish</image:title>
+      <image:caption>Tender golden lemon butter fish plated with bright citrus wedges and melted herb butter</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/crispy-baked-chicken</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_chicken_roast_1797701571521.jpg</image:loc>
+      <image:title>Crispy Baked Chicken</image:title>
+      <image:caption>Golden herb-crusted crispy baked chicken pieces with roasted tomatoes and lemon</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/garlic-butter-chicken</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_chicken_roast_1797701571521.jpg</image:loc>
+      <image:title>Garlic Butter Chicken</image:title>
+      <image:caption>Glistening garlic butter roasted chicken with rosemary sprigs and baby carrots</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/chicken-curry</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
+      <image:title>Chicken Curry</image:title>
+      <image:caption>Warm aromatic spiced chicken curry bowl garnished with fresh coriander leaves</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/grilled-chicken</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_chicken_roast_1797701571521.jpg</image:loc>
+      <image:title>Grilled Chicken</image:title>
+      <image:caption>Herb-grilled chicken pieces with charred lemon halves and roasted vegetables</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/classic-beef-meatballs</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_ground_beef_full_1797701599615.jpg</image:loc>
+      <image:title>Classic Beef Meatballs</image:title>
+      <image:caption>Cast-iron skillet of classic beef meatballs in glossy herb tomato sauce topped with melted cheese</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/ground-beef-tacos</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_burger_snacks_1797699373512.jpg</image:loc>
+      <image:title>Ground Beef Tacos</image:title>
+      <image:caption>Savory seasoned ground beef dinner inspiration with crisp greens and warm golden tones</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/beef-stuffed-peppers</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_ground_beef_full_1797701599615.jpg</image:loc>
+      <image:title>Beef Stuffed Peppers</image:title>
+      <image:caption>Savory baked ground beef and melted cheese tomato skillet inspired stuffing</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/recipes/ground-beef-skillet</loc>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/cat_ground_beef_full_1797701599615.jpg</image:loc>
+      <image:title>Ground Beef Skillet</image:title>
+      <image:caption>Sizzling cast-iron ground beef skillet topped with melted cheddar, parsley, and sliced red chilli</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.craveandcook.online/articles/15-easy-healthy-breakfast-ideas</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
       <image:title>15 Easy and Healthy Breakfast Ideas to Start Your Day</image:title>
       <image:caption>Wholesome morning oat and fruit bowl on cream linen table</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/articles/ultimate-guide-to-indian-spices</loc>
+    <loc>https://www.craveandcook.online/articles/ultimate-guide-to-indian-spices</loc>
     <lastmod>2026-12-14</lastmod>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
       <image:title>The Ultimate Guide to Indian Spices: Uses, Flavours and Cooking Tips</image:title>
       <image:caption>Indian chickpea masala surrounded by whole star anise, cardamom pods, cinnamon, and ground spices</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/articles/how-to-plan-balanced-weekly-meal-plan</loc>
+    <loc>https://www.craveandcook.online/articles/how-to-plan-balanced-weekly-meal-plan</loc>
     <lastmod>2026-12-13</lastmod>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
       <image:title>How to Plan a Balanced Weekly Meal Plan</image:title>
       <image:caption>Balanced meal-prep grain and vegetable bowl with avocado and tahini</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/articles/20-quick-delicious-dinner-recipes</loc>
+    <loc>https://www.craveandcook.online/articles/20-quick-delicious-dinner-recipes</loc>
     <lastmod>2026-12-12</lastmod>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_truffle_pasta_1797411767425.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_truffle_pasta_1797411767425.jpg</image:loc>
       <image:title>20 Quick and Delicious Dinner Recipes for Busy Days</image:title>
       <image:caption>Quick artisanal garlic basil pasta prepared for a weeknight dinner</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/guides/cooking-basics</loc>
+    <loc>https://www.craveandcook.online/guides/cooking-basics</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/hero_editorial_table_1797411767401.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/hero_editorial_table_1797411767401.jpg</image:loc>
       <image:title>Essential Cooking Basics: Heat, Salt &amp; Knife Confidence</image:title>
       <image:caption>Editorial kitchen table with pasta, fresh herbs, citrus, and vegetables</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/guides/kitchen-tips-tricks</loc>
+    <loc>https://www.craveandcook.online/guides/kitchen-tips-tricks</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_truffle_pasta_1797411767425.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_truffle_pasta_1797411767425.jpg</image:loc>
       <image:title>Smart Kitchen Tips &amp; Tricks for Faster Everyday Cooking</image:title>
       <image:caption>Artisanal pasta tossed with olive oil, garlic, and fresh basil</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/guides/baking-guides</loc>
+    <loc>https://www.craveandcook.online/guides/baking-guides</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_artisan_tart_1797411767281.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_artisan_tart_1797411767281.jpg</image:loc>
       <image:title>Precision Baking Guide: Ratios, Oven Heat &amp; Tender Crumb</image:title>
       <image:caption>Baked blood orange and pistachio almond tart on stoneware plate</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/guides/food-storage-guides</loc>
+    <loc>https://www.craveandcook.online/guides/food-storage-guides</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
       <image:title>Food Storage Guide: Keeping Produce, Herbs &amp; Pantry Staples Fresh</image:title>
       <image:caption>Fresh colourful produce, herbs, and roasted vegetables</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/guides/ingredient-substitutions</loc>
+    <loc>https://www.craveandcook.online/guides/ingredient-substitutions</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
       <image:title>Smart Ingredient Substitutions When Your Pantry Runs Short</image:title>
       <image:caption>Pantry spices, lentils, and wholesome ingredients</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/guides/healthy-eating-guides</loc>
+    <loc>https://www.craveandcook.online/guides/healthy-eating-guides</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
       <image:title>Healthy Eating Guide: Building Satisfying, Balanced Plates</image:title>
       <image:caption>Balanced harvest bowl with vegetables, quinoa, avocado, and seeds</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/guides/nutrition-guides</loc>
+    <loc>https://www.craveandcook.online/guides/nutrition-guides</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
       <image:title>Practical Food Nutrition Guide: Macros, Fibre &amp; Micronutrients</image:title>
       <image:caption>Nutrient-rich breakfast oat bowl with berries, figs, yogurt, and almonds</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/guides/kitchen-equipment-guides</loc>
+    <loc>https://www.craveandcook.online/guides/kitchen-equipment-guides</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/hero_editorial_table_1797411767401.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/hero_editorial_table_1797411767401.jpg</image:loc>
       <image:title>Essential Kitchen Equipment: Buy Less, Cook Better</image:title>
       <image:caption>Well-prepared kitchen meal with stoneware bowls and simple cutlery</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/guides/food-preparation</loc>
+    <loc>https://www.craveandcook.online/guides/food-preparation</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
       <image:title>Food Preparation &amp; Mise en Place Mastery</image:title>
       <image:caption>Fresh diced vegetables, herbs, and prepared bowl components</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/guides/cooking-techniques</loc>
+    <loc>https://www.craveandcook.online/guides/cooking-techniques</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_truffle_pasta_1797411767425.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_truffle_pasta_1797411767425.jpg</image:loc>
       <image:title>Core Cooking Techniques: Sautéing, Roasting, Emulsifying &amp; Tempering</image:title>
       <image:caption>Silky emulsified pasta sauce with fresh herbs and roasted garlic</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/guides/beginner-cooking</loc>
+    <loc>https://www.craveandcook.online/guides/beginner-cooking</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg</image:loc>
       <image:title>Beginner Cooking Roadmap: Your First 10 Confident Meals</image:title>
       <image:caption>Approachable morning oat bowl and simple home breakfast</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/guides/advanced-cooking</loc>
+    <loc>https://www.craveandcook.online/guides/advanced-cooking</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_spiced_masala_1797411765767.jpg</image:loc>
       <image:title>Advanced Cooking: Flavour Architecture, Texture Contrast &amp; Plating</image:title>
       <image:caption>Complex layered Indian masala plated with toasted whole spices and flatbread</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/guides/food-safety</loc>
+    <loc>https://www.craveandcook.online/guides/food-safety</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
       <image:title>Everyday Food Safety: Clean Prep, Safe Cooling &amp; Temperature Habits</image:title>
       <image:caption>Fresh washed greens, vegetables, and safely stored ingredients</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/guides/meal-preparation</loc>
+    <loc>https://www.craveandcook.online/guides/meal-preparation</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/recipe_harvest_bowl_1797411768348.jpg</image:loc>
       <image:title>Smart Meal Preparation: Component Batching Without Monotony</image:title>
       <image:caption>Component meal prep grain and roasted vegetable bowl</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/guides/kitchen-organization</loc>
+    <loc>https://www.craveandcook.online/guides/kitchen-organization</loc>
     <image:image>
-      <image:loc>https://craveandcook.online/src/assets/images/hero_editorial_table_1797411767401.jpg</image:loc>
+      <image:loc>https://www.craveandcook.online/src/assets/images/hero_editorial_table_1797411767401.jpg</image:loc>
       <image:title>Kitchen Organization: Calm Counters, Pantry Zones &amp; Zero Duplicate Buys</image:title>
       <image:caption>Calm organised culinary table and pantry essentials</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://craveandcook.online/knowledge/fruits</loc>
+    <loc>https://www.craveandcook.online/knowledge/fruits</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/knowledge/vegetables</loc>
+    <loc>https://www.craveandcook.online/knowledge/vegetables</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/knowledge/grains</loc>
+    <loc>https://www.craveandcook.online/knowledge/grains</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/knowledge/pulses</loc>
+    <loc>https://www.craveandcook.online/knowledge/pulses</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/knowledge/herbs</loc>
+    <loc>https://www.craveandcook.online/knowledge/herbs</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/knowledge/spices</loc>
+    <loc>https://www.craveandcook.online/knowledge/spices</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/knowledge/nuts-and-seeds</loc>
+    <loc>https://www.craveandcook.online/knowledge/nuts-and-seeds</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/knowledge/dairy-products</loc>
+    <loc>https://www.craveandcook.online/knowledge/dairy-products</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/knowledge/plant-based-ingredients</loc>
+    <loc>https://www.craveandcook.online/knowledge/plant-based-ingredients</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/knowledge/cooking-oils</loc>
+    <loc>https://www.craveandcook.online/knowledge/cooking-oils</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/knowledge/food-nutrition</loc>
+    <loc>https://www.craveandcook.online/knowledge/food-nutrition</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/knowledge/international-cuisine</loc>
+    <loc>https://www.craveandcook.online/knowledge/international-cuisine</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/recipe-serving-calculator</loc>
+    <loc>https://www.craveandcook.online/calculators/recipe-serving-calculator</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/ingredient-quantity-calculator</loc>
+    <loc>https://www.craveandcook.online/calculators/ingredient-quantity-calculator</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/cooking-measurement-converter</loc>
+    <loc>https://www.craveandcook.online/calculators/cooking-measurement-converter</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/calories-calculator</loc>
+    <loc>https://www.craveandcook.online/calculators/calories-calculator</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/daily-calorie-needs-calculator</loc>
+    <loc>https://www.craveandcook.online/calculators/daily-calorie-needs-calculator</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/protein-intake-calculator</loc>
+    <loc>https://www.craveandcook.online/calculators/protein-intake-calculator</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/carbohydrate-calculator</loc>
+    <loc>https://www.craveandcook.online/calculators/carbohydrate-calculator</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/fat-intake-calculator</loc>
+    <loc>https://www.craveandcook.online/calculators/fat-intake-calculator</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/bmi-calculator</loc>
+    <loc>https://www.craveandcook.online/calculators/bmi-calculator</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/ideal-weight-estimator</loc>
+    <loc>https://www.craveandcook.online/calculators/ideal-weight-estimator</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/daily-water-intake-calculator</loc>
+    <loc>https://www.craveandcook.online/calculators/daily-water-intake-calculator</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/recipe-cost-calculator</loc>
+    <loc>https://www.craveandcook.online/calculators/recipe-cost-calculator</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/food-budget-calculator</loc>
+    <loc>https://www.craveandcook.online/calculators/food-budget-calculator</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/grocery-cost-calculator</loc>
+    <loc>https://www.craveandcook.online/calculators/grocery-cost-calculator</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/cooking-time-calculator</loc>
+    <loc>https://www.craveandcook.online/calculators/cooking-time-calculator</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/oven-temperature-converter</loc>
+    <loc>https://www.craveandcook.online/calculators/oven-temperature-converter</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/celsius-to-fahrenheit-converter</loc>
+    <loc>https://www.craveandcook.online/calculators/celsius-to-fahrenheit-converter</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/grams-to-cups-converter</loc>
+    <loc>https://www.craveandcook.online/calculators/grams-to-cups-converter</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/tablespoon-to-teaspoon-converter</loc>
+    <loc>https://www.craveandcook.online/calculators/tablespoon-to-teaspoon-converter</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/meal-portion-calculator</loc>
+    <loc>https://www.craveandcook.online/calculators/meal-portion-calculator</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/macro-nutrient-calculator</loc>
+    <loc>https://www.craveandcook.online/calculators/macro-nutrient-calculator</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/smoothie-nutrition-calculator</loc>
+    <loc>https://www.craveandcook.online/calculators/smoothie-nutrition-calculator</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/baking-ingredient-calculator</loc>
+    <loc>https://www.craveandcook.online/calculators/baking-ingredient-calculator</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/rice-and-water-ratio-calculator</loc>
+    <loc>https://www.craveandcook.online/calculators/rice-and-water-ratio-calculator</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/kitchen-unit-converter</loc>
+    <loc>https://www.craveandcook.online/calculators/kitchen-unit-converter</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/flour-measurement-calculator</loc>
+    <loc>https://www.craveandcook.online/calculators/flour-measurement-calculator</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/sugar-measurement-converter</loc>
+    <loc>https://www.craveandcook.online/calculators/sugar-measurement-converter</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/pasta-portion-calculator</loc>
+    <loc>https://www.craveandcook.online/calculators/pasta-portion-calculator</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/pizza-dough-calculator</loc>
+    <loc>https://www.craveandcook.online/calculators/pizza-dough-calculator</loc>
   </url>
   <url>
-    <loc>https://craveandcook.online/calculators/food-price-per-serving-calculator</loc>
+    <loc>https://www.craveandcook.online/calculators/food-price-per-serving-calculator</loc>
   </url>
 </urlset>
