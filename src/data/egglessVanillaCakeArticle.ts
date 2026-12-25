@@ -4,10 +4,14 @@ export const EGGLESS_VANILLA_PATH =
 
 export const EGGLESS_VANILLA_IMAGES = {
   hero: '/src/assets/images/eggless-vanilla-cake-hero.jpg',
+  preparePan: '/src/assets/images/eggless-vanilla-cake-step-01-prepare-pan.jpg',
   ingredients: '/src/assets/images/eggless-vanilla-cake-step-02-ingredients.jpg',
+  yogurtMilk: '/src/assets/images/eggless-vanilla-cake-step-03-yogurt-milk.jpg',
   oilVanilla: '/src/assets/images/eggless-vanilla-cake-step-04-oil-vanilla.jpg',
   pourBatter: '/src/assets/images/eggless-vanilla-cake-step-06-pour-batter.jpg',
+  bakingOven: '/src/assets/images/eggless-vanilla-cake-step-07-baking-oven.jpg',
   toothpickTest: '/src/assets/images/eggless-vanilla-cake-step-08-toothpick-test.jpg',
+  coolingRack: '/src/assets/images/eggless-vanilla-cake-step-09-cooling-rack.jpg',
   slicingCake: '/src/assets/images/eggless-vanilla-cake-step-10-slicing-cake.jpg',
 } as const;
 
@@ -427,6 +431,10 @@ export const EGGLESS_VANILLA_STEPS: RecipeStep[] = [
       'Position an oven rack in the centre and preheat to 175°C conventional (160°C fan / 350°F). Lightly brush the bottom and sides of an 8-inch (20 cm) round metal cake pan with neutral oil, line the bottom with a snug circle of baking parchment, and lightly dust the sides with a teaspoon of flour (tapping out any excess) so the tender eggless sponge releases effortlessly.',
     durationHint: '3 min',
     tip: 'Always let the oven preheat fully for at least 12–15 minutes before baking—eggless batters rely on immediate heat to activate baking powder and baking soda.',
+    image: EGGLESS_VANILLA_IMAGES.preparePan,
+    imageAlt:
+      'Home baker in a soft sage-green linen apron pressing a neatly cut white round parchment circle into the bottom of a lightly oiled 8-inch silver round cake pan beside oil with a pastry brush, scissors, flour spoon, and a warmly glowing preheated oven behind',
+    imageCaption: 'Lightly oil the 8-inch round pan, press in a parchment circle, and let the oven fully preheat to 175°C (350°F).',
   },
   {
     stepNumber: 2,
@@ -449,6 +457,10 @@ export const EGGLESS_VANILLA_STEPS: RecipeStep[] = [
       'Stir 1 tablespoon (15 ml) of white vinegar or fresh lemon juice into the room-temperature whole milk (180 ml) in a jug and set aside for 2–3 minutes—it will thicken and look faintly curdled, creating instant homemade buttermilk that powers the baking soda. Meanwhile, in a large mixing bowl, whisk plain unsweetened yogurt (120 g) and granulated sugar (180 g) together briskly for about 60 seconds until smooth, glossy, and mostly dissolved.',
     durationHint: '3 min',
     tip: 'Both plain yogurt and vinegar/lemon juice provide gentle acidity that reacts with baking soda for an open, feathery crumb with no vinegar taste once baked.',
+    image: EGGLESS_VANILLA_IMAGES.yogurtMilk,
+    imageAlt:
+      'Home baker in a soft sage-green linen apron whisking thick plain unsweetened yogurt and granulated white sugar with a balloon whisk inside a matte white ceramic bowl beside a glass pitcher of acidified milk, spoon, and vinegar ramekin on pale limestone',
+    imageCaption: 'Whisk plain yogurt and sugar smoothly while the milk and vinegar rest 2–3 minutes into homemade buttermilk.',
   },
   {
     stepNumber: 4,
@@ -493,6 +505,10 @@ export const EGGLESS_VANILLA_STEPS: RecipeStep[] = [
       'Place the pan on the centre rack of your preheated oven and bake for 34–38 minutes. Keep the oven door completely closed during the first 28 minutes so cool air cannot collapse the rising eggless sponge. When ready, the cake will be evenly risen, lightly golden across the top, pulling ever so slightly away from the pan rim, and springing back softly when pressed lightly in the centre.',
     durationHint: '34–38 min',
     tip: 'If using a dark nonstick pan or a fan-forced oven, begin checking around minute 31–32 so the edges stay soft and never overbrown.',
+    image: EGGLESS_VANILLA_IMAGES.bakingOven,
+    imageAlt:
+      'Risen, evenly domed light golden-brown 8-inch round unfrosted eggless vanilla sponge cake baking inside its brushed-silver round cake pan on the centre metal wire rack of a warmly lit home oven',
+    imageCaption: 'Bake on the centre oven rack at 175°C (350°F) until evenly risen and lightly golden across the top.',
   },
   {
     stepNumber: 8,
@@ -515,6 +531,10 @@ export const EGGLESS_VANILLA_STEPS: RecipeStep[] = [
       'Set the baked cake pan on a wire cooling rack and let the cake rest undisturbed in the pan for 10–12 minutes so the ultra-tender eggless crumb firms up cleanly. Run a thin butter knife or offset spatula gently around the rim, invert the cake onto the wire rack, peel off the bottom parchment circle, flip upright, and allow the cake to cool completely to room temperature (about 45 minutes) before slicing or frosting.',
     durationHint: '55 min cool',
     tip: 'Removing the cake from the pan after 10–12 minutes prevents condensation from softening the bottom crust, while cooling fully prevents crumbling when sliced.',
+    image: EGGLESS_VANILLA_IMAGES.coolingRack,
+    imageAlt:
+      'Whole unsliced, evenly risen light golden-brown 8-inch round unfrosted eggless vanilla cake cooling upright on a matte-black wire cooling rack beside the emptied silver round cake pan, peeled parchment circle, offset spatula, and folded linen towel',
+    imageCaption: 'Rest 10–12 minutes in the pan, peel off the parchment circle, and cool completely upright on a wire rack.',
   },
   {
     stepNumber: 10,
