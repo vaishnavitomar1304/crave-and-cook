@@ -123,11 +123,17 @@ export default function App() {
               <Route path="/recipes/cakes/vanilla-cakes/victoria-sponge-cake-recipe" element={<Navigate to={VICTORIA_SPONGE_PATH} replace />} />
               <Route path="/categories/cakes-baking/vanilla-and-sponge-cakes/victoria-sponge-cake-recipe" element={<Navigate to={VICTORIA_SPONGE_PATH} replace />} />
               <Route path="/categories/cakes-baking/vanilla-cakes/victoria-sponge-cake-recipe" element={<Navigate to={VICTORIA_SPONGE_PATH} replace />} />
+              <Route path="/recipes/category/cakes-baking/vanilla-cakes/marble-cake-recipe" element={<Navigate to={MARBLE_CAKE_PATH} replace />} />
+              <Route path="/recipes/cake-recipes/vanilla-cakes/marble-cake-recipe" element={<Navigate to={MARBLE_CAKE_PATH} replace />} />
+              <Route path="/recipes/cakes/vanilla-cakes/marble-cake-recipe" element={<Navigate to={MARBLE_CAKE_PATH} replace />} />
+              <Route path="/categories/cakes-baking/vanilla-and-sponge-cakes/marble-cake-recipe" element={<Navigate to={MARBLE_CAKE_PATH} replace />} />
+              <Route path="/categories/cakes-baking/vanilla-cakes/marble-cake-recipe" element={<Navigate to={MARBLE_CAKE_PATH} replace />} />
+              <Route path="/recipes/category/cakes-baking/easy-homemade-cakes/marble-cake-recipe" element={<Navigate to={MARBLE_CAKE_PATH} replace />} />
+              <Route path="/categories/cakes-baking/easy-homemade-cakes/marble-cake-recipe" element={<Navigate to={MARBLE_CAKE_PATH} replace />} />
               <Route path="/recipes/category/cakes-baking/marble-cakes/marble-cake-recipe" element={<Navigate to={MARBLE_CAKE_PATH} replace />} />
               <Route path="/recipes/cake-recipes/marble-cakes/marble-cake-recipe" element={<Navigate to={MARBLE_CAKE_PATH} replace />} />
               <Route path="/recipes/cakes/marble-cakes/marble-cake-recipe" element={<Navigate to={MARBLE_CAKE_PATH} replace />} />
               <Route path="/categories/cakes-baking/marble-cakes/marble-cake-recipe" element={<Navigate to={MARBLE_CAKE_PATH} replace />} />
-              <Route path="/categories/cakes-baking/easy-homemade-cakes/marble-cake-recipe" element={<Navigate to={MARBLE_CAKE_PATH} replace />} />
               <Route path="/categories/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/categories/:slug" element={<CategoryDetailPage />} />
               <Route path={EGGLESS_CAKE_PATH} element={<EgglessChocolateCakePage />} />

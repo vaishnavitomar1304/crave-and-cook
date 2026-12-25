@@ -1,13 +1,19 @@
 export const MARBLE_CAKE_SLUG = 'marble-cake-recipe';
 export const MARBLE_CAKE_PATH =
-  '/recipes/category/cakes-baking/easy-homemade-cakes/marble-cake-recipe';
+  '/recipes/category/cakes-baking/vanilla-and-sponge-cakes/marble-cake-recipe';
 
 export const MARBLE_CAKE_IMAGES = {
   hero: '/src/assets/images/marble-cake-hero.jpg',
+  preparePan: '/src/assets/images/marble-cake-step-01-prepare-pan.jpg',
   ingredients: '/src/assets/images/marble-cake-step-02-ingredients.jpg',
   creamingButter: '/src/assets/images/marble-cake-step-03-creaming-butter.jpg',
+  eggsVanilla: '/src/assets/images/marble-cake-step-04-eggs-vanilla.jpg',
+  vanillaBatter: '/src/assets/images/marble-cake-step-05-vanilla-batter.jpg',
   chocolateBatter: '/src/assets/images/marble-cake-step-06-chocolate-batter.jpg',
+  layerBatters: '/src/assets/images/marble-cake-step-07-layer-batters.jpg',
   marbleSwirl: '/src/assets/images/marble-cake-step-08-marble-swirl.jpg',
+  bakingOven: '/src/assets/images/marble-cake-step-09-baking-oven.jpg',
+  coolingRack: '/src/assets/images/marble-cake-step-11-cooling-rack.jpg',
   slicingMarble: '/src/assets/images/marble-cake-step-12-slicing-marble.jpg',
 } as const;
 
@@ -20,8 +26,8 @@ export const MARBLE_CAKE_META = {
     'A classic homemade vanilla and chocolate swirl marble cake crafted with real creamed butter, whole milk, pure vanilla, and bloomed cocoa batter for a soft, moist crumb and dramatic natural marble ribbons in every slice.',
   categoryMainName: 'Cake Recipes',
   categoryMainSlug: 'cakes-baking',
-  subcategoryName: 'Easy Homemade Cakes',
-  subcategorySlug: 'easy-homemade-cakes',
+  subcategoryName: 'Vanilla and Sponge Cakes',
+  subcategorySlug: 'vanilla-and-sponge-cakes',
   authorName: 'Vaishnavi Tomar',
   authorRole: 'Founder & Editor, CRAVE & COOK',
   authorEmail: 'craveandcook01@gmail.com',
@@ -436,6 +442,10 @@ export const MARBLE_CAKE_STEPS: RecipeStep[] = [
       'Position an oven rack in the centre and preheat to 175°C conventional (160°C fan / 350°F). Lightly grease a 9×5-inch (23×13 cm) metal loaf pan with butter, then press a wide strip of baking parchment across the bottom and up the two long sides with a slight overhang so you can lift the baked marble loaf cleanly out after cooling.',
     durationHint: '3 min',
     tip: 'Use a light-coloured metal loaf pan if you have one—dark nonstick or glass pans brown outer edges faster and may require checking 4–5 minutes earlier.',
+    image: MARBLE_CAKE_IMAGES.preparePan,
+    imageAlt:
+      'Home baker in a dark-taupe linen apron pressing a wide strip of baking parchment with overhanging sides into a lightly buttered 9x5-inch silver metal loaf pan on dark charcoal slate beside softened butter, a pastry brush, kitchen scissors, and a softly glowing preheated oven behind',
+    imageCaption: 'Butter the 9×5-inch loaf pan lightly and press in overhanging parchment for easy lifting after baking.',
   },
   {
     stepNumber: 2,
@@ -471,6 +481,10 @@ export const MARBLE_CAKE_STEPS: RecipeStep[] = [
       'Lower the mixer to medium speed and add the 3 room-temperature eggs one at a time, mixing about 25 seconds after each egg until completely incorporated before adding the next. Beat in 2 teaspoons (10 ml) of pure vanilla extract and scrape the bottom and sides of the bowl thoroughly so the butter-egg emulsion looks smooth and unified.',
     durationHint: '3 min',
     tip: 'If the mixture looks slightly grainy after the third egg, stir in 1 tablespoon of your measured flour mixture to smooth it right back together.',
+    image: MARBLE_CAKE_IMAGES.eggsVanilla,
+    imageAlt:
+      'Home baker in a dark-taupe linen apron pouring a room-temperature egg from a small white ceramic ramekin into pale, fluffy creamed butter and sugar inside a speckled stoneware bowl on dark charcoal slate beside the remaining eggs, pure vanilla extract bottle, and measuring spoon',
+    imageCaption: 'Beat in room-temperature eggs one at a time, then blend in pure vanilla extract until smooth.',
   },
   {
     stepNumber: 5,
@@ -480,6 +494,10 @@ export const MARBLE_CAKE_STEPS: RecipeStep[] = [
       'Working on low speed or gently by hand with a silicone spatula, add the whisked flour mixture in three additions alternating with the room-temperature whole milk (120 ml) in two additions—starting and ending with dry ingredients (Dry → Milk → Dry → Milk → Dry). Fold gently just until the final streak of dry flour vanishes and the golden vanilla batter looks smooth and softly scoopable.',
     durationHint: '3 min',
     tip: 'Stop mixing as soon as no dry streaks remain—overworking the flour develops gluten and makes marble cake dense or tough.',
+    image: MARBLE_CAKE_IMAGES.vanillaBatter,
+    imageAlt:
+      'Home baker in a dark-taupe linen apron gently folding whisked flour and whole milk into creamy, pale-golden vanilla cake batter with a silicone spatula inside a speckled stoneware bowl beside the flour bowl and milk pitcher on dark charcoal slate',
+    imageCaption: 'Alternate flour and milk gently just until the last dry streak disappears into smooth vanilla batter.',
   },
   {
     stepNumber: 6,
@@ -502,6 +520,10 @@ export const MARBLE_CAKE_STEPS: RecipeStep[] = [
       'Drop large alternating spoonfuls of vanilla batter and chocolate batter into the parchment-lined 9×5-inch loaf pan in a checkerboard pattern across the base (about 3 scoops vanilla, 2 scoops chocolate). Repeat with a second layer, placing chocolate scoops over vanilla and vanilla scoops over chocolate until both bowls are completely emptied, then nudge the surface lightly level.',
     durationHint: '3 min',
     tip: 'Alternating scoops in two staggered layers distributes chocolate pockets from end to end so every single slice reveals bold contrast.',
+    image: MARBLE_CAKE_IMAGES.layerBatters,
+    imageAlt:
+      'Home baker in a dark-taupe linen apron using two spoons to drop alternating, distinct checkerboard spoonfuls of golden vanilla batter and dark cocoa chocolate batter into a parchment-lined 9x5-inch silver loaf pan between both stoneware batter bowls on charcoal slate',
+    imageCaption: 'Spoon alternating mounds of vanilla and chocolate batter in staggered layers before swirling.',
   },
   {
     stepNumber: 8,
@@ -523,6 +545,10 @@ export const MARBLE_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Place the loaf pan on the centre oven rack and bake for 50–55 minutes without opening the oven door during the first 40 minutes. The loaf should rise into a gently domed, warm golden-brown top with a classic bakery crack down the centre. If the top browns quickly after minute 40, tent a piece of aluminium foil loosely over the top for the final 10 minutes.',
     durationHint: '50–55 min',
+    image: MARBLE_CAKE_IMAGES.bakingOven,
+    imageAlt:
+      'Parchment-lined 9x5-inch silver metal loaf pan resting on the centre rack inside a warm lit home oven, holding a risen golden-brown Marble Loaf Cake with a classic domed bakery crack down the centre and dark chocolate swirl ribbons peeking through',
+    imageCaption: 'Bake on the centre rack at 175°C (350°F) for 50–55 minutes until risen and golden-domed.',
   },
   {
     stepNumber: 10,
@@ -541,6 +567,10 @@ export const MARBLE_CAKE_STEPS: RecipeStep[] = [
       'Set the baked pan on a wire cooling rack and let the marble cake rest in the pan for 15 minutes so the tender crumb firms up enough to lift safely. Grasp the overhanging parchment strips to lift the whole loaf cleanly out onto the wire rack, peel the parchment gently down from the sides, and cool completely to room temperature (about 45 minutes more) before slicing or adding any optional glaze.',
     durationHint: '60 min cool',
     tip: 'Slicing a hot loaf releases trapped steam and causes the crumb to compress or crumble; waiting until fully cool yields spotless marble cross-sections.',
+    image: MARBLE_CAKE_IMAGES.coolingRack,
+    imageAlt:
+      'Whole freshly baked, unsliced golden-brown Marble Loaf Cake with crisp dark chocolate swirls cooling upright on a matte-black wire cooling rack on dark charcoal slate beside the peeled baking parchment and emptied 9x5-inch loaf pan',
+    imageCaption: 'Lift out by the parchment overhang after 15 minutes and cool completely on a wire rack before slicing.',
   },
   {
     stepNumber: 12,

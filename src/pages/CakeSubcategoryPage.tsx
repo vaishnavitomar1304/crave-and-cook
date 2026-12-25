@@ -139,13 +139,11 @@ export function CakeSubcategoryPage() {
   const isRedVelvetSub = subcategory.slug === 'red-velvet-cakes';
   const isCarrotSub = subcategory.slug === 'carrot-cakes';
   const isVanillaSpongeSub = subcategory.slug === 'vanilla-and-sponge-cakes';
-  const isEasyHomemadeSub = subcategory.slug === 'easy-homemade-cakes';
   const hasPublishedSubArticles =
     isChocolateSub ||
     isRedVelvetSub ||
     isCarrotSub ||
-    isVanillaSpongeSub ||
-    isEasyHomemadeSub;
+    isVanillaSpongeSub;
   const normalizedQuery = query.trim().toLowerCase();
 
   const rawSubArticles = isChocolateSub
@@ -316,6 +314,19 @@ export function CakeSubcategoryPage() {
         : isVanillaSpongeSub
           ? [
               {
+                id: 'marble-cake-recipe',
+                path: MARBLE_CAKE_PATH,
+                title: MARBLE_CAKE_META.title,
+                summary: MARBLE_CAKE_META.shortSummary,
+                image: MARBLE_CAKE_IMAGES.hero,
+                tags: MARBLE_CAKE_META.tags,
+                prepMinutes: MARBLE_CAKE_META.prepMinutes,
+                cookMinutes: MARBLE_CAKE_META.cookMinutes,
+                baseServings: MARBLE_CAKE_META.baseServings,
+                difficulty: 'Easy' as const,
+                calories: 276,
+              },
+              {
                 id: 'victoria-sponge-cake-recipe',
                 path: VICTORIA_SPONGE_PATH,
                 title: VICTORIA_SPONGE_META.title,
@@ -355,23 +366,7 @@ export function CakeSubcategoryPage() {
                 calories: 199,
               },
             ]
-          : isEasyHomemadeSub
-            ? [
-                {
-                  id: 'marble-cake-recipe',
-                  path: MARBLE_CAKE_PATH,
-                  title: MARBLE_CAKE_META.title,
-                  summary: MARBLE_CAKE_META.shortSummary,
-                  image: MARBLE_CAKE_IMAGES.hero,
-                  tags: MARBLE_CAKE_META.tags,
-                  prepMinutes: MARBLE_CAKE_META.prepMinutes,
-                  cookMinutes: MARBLE_CAKE_META.cookMinutes,
-                  baseServings: MARBLE_CAKE_META.baseServings,
-                  difficulty: 'Easy' as const,
-                  calories: 276,
-                },
-              ]
-            : [];
+          : [];
 
   const chocolateArticles = rawSubArticles
     .filter((a) => {

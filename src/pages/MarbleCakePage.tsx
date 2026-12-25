@@ -119,21 +119,11 @@ export function MarbleCakePage() {
 
   const canonicalUrl = toCanonicalUrl(MARBLE_CAKE_PATH);
   const heroAbsUrl = toAbsoluteImageUrl(MARBLE_CAKE_IMAGES.hero);
-  const ingredientsAbsUrl = toAbsoluteImageUrl(MARBLE_CAKE_IMAGES.ingredients);
-  const creamingAbsUrl = toAbsoluteImageUrl(MARBLE_CAKE_IMAGES.creamingButter);
-  const chocolateAbsUrl = toAbsoluteImageUrl(MARBLE_CAKE_IMAGES.chocolateBatter);
-  const swirlAbsUrl = toAbsoluteImageUrl(MARBLE_CAKE_IMAGES.marbleSwirl);
-  const slicingAbsUrl = toAbsoluteImageUrl(MARBLE_CAKE_IMAGES.slicingMarble);
 
   const recipeJsonLd = useMemo(() => {
-    const images = [
-      heroAbsUrl,
-      ingredientsAbsUrl,
-      creamingAbsUrl,
-      chocolateAbsUrl,
-      swirlAbsUrl,
-      slicingAbsUrl,
-    ].filter((url): url is string => Boolean(url));
+    const images = Object.values(MARBLE_CAKE_IMAGES)
+      .map((img) => toAbsoluteImageUrl(img))
+      .filter((url): url is string => Boolean(url));
 
     return [
       {
@@ -162,7 +152,7 @@ export function MarbleCakePage() {
             '@type': 'ListItem',
             position: 4,
             name: MARBLE_CAKE_META.subcategoryName,
-            item: toCanonicalUrl('/recipes/category/cakes-baking/easy-homemade-cakes'),
+            item: toCanonicalUrl('/recipes/category/cakes-baking/vanilla-and-sponge-cakes'),
           },
           {
             '@type': 'ListItem',
@@ -229,16 +219,7 @@ export function MarbleCakePage() {
         })),
       },
     ];
-  }, [
-    baseNutrition,
-    canonicalUrl,
-    chocolateAbsUrl,
-    creamingAbsUrl,
-    heroAbsUrl,
-    ingredientsAbsUrl,
-    slicingAbsUrl,
-    swirlAbsUrl,
-  ]);
+  }, [baseNutrition, canonicalUrl]);
 
   const toggleIngredientCheck = (id: string) => {
     setCheckedIds((prev) => ({...prev, [id]: !prev[id]}));
@@ -328,7 +309,7 @@ export function MarbleCakePage() {
             {label: MARBLE_CAKE_META.categoryMainName, to: '/recipes/category/cakes-baking'},
             {
               label: MARBLE_CAKE_META.subcategoryName,
-              to: '/recipes/category/cakes-baking/easy-homemade-cakes',
+              to: '/recipes/category/cakes-baking/vanilla-and-sponge-cakes',
             },
             {label: MARBLE_CAKE_META.title},
           ]}
@@ -904,10 +885,10 @@ export function MarbleCakePage() {
               Related Recipes
             </h2>
             <Link
-              to="/recipes/category/cakes-baking/easy-homemade-cakes"
+              to="/recipes/category/cakes-baking/vanilla-and-sponge-cakes"
               className="text-sm font-bold text-[#76127F] hover:text-[#EC278F] dark:text-[#F9A8D4]"
             >
-              Browse Easy Homemade Cakes &rarr;
+              Browse Vanilla &amp; Sponge Cakes &rarr;
             </Link>
           </div>
 
