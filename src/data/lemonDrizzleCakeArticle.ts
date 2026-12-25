@@ -34,7 +34,7 @@ export const LEMON_DRIZZLE_META = {
   title: 'Easy Lemon Drizzle Cake Recipe – Moist, Fluffy & Tangy with Sweet Lemon Glaze',
   seoTitle: 'Easy Lemon Drizzle Cake Recipe – Moist, Fluffy & Tangy with Sweet Lemon Glaze',
   metaDescription:
-    'Bake an Easy Lemon Drizzle Cake with a soft, fluffy crumb, bright fresh lemon zest, classic crunchy lemon sugar drizzle, and optional smooth lemon glaze. Includes 1–20 serving & nutrition calculators, grams-to-cups converter, 18 illustrated steps, and 5 FAQs.',
+    'Bake an Easy Lemon Drizzle Cake with a soft, fluffy crumb, bright fresh lemon zest, classic crunchy lemon sugar drizzle, and optional smooth lemon glaze. Includes 1–20 serving & nutrition calculators, grams-to-cups converter, 18 illustrated steps, and 10 FAQs.',
   shortSummary:
     'A classic homemade lemon drizzle loaf cake baked with softened butter, fresh lemon zest, and a bright lemon-sugar drizzle that soaks into the warm sponge for a tender, fluffy crumb and a delicate crisp sugar top—plus an optional smooth icing-sugar lemon glaze for cooled loaves.',
   categoryMainName: 'Cake Recipes',
@@ -797,7 +797,7 @@ export interface LemonFaqItem {
 }
 
 /**
- * Exact 5 FAQs with complete answers specified in Part 17.
+ * Exact 10 recipe-specific FAQs with complete verbatim answers for the Lemon Drizzle Cake article.
  */
 export const LEMON_DRIZZLE_FAQS: LemonFaqItem[] = [
   {
@@ -808,22 +808,47 @@ export const LEMON_DRIZZLE_FAQS: LemonFaqItem[] = [
   {
     question: 'Why did my lemon drizzle cake sink in the middle?',
     answer:
-      'A lemon drizzle cake can sink if it is underbaked, the oven door is opened too early, the batter is overmixed, or the raising agents are used incorrectly. Too much liquid or an inaccurate ingredient ratio can also affect the structure. Measure ingredients carefully, use fresh raising agents when required, avoid opening the oven early and check the centre with a skewer before removing the cake.',
+      "A lemon drizzle cake can sink if it is underbaked, the oven door is opened too early, the batter is overmixed, or the raising agents are used incorrectly. Too much liquid or an inaccurate ingredient ratio can also affect the cake's structure. Measure ingredients carefully, use fresh raising agents when required, avoid opening the oven early and check the centre with a skewer before removing the cake.",
   },
   {
     question: 'Can I use bottled lemon juice instead of fresh lemons?',
     answer:
-      'Bottled lemon juice can be used for the drizzle if fresh lemons are unavailable, but freshly squeezed juice usually gives a brighter, more natural flavour. Fresh lemon zest is especially important for the cake because it adds aromatic lemon oils that juice alone cannot provide. If possible, use fresh lemons for both zest and juice.',
+      'Yes, bottled lemon juice can be used for the drizzle if fresh lemons are unavailable. However, freshly squeezed lemon juice usually gives a brighter, fresher flavour. Fresh lemon zest is especially useful in the cake because it contains aromatic lemon oils that juice alone cannot provide. If possible, use fresh lemons for both zest and juice.',
   },
   {
     question: 'How do I get a crunchy sugar crust on top instead of a soggy glaze?',
     answer:
-      'Use granulated or caster sugar mixed with fresh lemon juice for the traditional drizzle, and spoon it over the cake while the cake is still warm. Do not dissolve all the sugar completely before applying it. The warm cake absorbs the lemon juice while some sugar remains on the surface and creates a delicate crunchy finish. A smooth icing-sugar glaze is a different topping and will not create the same crust.',
+      'Mix fresh lemon juice with granulated or caster sugar and spoon it over the cake while it is still warm. Do not dissolve all the sugar completely before applying it. The warm cake absorbs the lemon juice while some sugar remains on the surface, creating a delicate crunchy finish. A smooth icing-sugar glaze is a different topping and will not create the same crust.',
+  },
+  {
+    question: 'Can I use all-purpose flour (plain flour) instead of self-raising flour?',
+    answer:
+      'Yes. You can use all-purpose flour, also called plain flour, but you will need to add an appropriate amount of baking powder to provide the raising needed for the cake. Use a tested flour-to-baking-powder ratio and avoid adding extra raising agent if the recipe already includes it. Mix gently after adding the flour to help keep the cake light.',
+  },
+  {
+    question: 'Why did my cake turn out dry or dense?',
+    answer:
+      'A lemon drizzle cake may turn out dry if it is overbaked, contains too much flour or has too little moisture. It can become dense if the butter and sugar are not creamed properly, the ingredients are too cold, or the batter is overmixed after adding flour. Measure ingredients accurately, use softened butter and room-temperature eggs, and check the cake for doneness without overbaking.',
+  },
+  {
+    question: 'Can I use oil instead of butter?',
+    answer:
+      'Oil can be used in some lemon cake recipes, but it changes the flavour, texture and mixing method. Butter provides a rich flavour and helps create the traditional cake structure when creamed with sugar. If you want to use oil, follow a properly tested oil-based lemon cake formula rather than replacing butter with the same quantity of oil without adjusting the other ingredients.',
+  },
+  {
+    question: 'How many lemons do I need for both the cake and the drizzle?',
+    answer:
+      'The number depends on the size and juiciness of the lemons and how strong you want the lemon flavour. For this recipe, begin with the lemons specified in the ingredient list. Use their zest in the cake and measure the freshly squeezed juice needed for the drizzle. If extra juice is required, use another lemon. Measure the juice rather than relying only on the number of lemons.',
+  },
+  {
+    question: 'Can I make a lemon drizzle cake without eggs?',
+    answer:
+      'Yes, an eggless lemon drizzle cake is possible, but eggs provide structure, moisture and richness in the traditional recipe. You should use a properly tested egg-free cake formula with suitable replacements, such as an appropriate combination of yogurt and other ingredients. Do not simply remove the eggs from this recipe without adjusting the remaining ingredients and liquid proportions.',
   },
   {
     question: 'How should I store lemon drizzle cake?',
     answer:
-      'Allow the cake to cool completely before storing it in an airtight container. A plain lemon drizzle loaf can generally be kept in a cool, suitable place for short-term storage, provided the room conditions are safe. Refrigerate it when the climate is hot or when it has a perishable cream-based topping. For longer storage, wrap individual slices securely and freeze them. Thaw safely before serving. Storage duration depends on ingredients, temperature and handling.',
+      'Allow the cake to cool completely before placing it in an airtight container. A plain lemon drizzle loaf can generally be stored for short-term use in a cool, suitable environment. In hot or humid conditions, refrigeration may be more appropriate. If the cake has a perishable cream-based topping, refrigerate it. For longer storage, wrap individual slices securely and freeze them. Thaw safely before serving. Storage duration depends on the ingredients, temperature and handling.',
   },
 ];
 

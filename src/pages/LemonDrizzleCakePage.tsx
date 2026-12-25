@@ -99,10 +99,14 @@ function EquipmentIcon({iconKey}: {iconKey: LemonEquipmentItem['iconKey']}) {
 export function LemonDrizzleCakePage() {
   const [servings, setServings] = useState<number>(LEMON_DRIZZLE_META.baseServings);
   const [checkedIds, setCheckedIds] = useState<Record<string, boolean>>({});
-  const [openFaqIdx, setOpenFaqIdx] = useState<number | null>(0);
+  const [openFaqs, setOpenFaqs] = useState<Record<number, boolean>>({0: true});
   const [copiedLink, setCopiedLink] = useState(false);
   const [copiedIngredients, setCopiedIngredients] = useState(false);
   const [shareNote, setShareNote] = useState<string | null>(null);
+
+  const toggleFaq = (idx: number) => {
+    setOpenFaqs((prev) => ({...prev, [idx]: !prev[idx]}));
+  };
 
   const scaleFactor = servings / LEMON_DRIZZLE_META.baseServings;
   const baseNutrition = useMemo(
@@ -396,14 +400,14 @@ export function LemonDrizzleCakePage() {
         </div>
 
         {/* PROMINENT HERO PHOTOGRAPH BELOW TITLE & INTRODUCTION */}
-        <figure className="px-4 sm:px-9 pb-6 sm:pb-9">
+        <figure className="px-3 sm:px-7 pb-5 sm:pb-8">
           <div className="overflow-hidden rounded-[22px] border border-white/25 bg-[#2D0438]/30 shadow-xl">
             <img
               src={LEMON_DRIZZLE_IMAGES.hero}
               alt={LEMON_DRIZZLE_IMAGES.heroAlt}
               fetchPriority="high"
               referrerPolicy="no-referrer"
-              className="w-full h-auto max-h-[520px] object-cover object-center block"
+              className="w-full h-auto max-h-[580px] object-cover object-center block"
             />
           </div>
         </figure>
@@ -493,13 +497,13 @@ export function LemonDrizzleCakePage() {
           </div>
 
           {/* INGREDIENTS PHOTOGRAPH */}
-          <figure className="mb-6 overflow-hidden rounded-2xl border border-[#76127F]/14 bg-[#FDF6FE] shadow-sm dark:border-[#5E286D] dark:bg-[#260E2E]">
+          <figure className="mb-7 overflow-hidden rounded-2xl border border-[#76127F]/14 bg-[#FDF6FE] shadow-md dark:border-[#5E286D] dark:bg-[#260E2E]">
             <img
               src={LEMON_DRIZZLE_IMAGES.ingredients}
               alt={LEMON_DRIZZLE_IMAGES.ingredientsAlt}
               loading="lazy"
               referrerPolicy="no-referrer"
-              className="w-full h-auto max-h-[440px] object-cover object-center block"
+              className="w-full h-auto block"
             />
             <figcaption className="px-4 py-2.5 text-xs text-[#795D7B] dark:text-[#D9BEDF] border-t border-[#76127F]/10 dark:border-[#5E286D]">
               Measured Easy Lemon Drizzle Cake ingredients ready before mixing: self-raising flour,
@@ -711,15 +715,15 @@ export function LemonDrizzleCakePage() {
                   </div>
                 </div>
 
-                <figure className="sm:ml-[54px] mb-4 max-w-2xl overflow-hidden rounded-2xl border border-[#76127F]/14 bg-white shadow-sm dark:border-[#5E286D] dark:bg-[#1E0A26]">
+                <figure className="sm:ml-[54px] mb-5 w-full sm:w-auto max-w-[800px] overflow-hidden rounded-2xl border border-[#76127F]/16 bg-white shadow-md dark:border-[#5E286D] dark:bg-[#1E0A26]">
                   <img
                     src={step.image}
                     alt={step.imageAlt}
                     loading="lazy"
                     referrerPolicy="no-referrer"
-                    className="w-full h-auto object-cover object-center block"
+                    className="w-full h-auto block"
                   />
-                  <figcaption className="px-4 py-2 text-xs text-[#795D7B] dark:text-[#D9BEDF] border-t border-[#76127F]/10 dark:border-[#5E286D]">
+                  <figcaption className="px-4 py-2.5 text-xs text-[#795D7B] dark:text-[#D9BEDF] border-t border-[#76127F]/10 dark:border-[#5E286D]">
                     {step.imageCaption}
                   </figcaption>
                 </figure>
@@ -729,16 +733,16 @@ export function LemonDrizzleCakePage() {
                 </p>
 
                 {step.secondaryImage && (
-                  <figure className="sm:ml-[54px] mt-4 max-w-2xl overflow-hidden rounded-2xl border border-[#76127F]/14 bg-white shadow-sm dark:border-[#5E286D] dark:bg-[#1E0A26]">
+                  <figure className="sm:ml-[54px] mt-5 w-full sm:w-auto max-w-[800px] overflow-hidden rounded-2xl border border-[#76127F]/16 bg-white shadow-md dark:border-[#5E286D] dark:bg-[#1E0A26]">
                     <img
                       src={step.secondaryImage}
                       alt={step.secondaryImageAlt || step.imageAlt}
                       loading="lazy"
                       referrerPolicy="no-referrer"
-                      className="w-full h-auto object-cover object-center block"
+                      className="w-full h-auto block"
                     />
                     {step.secondaryImageCaption && (
-                      <figcaption className="px-4 py-2 text-xs text-[#795D7B] dark:text-[#D9BEDF] border-t border-[#76127F]/10 dark:border-[#5E286D]">
+                      <figcaption className="px-4 py-2.5 text-xs text-[#795D7B] dark:text-[#D9BEDF] border-t border-[#76127F]/10 dark:border-[#5E286D]">
                         {step.secondaryImageCaption}
                       </figcaption>
                     )}
@@ -904,7 +908,7 @@ export function LemonDrizzleCakePage() {
           <LemonDrizzleNutritionCalculator servings={servings} onServingsChange={setServings} />
         </section>
 
-        {/* EXACTLY FIVE FAQs */}
+        {/* EXACTLY TEN RECIPE-SPECIFIC FAQs */}
         <section
           id="faqs"
           className="scroll-mt-24 rounded-[28px] border border-[#76127F]/14 bg-white/95 p-5 sm:p-8 shadow-cc-card dark:border-[#5E286D] dark:bg-[#31123B]"
@@ -915,7 +919,7 @@ export function LemonDrizzleCakePage() {
 
           <div className="space-y-3">
             {LEMON_DRIZZLE_FAQS.map((faq, idx) => {
-              const isOpen = openFaqIdx === idx;
+              const isOpen = Boolean(openFaqs[idx]);
               return (
                 <div
                   key={faq.question}
@@ -923,7 +927,7 @@ export function LemonDrizzleCakePage() {
                 >
                   <button
                     type="button"
-                    onClick={() => setOpenFaqIdx(isOpen ? null : idx)}
+                    onClick={() => toggleFaq(idx)}
                     aria-expanded={isOpen}
                     className="w-full flex items-center justify-between gap-4 px-5 py-4 text-left font-display text-base font-bold text-[#241426] dark:text-[#FDF4FA] cursor-pointer"
                   >
