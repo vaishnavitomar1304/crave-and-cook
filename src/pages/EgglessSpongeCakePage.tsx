@@ -2,7 +2,6 @@ import {
   AlertCircle,
   ArrowRight,
   BookOpen,
-  Cake,
   Calculator,
   Calendar,
   Check,
@@ -43,6 +42,7 @@ import {
   calculateEgglessSpongeNutrition,
   EGGLESS_SPONGE_EQUIPMENT,
   EGGLESS_SPONGE_FAQS,
+  EGGLESS_SPONGE_IMAGES,
   EGGLESS_SPONGE_INGREDIENTS,
   EGGLESS_SPONGE_META,
   EGGLESS_SPONGE_OPTIONAL_FINISHES,
@@ -163,6 +163,10 @@ export function EgglessSpongeCakePage() {
         name: EGGLESS_SPONGE_META.title,
         headline: EGGLESS_SPONGE_META.seoTitle,
         description: EGGLESS_SPONGE_META.metaDescription,
+        image: [
+          toCanonicalUrl(EGGLESS_SPONGE_IMAGES.hero),
+          toCanonicalUrl(EGGLESS_SPONGE_IMAGES.ingredients),
+        ],
         author: {
           '@type': 'Person',
           name: EGGLESS_SPONGE_META.authorName,
@@ -184,6 +188,7 @@ export function EgglessSpongeCakePage() {
           '@type': 'HowToStep',
           name: step.title,
           text: step.instruction,
+          ...(step.image ? {image: toCanonicalUrl(step.image)} : {}),
           url: `${canonicalUrl}#step-${step.stepNumber}`,
         })),
         nutrition: {
@@ -311,94 +316,92 @@ export function EgglessSpongeCakePage() {
 
       {/* HERO BANNER */}
       <header className="bg-cc-hero shadow-cc-nav rounded-[30px] border border-white/15 overflow-hidden text-white mb-5">
-        <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
-          <div className="lg:col-span-8 p-6 sm:p-9 flex flex-col justify-center">
-            <div className="flex flex-wrap items-center gap-2 mb-3">
-              {EGGLESS_SPONGE_META.tags.map((tag) => (
-                <span
-                  key={tag}
-                  className="inline-flex items-center rounded-full bg-white/16 border border-white/25 px-3 py-1 text-[11px] font-bold tracking-wide text-white"
-                >
-                  {tag}
-                </span>
-              ))}
+        <div className="p-6 sm:p-9 pb-5 sm:pb-7">
+          <div className="flex flex-wrap items-center gap-2 mb-3">
+            {EGGLESS_SPONGE_META.tags.map((tag) => (
+              <span
+                key={tag}
+                className="inline-flex items-center rounded-full bg-white/16 border border-white/25 px-3 py-1 text-[11px] font-bold tracking-wide text-white"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
+
+          <h1 className="font-display text-3xl sm:text-5xl font-extrabold leading-tight text-white mb-3">
+            {EGGLESS_SPONGE_META.title}
+          </h1>
+
+          <p className="text-sm sm:text-base text-[#F9DDF2]/95 leading-relaxed mb-5 max-w-3xl">
+            {EGGLESS_SPONGE_META.shortSummary}
+          </p>
+
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mb-5 max-w-2xl">
+            <div className="rounded-2xl bg-white/12 border border-white/20 px-3 py-2">
+              <p className="text-[10px] uppercase tracking-wider text-[#F9DDF2] font-bold flex items-center gap-1">
+                <Clock className="h-3 w-3" aria-hidden="true" /> Prep
+              </p>
+              <p className="font-mono-tabular text-base font-extrabold text-white">
+                {EGGLESS_SPONGE_META.prepMinutes} min
+              </p>
             </div>
-
-            <h1 className="font-display text-3xl sm:text-5xl font-extrabold leading-tight text-white mb-3">
-              {EGGLESS_SPONGE_META.title}
-            </h1>
-
-            <p className="text-sm sm:text-base text-[#F9DDF2]/95 leading-relaxed mb-5 max-w-2xl">
-              {EGGLESS_SPONGE_META.shortSummary}
-            </p>
-
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mb-5">
-              <div className="rounded-2xl bg-white/12 border border-white/20 px-3 py-2">
-                <p className="text-[10px] uppercase tracking-wider text-[#F9DDF2] font-bold flex items-center gap-1">
-                  <Clock className="h-3 w-3" aria-hidden="true" /> Prep
-                </p>
-                <p className="font-mono-tabular text-base font-extrabold text-white">
-                  {EGGLESS_SPONGE_META.prepMinutes} min
-                </p>
-              </div>
-              <div className="rounded-2xl bg-white/12 border border-white/20 px-3 py-2">
-                <p className="text-[10px] uppercase tracking-wider text-[#F9DDF2] font-bold flex items-center gap-1">
-                  <Flame className="h-3 w-3" aria-hidden="true" /> Bake
-                </p>
-                <p className="font-mono-tabular text-base font-extrabold text-white">
-                  {EGGLESS_SPONGE_META.cookMinutes} min
-                </p>
-              </div>
-              <div className="rounded-2xl bg-white/12 border border-white/20 px-3 py-2">
-                <p className="text-[10px] uppercase tracking-wider text-[#F9DDF2] font-bold flex items-center gap-1">
-                  <Timer className="h-3 w-3" aria-hidden="true" /> Total
-                </p>
-                <p className="font-mono-tabular text-base font-extrabold text-white">
-                  {EGGLESS_SPONGE_META.totalMinutes} min
-                </p>
-              </div>
-              <div className="rounded-2xl bg-white/12 border border-white/20 px-3 py-2">
-                <p className="text-[10px] uppercase tracking-wider text-[#F9DDF2] font-bold flex items-center gap-1">
-                  <Users className="h-3 w-3" aria-hidden="true" /> Serves
-                </p>
-                <p className="font-mono-tabular text-base font-extrabold text-white">
-                  {servings} ({EGGLESS_SPONGE_META.minServings}–{EGGLESS_SPONGE_META.maxServings})
-                </p>
-              </div>
+            <div className="rounded-2xl bg-white/12 border border-white/20 px-3 py-2">
+              <p className="text-[10px] uppercase tracking-wider text-[#F9DDF2] font-bold flex items-center gap-1">
+                <Flame className="h-3 w-3" aria-hidden="true" /> Bake
+              </p>
+              <p className="font-mono-tabular text-base font-extrabold text-white">
+                {EGGLESS_SPONGE_META.cookMinutes} min
+              </p>
             </div>
-
-            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-[#F9DDF2]/95">
-              <span>
-                By <strong className="text-white">{EGGLESS_SPONGE_META.authorName}</strong>
-              </span>
-              <span className="inline-flex items-center gap-1">
-                <Calendar className="h-3.5 w-3.5" aria-hidden="true" />
-                Updated {EGGLESS_SPONGE_META.lastUpdated}
-              </span>
-              <span className="inline-flex items-center gap-1">
-                <Thermometer className="h-3.5 w-3.5" aria-hidden="true" />
-                {EGGLESS_SPONGE_META.ovenTempCelsius}°C ({EGGLESS_SPONGE_META.ovenTempFanCelsius}
-                °C fan) / {EGGLESS_SPONGE_META.ovenTempFahrenheit}°F
-              </span>
-              <span>
-                {EGGLESS_SPONGE_META.difficulty} · {EGGLESS_SPONGE_META.dietaryLabel}
-              </span>
+            <div className="rounded-2xl bg-white/12 border border-white/20 px-3 py-2">
+              <p className="text-[10px] uppercase tracking-wider text-[#F9DDF2] font-bold flex items-center gap-1">
+                <Timer className="h-3 w-3" aria-hidden="true" /> Total
+              </p>
+              <p className="font-mono-tabular text-base font-extrabold text-white">
+                {EGGLESS_SPONGE_META.totalMinutes} min
+              </p>
+            </div>
+            <div className="rounded-2xl bg-white/12 border border-white/20 px-3 py-2">
+              <p className="text-[10px] uppercase tracking-wider text-[#F9DDF2] font-bold flex items-center gap-1">
+                <Users className="h-3 w-3" aria-hidden="true" /> Serves
+              </p>
+              <p className="font-mono-tabular text-base font-extrabold text-white">
+                {servings} ({EGGLESS_SPONGE_META.minServings}–{EGGLESS_SPONGE_META.maxServings})
+              </p>
             </div>
           </div>
 
-          <div className="lg:col-span-4 relative flex flex-col items-center justify-center p-8 bg-gradient-to-br from-[#EC278F]/30 via-[#76127F]/40 to-[#2D0438]/70 border-t lg:border-t-0 lg:border-l border-white/15 text-center">
-            <span className="inline-flex h-20 w-20 items-center justify-center rounded-3xl bg-white/15 border border-white/25 text-white shadow-lg mb-4">
-              <Cake className="h-10 w-10" aria-hidden="true" />
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-[#F9DDF2]/95">
+            <span>
+              By <strong className="text-white">{EGGLESS_SPONGE_META.authorName}</strong>
             </span>
-            <p className="font-display text-lg font-extrabold text-white mb-1">
-              8-Inch Airy Eggless Sponge
-            </p>
-            <p className="text-xs text-[#F9DDF2]/90 max-w-[220px] leading-relaxed">
-              190 g flour · 120 g yogurt · 120 ml milk · 80 ml oil · 1 tbsp vinegar · ~262
-              kcal/slice
-            </p>
+            <span className="inline-flex items-center gap-1">
+              <Calendar className="h-3.5 w-3.5" aria-hidden="true" />
+              Updated {EGGLESS_SPONGE_META.lastUpdated}
+            </span>
+            <span className="inline-flex items-center gap-1">
+              <Thermometer className="h-3.5 w-3.5" aria-hidden="true" />
+              {EGGLESS_SPONGE_META.ovenTempCelsius}°C ({EGGLESS_SPONGE_META.ovenTempFanCelsius}
+              °C fan) / {EGGLESS_SPONGE_META.ovenTempFahrenheit}°F
+            </span>
+            <span>
+              {EGGLESS_SPONGE_META.difficulty} · {EGGLESS_SPONGE_META.dietaryLabel}
+            </span>
           </div>
         </div>
+
+        {/* PROMINENT HERO PHOTOGRAPH BELOW TITLE & INTRODUCTION */}
+        <figure className="px-4 sm:px-9 pb-6 sm:pb-9">
+          <div className="overflow-hidden rounded-[22px] border border-white/25 bg-[#2D0438]/30 shadow-xl">
+            <img
+              src={EGGLESS_SPONGE_IMAGES.hero}
+              alt={EGGLESS_SPONGE_IMAGES.heroAlt}
+              fetchPriority="high"
+              referrerPolicy="no-referrer"
+              className="w-full h-auto max-h-[540px] object-cover object-center block"
+            />
+          </div>
+        </figure>
       </header>
 
       {/* COMPACT QUICK JUMP BAR (EXACTLY 5 OPTIONS) */}
@@ -484,6 +487,22 @@ export function EgglessSpongeCakePage() {
               {copiedIngredients ? 'Ingredients Copied' : 'Copy Ingredients'}
             </button>
           </div>
+
+          {/* INGREDIENTS PHOTOGRAPH */}
+          <figure className="mb-6 overflow-hidden rounded-2xl border border-[#76127F]/14 bg-[#FDF6FE] shadow-sm dark:border-[#5E286D] dark:bg-[#260E2E]">
+            <img
+              src={EGGLESS_SPONGE_IMAGES.ingredients}
+              alt={EGGLESS_SPONGE_IMAGES.ingredientsAlt}
+              loading="lazy"
+              referrerPolicy="no-referrer"
+              className="w-full h-auto max-h-[440px] object-cover object-center block"
+            />
+            <figcaption className="px-4 py-2.5 text-xs text-[#795D7B] dark:text-[#D9BEDF] border-t border-[#76127F]/10 dark:border-[#5E286D]">
+              All measured Eggless Sponge Cake ingredients ready before mixing: flour, sugar, plain
+              yogurt, milk, vegetable oil, baking powder, baking soda, salt, pure vanilla extract
+              and white vinegar.
+            </figcaption>
+          </figure>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {ingredientGroupKeys.map((groupKey) => {
@@ -592,21 +611,21 @@ export function EgglessSpongeCakePage() {
             </p>
           </div>
 
-          <ol className="space-y-5">
+          <ol className="space-y-6">
             {EGGLESS_SPONGE_STEPS.map((step) => (
               <li
                 key={step.stepNumber}
                 id={`step-${step.stepNumber}`}
-                className="rounded-2xl border border-[#76127F]/12 bg-[#FDF6FE] p-5 dark:border-[#5E286D] dark:bg-[#260E2E]"
+                className="rounded-2xl border border-[#76127F]/12 bg-[#FDF6FE] p-5 sm:p-6 dark:border-[#5E286D] dark:bg-[#260E2E]"
               >
-                <div className="flex items-start gap-3.5 mb-3">
+                <div className="flex items-start gap-3.5 mb-4">
                   <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-cc-cta font-mono-tabular text-base font-extrabold text-white shadow-sm">
                     {step.stepNumber}
                   </span>
                   <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-2 mb-1">
                       <span className="text-[11px] font-bold uppercase tracking-wider text-[#EC278F] dark:text-[#F9A8D4]">
-                        {step.stageLabel}
+                        Step {step.stepNumber} of {EGGLESS_SPONGE_STEPS.length}
                       </span>
                       {step.durationHint && (
                         <span className="inline-flex items-center gap-1 rounded-full bg-white px-2.5 py-0.5 text-[11px] font-mono-tabular font-semibold text-[#76127F] border border-[#76127F]/15 dark:bg-[#31123B] dark:border-[#5E286D] dark:text-[#F9A8D4]">
@@ -620,6 +639,23 @@ export function EgglessSpongeCakePage() {
                     </h3>
                   </div>
                 </div>
+
+                {step.image && (
+                  <figure className="sm:ml-[54px] mb-4 max-w-2xl overflow-hidden rounded-2xl border border-[#76127F]/14 bg-white shadow-sm dark:border-[#5E286D] dark:bg-[#1E0A26]">
+                    <img
+                      src={step.image}
+                      alt={step.imageAlt ?? step.title}
+                      loading="lazy"
+                      referrerPolicy="no-referrer"
+                      className="w-full h-auto object-cover object-center block"
+                    />
+                    {step.imageCaption && (
+                      <figcaption className="px-4 py-2 text-xs text-[#795D7B] dark:text-[#D9BEDF] border-t border-[#76127F]/10 dark:border-[#5E286D]">
+                        {step.imageCaption}
+                      </figcaption>
+                    )}
+                  </figure>
+                )}
 
                 <p className="sm:pl-[54px] text-sm sm:text-[15px] text-[#241426]/90 dark:text-[#FDF4FA]/90 leading-relaxed">
                   {step.instruction}

@@ -2,6 +2,31 @@ export const EGGLESS_SPONGE_SLUG = 'eggless-sponge-cake-recipe';
 export const EGGLESS_SPONGE_PATH =
   '/recipes/category/cakes-baking/vanilla-and-sponge-cakes/eggless-sponge-cake-recipe';
 
+export const EGGLESS_SPONGE_IMAGES = {
+  hero: '/src/assets/images/eggless-sponge-cake-hero.webp',
+  heroAlt:
+    'Homemade eggless vanilla sponge cake with a soft fluffy crumb and freshly cut slices.',
+  ingredients: '/src/assets/images/eggless-sponge-cake-ingredients.webp',
+  ingredientsAlt:
+    'Measured eggless sponge cake ingredients in glass bowls and a milk pitcher: all-purpose flour, granulated sugar, plain yogurt, whole milk, neutral vegetable oil, baking powder, baking soda, fine salt, pure vanilla extract and white vinegar.',
+  step01: '/src/assets/images/eggless-sponge-cake-step-01.webp',
+  step02: '/src/assets/images/eggless-sponge-cake-step-02.webp',
+  step03: '/src/assets/images/eggless-sponge-cake-step-03.webp',
+  step04: '/src/assets/images/eggless-sponge-cake-step-04.webp',
+  step05: '/src/assets/images/eggless-sponge-cake-step-05.webp',
+  step06: '/src/assets/images/eggless-sponge-cake-step-06.webp',
+  step07: '/src/assets/images/eggless-sponge-cake-step-07.webp',
+  step08: '/src/assets/images/eggless-sponge-cake-step-08.webp',
+  step09: '/src/assets/images/eggless-sponge-cake-step-09.webp',
+  step10: '/src/assets/images/eggless-sponge-cake-step-10.webp',
+  step11: '/src/assets/images/eggless-sponge-cake-step-11.webp',
+  step12: '/src/assets/images/eggless-sponge-cake-step-12.webp',
+  step13: '/src/assets/images/eggless-sponge-cake-step-13.webp',
+  step14: '/src/assets/images/eggless-sponge-cake-step-14.webp',
+  step15: '/src/assets/images/eggless-sponge-cake-step-15.webp',
+  step16: '/src/assets/images/eggless-sponge-cake-step-16.webp',
+} as const;
+
 export const EGGLESS_SPONGE_META = {
   title: 'Eggless Sponge Cake Recipe – Soft, Fluffy & Light Homemade Cake',
   seoTitle: 'Eggless Sponge Cake Recipe – Soft, Fluffy & Light Homemade Cake',
@@ -458,129 +483,211 @@ export interface RecipeStep {
 export const EGGLESS_SPONGE_STEPS: RecipeStep[] = [
   {
     stepNumber: 1,
-    stageLabel: 'Prepare the Cake Pan',
-    title: 'Preheat the Oven and Grease & Parchment-Line an 8-Inch Round Cake Pan',
+    stageLabel: 'Prepare the Oven and Cake Pan',
+    title: 'Step 1 — Prepare the Oven and Cake Pan',
     instruction:
-      'Set your oven rack in the centre position and preheat to 175°C conventional (160°C fan / 350°F) for at least 12–15 minutes. Lightly brush an 8-inch (20 cm) round metal cake pan with neutral vegetable oil, press a fitted circle of baking parchment onto the bottom, and lightly dust the sides with flour, tapping out any excess.',
+      'Set your oven rack in the centre position and preheat to 175°C conventional (160°C fan / 350°F; up to 180°C if your oven runs cool) for at least 12–15 minutes. Lightly brush an 8-inch (20 cm) round metal cake pan with neutral vegetable oil, press a fitted circle of baking parchment onto the bottom, and lightly dust the sides with flour, tapping out any excess.',
     durationHint: '3 min',
     tip: 'Proper preheating is essential for eggless sponge cakes—steady heat triggers instant lift from baking powder and baking soda the moment the pan enters the oven.',
+    image: EGGLESS_SPONGE_IMAGES.step01,
+    imageAlt:
+      'Preheated oven next to a greased and parchment-lined 8-inch round metal cake pan ready for eggless sponge cake batter.',
+    imageCaption: 'Preheat the oven fully and grease and parchment-line an 8-inch round cake pan.',
   },
   {
     stepNumber: 2,
     stageLabel: 'Sift the Dry Ingredients',
-    title: 'Measure All Ingredients and Sift Flour, Baking Powder, Baking Soda & Salt',
+    title: 'Step 2 — Sift the Dry Ingredients',
     instruction:
       'Bring plain unsweetened yogurt (120 g) and whole milk (120 ml) to room temperature, and measure granulated sugar (150 g), neutral vegetable oil (80 ml), pure vanilla extract (2 tsp), and white vinegar (1 tbsp). Place a fine-mesh sieve over a medium mixing bowl and sift together all-purpose flour (190 g), baking powder (1 tsp), baking soda (½ tsp), and fine sea salt (¼ tsp), then whisk briefly to aerate evenly.',
     durationHint: '4 min',
     tip: 'Always sift flour together with both raising agents so tiny clumps of baking soda break up completely and lift the entire sponge evenly.',
+    image: EGGLESS_SPONGE_IMAGES.step02,
+    imageAlt:
+      'All-purpose flour, baking powder, baking soda and salt being sifted through a fine-mesh sieve into a clear glass mixing bowl.',
+    imageCaption: 'Sift flour, baking powder, baking soda and fine salt into a clean bowl for an airy crumb.',
   },
   {
     stepNumber: 3,
-    stageLabel: 'Mix Yogurt and Sugar',
-    title: 'Whisk Plain Yogurt and Granulated Sugar Until Smooth',
+    stageLabel: 'Combine Yogurt and Sugar',
+    title: 'Step 3 — Combine Yogurt and Sugar',
     instruction:
       'Add room-temperature plain unsweetened yogurt (120 g) and granulated sugar (150 g) to a large mixing bowl. Whisk briskly by hand for about 60 seconds until the sugar starts dissolving and the mixture looks smooth, creamy, and glossy.',
     durationHint: '2 min',
     tip: 'Plain unsweetened yogurt supplies moisture, mild acidity, and gentle protein structure that stand in for eggs without weighing down the sponge.',
+    image: EGGLESS_SPONGE_IMAGES.step03,
+    imageAlt:
+      'Plain yogurt and granulated sugar being whisked together in a glass mixing bowl until smooth and creamy.',
+    imageCaption: 'Whisk room-temperature plain yogurt and sugar together until smooth and glossy.',
   },
   {
     stepNumber: 4,
-    stageLabel: 'Add Oil, Vanilla & Vinegar',
-    title: 'Pour in Neutral Vegetable Oil, Pure Vanilla Extract and White Vinegar',
+    stageLabel: 'Add Oil, Vanilla and Vinegar',
+    title: 'Step 4 — Add Oil, Vanilla and Vinegar',
     instruction:
       'Measure and pour neutral vegetable oil (80 ml), pure vanilla extract (2 tsp), and white vinegar (1 tbsp) directly into the smooth yogurt-sugar mixture.',
     durationHint: '1 min',
     tip: 'White vinegar paired with plain yogurt gives the ½ teaspoon of baking soda balanced acidity for an airy sponge rise with zero vinegar flavour after baking.',
+    image: EGGLESS_SPONGE_IMAGES.step04,
+    imageAlt:
+      'Neutral vegetable oil being poured into the yogurt-sugar mixture alongside pure vanilla extract and white vinegar in a glass bowl.',
+    imageCaption: 'Pour neutral vegetable oil, pure vanilla extract and white vinegar into the yogurt-sugar base.',
   },
   {
     stepNumber: 5,
-    stageLabel: 'Combine the Wet Ingredients',
-    title: 'Whisk the Wet Ingredients Together Until Smooth and Emulsified',
+    stageLabel: 'Whisk the Wet Ingredients',
+    title: 'Step 5 — Whisk the Wet Ingredients',
     instruction:
-      'Whisk the yogurt, sugar, vegetable oil, vanilla extract, and white vinegar together thoroughly for 30–45 seconds until no floating oil streaks remain and the wet base is completely smooth, pale, and evenly combined.',
+      'Whisk the yogurt, sugar, vegetable oil, vanilla extract, and white vinegar together thoroughly for 30–45 seconds until no floating oil streaks remain and the wet base is completely smooth, pale, and evenly emulsified.',
     durationHint: '1 min',
     tip: 'Fully emulsifying the oil before adding flour keeps the crumb fine and uniform rather than oily at the base.',
+    image: EGGLESS_SPONGE_IMAGES.step05,
+    imageAlt:
+      'Wire whisk combining yogurt, sugar, vegetable oil, vanilla extract and vinegar into a smooth pale-cream wet mixture in a glass bowl.',
+    imageCaption: 'Whisk until completely emulsified with zero oil streaks remaining.',
   },
   {
     stepNumber: 6,
     stageLabel: 'Add the Dry Ingredients',
-    title: 'Fold in the Sifted Dry Ingredients Gradually',
+    title: 'Step 6 — Add the Dry Ingredients',
     instruction:
-      'Add the sifted flour, baking powder, baking soda, and salt to the wet mixture in two gradual additions, folding gently with a silicone spatula in light cut-and-fold motions so the dry mix begins hydrating cleanly without overworking.',
+      'Add the sifted flour, baking powder, baking soda, and salt gradually into the emulsified wet mixture in two additions, gently beginning to fold with light strokes so the dry ingredients hydrate evenly without clumping.',
     durationHint: '2 min',
-    tip: 'Adding dry ingredients gradually prevents flour lumps and lets you fold with far fewer strokes.',
+    tip: 'Adding dry ingredients gradually prevents flour lumps and lets you mix the batter with far fewer strokes.',
+    image: EGGLESS_SPONGE_IMAGES.step06,
+    imageAlt:
+      'Sifted dry flour mixture being poured gradually into the smooth wet cake base in a clear glass bowl.',
+    imageCaption: 'Add the sifted dry ingredients gradually over the emulsified wet mixture.',
   },
   {
     stepNumber: 7,
-    stageLabel: 'Add Milk & Mix the Batter',
-    title: 'Pour in Room-Temperature Milk and Gently Mix Until Smooth',
+    stageLabel: 'Add Milk and Mix the Batter',
+    title: 'Step 7 — Add Milk and Mix the Batter',
     instruction:
-      'Pour in the room-temperature whole milk (120 ml) gradually while folding gently with your spatula or a light whisk just until the last streak of dry flour disappears and the batter looks silky and lump-free.',
+      'Pour in the room-temperature whole milk (120 ml) gradually while whisking or folding gently just until the last streak of dry flour disappears and the batter looks silky and lump-free.',
     durationHint: '2 min',
     tip: 'Stop mixing the moment no dry streaks remain—overmixing develops gluten and makes an eggless sponge dense or gummy.',
+    image: EGGLESS_SPONGE_IMAGES.step07,
+    imageAlt:
+      'Whole milk being poured from a glass pitcher into the cake batter while gently whisking until smooth.',
+    imageCaption: 'Stream in room-temperature milk and mix gently just until no dry flour streaks remain.',
   },
   {
     stepNumber: 8,
-    stageLabel: 'Check Batter Consistency',
-    title: 'Verify a Smooth, Pourable Ribbon Batter Consistency',
+    stageLabel: 'Check the Batter Consistency',
+    title: 'Step 8 — Check the Batter Consistency',
     instruction:
-      'Lift the spatula above the bowl to check the batter texture: it should look lightly aerated with tiny micro-bubbles and fall back into the bowl in a smooth, steady ribbon that melts into the surface within 2–3 seconds. Add 1 tablespoon extra room-temperature milk only if your flour brand absorbs extra liquid and the batter seems overly thick.',
+      'Lift your silicone spatula above the bowl to check the batter texture: it should look lightly aerated and fall back into the bowl in a smooth, steady ribbon that melts into the surface within 2–3 seconds. Add 1 tablespoon extra room-temperature milk only if your flour brand absorbs extra liquid and the batter seems overly thick.',
     durationHint: '1 min',
     tip: 'Do not keep stirring once smooth—the baking soda and vinegar are already building the fine lift your sponge needs.',
+    image: EGGLESS_SPONGE_IMAGES.step08,
+    imageAlt:
+      'Silicone spatula lifted above a glass bowl showing smooth, pourable vanilla sponge cake batter falling in a steady ribbon.',
+    imageCaption: 'Verify a smooth, silky, pourable ribbon consistency off the spatula.',
   },
   {
     stepNumber: 9,
-    stageLabel: 'Pour Batter into Pan',
-    title: 'Pour the Smooth Batter into the Prepared 8-Inch Cake Pan',
+    stageLabel: 'Pour Batter into the Cake Pan',
+    title: 'Step 9 — Pour Batter into the Cake Pan',
     instruction:
-      'Immediately pour the freshly combined eggless sponge batter into your greased and parchment-lined 8-inch round cake pan, using the silicone spatula to scrape every last bit cleanly from the bowl.',
+      'Immediately pour the freshly combined eggless sponge batter into your greased and parchment-lined 8-inch round cake pan, scraping every last bit cleanly from the bowl with a spatula.',
     durationHint: '1 min',
     tip: 'Transfer batter into the pan and oven promptly so you capture maximum oven spring from the active raising agents.',
+    image: EGGLESS_SPONGE_IMAGES.step09,
+    imageAlt:
+      'Smooth pale-vanilla eggless sponge cake batter being poured steadily into a lined 8-inch round metal cake pan.',
+    imageCaption: 'Pour the freshly mixed batter immediately into the prepared 8-inch round cake pan.',
   },
   {
     stepNumber: 10,
     stageLabel: 'Level the Batter',
-    title: 'Gently Level the Surface with a Spatula and Tap Once',
+    title: 'Step 10 — Level the Batter',
     instruction:
-      'Glide your spatula lightly across the top of the batter to level it evenly from centre to rim, then tap the pan gently once or twice against the countertop to release large trapped air pockets without deflating the delicate aeration.',
+      'Glide your spatula lightly across the surface of the batter to level it evenly from centre to rim, then tap the pan gently once or twice against the countertop to release large trapped air pockets without deflating the delicate aeration.',
     durationHint: '1 min',
-    tip: 'Levelling the batter slightly thinner in the centre helps the sponge bake with a gentle, even top instead of a sharp peak.',
+    tip: 'Levelling the batter smoothly across the pan helps the sponge bake with an even, gently domed top instead of a sharp peak.',
+    image: EGGLESS_SPONGE_IMAGES.step10,
+    imageAlt:
+      'Silicone spatula gently smoothing and levelling the surface of eggless vanilla cake batter inside an 8-inch round cake pan.',
+    imageCaption: 'Smooth the top evenly with a spatula and tap the pan gently once to release large air bubbles.',
   },
   {
     stepNumber: 11,
-    stageLabel: 'Bake Evenly',
-    title: 'Bake at 175°C (350°F) for 28–32 Minutes Until Lightly Golden and Springy',
+    stageLabel: 'Bake the Cake',
+    title: 'Step 11 — Bake the Cake',
     instruction:
-      'Place the pan on the centre oven rack and bake for 28–32 minutes without opening the oven door during the first 24 minutes. A properly baked eggless sponge rises evenly, turns a soft light-golden colour across the top, pulls ever so slightly from the pan edges, and springs back gently when touched lightly in the centre.',
+      'Place the pan on the centre oven rack and bake at 175°C (160°C fan / 350°F) for 28–32 minutes without opening the oven door during the first 24 minutes. A properly baked eggless sponge rises evenly, turns a soft light-golden colour across the top, pulls ever so slightly from the pan edges, and springs back gently when touched lightly in the centre.',
     durationHint: '28–32 min',
     tip: 'Dark nonstick pans or fan ovens may bake 2–3 minutes faster—begin checking doneness at minute 28.',
+    image: EGGLESS_SPONGE_IMAGES.step11,
+    imageAlt:
+      'Round cake pan containing rising golden eggless sponge cake baking on the centre wire rack inside a lit preheated oven.',
+    imageCaption: 'Bake on the centre rack for 28–32 minutes until evenly risen and softly golden.',
   },
   {
     stepNumber: 12,
-    stageLabel: 'Check Doneness',
-    title: 'Test the Centre with a Clean Wooden Toothpick or Cake Tester',
+    stageLabel: 'Check the Doneness',
+    title: 'Step 12 — Check the Doneness',
     instruction:
       'At minute 28–30, insert a clean wooden toothpick or cake tester straight into the thickest centre of the sponge. It should emerge completely clean or with just one or two tiny moist crumbs—never wet batter. If wet batter clings to it, bake 2–3 minutes longer and retest.',
     durationHint: '1 min',
     tip: 'Pull the cake promptly on a clean toothpick test—extra oven minutes quickly dry out a light 190 g sponge.',
+    image: EGGLESS_SPONGE_IMAGES.step12,
+    imageAlt:
+      'Wooden toothpick being inserted into the centre of a freshly baked golden eggless sponge cake inside its round pan to test doneness.',
+    imageCaption: 'Test the centre with a clean wooden toothpick—it should come out clean or with 1–2 moist crumbs.',
   },
   {
     stepNumber: 13,
-    stageLabel: 'Cool & Release from Pan',
-    title: 'Rest 10 Minutes in Pan, Then Release Upright onto a Wire Rack to Cool',
+    stageLabel: 'Cool the Cake',
+    title: 'Step 13 — Cool the Cake',
     instruction:
-      'Set the pan on a wire cooling rack for 10 minutes so the tender eggless sponge firms up. Run a thin knife gently around the rim, invert onto the wire rack, peel off the bottom parchment circle, flip right-side up, and cool completely to room temperature (about 35 minutes).',
-    durationHint: '45 min cool',
-    tip: 'Cooling completely upright on a wire rack prevents trapped steam from making the bottom soggy and keeps slices neat.',
+      'Remove the baked sponge cake from the oven and set the pan directly onto a wire cooling rack for 10 minutes. This brief rest in the pan lets the delicate eggless crumb set cleanly so it will not tear or crack during release.',
+    durationHint: '10 min',
+    tip: 'Always rest an eggless sponge in its pan for 10 minutes before turning out—unmoulding piping hot makes a tender crumb fragile.',
+    image: EGGLESS_SPONGE_IMAGES.step13,
+    imageAlt:
+      'Freshly baked golden round eggless sponge cake cooling inside its 8-inch cake pan on a black wire cooling rack.',
+    imageCaption: 'Rest the baked sponge in its pan on a wire rack for 10 minutes so the crumb firms up cleanly.',
   },
   {
     stepNumber: 14,
-    stageLabel: 'Slice & Serve',
-    title: 'Slice Gently to Reveal the Fluffy Vanilla Crumb and Serve Plain or Frosted',
+    stageLabel: 'Release from the Pan',
+    title: 'Step 14 — Release from the Pan',
     instruction:
-      'Transfer the completely cooled eggless vanilla sponge cake to a serving plate or wooden board. Using a serrated bread knife with light sawing strokes, slice into 8 tender wedges showcasing the pale, airy, evenly baked sponge crumb. Serve plain alongside tea or coffee, or finish with any of the three optional egg-free frostings below.',
-    durationHint: '3 min',
-    tip: 'Wait until the cake is 100% cool before slicing or adding whipped cream, buttercream, or glaze.',
+      'Run a thin butter knife or offset spatula gently around the inner rim of the pan, invert the sponge onto the wire rack, peel off the bottom parchment paper circle, flip the cake right-side up, and let it cool completely to room temperature (about 35 minutes).',
+    durationHint: '35 min cool',
+    tip: 'Cooling completely upright on a wire rack allows steam to escape from the base so the crust stays light and never turns soggy.',
+    image: EGGLESS_SPONGE_IMAGES.step14,
+    imageAlt:
+      'Whole golden round eggless vanilla sponge cake cleanly released from its pan and cooling upright on a wire rack.',
+    imageCaption: 'Release cleanly onto a wire rack, peel off the parchment, and cool completely upright.',
+  },
+  {
+    stepNumber: 15,
+    stageLabel: 'Slice the Cake',
+    title: 'Step 15 — Slice the Cake',
+    instruction:
+      'Once completely cool, transfer the eggless sponge cake to a board or keep steady on a serving surface and use a sharp serrated knife with gentle sawing strokes to cut clean wedges—revealing the pale, feathery, evenly aerated interior crumb.',
+    durationHint: '2 min',
+    tip: 'Waiting until the cake is 100% cool prevents the knife from compressing the airy eggless sponge crumb.',
+    image: EGGLESS_SPONGE_IMAGES.step15,
+    imageAlt:
+      'Cooled homemade round eggless sponge cake with one neat wedge freshly sliced out on a wire rack, revealing its soft fluffy vanilla crumb.',
+    imageCaption: 'Slice gently with a serrated knife once completely cool to reveal the airy, tender crumb.',
+  },
+  {
+    stepNumber: 16,
+    stageLabel: 'Final Serving',
+    title: 'Step 16 — Final Serving',
+    instruction:
+      'Plate each fluffy slice of homemade eggless vanilla sponge cake and serve plain alongside hot tea, coffee, or chilled milk—or dress the completely cooled cake with your choice of optional egg-free whipped cream, classic vanilla buttercream, or light vanilla glaze below.',
+    durationHint: '1 min',
+    tip: 'Serve plain for classic bakery lightness, or add optional frosting only after the sponge reaches full room temperature.',
+    image: EGGLESS_SPONGE_IMAGES.step16,
+    imageAlt:
+      'Thick freshly cut slice of soft, fluffy homemade eggless vanilla sponge cake plated on a white dessert plate with the whole cake softly visible behind.',
+    imageCaption: 'Serve your light, fluffy homemade eggless sponge cake plain or finish with an optional frosting below.',
   },
 ];
 

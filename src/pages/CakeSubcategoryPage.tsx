@@ -92,6 +92,7 @@ import {
   EGGLESS_VANILLA_PATH,
 } from '../data/egglessVanillaCakeArticle';
 import {
+  EGGLESS_SPONGE_IMAGES,
   EGGLESS_SPONGE_META,
   EGGLESS_SPONGE_PATH,
 } from '../data/egglessSpongeCakeArticle';
@@ -327,7 +328,7 @@ export function CakeSubcategoryPage() {
                 path: EGGLESS_SPONGE_PATH,
                 title: EGGLESS_SPONGE_META.title,
                 summary: EGGLESS_SPONGE_META.shortSummary,
-                image: '',
+                image: EGGLESS_SPONGE_IMAGES.hero as string,
                 tags: EGGLESS_SPONGE_META.tags,
                 prepMinutes: EGGLESS_SPONGE_META.prepMinutes,
                 cookMinutes: EGGLESS_SPONGE_META.cookMinutes,
