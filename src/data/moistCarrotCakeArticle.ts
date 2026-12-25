@@ -21,7 +21,13 @@ export const MOIST_CARROT_CAKE_IMAGES = {
   finalBatter: '/src/assets/images/pineapple-carrot-cake-step-15-final-batter.jpg',
   divideBatter: '/src/assets/images/pineapple-carrot-cake-step-16-dividing-batter.jpg',
   smoothBatter: '/src/assets/images/pineapple-carrot-cake-step-17-smoothing-batter.jpg',
+  pansInOven: '/src/assets/images/pineapple-carrot-cake-step-18-placing-pans-in-oven.jpg',
+  bakingCake: '/src/assets/images/pineapple-carrot-cake-step-19-baking-cake.jpg',
+  checkDoneness: '/src/assets/images/pineapple-carrot-cake-step-20-checking-doneness.jpg',
+  coolLayers: '/src/assets/images/pineapple-carrot-cake-step-21-cooling-cake-layers.jpg',
   frostingPrep: '/src/assets/images/pineapple-carrot-cake-step-22-frosting-ingredients.jpg',
+  beatCreamCheese: '/src/assets/images/pineapple-carrot-cake-step-23-beating-cream-cheese.jpg',
+  addPowderedSugar: '/src/assets/images/pineapple-carrot-cake-step-24-adding-powdered-sugar.jpg',
   sliceServe: '/src/assets/images/pineapple-carrot-cake-step-31-cut-slice-serve.jpg',
 } as const;
 
@@ -944,6 +950,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Place both pans side by side on the centre rack of your preheated 175°C (350°F) oven leaving a slight gap between them for even heat flow.',
     durationHint: '1 min',
+    image: MOIST_CARROT_CAKE_IMAGES.pansInOven,
+    imageAlt:
+      'Baker wearing warm ivory quilted oven mitt placing the second of two brushed-silver 8-inch round cake pans filled with Pineapple Carrot Cake batter side by side on the centre oven rack',
+    imageCaption: 'Leaving a small space between both pans allows warm oven air to circulate evenly.',
   },
   {
     stepNumber: 19,
@@ -952,6 +962,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Bake for 34–38 minutes without opening the oven door during the first 28 minutes. Pineapple-enriched batters bake a few minutes longer than plain carrot cake so the moist centre sets properly.',
     durationHint: '34–38 min',
+    image: MOIST_CARROT_CAKE_IMAGES.bakingCake,
+    imageAlt:
+      'Two 8-inch round Pineapple Carrot Cake layers baking and rising golden-brown side by side on the centre wire rack inside a warmly lit oven',
+    imageCaption: 'Both layers rise evenly and turn warm golden-amber as the pineapple-carrot crumb sets.',
   },
   {
     stepNumber: 20,
@@ -960,6 +974,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Begin checking at minute 34 by inserting a clean wooden toothpick straight into the centre of each layer. It should pull out clean or with just a couple of moist golden crumbs—never wet batter.',
     durationHint: '1 min',
+    image: MOIST_CARROT_CAKE_IMAGES.checkDoneness,
+    imageAlt:
+      'Baker lifting a wooden toothpick out of the centre of a freshly baked golden-brown Pineapple Carrot Cake layer in its 8-inch pan with only a couple of moist crumbs clinging',
+    imageCaption: 'One or two moist golden crumbs on the toothpick signal a perfectly baked tender centre.',
   },
   {
     stepNumber: 21,
@@ -969,6 +987,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
       'Lift both cake pans onto a wire rack using oven mitts and cool 12 minutes in the pans. Loosen edges with a thin palette knife, invert onto the wire rack, peel away the parchment circles, and cool completely to room temperature (about 50–60 minutes).',
     durationHint: '1 hr cool',
     tip: 'Frosting even gently warm layers melts cream cheese frosting immediately.',
+    image: MOIST_CARROT_CAKE_IMAGES.coolLayers,
+    imageAlt:
+      'Two freshly baked golden-brown 8-inch Pineapple Carrot Cake layers inverted onto a stainless steel wire cooling rack with peeled parchment paper and empty cake pans beside them on white marble',
+    imageCaption: 'Peeling off the parchment and cooling both layers completely keeps your frosting crisp and firm.',
   },
   {
     stepNumber: 22,
@@ -989,6 +1011,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Using an electric hand mixer on medium speed, beat softened cream cheese and unsalted butter together in a large clean bowl for 2 full minutes until pale ivory, silky, glossy, and completely lump-free.',
     durationHint: '2 min',
+    image: MOIST_CARROT_CAKE_IMAGES.beatCreamCheese,
+    imageAlt:
+      'Baker whipping softened cream cheese and unsalted butter inside a large clear glass mixing bowl using a matte-white electric hand mixer until pale ivory, glossy, and lump-free',
+    imageCaption: 'Beating cream cheese and butter together first creates a silky, lump-free frosting base.',
   },
   {
     stepNumber: 24,
@@ -997,6 +1023,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Switch to low speed and add sifted powdered sugar half a cup at a time, scraping the bowl sides between additions. Blend in pure vanilla (1½ tsp) and fine salt (⅛ tsp), then whip briefly on medium until smooth, thick, fluffy soft peaks hold. Stop right away to prevent thinning.',
     durationHint: '3 min',
+    image: MOIST_CARROT_CAKE_IMAGES.addPowderedSugar,
+    imageAlt:
+      'Baker gradually sprinkling sifted powdered sugar from a stainless half-cup measuring scoop into whipped cream cheese and butter inside a clear glass bowl beside a matte-white hand mixer and vanilla',
+    imageCaption: 'Adding sifted powdered sugar gradually on low speed builds fluffy, stable cream cheese frosting.',
   },
   {
     stepNumber: 25,
