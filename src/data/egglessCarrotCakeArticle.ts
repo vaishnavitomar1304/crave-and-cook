@@ -3,7 +3,7 @@ export const EGGLESS_CARROT_PATH =
   '/recipes/category/cakes-baking/carrot-cakes/easy-eggless-carrot-cake';
 
 export const EGGLESS_CARROT_IMAGES = {
-  hero: '/src/assets/images/eggless-carrot-cake-hero.jpg',
+  hero: '/src/assets/images/eggless-carrot-cake-hero-v2.jpg',
   ingredients: '/src/assets/images/eggless-carrot-cake-step-01-ingredients.jpg',
   preparePan: '/src/assets/images/eggless-carrot-cake-step-02-preparing-pan.jpg',
   grateCarrots: '/src/assets/images/eggless-carrot-cake-step-03-grating-carrots.jpg',
@@ -15,6 +15,7 @@ export const EGGLESS_CARROT_IMAGES = {
   coolingCake: '/src/assets/images/eggless-carrot-cake-step-09-cooling-cake.jpg',
   whipFrosting: '/src/assets/images/eggless-carrot-cake-step-10-whipping-frosting.jpg',
   applyFrosting: '/src/assets/images/eggless-carrot-cake-step-11-applying-frosting.jpg',
+  garnishSlice: '/src/assets/images/eggless-carrot-cake-step-12-garnish-and-slice.jpg',
 } as const;
 
 export const EGGLESS_CARROT_META = {
@@ -816,6 +817,10 @@ export const EGGLESS_CARROT_STEPS: RecipeStep[] = [
     instruction:
       'Top with a light dust of warm ground cinnamon and an optional curl of finely shaved fresh carrot (or chopped toasted nuts if you prefer). Refrigerate 20 minutes so the frosting sets cleanly, then slice into 10 generous wedges with a sharp knife wiped clean between cuts.',
     durationHint: 'Serve ready',
+    image: EGGLESS_CARROT_IMAGES.garnishSlice,
+    imageAlt:
+      'Baker slicing a chilled homemade Eggless Carrot Cake topped with swirled cream cheese frosting, a light dusting of ground cinnamon, and a fresh shaved orange carrot curl into neat wedges using a sharp chef knife beside a folded terracotta cloth and small cinnamon bowl on sunlit travertine',
+    imageCaption: 'Chilling 20 minutes and wiping the blade between cuts gives crisp, clean slices.',
   },
 ];
 

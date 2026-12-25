@@ -124,6 +124,7 @@ export function EgglessCarrotCakePage() {
   const foldAbsUrl = toAbsoluteImageUrl(EGGLESS_CARROT_IMAGES.foldCarrots);
   const coolAbsUrl = toAbsoluteImageUrl(EGGLESS_CARROT_IMAGES.coolingCake);
   const frostAbsUrl = toAbsoluteImageUrl(EGGLESS_CARROT_IMAGES.applyFrosting);
+  const sliceAbsUrl = toAbsoluteImageUrl(EGGLESS_CARROT_IMAGES.garnishSlice);
 
   const recipeJsonLd = useMemo(() => {
     const images = [
@@ -133,6 +134,7 @@ export function EgglessCarrotCakePage() {
       foldAbsUrl,
       coolAbsUrl,
       frostAbsUrl,
+      sliceAbsUrl,
     ].filter((url): url is string => Boolean(url));
     return [
       {
@@ -225,6 +227,7 @@ export function EgglessCarrotCakePage() {
     grateAbsUrl,
     heroAbsUrl,
     ingredientsAbsUrl,
+    sliceAbsUrl,
   ]);
 
   const toggleIngredientCheck = (id: string) => {
@@ -403,7 +406,7 @@ export function EgglessCarrotCakePage() {
           <div className="lg:col-span-5 relative min-h-[260px] lg:min-h-[390px]">
             <img
               src={EGGLESS_CARROT_IMAGES.hero}
-              alt="Easy homemade Eggless Carrot Cake on a speckled stoneware platter topped with swirled cream cheese frosting, cinnamon dust, and a fresh carrot curl beside a cut slice revealing its soft moist crumb"
+              alt="Close-up slice of freshly baked moist homemade Eggless Carrot Cake on a speckled stoneware plate beside a dessert fork, revealing its soft golden carrot-flecked crumb topped with swirled cream cheese frosting, cinnamon dust, and delicate carrot garnish with the whole cake behind"
               referrerPolicy="no-referrer"
               className="h-full w-full object-cover object-center"
             />
