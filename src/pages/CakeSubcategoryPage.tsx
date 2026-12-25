@@ -1,6 +1,6 @@
 import React, {useState} from 'react';
 import {Link, useNavigate, useParams} from 'react-router-dom';
-import {ArrowRight, Clock, RotateCcw, Search, SlidersHorizontal, Users, X} from 'lucide-react';
+import {ArrowRight, Cake, Clock, RotateCcw, Search, SlidersHorizontal, Users, X} from 'lucide-react';
 import {SeoHead} from '../components/SeoHead';
 import {Breadcrumbs} from '../components/Breadcrumbs';
 import {CategoryIcon} from '../components/CategoryIcon';
@@ -91,6 +91,10 @@ import {
   EGGLESS_VANILLA_META,
   EGGLESS_VANILLA_PATH,
 } from '../data/egglessVanillaCakeArticle';
+import {
+  EGGLESS_SPONGE_META,
+  EGGLESS_SPONGE_PATH,
+} from '../data/egglessSpongeCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -318,6 +322,19 @@ export function CakeSubcategoryPage() {
           ]
         : isVanillaSpongeSub
           ? [
+              {
+                id: 'eggless-sponge-cake-recipe',
+                path: EGGLESS_SPONGE_PATH,
+                title: EGGLESS_SPONGE_META.title,
+                summary: EGGLESS_SPONGE_META.shortSummary,
+                image: '',
+                tags: EGGLESS_SPONGE_META.tags,
+                prepMinutes: EGGLESS_SPONGE_META.prepMinutes,
+                cookMinutes: EGGLESS_SPONGE_META.cookMinutes,
+                baseServings: EGGLESS_SPONGE_META.baseServings,
+                difficulty: 'Easy' as const,
+                calories: 262,
+              },
               {
                 id: 'eggless-vanilla-cake-recipe',
                 path: EGGLESS_VANILLA_PATH,
@@ -589,12 +606,26 @@ export function CakeSubcategoryPage() {
                   to={article.path}
                   className="md:col-span-5 relative block min-h-[220px] sm:min-h-[260px] overflow-hidden"
                 >
-                  <img
-                    src={article.image}
-                    alt={article.title}
-                    referrerPolicy="no-referrer"
-                    className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  />
+                  {article.image ? (
+                    <img
+                      src={article.image}
+                      alt={article.title}
+                      referrerPolicy="no-referrer"
+                      className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                    />
+                  ) : (
+                    <div className="bg-cc-hero h-full w-full flex flex-col items-center justify-center p-6 text-center text-white">
+                      <span className="inline-flex h-16 w-16 items-center justify-center rounded-2xl bg-white/15 border border-white/25 mb-3 shadow-md">
+                        <Cake className="h-8 w-8" aria-hidden="true" />
+                      </span>
+                      <p className="font-display text-base font-extrabold text-white">
+                        {subcategory.name}
+                      </p>
+                      <p className="text-xs text-[#F9DDF2]/90 mt-1">
+                        {article.baseServings} servings · ~{article.calories} kcal/slice
+                      </p>
+                    </div>
+                  )}
                 </Link>
 
                 <div className="md:col-span-7 p-6 sm:p-8 flex flex-col justify-center">

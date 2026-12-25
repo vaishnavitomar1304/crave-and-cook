@@ -87,6 +87,10 @@ import {
   EGGLESS_VANILLA_META,
   EGGLESS_VANILLA_PATH,
 } from '../data/egglessVanillaCakeArticle';
+import {
+  EGGLESS_SPONGE_META,
+  EGGLESS_SPONGE_PATH,
+} from '../data/egglessSpongeCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -496,6 +500,14 @@ export function getSitemapEntries(): SitemapEntry[] {
               caption: EGGLESS_VANILLA_META.shortSummary,
             },
           ]
+        : undefined,
+    });
+  }
+  {
+    pushEntry({
+      loc: toCanonicalUrl(EGGLESS_SPONGE_PATH),
+      lastmod: isValidIsoDate(EGGLESS_SPONGE_META.lastUpdated)
+        ? EGGLESS_SPONGE_META.lastUpdated
         : undefined,
     });
   }
