@@ -5,9 +5,12 @@ export const VANILLA_SPONGE_PATH =
 export const VANILLA_SPONGE_IMAGES = {
   hero: '/src/assets/images/vanilla-sponge-cake-hero.jpg',
   ingredients: '/src/assets/images/vanilla-sponge-cake-step-01-ingredients.jpg',
+  preparePan: '/src/assets/images/vanilla-sponge-cake-step-02-prepare-pan.jpg',
   ribbonEggs: '/src/assets/images/vanilla-sponge-cake-step-03-ribbon-eggs.jpg',
   foldFlour: '/src/assets/images/vanilla-sponge-cake-step-04-fold-flour.jpg',
   temperMilk: '/src/assets/images/vanilla-sponge-cake-step-05-temper-milk.jpg',
+  fillPan: '/src/assets/images/vanilla-sponge-cake-step-06-fill-pan.jpg',
+  bakingOven: '/src/assets/images/vanilla-sponge-cake-step-07-baking-oven.jpg',
   coolingSponge: '/src/assets/images/vanilla-sponge-cake-step-08-cooling-sponge.jpg',
 } as const;
 
@@ -480,6 +483,10 @@ export const VANILLA_SPONGE_STEPS: RecipeStep[] = [
       'Cut a neat circle of baking parchment to fit the base of one deep 8-inch (20 cm) round cake pan (3 inches deep) and press it flat onto the bottom. Leave the vertical inner walls ungreased—or line them with a tall parchment strip—so the airy sponge batter can cling lightly to the sides as it climbs rather than slipping downward.',
     durationHint: '2 min',
     tip: 'Prefer a two-layer sandwich sponge? Divide the finished batter evenly between two bottom-lined 8-inch pans and shorten the bake time to 18–22 minutes.',
+    image: VANILLA_SPONGE_IMAGES.preparePan,
+    imageAlt:
+      'Home baker pressing a neatly cut white circle of baking parchment flat onto the bottom of one deep brushed-silver 8-inch round cake pan while leaving the smooth inner sides clean and ungreased beside scissors, parchment roll, and oat-stripe towel on sunlit limestone',
+    imageCaption: 'Lining only the base lets the whipped sponge grip the clean pan sides as it rises tall.',
   },
   {
     stepNumber: 3,
@@ -527,6 +534,10 @@ export const VANILLA_SPONGE_STEPS: RecipeStep[] = [
     instruction:
       'Pour the finished airy batter steadily into your prepared 8-inch pan from a low height so it folds neatly into ribbons without knocking out foam. Smooth the surface very gently with a spatula, draw a wooden skewer in one calm spiral through the batter to burst oversized air bubbles, and tap the pan twice lightly against the countertop.',
     durationHint: '1 min',
+    image: VANILLA_SPONGE_IMAGES.fillPan,
+    imageAlt:
+      'Home baker pouring silky pale ivory-yellow airy vanilla sponge batter in smooth ribbons from a clear glass bowl into a parchment-lined deep brushed-silver 8-inch round cake pan using a silicone spatula beside a wooden bamboo skewer on sunlit limestone',
+    imageCaption: 'Pouring in smooth ribbons from a low height keeps the airy whipped foam intact.',
   },
   {
     stepNumber: 7,
@@ -536,6 +547,10 @@ export const VANILLA_SPONGE_STEPS: RecipeStep[] = [
       'Place the pan immediately onto the centre rack of your preheated 175°C (350°F) oven and bake for 28–34 minutes. Keep the oven door completely closed for at least the first 25 minutes so steady heat sets the delicate whipped egg structure without a sudden rush of cool air causing the centre to dip.',
     durationHint: '28–34 min',
     tip: 'Every oven runs slightly differently; if the top browns deeply before minute 26, drape a loose tent of foil gently over the pan for the final minutes.',
+    image: VANILLA_SPONGE_IMAGES.bakingOven,
+    imageAlt:
+      'One deep brushed-silver 8-inch round cake pan holding a Classic Vanilla Sponge Cake baking and rising evenly into a tall lightly golden puffed dome on the centre wire rack inside a warmly lit oven',
+    imageCaption: 'Undisturbed steady oven heat helps the delicate whipped sponge rise tall and even.',
   },
   {
     stepNumber: 8,
