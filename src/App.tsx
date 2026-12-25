@@ -22,6 +22,7 @@ import {EgglessCarrotCakePage} from './pages/EgglessCarrotCakePage';
 import {VanillaSpongeCakePage} from './pages/VanillaSpongeCakePage';
 import {MoistVanillaCakePage} from './pages/MoistVanillaCakePage';
 import {VictoriaSpongeCakePage} from './pages/VictoriaSpongeCakePage';
+import {MarbleCakePage} from './pages/MarbleCakePage';
 import {RecipeDetailPage} from './pages/RecipeDetailPage';
 import {EGGLESS_CAKE_PATH} from './data/egglessChocolateCakeArticle';
 import {GERMAN_CAKE_PATH} from './data/germanChocolateCakeArticle';
@@ -38,6 +39,7 @@ import {EGGLESS_CARROT_PATH} from './data/egglessCarrotCakeArticle';
 import {VANILLA_SPONGE_PATH} from './data/vanillaSpongeCakeArticle';
 import {MOIST_VANILLA_PATH} from './data/moistVanillaCakeArticle';
 import {VICTORIA_SPONGE_PATH} from './data/victoriaSpongeCakeArticle';
+import {MARBLE_CAKE_PATH} from './data/marbleCakeArticle';
 import {ArticlesPage} from './pages/ArticlesPage';
 import {ArticleDetailPage} from './pages/ArticleDetailPage';
 import {GuidesPage} from './pages/GuidesPage';
@@ -121,6 +123,11 @@ export default function App() {
               <Route path="/recipes/cakes/vanilla-cakes/victoria-sponge-cake-recipe" element={<Navigate to={VICTORIA_SPONGE_PATH} replace />} />
               <Route path="/categories/cakes-baking/vanilla-and-sponge-cakes/victoria-sponge-cake-recipe" element={<Navigate to={VICTORIA_SPONGE_PATH} replace />} />
               <Route path="/categories/cakes-baking/vanilla-cakes/victoria-sponge-cake-recipe" element={<Navigate to={VICTORIA_SPONGE_PATH} replace />} />
+              <Route path="/recipes/category/cakes-baking/marble-cakes/marble-cake-recipe" element={<Navigate to={MARBLE_CAKE_PATH} replace />} />
+              <Route path="/recipes/cake-recipes/marble-cakes/marble-cake-recipe" element={<Navigate to={MARBLE_CAKE_PATH} replace />} />
+              <Route path="/recipes/cakes/marble-cakes/marble-cake-recipe" element={<Navigate to={MARBLE_CAKE_PATH} replace />} />
+              <Route path="/categories/cakes-baking/marble-cakes/marble-cake-recipe" element={<Navigate to={MARBLE_CAKE_PATH} replace />} />
+              <Route path="/categories/cakes-baking/easy-homemade-cakes/marble-cake-recipe" element={<Navigate to={MARBLE_CAKE_PATH} replace />} />
               <Route path="/categories/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/categories/:slug" element={<CategoryDetailPage />} />
               <Route path={EGGLESS_CAKE_PATH} element={<EgglessChocolateCakePage />} />
@@ -138,6 +145,7 @@ export default function App() {
               <Route path={VANILLA_SPONGE_PATH} element={<VanillaSpongeCakePage />} />
               <Route path={MOIST_VANILLA_PATH} element={<MoistVanillaCakePage />} />
               <Route path={VICTORIA_SPONGE_PATH} element={<VictoriaSpongeCakePage />} />
+              <Route path={MARBLE_CAKE_PATH} element={<MarbleCakePage />} />
               <Route path="/recipes/category/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/recipes/category/:slug" element={<CategoryDetailPage />} />
               <Route path="/recipes/:slug" element={<RecipeOrCategoryResolver />} />

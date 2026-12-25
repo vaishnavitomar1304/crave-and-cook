@@ -77,6 +77,11 @@ import {
   VICTORIA_SPONGE_META,
   VICTORIA_SPONGE_PATH,
 } from '../data/victoriaSpongeCakeArticle';
+import {
+  MARBLE_CAKE_IMAGES,
+  MARBLE_CAKE_META,
+  MARBLE_CAKE_PATH,
+} from '../data/marbleCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -448,6 +453,24 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: victoriaSpongeHeroLoc,
               title: VICTORIA_SPONGE_META.seoTitle,
               caption: VICTORIA_SPONGE_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+  {
+    const marbleCakeHeroLoc = toAbsoluteImageUrl(MARBLE_CAKE_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(MARBLE_CAKE_PATH),
+      lastmod: isValidIsoDate(MARBLE_CAKE_META.lastUpdated)
+        ? MARBLE_CAKE_META.lastUpdated
+        : undefined,
+      images: marbleCakeHeroLoc
+        ? [
+            {
+              loc: marbleCakeHeroLoc,
+              title: MARBLE_CAKE_META.seoTitle,
+              caption: MARBLE_CAKE_META.shortSummary,
             },
           ]
         : undefined,

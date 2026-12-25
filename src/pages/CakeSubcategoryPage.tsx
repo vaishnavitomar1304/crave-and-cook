@@ -81,6 +81,11 @@ import {
   VICTORIA_SPONGE_META,
   VICTORIA_SPONGE_PATH,
 } from '../data/victoriaSpongeCakeArticle';
+import {
+  MARBLE_CAKE_IMAGES,
+  MARBLE_CAKE_META,
+  MARBLE_CAKE_PATH,
+} from '../data/marbleCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -134,8 +139,13 @@ export function CakeSubcategoryPage() {
   const isRedVelvetSub = subcategory.slug === 'red-velvet-cakes';
   const isCarrotSub = subcategory.slug === 'carrot-cakes';
   const isVanillaSpongeSub = subcategory.slug === 'vanilla-and-sponge-cakes';
+  const isEasyHomemadeSub = subcategory.slug === 'easy-homemade-cakes';
   const hasPublishedSubArticles =
-    isChocolateSub || isRedVelvetSub || isCarrotSub || isVanillaSpongeSub;
+    isChocolateSub ||
+    isRedVelvetSub ||
+    isCarrotSub ||
+    isVanillaSpongeSub ||
+    isEasyHomemadeSub;
   const normalizedQuery = query.trim().toLowerCase();
 
   const rawSubArticles = isChocolateSub
@@ -345,7 +355,23 @@ export function CakeSubcategoryPage() {
                 calories: 199,
               },
             ]
-          : [];
+          : isEasyHomemadeSub
+            ? [
+                {
+                  id: 'marble-cake-recipe',
+                  path: MARBLE_CAKE_PATH,
+                  title: MARBLE_CAKE_META.title,
+                  summary: MARBLE_CAKE_META.shortSummary,
+                  image: MARBLE_CAKE_IMAGES.hero,
+                  tags: MARBLE_CAKE_META.tags,
+                  prepMinutes: MARBLE_CAKE_META.prepMinutes,
+                  cookMinutes: MARBLE_CAKE_META.cookMinutes,
+                  baseServings: MARBLE_CAKE_META.baseServings,
+                  difficulty: 'Easy' as const,
+                  calories: 276,
+                },
+              ]
+            : [];
 
   const chocolateArticles = rawSubArticles
     .filter((a) => {
