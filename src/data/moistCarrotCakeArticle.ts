@@ -28,6 +28,12 @@ export const MOIST_CARROT_CAKE_IMAGES = {
   frostingPrep: '/src/assets/images/pineapple-carrot-cake-step-22-frosting-ingredients.jpg',
   beatCreamCheese: '/src/assets/images/pineapple-carrot-cake-step-23-beating-cream-cheese.jpg',
   addPowderedSugar: '/src/assets/images/pineapple-carrot-cake-step-24-adding-powdered-sugar.jpg',
+  levelLayers: '/src/assets/images/pineapple-carrot-cake-step-25-level-cooled-cake-layers.jpg',
+  firstFrosting: '/src/assets/images/pineapple-carrot-cake-step-26-first-frosting-layer.jpg',
+  stackSecondLayer: '/src/assets/images/pineapple-carrot-cake-step-27-positioning-second-layer.jpg',
+  finalFrosting: '/src/assets/images/pineapple-carrot-cake-step-28-frosting-assembled-cake.jpg',
+  decorateCake: '/src/assets/images/pineapple-carrot-cake-step-29-coconut-walnut-decoration.jpg',
+  chillPresent: '/src/assets/images/pineapple-carrot-cake-step-30-chill-and-present-finished-cake.jpg',
   sliceServe: '/src/assets/images/pineapple-carrot-cake-step-31-cut-slice-serve.jpg',
 } as const;
 
@@ -1035,6 +1041,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Hold a long serrated cake knife horizontally to trim any slight dome off the tops of both completely cooled 8-inch layers so they stack cleanly. Crumble any saved golden trimmings softly for optional garnish.',
     durationHint: '2 min',
+    image: MOIST_CARROT_CAKE_IMAGES.levelLayers,
+    imageAlt:
+      'Baker holding a long serrated cake knife horizontally to level a completely cooled 8-inch Pineapple Carrot Cake layer on a wooden board with moist golden crumbs, orange carrot shreds, pineapple, and walnuts visible',
+    imageCaption: 'Trimming any slight dome ensures both cooled layers stack straight and even.',
   },
   {
     stepNumber: 26,
@@ -1043,6 +1053,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Dab a teaspoon of frosting onto an ivory ceramic pedestal cake stand so the cake grips securely. Centre the first levelled Pineapple Carrot Cake layer and spread a thick, even blanket of cream cheese frosting with an offset spatula.',
     durationHint: '2 min',
+    image: MOIST_CARROT_CAKE_IMAGES.firstFrosting,
+    imageAlt:
+      'Baker spreading a thick, even layer of smooth ivory cream cheese frosting across the first levelled Pineapple Carrot Cake layer on an ivory ceramic pedestal stand with an offset spatula',
+    imageCaption: 'A generous, even centre layer of cream cheese frosting anchors the second sponge.',
   },
   {
     stepNumber: 27,
@@ -1051,6 +1065,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Carefully invert and lower the second levelled layer upside-down (flat baked bottom facing up) right on top of the frosted first layer. Press lightly with flat palms so both layers sit straight.',
     durationHint: '1 min',
+    image: MOIST_CARROT_CAKE_IMAGES.stackSecondLayer,
+    imageAlt:
+      'Baker carefully lowering the second cooled, levelled 8-inch Pineapple Carrot Cake layer directly onto the frosted first layer on an ivory ceramic pedestal cake stand',
+    imageCaption: 'Stacking the second layer flat-side-up creates a crisp, bakery-flat top edge.',
   },
   {
     stepNumber: 28,
@@ -1059,6 +1077,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Smooth a thin crumb coat around the sides and top, then chill 15–20 minutes to lock in pineapple-coconut crumbs. Finish coating the entire cake with the remaining smooth cream cheese frosting using calm horizontal spatula sweeps and delicate top swirls.',
     durationHint: '5 min',
+    image: MOIST_CARROT_CAKE_IMAGES.finalFrosting,
+    imageAlt:
+      'Baker sweeping smooth pale ivory cream cheese frosting around the side of the assembled two-layer Pineapple Carrot Cake on an ivory ceramic pedestal stand using a stainless offset spatula',
+    imageCaption: 'Calm horizontal spatula sweeps build a smooth, plush finish over the chilled crumb coat.',
   },
   {
     stepNumber: 29,
@@ -1067,6 +1089,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Sprinkle lightly toasted unsweetened shredded coconut (25 g) and chopped toasted walnuts (40 g) gracefully around the top border, optionally adding tiny dried pineapple accents or golden cake crumbs while keeping plenty of smooth ivory frosting visible.',
     durationHint: '2 min',
+    image: MOIST_CARROT_CAKE_IMAGES.decorateCake,
+    imageAlt:
+      'Baker sprinkling toasted shredded coconut flakes and chopped toasted walnuts gracefully around the top border of the freshly frosted Pineapple Carrot Cake beside bowls of walnuts, coconut, and dried pineapple',
+    imageCaption: 'A delicate ring of toasted coconut and walnuts frames the smooth cream cheese frosting.',
   },
   {
     stepNumber: 30,
@@ -1075,6 +1101,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Refrigerate the decorated Pineapple Carrot Cake 20–30 minutes on its pedestal stand so the tangy cream cheese frosting sets into crisp bakery lines before slicing.',
     durationHint: '25 min chill',
+    image: MOIST_CARROT_CAKE_IMAGES.chillPresent,
+    imageAlt:
+      'Chilled, completed two-layer Pineapple Carrot Cake presented on an ivory ceramic pedestal stand with smooth cream cheese frosting, toasted coconut, walnuts, and pineapple accents beside a neatly plated cut slice',
+    imageCaption: 'A short chill sets the tangy cream cheese frosting into crisp, bakery-neat slices ready to serve.',
   },
   {
     stepNumber: 31,
