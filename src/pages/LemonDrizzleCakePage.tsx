@@ -407,7 +407,7 @@ export function LemonDrizzleCakePage() {
               alt={LEMON_DRIZZLE_IMAGES.heroAlt}
               fetchPriority="high"
               referrerPolicy="no-referrer"
-              className="w-full h-auto max-h-[580px] object-cover object-center block"
+              className="w-full aspect-[16/9] sm:aspect-[2/1] object-cover object-[56%_center] block"
             />
           </div>
         </figure>
@@ -497,15 +497,15 @@ export function LemonDrizzleCakePage() {
           </div>
 
           {/* INGREDIENTS PHOTOGRAPH */}
-          <figure className="mb-7 overflow-hidden rounded-2xl border border-[#76127F]/14 bg-[#FDF6FE] shadow-md dark:border-[#5E286D] dark:bg-[#260E2E]">
+          <figure className="mb-7 overflow-hidden rounded-2xl border border-[#76127F]/18 bg-white shadow-md dark:border-[#5E286D] dark:bg-[#230B2C]">
             <img
               src={LEMON_DRIZZLE_IMAGES.ingredients}
               alt={LEMON_DRIZZLE_IMAGES.ingredientsAlt}
               loading="lazy"
               referrerPolicy="no-referrer"
-              className="w-full h-auto block"
+              className="w-full aspect-[16/9] sm:aspect-[2/1] object-cover object-[58%_center] block"
             />
-            <figcaption className="px-4 py-2.5 text-xs text-[#795D7B] dark:text-[#D9BEDF] border-t border-[#76127F]/10 dark:border-[#5E286D]">
+            <figcaption className="px-4 py-3 text-xs sm:text-[13px] text-[#795D7B] dark:text-[#D9BEDF] border-t border-[#76127F]/12 dark:border-[#5E286D] leading-snug">
               Measured Easy Lemon Drizzle Cake ingredients ready before mixing: self-raising flour,
               caster sugar, softened butter, fresh eggs, milk, baking powder, salt, fresh lemon
               zest, freshly squeezed lemon juice, and fresh whole lemons.
@@ -686,8 +686,9 @@ export function LemonDrizzleCakePage() {
               <li
                 key={step.stepNumber}
                 id={`step-${step.stepNumber}`}
-                className="rounded-2xl border border-[#76127F]/12 bg-[#FDF6FE] p-5 sm:p-6 dark:border-[#5E286D] dark:bg-[#260E2E]"
+                className="rounded-2xl border border-[#76127F]/15 bg-[#FDF6FE] p-4 sm:p-6 shadow-sm dark:border-[#5E286D] dark:bg-[#260E2E]"
               >
+                {/* 1. Step number badge · 2. Step category & time · 3. Step heading */}
                 <div className="flex items-start gap-3.5 mb-4">
                   <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-cc-cta font-mono-tabular text-base font-extrabold text-white shadow-sm">
                     {step.stepNumber}
@@ -695,17 +696,17 @@ export function LemonDrizzleCakePage() {
                   <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-2 mb-1">
                       <span className="text-[11px] font-bold uppercase tracking-wider text-[#EC278F] dark:text-[#F9A8D4]">
-                        Step {step.stepNumber} of {LEMON_DRIZZLE_STEPS.length}
+                        {step.stageLabel}
                       </span>
-                      {step.isOptional && (
-                        <span className="inline-flex items-center rounded-full bg-[#F9DDF2] px-2.5 py-0.5 text-[11px] font-bold text-[#4D075B] dark:bg-[#5E286D] dark:text-[#FDF4FA]">
-                          Optional Finishing Stage
-                        </span>
-                      )}
                       {step.durationHint && (
                         <span className="inline-flex items-center gap-1 rounded-full bg-white px-2.5 py-0.5 text-[11px] font-mono-tabular font-semibold text-[#76127F] border border-[#76127F]/15 dark:bg-[#31123B] dark:border-[#5E286D] dark:text-[#F9A8D4]">
                           <Clock className="h-3 w-3" aria-hidden="true" />
                           {step.durationHint}
+                        </span>
+                      )}
+                      {step.isOptional && (
+                        <span className="inline-flex items-center rounded-full bg-[#F9DDF2] px-2.5 py-0.5 text-[11px] font-bold text-[#4D075B] dark:bg-[#5E286D] dark:text-[#FDF4FA]">
+                          Optional
                         </span>
                       )}
                     </div>
@@ -715,34 +716,36 @@ export function LemonDrizzleCakePage() {
                   </div>
                 </div>
 
-                <figure className="sm:ml-[54px] mb-5 w-full sm:w-auto max-w-[800px] overflow-hidden rounded-2xl border border-[#76127F]/16 bg-white shadow-md dark:border-[#5E286D] dark:bg-[#1E0A26]">
+                {/* 4. Large full-width 16:9 landscape photograph + 5. Caption inside the same rounded card */}
+                <figure className="w-full mb-4 overflow-hidden rounded-2xl border border-[#76127F]/18 bg-white shadow-md dark:border-[#5E286D] dark:bg-[#31123B]">
                   <img
                     src={step.image}
                     alt={step.imageAlt}
                     loading="lazy"
                     referrerPolicy="no-referrer"
-                    className="w-full h-auto block"
+                    className={`w-full aspect-[16/9] object-cover block ${step.imagePosition || 'object-center'}`}
                   />
-                  <figcaption className="px-4 py-2.5 text-xs text-[#795D7B] dark:text-[#D9BEDF] border-t border-[#76127F]/10 dark:border-[#5E286D]">
+                  <figcaption className="px-4 py-3 text-xs sm:text-[13px] text-[#795D7B] dark:text-[#D9BEDF] border-t border-[#76127F]/12 dark:border-[#5E286D] leading-snug">
                     {step.imageCaption}
                   </figcaption>
                 </figure>
 
-                <p className="sm:pl-[54px] text-sm sm:text-[15px] text-[#241426]/90 dark:text-[#FDF4FA]/90 leading-relaxed">
+                {/* 6. Detailed step instructions below the image card */}
+                <p className="text-sm sm:text-[15px] text-[#241426]/90 dark:text-[#FDF4FA]/90 leading-relaxed">
                   {step.instruction}
                 </p>
 
                 {step.secondaryImage && (
-                  <figure className="sm:ml-[54px] mt-5 w-full sm:w-auto max-w-[800px] overflow-hidden rounded-2xl border border-[#76127F]/16 bg-white shadow-md dark:border-[#5E286D] dark:bg-[#1E0A26]">
+                  <figure className="w-full mt-5 overflow-hidden rounded-2xl border border-[#76127F]/18 bg-white shadow-md dark:border-[#5E286D] dark:bg-[#31123B]">
                     <img
                       src={step.secondaryImage}
                       alt={step.secondaryImageAlt || step.imageAlt}
                       loading="lazy"
                       referrerPolicy="no-referrer"
-                      className="w-full h-auto block"
+                      className={`w-full aspect-[16/9] object-cover block ${step.secondaryImagePosition || 'object-center'}`}
                     />
                     {step.secondaryImageCaption && (
-                      <figcaption className="px-4 py-2.5 text-xs text-[#795D7B] dark:text-[#D9BEDF] border-t border-[#76127F]/10 dark:border-[#5E286D]">
+                      <figcaption className="px-4 py-3 text-xs sm:text-[13px] text-[#795D7B] dark:text-[#D9BEDF] border-t border-[#76127F]/12 dark:border-[#5E286D] leading-snug">
                         {step.secondaryImageCaption}
                       </figcaption>
                     )}
@@ -750,7 +753,7 @@ export function LemonDrizzleCakePage() {
                 )}
 
                 {step.tip && (
-                  <p className="sm:ml-[54px] mt-3 rounded-xl bg-white/90 border border-[#76127F]/12 px-3.5 py-2.5 text-xs sm:text-sm text-[#4D075B] dark:bg-[#31123B] dark:border-[#5E286D] dark:text-[#F9DDF2] leading-relaxed">
+                  <p className="mt-3.5 rounded-xl bg-white/90 border border-[#76127F]/14 px-4 py-3 text-xs sm:text-sm text-[#4D075B] dark:bg-[#31123B] dark:border-[#5E286D] dark:text-[#F9DDF2] leading-relaxed">
                     <strong>Tip:</strong> {step.tip}
                   </p>
                 )}

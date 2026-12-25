@@ -420,15 +420,18 @@ export const LEMON_DRIZZLE_EQUIPMENT: LemonEquipmentItem[] = [
 
 export interface LemonStepItem {
   stepNumber: number;
+  stageLabel: string;
   title: string;
   durationHint?: string;
   isOptional?: boolean;
   image: string;
   imageAlt: string;
   imageCaption: string;
+  imagePosition?: string;
   secondaryImage?: string;
   secondaryImageAlt?: string;
   secondaryImageCaption?: string;
+  secondaryImagePosition?: string;
   instruction: string;
   tip?: string;
 }
@@ -436,178 +439,209 @@ export interface LemonStepItem {
 export const LEMON_DRIZZLE_STEPS: LemonStepItem[] = [
   {
     stepNumber: 1,
+    stageLabel: 'Prep',
     title: 'Prepare the Oven and Loaf Tin',
     durationHint: '3 min',
     image: LEMON_DRIZZLE_IMAGES.step01,
     imageAlt:
       'A 2 lb rectangular metal loaf tin neatly greased and lined with white baking parchment with overhanging edges.',
     imageCaption: 'Step 1 — Line a 2 lb (23 × 13 cm) loaf tin cleanly with baking parchment.',
+    imagePosition: 'object-center',
     instruction:
       'Preheat your oven to 175°C (160°C fan / 350°F) with a rack positioned in the centre. Lightly grease a 2 lb loaf tin (approx. 23 × 13 cm / 9 × 5 inches) with a smear of butter, then line the base and long sides with a strip of baking parchment leaving a small overhang on the sides so the cooled loaf lifts out cleanly without disturbing the drizzle crust.',
     tip: 'Crisp-folding the parchment corners keeps the loaf sides tidy and prevents batter from sneaking under the paper.',
   },
   {
     stepNumber: 2,
+    stageLabel: 'Citrus Prep',
     title: 'Prepare the Lemons',
     durationHint: '4 min',
     image: LEMON_DRIZZLE_IMAGES.step02,
     imageAlt:
       'Fresh bright yellow lemon zest piled beside a fine stainless-steel zester and a glass bowl filled with freshly squeezed lemon juice.',
     imageCaption: 'Step 2 — Finely zest the washed lemons first, then squeeze and strain their juice.',
+    imagePosition: 'object-center',
     instruction:
       'Wash and thoroughly dry 2 medium-large unwaxed lemons. Using a fine grater or microplane zester, finely grate only the bright yellow outer skin into a small dish—stop before reaching the pale white pith underneath, which tastes bitter. Halve the zested lemons and squeeze out roughly 60 ml (¼ cup) of fresh lemon juice, straining away any seeds and setting the juice aside for the drizzle.',
     tip: 'Always zest whole lemons before slicing them in half—trying to grate squeezed lemon halves is awkward and messy.',
   },
   {
     stepNumber: 3,
+    stageLabel: 'Dry Mix',
     title: 'Measure and Prepare the Dry Ingredients',
     durationHint: '2 min',
     image: LEMON_DRIZZLE_IMAGES.step03,
     imageAlt:
       'Self-raising flour being sifted through a fine stainless-steel sieve into a clear glass bowl.',
     imageCaption: 'Step 3 — Sift the self-raising flour, baking powder, and salt together for a light crumb.',
+    imagePosition: 'object-center',
     instruction:
       'Weigh 225 g self-raising flour (or 225 g plain flour plus 2¼ tsp baking powder) accurately on a digital kitchen scale. Sift the flour together with ½ tsp baking powder (if using for extra loaf lift) and a small pinch of fine salt into a clean mixing bowl. Sifting breaks up compacted flour pockets and disperses the raising agent evenly so the cake rises level.',
   },
   {
     stepNumber: 4,
+    stageLabel: 'Creaming',
     title: 'Cream the Butter and Sugar',
     durationHint: '3–4 min',
     image: LEMON_DRIZZLE_IMAGES.step04,
     imageAlt:
       'Softened unsalted butter and caster sugar creamed pale, light, and fluffy with an electric hand mixer in a glass mixing bowl.',
     imageCaption: 'Step 4 — Beat softened butter and caster sugar until visibly pale, airy, and fluffy.',
+    imagePosition: 'object-center',
     instruction:
       'Place 225 g softened unsalted butter and 225 g caster sugar into a large mixing bowl. Beat with an electric hand mixer on medium-high speed (or vigorously with a wooden spoon) for 3–4 minutes, scraping down the sides halfway through, until the mixture transforms from dense yellow butter into a pale, creamy, whipped texture full of tiny air pockets.',
     tip: 'Properly creamed butter and sugar builds the fluffy lift of a classic lemon drizzle loaf—do not rush past the pale, fluffy stage.',
   },
   {
     stepNumber: 5,
+    stageLabel: 'Emulsifying',
     title: 'Add the Eggs',
     durationHint: '2–3 min',
     image: LEMON_DRIZZLE_IMAGES.step05,
     imageAlt:
       'A whole egg added to the creamed butter and sugar mixture with electric beaters ready to mix smoothly.',
     imageCaption: 'Step 5 — Beat in the room-temperature eggs one at a time until fully emulsified.',
+    imagePosition: 'object-center',
     instruction:
       'Crack 4 room-temperature large eggs into a small cup one at a time and beat each egg thoroughly into the creamed butter mixture before adding the next. Scraping down the bowl between additions keeps the emulsion glossy. If the batter ever begins to look slightly grainy or curdled after the third or fourth egg, stir in 1 tablespoon of the measured flour with the last egg to pull it back smooth.',
     tip: 'Cold eggs straight from the fridge chill the softened butter and are the most common cause of a curdled-looking cake batter.',
   },
   {
     stepNumber: 6,
+    stageLabel: 'Flavouring',
     title: 'Add the Lemon Zest',
     durationHint: '1 min',
     image: LEMON_DRIZZLE_IMAGES.step06,
     imageAlt:
       'Bright yellow freshly grated lemon zest scattered across the pale creamed cake batter before mixing.',
     imageCaption: 'Step 6 — Mix the fresh lemon zest into the butter-egg base to infuse natural citrus aroma.',
+    imagePosition: 'object-center',
     instruction:
       'Tip the finely grated zest of both lemons into the creamed butter-and-egg mixture and mix briefly on low speed for 15–20 seconds until the golden flecks are distributed evenly throughout. Adding zest into the fat-rich base allows the butter to capture and carry the fragrant lemon essential oils right through the finished crumb.',
   },
   {
     stepNumber: 7,
+    stageLabel: 'Folding',
     title: 'Incorporate the Flour',
     durationHint: '2 min',
     image: LEMON_DRIZZLE_IMAGES.step07,
     imageAlt:
       'Sifted flour resting on top of the lemon cake batter as a pink silicone spatula begins folding it gently together.',
     imageCaption: 'Step 7 — Fold the sifted dry ingredients gently into the batter with a spatula.',
+    imagePosition: 'object-center',
     instruction:
       'Add the sifted flour mixture in two additions and fold gently with a silicone spatula (or mix on the lowest mixer speed for just a few seconds), sweeping around the edge and cutting cleanly through the centre. Stop as soon as the final streaks of dry flour disappear—overmixing develops gluten and turns a fluffy sponge dense or rubbery.',
   },
   {
     stepNumber: 8,
+    stageLabel: 'Consistency',
     title: 'Check the Batter Consistency',
     durationHint: '1 min',
     image: LEMON_DRIZZLE_IMAGES.step08,
     imageAlt:
       'Smooth, glossy pale-yellow lemon cake batter dropping softly in a thick ribbon from a silicone spatula.',
     imageCaption: 'Step 8 — Aim for a smooth, thick, spoonable dropping consistency (add 1–2 tbsp milk only if stiff).',
+    imagePosition: 'object-center',
     instruction:
       'Lift a spoonful of batter to test its dropping consistency: it should be smooth, glossy, thick, and drop slowly off the spatula with a soft shake. If the batter clings stiffly (which can happen with smaller eggs or drier flour), gently fold in 1 to 2 tablespoons of room-temperature milk, one tablespoon at a time, until it reaches a soft, spoonable consistency.',
     tip: 'Avoid adding extra lemon juice to thin the raw batter—keep the juice for the warm drizzle so the batter stays light and balanced.',
   },
   {
     stepNumber: 9,
+    stageLabel: 'Panning',
     title: 'Transfer Batter into the Tin',
     durationHint: '2 min',
     image: LEMON_DRIZZLE_IMAGES.step09,
     imageAlt:
       'Smooth lemon cake batter transferred into the parchment-lined 2 lb loaf tin and levelled evenly.',
     imageCaption: 'Step 9 — Spoon the lemon batter into the lined loaf tin and smooth the surface gently.',
+    imagePosition: 'object-center',
     instruction:
       'Scrape all of the lemon cake batter into the parchment-lined 2 lb loaf tin using your silicone spatula. Spread the batter neatly into all four corners and level the top smoothly—creating a very slight shallow dip down the centre line encourages a clean, even dome as the loaf rises.',
   },
   {
     stepNumber: 10,
+    stageLabel: 'Baking',
     title: 'Bake the Cake',
     durationHint: '45–50 min',
     image: LEMON_DRIZZLE_IMAGES.step10,
     imageAlt:
       'Golden-risen lemon drizzle loaf cake baking steadily on the middle rack inside a warm lit oven.',
     imageCaption: 'Step 10 — Bake at 175°C (160°C fan / 350°F) until golden brown and risen cleanly.',
+    imagePosition: 'object-center',
     instruction:
       'Bake on the centre oven rack at 175°C (160°C fan / 350°F) for 45–50 minutes until the loaf is well-risen, lightly golden across the top, and beginning to shrink ever so slightly from the parchment edges. Keep the oven door shut for at least the first 35 minutes so cool air cannot cause the centre to dip. If the top browns quickly after 35 minutes, lay a loose sheet of foil over the tin for the final 10 minutes.',
     tip: 'Home ovens vary widely in true temperature and heat spots—rely on the skewer test rather than the clock alone.',
   },
   {
     stepNumber: 11,
+    stageLabel: 'Doneness Check',
     title: 'Check Whether the Cake Is Done',
     durationHint: '1 min',
     image: LEMON_DRIZZLE_IMAGES.step11,
     imageAlt:
       'A wooden skewer inserted straight into the tallest golden centre of the baked lemon loaf cake.',
     imageCaption: 'Step 11 — Test the deepest centre with a skewer: it should come out clean with no wet batter.',
+    imagePosition: 'object-[56%_center]',
     instruction:
       'Remove the loaf carefully to a heatproof surface and insert a clean wooden skewer or toothpick deep into the thickest middle section. If the skewer emerges completely clean or with one or two dry cooked crumbs, the cake is baked through. If you see streaks of shiny wet batter clinging to the wood, return the loaf to the oven for 5 more minutes and retest.',
   },
   {
     stepNumber: 12,
+    stageLabel: 'Lemon Drizzle',
     title: 'Prepare the Lemon Drizzle',
     durationHint: '2 min',
     image: LEMON_DRIZZLE_IMAGES.step12,
     imageAlt:
       'Granulated sugar and freshly squeezed lemon juice being stirred briefly with a metal spoon in a small glass bowl into a snowy slushy drizzle.',
     imageCaption: 'Step 12 — Stir granulated sugar and fresh lemon juice briefly so crystals remain intact.',
+    imagePosition: 'object-center',
     instruction:
       'During the last few minutes of baking, combine 100 g granulated (or caster) sugar with approximately 60 ml freshly squeezed lemon juice in a small bowl. Give it a brief stir so the sugar is thoroughly moistened into a snowy, pourable slush—do not heat it or stir until every grain dissolves, because those intact sugar crystals are what dry into the signature crisp, crunchy lemon drizzle topping.',
   },
   {
     stepNumber: 13,
+    stageLabel: 'Piercing',
     title: 'Pierce the Warm Cake',
     durationHint: '1 min',
     image: LEMON_DRIZZLE_IMAGES.step13,
     imageAlt:
       'The warm golden baked lemon loaf still in its tin being pierced evenly across the top with a wooden skewer.',
     imageCaption: 'Step 13 — Let the baked loaf settle for 3–5 minutes in the tin, then poke even holes across the top.',
+    imagePosition: 'object-center',
     instruction:
       'Leave the baked loaf resting in its lined tin for 3–5 minutes so the delicate crumb settles slightly while remaining hot. Use a wooden skewer to poke neat, evenly spaced holes all over the surface—pushing roughly three-quarters of the way down into the loaf without piercing through the bottom parchment. These tiny channels draw the tangy lemon juice deep into every slice.',
   },
   {
     stepNumber: 14,
+    stageLabel: 'Drizzling',
     title: 'Pour the Lemon Drizzle',
     durationHint: '2 min',
     image: LEMON_DRIZZLE_IMAGES.step14,
     imageAlt:
       'Tangy lemon-sugar drizzle being spooned and poured evenly across the pierced warm lemon cake inside the loaf tin.',
     imageCaption: 'Step 14 — Spoon the lemon-sugar drizzle slowly over the warm pierced loaf while it is in the tin.',
+    imagePosition: 'object-center',
     instruction:
       'Give the lemon-sugar mixture a quick stir to scoop up the sugar crystals from the bottom of the bowl, then spoon it slowly and evenly across the entire warm cake surface, including the edges and corners. Because the loaf is warm and snugly held inside the tin, the bright lemon juice soaks into the sponge while the moistened sugar rests on top and sets into a delicate, tangy crunchy crust as it dries.',
   },
   {
     stepNumber: 15,
+    stageLabel: 'Cooling',
     title: 'Cool the Cake',
     durationHint: '45 min',
     image: LEMON_DRIZZLE_IMAGES.step15,
     imageAlt:
       'The glazed golden lemon drizzle loaf cooling undisturbed on a black wire cooling rack.',
     imageCaption: 'Step 15 — Cool the loaf until firm in the tin, then lift by the parchment onto a wire rack.',
+    imagePosition: 'object-center',
     instruction:
       'Allow the drizzled cake to cool inside the loaf tin for at least 20–30 minutes so the syrup finishes absorbing and the tender hot crumb sets firmly enough not to break. Use the parchment overhangs to lift the loaf carefully onto a wire cooling rack and let it cool completely to room temperature before slicing or adding any optional icing glaze.',
     tip: 'Trying to turn a freshly drizzled loaf upside down while hot can crack the sponge and smudge the crisp sugar crust—always lift straight up using the parchment.',
   },
   {
     stepNumber: 16,
+    stageLabel: 'Optional Glaze',
     title: 'Optional Smooth Lemon Glaze',
     durationHint: '3 min',
     isOptional: true,
@@ -615,12 +649,14 @@ export const LEMON_DRIZZLE_STEPS: LemonStepItem[] = [
     imageAlt:
       'Sifted icing sugar and fresh lemon juice being whisked smoothly in a clear glass bowl into a glossy lemon glaze.',
     imageCaption: 'Step 16 (Optional) — Whisk sifted icing sugar with lemon juice only if making the smooth glaze finish.',
+    imagePosition: 'object-center',
     instruction:
       'If you prefer a smooth, glossy bakery-style lemon icing instead of—or as a very light decorative accent over—the traditional crunchy drizzle, sift 100 g icing sugar into a small bowl. Whisk in 1½ to 2 tablespoons of fresh lemon juice gradually (half a tablespoon at a time) until completely smooth, opaque, and thick enough to fall from a spoon in a slow ribbon.',
     tip: 'This smooth icing-sugar glaze is an optional separate finish. Keep it thick rather than watery so it drips neatly without soaking the crust.',
   },
   {
     stepNumber: 17,
+    stageLabel: 'Optional Finish',
     title: 'Decorate the Cooled Cake',
     durationHint: '3 min',
     isOptional: true,
@@ -628,23 +664,27 @@ export const LEMON_DRIZZLE_STEPS: LemonStepItem[] = [
     imageAlt:
       'Smooth glossy white lemon icing glaze drizzled in neat ribbons over the completely cooled loaf cake on a wire rack with fresh lemon zest on top.',
     imageCaption: 'Step 17 (Optional) — Drizzle smooth glaze over the completely cooled loaf and scatter fresh zest.',
+    imagePosition: 'object-center',
     instruction:
       'Only once the loaf cake has cooled completely to room temperature, spoon or drizzle the optional smooth lemon glaze back and forth across the top so elegant ribbons cascade slightly down the golden sides. Finish with a light scattering of freshly grated lemon zest while the glaze is still tacky, then let it set for 15–20 minutes before slicing.',
     tip: 'Never pour icing-sugar glaze onto a hot loaf—heat melts powdered sugar into a thin clear runoff instead of setting opaque.',
   },
   {
     stepNumber: 18,
+    stageLabel: 'Slice & Serve',
     title: 'Slice and Serve',
     durationHint: '2 min',
     image: LEMON_DRIZZLE_IMAGES.step18,
     imageAlt:
       'Finished Easy Lemon Drizzle Cake sliced cleanly on a white rectangular platter showing its bright golden moist interior and sweet lemon topping.',
     imageCaption: 'Step 18 — Cut thick, neat slices with a serrated bread knife to keep the crisp top intact.',
+    imagePosition: 'object-[54%_center]',
     secondaryImage: LEMON_DRIZZLE_IMAGES.finalServing,
     secondaryImageAlt:
       'A single thick slice of moist, fluffy homemade lemon drizzle cake plated on a white dessert plate with a fork and fresh yellow lemons in the background.',
     secondaryImageCaption:
       'Final Serving — Soft, tender lemon crumb paired with a tangy sweet top, ideal alongside afternoon tea or coffee.',
+    secondaryImagePosition: 'object-[48%_center]',
     instruction:
       'Transfer the finished lemon drizzle loaf to a serving board or platter and slice with a sharp serrated knife using gentle sawing strokes so the delicate crunchy topping stays crisp without squashing the fluffy yellow crumb. Serve at room temperature alongside hot tea, coffee, or a spoonful of fresh berries.',
   },
