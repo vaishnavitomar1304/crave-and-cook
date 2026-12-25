@@ -12,9 +12,15 @@ export const MOIST_CARROT_CAKE_IMAGES = {
   whiskDry: '/src/assets/images/pineapple-carrot-cake-step-06-whisking-dry-ingredients.jpg',
   wetIngredients: '/src/assets/images/pineapple-carrot-cake-step-07-preparing-wet-ingredients.jpg',
   whiskWet: '/src/assets/images/pineapple-carrot-cake-step-08-whisking-wet-ingredients.jpg',
+  combineMixtures: '/src/assets/images/pineapple-carrot-cake-step-09-combining-mixtures.jpg',
   mixBatter: '/src/assets/images/pineapple-carrot-cake-step-10-mixing-batter.jpg',
+  foldCarrots: '/src/assets/images/pineapple-carrot-cake-step-11-folding-carrots.jpg',
+  addPineapple: '/src/assets/images/pineapple-carrot-cake-step-12-adding-pineapple.jpg',
   foldCoconut: '/src/assets/images/pineapple-carrot-cake-step-13-folding-coconut.jpg',
   addWalnuts: '/src/assets/images/pineapple-carrot-cake-step-14-adding-walnuts.jpg',
+  finalBatter: '/src/assets/images/pineapple-carrot-cake-step-15-final-batter.jpg',
+  divideBatter: '/src/assets/images/pineapple-carrot-cake-step-16-dividing-batter.jpg',
+  smoothBatter: '/src/assets/images/pineapple-carrot-cake-step-17-smoothing-batter.jpg',
   frostingPrep: '/src/assets/images/pineapple-carrot-cake-step-22-frosting-ingredients.jpg',
   sliceServe: '/src/assets/images/pineapple-carrot-cake-step-31-cut-slice-serve.jpg',
 } as const;
@@ -830,6 +836,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Create a shallow well in the centre of your spiced dry ingredient bowl and pour the glossy oil-sugar-egg mixture steadily right into the bowl.',
     durationHint: '1 min',
+    image: MOIST_CARROT_CAKE_IMAGES.combineMixtures,
+    imageAlt:
+      'Baker pouring glossy golden whisked wet oil, sugar, and egg mixture from a clear glass bowl into the centre well of cinnamon-and-nutmeg-spiced flour inside a larger glass bowl on white marble',
+    imageCaption: 'Pouring the emulsified wet mixture into a centre well helps the flour hydrate smoothly.',
   },
   {
     stepNumber: 10,
@@ -850,6 +860,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Scatter all 230 g of finely grated fresh carrots across the spiced batter and fold gently until bright orange shreds weave evenly throughout.',
     durationHint: '1 min',
+    image: MOIST_CARROT_CAKE_IMAGES.foldCarrots,
+    imageAlt:
+      'Baker folding a generous mound of freshly grated bright orange carrots into glossy warm cinnamon-spiced cake batter inside a clear glass bowl using a white-and-wood silicone spatula',
+    imageCaption: 'Freshly grated carrots distribute vibrant colour and natural tender moisture through the batter.',
   },
   {
     stepNumber: 12,
@@ -858,6 +872,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Spoon all 180 g of well-drained crushed pineapple over the batter and fold calmly with your spatula so tender golden pineapple bits disperse evenly without breaking the structure.',
     durationHint: '1 min',
+    image: MOIST_CARROT_CAKE_IMAGES.addPineapple,
+    imageAlt:
+      'Baker spooning thoroughly drained golden crushed pineapple bits into spiced carrot cake batter inside a clear glass bowl with a fine-mesh strainer resting beside it on white marble',
+    imageCaption: 'Well-drained crushed pineapple infuses bright sweetness without thinning out the batter.',
   },
   {
     stepNumber: 13,
@@ -890,6 +908,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Lift your spatula: finished Pineapple Carrot Cake batter looks thick, rich, glossy golden-amber, and generously textured with orange carrot shreds, tiny golden pineapple flecks, coconut, and chopped walnuts—falling in soft, heavy ribbons rather than runny liquid.',
     durationHint: '1 min',
+    image: MOIST_CARROT_CAKE_IMAGES.finalBatter,
+    imageAlt:
+      'Baker lifting a white-and-wood silicone spatula over a clear glass bowl showing thick glossy finished Pineapple Carrot Cake batter packed with orange carrots, pineapple, coconut, and walnuts falling in a soft heavy ribbon',
+    imageCaption: 'Finished batter falls in thick, glossy ribbons rich with carrots, pineapple, coconut, and walnuts.',
   },
   {
     stepNumber: 16,
@@ -898,6 +920,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Divide the batter evenly between both parchment-lined 8-inch round cake pans (roughly 650–675 g per pan) so both layers rise evenly and finish baking at the same time.',
     durationHint: '2 min',
+    image: MOIST_CARROT_CAKE_IMAGES.divideBatter,
+    imageAlt:
+      'Baker evenly dividing thick Pineapple Carrot Cake batter from a tilted glass mixing bowl with a silicone spatula into two parchment-lined brushed-silver 8-inch round cake pans on white marble',
+    imageCaption: 'Dividing the batter equally between both 8-inch pans ensures matching layer height and even baking.',
   },
   {
     stepNumber: 17,
@@ -906,6 +932,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Spread the batter smoothly toward the pan edges with an offset spatula and tap each pan twice softly on the counter to settle large air bubbles.',
     durationHint: '1 min',
+    image: MOIST_CARROT_CAKE_IMAGES.smoothBatter,
+    imageAlt:
+      'Baker smoothing thick golden Pineapple Carrot Cake batter evenly toward the edges of a brushed-silver 8-inch round pan with a stainless offset spatula beside the second filled pan',
+    imageCaption: 'Smoothing the surface evenly helps both layers bake level with minimal doming.',
   },
   {
     stepNumber: 18,
