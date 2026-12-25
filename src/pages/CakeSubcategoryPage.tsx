@@ -252,7 +252,7 @@ export function CakeSubcategoryPage() {
               cookMinutes: MOIST_CARROT_CAKE_META.cookMinutes,
               baseServings: MOIST_CARROT_CAKE_META.baseServings,
               difficulty: 'Easy' as const,
-              calories: 620,
+              calories: 669,
             },
             {
               id: 'best-homemade-carrot-cake',

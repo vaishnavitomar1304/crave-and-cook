@@ -43,12 +43,12 @@ export function MoistCarrotCakeServingCalculator({servings, onServingsChange}: S
     () =>
       MOIST_CARROT_CAKE_INGREDIENTS.filter((item) =>
         [
-          'mcc-flour',
-          'mcc-carrots',
-          'mcc-oil',
-          'mcc-buttermilk',
-          'mcc-eggs',
-          'mcc-cream-cheese',
+          'pcc-flour',
+          'pcc-carrots',
+          'pcc-pineapple',
+          'pcc-coconut',
+          'pcc-walnuts',
+          'pcc-cream-cheese',
         ].includes(item.id),
       ),
     [],
@@ -93,7 +93,7 @@ export function MoistCarrotCakeServingCalculator({servings, onServingsChange}: S
               Serving Calculator
             </h2>
             <p className="text-xs sm:text-sm text-[#795D7B] dark:text-[#D9BEDF] mt-0.5">
-              Scale this moist two-layer carrot cake from {MOIST_CARROT_CAKE_META.minServings} to{' '}
+              Scale this Pineapple Carrot Cake from {MOIST_CARROT_CAKE_META.minServings} to{' '}
               {MOIST_CARROT_CAKE_META.maxServings} slices—updates Ingredients &amp; Nutrition live.
             </p>
           </div>
@@ -499,8 +499,8 @@ export function MoistCarrotCakeNutritionCalculator({servings, onServingsChange}:
               Nutrition &amp; Calorie Calculator
             </h2>
             <p className="text-xs sm:text-sm text-[#795D7B] dark:text-[#D9BEDF] mt-0.5">
-              Estimated nutrition derived from recipe quantities including both buttermilk carrot
-              cake layers, toasted pecans, and cream cheese frosting.
+              Estimated nutrition derived from recipe quantities including both Pineapple Carrot
+              Cake layers, crushed pineapple, shredded coconut, walnuts, and cream cheese frosting.
             </p>
           </div>
         </div>
@@ -571,7 +571,7 @@ export function MoistCarrotCakeNutritionCalculator({servings, onServingsChange}:
 
       <p className="mt-4 text-[11px] text-[#795D7B] dark:text-[#D9BEDF] leading-relaxed">
         Estimates only: Calculated from standard reference ingredient data (including optional
-        pecans) and will vary by exact brand, omission of nuts, and slice size.
+        walnuts) and will vary by exact brand, omission of nuts, and slice size.
       </p>
     </div>
   );

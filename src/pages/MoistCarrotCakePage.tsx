@@ -120,13 +120,18 @@ export function MoistCarrotCakePage() {
   const canonicalUrl = toCanonicalUrl(MOIST_CARROT_CAKE_PATH);
   const heroAbsUrl = toAbsoluteImageUrl(MOIST_CARROT_CAKE_IMAGES.hero);
   const ingredientsAbsUrl = toAbsoluteImageUrl(MOIST_CARROT_CAKE_IMAGES.ingredients);
-  const batterAbsUrl = toAbsoluteImageUrl(MOIST_CARROT_CAKE_IMAGES.batterCheck);
+  const pineappleAbsUrl = toAbsoluteImageUrl(MOIST_CARROT_CAKE_IMAGES.prepPineapple);
+  const coconutAbsUrl = toAbsoluteImageUrl(MOIST_CARROT_CAKE_IMAGES.foldCoconut);
   const sliceAbsUrl = toAbsoluteImageUrl(MOIST_CARROT_CAKE_IMAGES.sliceServe);
 
   const recipeJsonLd = useMemo(() => {
-    const images = [heroAbsUrl, ingredientsAbsUrl, batterAbsUrl, sliceAbsUrl].filter(
-      (url): url is string => Boolean(url),
-    );
+    const images = [
+      heroAbsUrl,
+      ingredientsAbsUrl,
+      pineappleAbsUrl,
+      coconutAbsUrl,
+      sliceAbsUrl,
+    ].filter((url): url is string => Boolean(url));
     return [
       {
         '@context': 'https://schema.org',
@@ -209,7 +214,7 @@ export function MoistCarrotCakePage() {
         },
       },
     ];
-  }, [baseNutrition, batterAbsUrl, canonicalUrl, heroAbsUrl, ingredientsAbsUrl, sliceAbsUrl]);
+  }, [baseNutrition, canonicalUrl, coconutAbsUrl, heroAbsUrl, ingredientsAbsUrl, pineappleAbsUrl, sliceAbsUrl]);
 
   const toggleIngredientCheck = (id: string) => {
     setCheckedIds((prev) => ({...prev, [id]: !prev[id]}));
@@ -280,7 +285,7 @@ export function MoistCarrotCakePage() {
 
   const encodedUrl = encodeURIComponent(canonicalUrl);
   const encodedText = encodeURIComponent(
-    `${MOIST_CARROT_CAKE_META.title} — easy moist buttermilk carrot cake with cream cheese frosting on CRAVE & COOK:`,
+    `${MOIST_CARROT_CAKE_META.title} — moist homemade Pineapple Carrot Cake with coconut, walnuts, and cream cheese frosting on CRAVE & COOK:`,
   );
   const encodedImage = encodeURIComponent(heroAbsUrl || '');
 
@@ -387,7 +392,7 @@ export function MoistCarrotCakePage() {
           <div className="lg:col-span-5 relative min-h-[260px] lg:min-h-[390px]">
             <img
               src={MOIST_CARROT_CAKE_IMAGES.hero}
-              alt="The Best Moist Carrot Cake two-layer 8-inch homemade cake coated in smooth tangy cream cheese frosting and toasted pecans on an ivory ceramic pedestal stand with a cut slice revealing the moist golden-amber carrot crumb"
+              alt="Pineapple Carrot Cake two-layer 8-inch homemade cake coated in smooth cream cheese frosting with shredded coconut, toasted walnuts, and subtle dried pineapple accents beside a cut slice revealing the moist golden interior"
               referrerPolicy="no-referrer"
               className="h-full w-full object-cover object-center"
             />
@@ -422,14 +427,14 @@ export function MoistCarrotCakePage() {
             aria-hidden="true"
           />
           <span>
-            <strong>About This Recipe:</strong> Designed for an irresistibly soft and plush crumb,
-            this easy homemade carrot cake pairs 300 g of freshly grated carrots with neutral oil,
-            buttermilk, and dark brown sugar—scented warmly with cinnamon, ginger, nutmeg, and a
-            touch of allspice. Finished with tangy whipped cream cheese frosting and optional
-            toasted pecans, it bakes reliably in <strong>{MOIST_CARROT_CAKE_META.panSize}</strong>{' '}
-            in {MOIST_CARROT_CAKE_META.totalActiveMinutes} minutes active (
-            {MOIST_CARROT_CAKE_META.totalMinutes} minutes including cooling)—ideal for birthdays,
-            cosy weekends, holiday dinners, and afternoon tea.
+            <strong>About This Recipe:</strong> Soft, tender, and naturally fragrant, this
+            homemade Pineapple Carrot Cake unites 230 g of freshly grated carrots with
+            well-drained crushed pineapple (180 g), unsweetened shredded coconut, toasted walnuts,
+            and warm cinnamon and nutmeg—finished with smooth, tangy cream cheese frosting. Baked
+            in <strong>{MOIST_CARROT_CAKE_META.panSize}</strong> in{' '}
+            {MOIST_CARROT_CAKE_META.totalActiveMinutes} minutes active (
+            {MOIST_CARROT_CAKE_META.totalMinutes} minutes including cooling), it stays moist for
+            days and suits birthdays, family dinners, and weekend celebrations.
           </span>
         </p>
       </section>
@@ -482,7 +487,7 @@ export function MoistCarrotCakePage() {
           <figure className="mb-6 overflow-hidden rounded-2xl border border-[#76127F]/12 bg-[#FDF6FE] dark:border-[#5E286D] dark:bg-[#260E2E]">
             <img
               src={MOIST_CARROT_CAKE_IMAGES.ingredients}
-              alt="All moist buttermilk carrot cake and cream cheese frosting ingredients neatly arranged around two empty parchment-lined 8-inch round cake pans on a cream limestone countertop"
+              alt="All homemade Pineapple Carrot Cake ingredients including grated carrots, drained crushed pineapple, shredded coconut, chopped walnuts, and cream cheese frosting ingredients arranged around two parchment-lined 8-inch round cake pans on white marble"
               loading="lazy"
               referrerPolicy="no-referrer"
               className="w-full max-h-[380px] object-cover object-center"
@@ -583,7 +588,7 @@ export function MoistCarrotCakePage() {
         >
           <div className="mb-6">
             <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#241426] dark:text-[#FDF4FA]">
-              Step-by-Step Moist Carrot Cake Recipe
+              Step-by-Step Pineapple Carrot Cake Recipe
             </h2>
             <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] mt-1">
               Oven temperature:{' '}
@@ -591,7 +596,7 @@ export function MoistCarrotCakePage() {
                 {MOIST_CARROT_CAKE_META.ovenTempCelsius}°C (
                 {MOIST_CARROT_CAKE_META.ovenTempFahrenheit}°F)
               </strong>{' '}
-              · Bake time: <strong>30–35 minutes</strong> in {MOIST_CARROT_CAKE_META.panSize}.
+              · Bake time: <strong>34–38 minutes</strong> in {MOIST_CARROT_CAKE_META.panSize}.
             </p>
           </div>
 
@@ -700,7 +705,7 @@ export function MoistCarrotCakePage() {
           <figure className="mb-6 overflow-hidden rounded-2xl border border-[#76127F]/12 bg-[#FDF6FE] dark:border-[#5E286D] dark:bg-[#260E2E]">
             <img
               src={MOIST_CARROT_CAKE_IMAGES.frostingPrep}
-              alt="Cream cheese frosting ingredients prepared in individual ivory ceramic and glass bowls on a sunlit cream limestone countertop"
+              alt="Cream cheese frosting ingredients prepared in individual ivory ceramic and glass dishes on a sunlit white marble countertop"
               loading="lazy"
               referrerPolicy="no-referrer"
               className="w-full max-h-[340px] object-cover object-center"
@@ -767,7 +772,7 @@ export function MoistCarrotCakePage() {
           <div className="flex items-center gap-2.5 mb-3">
             <Snowflake className="h-6 w-6 text-[#76127F] dark:text-[#F9A8D4]" aria-hidden="true" />
             <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#241426] dark:text-[#FDF4FA]">
-              How to Store Moist Carrot Cake Safely
+              How to Store Pineapple Carrot Cake Safely
             </h2>
           </div>
 
@@ -924,8 +929,8 @@ export function MoistCarrotCakePage() {
             Print &amp; Share
           </h2>
           <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] mb-5">
-            Print a clean kitchen copy or share this moist buttermilk carrot cake recipe with
-            friends and family.
+            Print a clean kitchen copy or share this homemade Pineapple Carrot Cake recipe with
+            coconut and walnuts.
           </p>
 
           <div className="flex flex-wrap gap-3">
