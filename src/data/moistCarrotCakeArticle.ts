@@ -3,9 +3,14 @@ export const MOIST_CARROT_CAKE_PATH =
   '/recipes/category/cakes-baking/carrot-cakes/best-moist-carrot-cake';
 
 export const MOIST_CARROT_CAKE_IMAGES = {
-  hero: '/src/assets/images/pineapple-carrot-cake-hero.jpg',
+  hero: '/src/assets/images/pineapple-carrot-cake-hero-v2.jpg',
   ingredients: '/src/assets/images/pineapple-carrot-cake-step-01-ingredients.jpg',
+  prepPans: '/src/assets/images/pineapple-carrot-cake-step-02-preparing-pans.jpg',
+  grateCarrots: '/src/assets/images/pineapple-carrot-cake-step-03-grating-carrots.jpg',
   prepPineapple: '/src/assets/images/pineapple-carrot-cake-step-04-preparing-pineapple.jpg',
+  dryIngredients: '/src/assets/images/pineapple-carrot-cake-step-05-mixing-dry-ingredients.jpg',
+  whiskDry: '/src/assets/images/pineapple-carrot-cake-step-06-whisking-dry-ingredients.jpg',
+  wetIngredients: '/src/assets/images/pineapple-carrot-cake-step-07-preparing-wet-ingredients.jpg',
   foldCoconut: '/src/assets/images/pineapple-carrot-cake-step-13-folding-coconut.jpg',
   frostingPrep: '/src/assets/images/pineapple-carrot-cake-step-22-frosting-ingredients.jpg',
   sliceServe: '/src/assets/images/pineapple-carrot-cake-step-31-cut-slice-serve.jpg',
@@ -736,6 +741,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Lightly grease two 8-inch (20 cm) round cake pans with neutral oil or softened butter. Press a trimmed circle of parchment paper neatly across the bottom of each pan so both moist pineapple-carrot sponges lift cleanly.',
     durationHint: '2 min',
+    image: MOIST_CARROT_CAKE_IMAGES.prepPans,
+    imageAlt:
+      'Baker hands gently pressing a round sheet of parchment paper into a greased brushed-silver 8-inch cake pan beside a second lined pan, softened butter dish, pastry brush, and scissors on white marble',
+    imageCaption: 'Lining the bottoms with parchment circles ensures both moist sponges release cleanly.',
   },
   {
     stepNumber: 3,
@@ -745,6 +754,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
       'Wash and peel 3 medium fresh carrots, trim both ends, and grate finely on a stainless box grater until you have 230 g (2 cups lightly packed) of soft, bright-orange shreds.',
     durationHint: '5 min',
     tip: 'Freshly grated carrots blend invisibly into the crumb—avoid bagged pre-shredded carrots.',
+    image: MOIST_CARROT_CAKE_IMAGES.grateCarrots,
+    imageAlt:
+      'Baker freshly grating a peeled bright orange carrot on the fine side of a stainless steel box grater over a warm honey-oak cutting board with soft carrot shreds gathering beneath',
+    imageCaption: 'Finely grated fresh carrots release natural sweetness and tender moisture into every layer.',
   },
   {
     stepNumber: 4,
@@ -766,6 +779,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Place a fine-mesh sieve over a large mixing bowl. Add spooned-and-levelled all-purpose flour (260 g), baking powder (2 tsp), baking soda (1 tsp), ground cinnamon (2 tsp), ground nutmeg (½ tsp), and fine sea salt (½ tsp), then sift cleanly into the bowl.',
     durationHint: '2 min',
+    image: MOIST_CARROT_CAKE_IMAGES.dryIngredients,
+    imageAlt:
+      'Sifting measured all-purpose flour, baking powder, baking soda, cinnamon, nutmeg, and sea salt through a stainless fine-mesh sieve into a clear glass bowl on white marble',
+    imageCaption: 'Sifting dry ingredients and warm spices prevents clumps and aerates the flour.',
   },
   {
     stepNumber: 6,
@@ -774,6 +791,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'Whisk the sifted flour, leaveners, salt, cinnamon, and nutmeg gently for 15–20 seconds so warm spices distribute evenly.',
     durationHint: '1 min',
+    image: MOIST_CARROT_CAKE_IMAGES.whiskDry,
+    imageAlt:
+      'Baker whisking sifted all-purpose flour, cinnamon, nutmeg, leaveners, and sea salt inside a large clear glass mixing bowl using a stainless steel balloon whisk',
+    imageCaption: 'Gentle whisking distributes cinnamon, nutmeg, and leaveners evenly before adding wet ingredients.',
   },
   {
     stepNumber: 7,
@@ -782,6 +803,10 @@ export const MOIST_CARROT_CAKE_STEPS: RecipeStep[] = [
     instruction:
       'In a second large mixing bowl, combine granulated white sugar (150 g), packed light brown sugar (140 g), neutral vegetable oil (160 ml), 3 room-temperature large eggs, and pure vanilla extract (2 tsp).',
     durationHint: '2 min',
+    image: MOIST_CARROT_CAKE_IMAGES.wetIngredients,
+    imageAlt:
+      'Three cracked room-temperature eggs with bright golden yolks alongside granulated white sugar, packed light brown sugar, pale vegetable oil, and pure vanilla extract inside a clear glass bowl',
+    imageCaption: 'Combining sugars, oil, eggs, and vanilla before whisking ensures a smooth, glossy base.',
   },
   {
     stepNumber: 8,
