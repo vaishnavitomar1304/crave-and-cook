@@ -157,6 +157,11 @@ import {
   EGGLESS_APPLE_META,
   EGGLESS_APPLE_PATH,
 } from '../data/egglessAppleCakeArticle';
+import {
+  EGG_FREE_RASPBERRY_IMAGES,
+  EGG_FREE_RASPBERRY_META,
+  EGG_FREE_RASPBERRY_PATH,
+} from '../data/eggFreeRaspberryCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -817,6 +822,25 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: egglessAppleHeroLoc,
               title: EGGLESS_APPLE_META.seoTitle,
               caption: EGGLESS_APPLE_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+
+  {
+    const eggFreeRaspberryHeroLoc = toAbsoluteImageUrl(EGG_FREE_RASPBERRY_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(EGG_FREE_RASPBERRY_PATH),
+      lastmod: isValidIsoDate(EGG_FREE_RASPBERRY_META.lastUpdated)
+        ? EGG_FREE_RASPBERRY_META.lastUpdated
+        : undefined,
+      images: eggFreeRaspberryHeroLoc
+        ? [
+            {
+              loc: eggFreeRaspberryHeroLoc,
+              title: EGG_FREE_RASPBERRY_META.seoTitle,
+              caption: EGG_FREE_RASPBERRY_META.shortSummary,
             },
           ]
         : undefined,

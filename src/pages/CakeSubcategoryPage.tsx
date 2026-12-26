@@ -161,6 +161,11 @@ import {
   EGGLESS_APPLE_META,
   EGGLESS_APPLE_PATH,
 } from '../data/egglessAppleCakeArticle';
+import {
+  EGG_FREE_RASPBERRY_IMAGES,
+  EGG_FREE_RASPBERRY_META,
+  EGG_FREE_RASPBERRY_PATH,
+} from '../data/eggFreeRaspberryCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -546,6 +551,19 @@ export function CakeSubcategoryPage() {
                 ]
               : isFruitCakesSub
                 ? [
+                    {
+                      id: 'egg-free-raspberry-cake',
+                      path: EGG_FREE_RASPBERRY_PATH,
+                      title: EGG_FREE_RASPBERRY_META.title,
+                      summary: EGG_FREE_RASPBERRY_META.shortSummary,
+                      image: EGG_FREE_RASPBERRY_IMAGES.hero as string,
+                      tags: EGG_FREE_RASPBERRY_META.tags,
+                      prepMinutes: EGG_FREE_RASPBERRY_META.prepMinutes,
+                      cookMinutes: EGG_FREE_RASPBERRY_META.cookMinutes,
+                      baseServings: EGG_FREE_RASPBERRY_META.baseServings,
+                      difficulty: 'Medium' as const,
+                      calories: 550,
+                    },
                     {
                       id: 'eggless-apple-cake',
                       path: EGGLESS_APPLE_PATH,
