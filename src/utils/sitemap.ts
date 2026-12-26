@@ -152,6 +152,11 @@ import {
   CHOC_RASPBERRY_META,
   CHOC_RASPBERRY_PATH,
 } from '../data/chocolateRaspberryCakeArticle';
+import {
+  EGGLESS_APPLE_IMAGES,
+  EGGLESS_APPLE_META,
+  EGGLESS_APPLE_PATH,
+} from '../data/egglessAppleCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -793,6 +798,25 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: chocRaspberryHeroLoc,
               title: CHOC_RASPBERRY_META.seoTitle,
               caption: CHOC_RASPBERRY_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+
+  {
+    const egglessAppleHeroLoc = toAbsoluteImageUrl(EGGLESS_APPLE_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(EGGLESS_APPLE_PATH),
+      lastmod: isValidIsoDate(EGGLESS_APPLE_META.lastUpdated)
+        ? EGGLESS_APPLE_META.lastUpdated
+        : undefined,
+      images: egglessAppleHeroLoc
+        ? [
+            {
+              loc: egglessAppleHeroLoc,
+              title: EGGLESS_APPLE_META.seoTitle,
+              caption: EGGLESS_APPLE_META.shortSummary,
             },
           ]
         : undefined,

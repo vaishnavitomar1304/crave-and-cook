@@ -156,6 +156,11 @@ import {
   CHOC_RASPBERRY_META,
   CHOC_RASPBERRY_PATH,
 } from '../data/chocolateRaspberryCakeArticle';
+import {
+  EGGLESS_APPLE_IMAGES,
+  EGGLESS_APPLE_META,
+  EGGLESS_APPLE_PATH,
+} from '../data/egglessAppleCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -541,6 +546,19 @@ export function CakeSubcategoryPage() {
                 ]
               : isFruitCakesSub
                 ? [
+                    {
+                      id: 'eggless-apple-cake',
+                      path: EGGLESS_APPLE_PATH,
+                      title: EGGLESS_APPLE_META.title,
+                      summary: EGGLESS_APPLE_META.shortSummary,
+                      image: EGGLESS_APPLE_IMAGES.hero as string,
+                      tags: EGGLESS_APPLE_META.tags,
+                      prepMinutes: EGGLESS_APPLE_META.prepMinutes,
+                      cookMinutes: EGGLESS_APPLE_META.cookMinutes,
+                      baseServings: EGGLESS_APPLE_META.baseServings,
+                      difficulty: 'Easy' as const,
+                      calories: 261,
+                    },
                     {
                       id: 'chocolate-raspberry-cake',
                       path: CHOC_RASPBERRY_PATH,
