@@ -33,6 +33,7 @@ import {EasyEgglessLemonCakePage} from './pages/EasyEgglessLemonCakePage';
 import {FreshStrawberryCakePage} from './pages/FreshStrawberryCakePage';
 import {OrangeFruitCakePage} from './pages/OrangeFruitCakePage';
 import {EasyBlueberryCakePage} from './pages/EasyBlueberryCakePage';
+import {EasyAppleCakePage} from './pages/EasyAppleCakePage';
 import {RecipeDetailPage} from './pages/RecipeDetailPage';
 import {EGGLESS_CAKE_PATH} from './data/egglessChocolateCakeArticle';
 import {GERMAN_CAKE_PATH} from './data/germanChocolateCakeArticle';
@@ -60,6 +61,7 @@ import {EGGLESS_LEMON_PATH} from './data/easyEgglessLemonCakeArticle';
 import {FRESH_STRAWBERRY_PATH} from './data/freshStrawberryCakeArticle';
 import {ORANGE_FRUIT_PATH} from './data/orangeFruitCakeArticle';
 import {EASY_BLUEBERRY_PATH} from './data/easyBlueberryCakeArticle';
+import {EASY_APPLE_PATH} from './data/easyAppleCakeArticle';
 import {ArticlesPage} from './pages/ArticlesPage';
 import {ArticleDetailPage} from './pages/ArticleDetailPage';
 import {GuidesPage} from './pages/GuidesPage';
@@ -212,6 +214,12 @@ export default function App() {
               <Route path="/categories/cakes-baking/fruit-cakes/easy-blueberry-cake" element={<Navigate to={EASY_BLUEBERRY_PATH} replace />} />
               <Route path="/recipes/category/cakes-baking/fruit-cakes/easy-blueberry-cake-recipe" element={<Navigate to={EASY_BLUEBERRY_PATH} replace />} />
               <Route path="/recipes/category/cakes-baking/fruit-cakes/blueberry-cake-recipe" element={<Navigate to={EASY_BLUEBERRY_PATH} replace />} />
+              <Route path="/recipes/category/cakes-baking/fruity-cakes/easy-apple-cake" element={<Navigate to={EASY_APPLE_PATH} replace />} />
+              <Route path="/recipes/cake-recipes/fruit-cakes/easy-apple-cake" element={<Navigate to={EASY_APPLE_PATH} replace />} />
+              <Route path="/recipes/cakes/fruit-cakes/easy-apple-cake" element={<Navigate to={EASY_APPLE_PATH} replace />} />
+              <Route path="/categories/cakes-baking/fruit-cakes/easy-apple-cake" element={<Navigate to={EASY_APPLE_PATH} replace />} />
+              <Route path="/recipes/category/cakes-baking/fruit-cakes/easy-apple-cake-recipe" element={<Navigate to={EASY_APPLE_PATH} replace />} />
+              <Route path="/recipes/category/cakes-baking/fruit-cakes/apple-cake-recipe" element={<Navigate to={EASY_APPLE_PATH} replace />} />
               <Route path="/categories/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/categories/:slug" element={<CategoryDetailPage />} />
               <Route path={EGGLESS_CAKE_PATH} element={<EgglessChocolateCakePage />} />
@@ -240,6 +248,7 @@ export default function App() {
               <Route path={FRESH_STRAWBERRY_PATH} element={<FreshStrawberryCakePage />} />
               <Route path={ORANGE_FRUIT_PATH} element={<OrangeFruitCakePage />} />
               <Route path={EASY_BLUEBERRY_PATH} element={<EasyBlueberryCakePage />} />
+              <Route path={EASY_APPLE_PATH} element={<EasyAppleCakePage />} />
               <Route path="/recipes/category/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/recipes/category/:slug" element={<CategoryDetailPage />} />
               <Route path="/recipes/:slug" element={<RecipeOrCategoryResolver />} />

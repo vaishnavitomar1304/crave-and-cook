@@ -136,6 +136,11 @@ import {
   EASY_BLUEBERRY_META,
   EASY_BLUEBERRY_PATH,
 } from '../data/easyBlueberryCakeArticle';
+import {
+  EASY_APPLE_IMAGES,
+  EASY_APPLE_META,
+  EASY_APPLE_PATH,
+} from '../data/easyAppleCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -521,6 +526,19 @@ export function CakeSubcategoryPage() {
                 ]
               : isFruitCakesSub
                 ? [
+                    {
+                      id: 'easy-apple-cake',
+                      path: EASY_APPLE_PATH,
+                      title: EASY_APPLE_META.title,
+                      summary: EASY_APPLE_META.shortSummary,
+                      image: EASY_APPLE_IMAGES.hero as string,
+                      tags: EASY_APPLE_META.tags,
+                      prepMinutes: EASY_APPLE_META.prepMinutes,
+                      cookMinutes: EASY_APPLE_META.cookMinutes,
+                      baseServings: EASY_APPLE_META.baseServings,
+                      difficulty: 'Easy' as const,
+                      calories: 272,
+                    },
                     {
                       id: 'easy-blueberry-cake',
                       path: EASY_BLUEBERRY_PATH,

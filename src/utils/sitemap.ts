@@ -132,6 +132,11 @@ import {
   EASY_BLUEBERRY_META,
   EASY_BLUEBERRY_PATH,
 } from '../data/easyBlueberryCakeArticle';
+import {
+  EASY_APPLE_IMAGES,
+  EASY_APPLE_META,
+  EASY_APPLE_PATH,
+} from '../data/easyAppleCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -701,6 +706,24 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: easyBlueberryHeroLoc,
               title: EASY_BLUEBERRY_META.seoTitle,
               caption: EASY_BLUEBERRY_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+  {
+    const easyAppleHeroLoc = toAbsoluteImageUrl(EASY_APPLE_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(EASY_APPLE_PATH),
+      lastmod: isValidIsoDate(EASY_APPLE_META.lastUpdated)
+        ? EASY_APPLE_META.lastUpdated
+        : undefined,
+      images: easyAppleHeroLoc
+        ? [
+            {
+              loc: easyAppleHeroLoc,
+              title: EASY_APPLE_META.seoTitle,
+              caption: EASY_APPLE_META.shortSummary,
             },
           ]
         : undefined,
