@@ -111,6 +111,11 @@ import {
   LEMON_POUND_META,
   LEMON_POUND_PATH,
 } from '../data/lemonPoundCakeArticle';
+import {
+  LEMON_BLUEBERRY_IMAGES,
+  LEMON_BLUEBERRY_META,
+  LEMON_BLUEBERRY_PATH,
+} from '../data/lemonBlueberryCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -410,6 +415,19 @@ export function CakeSubcategoryPage() {
             ]
           : isLemonCitrusSub
             ? [
+                {
+                  id: 'lemon-blueberry-cake-recipe',
+                  path: LEMON_BLUEBERRY_PATH,
+                  title: LEMON_BLUEBERRY_META.title,
+                  summary: LEMON_BLUEBERRY_META.shortSummary,
+                  image: LEMON_BLUEBERRY_IMAGES.hero as string,
+                  tags: LEMON_BLUEBERRY_META.tags,
+                  prepMinutes: LEMON_BLUEBERRY_META.prepMinutes,
+                  cookMinutes: LEMON_BLUEBERRY_META.cookMinutes,
+                  baseServings: LEMON_BLUEBERRY_META.baseServings,
+                  difficulty: 'Medium' as const,
+                  calories: 584,
+                },
                 {
                   id: 'easy-lemon-pound-cake-recipe',
                   path: LEMON_POUND_PATH,
