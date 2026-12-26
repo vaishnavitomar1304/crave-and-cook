@@ -102,6 +102,11 @@ import {
   LEMON_DRIZZLE_META,
   LEMON_DRIZZLE_PATH,
 } from '../data/lemonDrizzleCakeArticle';
+import {
+  LEMON_POUND_IMAGES,
+  LEMON_POUND_META,
+  LEMON_POUND_PATH,
+} from '../data/lemonPoundCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -563,6 +568,24 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: lemonDrizzleHeroLoc,
               title: LEMON_DRIZZLE_META.seoTitle,
               caption: LEMON_DRIZZLE_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+  {
+    const lemonPoundHeroLoc = toAbsoluteImageUrl(LEMON_POUND_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(LEMON_POUND_PATH),
+      lastmod: isValidIsoDate(LEMON_POUND_META.lastUpdated)
+        ? LEMON_POUND_META.lastUpdated
+        : undefined,
+      images: lemonPoundHeroLoc
+        ? [
+            {
+              loc: lemonPoundHeroLoc,
+              title: LEMON_POUND_META.seoTitle,
+              caption: LEMON_POUND_META.shortSummary,
             },
           ]
         : undefined,

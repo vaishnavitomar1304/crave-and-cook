@@ -106,6 +106,11 @@ import {
   LEMON_DRIZZLE_META,
   LEMON_DRIZZLE_PATH,
 } from '../data/lemonDrizzleCakeArticle';
+import {
+  LEMON_POUND_IMAGES,
+  LEMON_POUND_META,
+  LEMON_POUND_PATH,
+} from '../data/lemonPoundCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -405,6 +410,19 @@ export function CakeSubcategoryPage() {
             ]
           : isLemonCitrusSub
             ? [
+                {
+                  id: 'easy-lemon-pound-cake-recipe',
+                  path: LEMON_POUND_PATH,
+                  title: LEMON_POUND_META.title,
+                  summary: LEMON_POUND_META.shortSummary,
+                  image: LEMON_POUND_IMAGES.hero as string,
+                  tags: LEMON_POUND_META.tags,
+                  prepMinutes: LEMON_POUND_META.prepMinutes,
+                  cookMinutes: LEMON_POUND_META.cookMinutes,
+                  baseServings: LEMON_POUND_META.baseServings,
+                  difficulty: 'Easy' as const,
+                  calories: 341,
+                },
                 {
                   id: 'easy-lemon-drizzle-cake',
                   path: LEMON_DRIZZLE_PATH,
