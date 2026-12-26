@@ -167,6 +167,11 @@ import {
   EGGLESS_PINEAPPLE_CREAM_META,
   EGGLESS_PINEAPPLE_CREAM_PATH,
 } from '../data/egglessPineappleCreamCakeArticle';
+import {
+  HOMEMADE_EGGLESS_FRUIT_IMAGES,
+  HOMEMADE_EGGLESS_FRUIT_META,
+  HOMEMADE_EGGLESS_FRUIT_PATH,
+} from '../data/homemadeEgglessFruitCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -865,6 +870,25 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: egglessPineappleCreamHeroLoc,
               title: EGGLESS_PINEAPPLE_CREAM_META.seoTitle,
               caption: EGGLESS_PINEAPPLE_CREAM_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+
+  {
+    const homemadeEgglessFruitHeroLoc = toAbsoluteImageUrl(HOMEMADE_EGGLESS_FRUIT_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(HOMEMADE_EGGLESS_FRUIT_PATH),
+      lastmod: isValidIsoDate(HOMEMADE_EGGLESS_FRUIT_META.lastUpdated)
+        ? HOMEMADE_EGGLESS_FRUIT_META.lastUpdated
+        : undefined,
+      images: homemadeEgglessFruitHeroLoc
+        ? [
+            {
+              loc: homemadeEgglessFruitHeroLoc,
+              title: HOMEMADE_EGGLESS_FRUIT_META.seoTitle,
+              caption: HOMEMADE_EGGLESS_FRUIT_META.shortSummary,
             },
           ]
         : undefined,

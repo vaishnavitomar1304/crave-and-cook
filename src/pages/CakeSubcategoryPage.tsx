@@ -171,6 +171,11 @@ import {
   EGGLESS_PINEAPPLE_CREAM_META,
   EGGLESS_PINEAPPLE_CREAM_PATH,
 } from '../data/egglessPineappleCreamCakeArticle';
+import {
+  HOMEMADE_EGGLESS_FRUIT_IMAGES,
+  HOMEMADE_EGGLESS_FRUIT_META,
+  HOMEMADE_EGGLESS_FRUIT_PATH,
+} from '../data/homemadeEgglessFruitCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -556,6 +561,19 @@ export function CakeSubcategoryPage() {
                 ]
               : isFruitCakesSub
                 ? [
+                    {
+                      id: 'homemade-eggless-fruit-cake',
+                      path: HOMEMADE_EGGLESS_FRUIT_PATH,
+                      title: HOMEMADE_EGGLESS_FRUIT_META.title,
+                      summary: HOMEMADE_EGGLESS_FRUIT_META.shortSummary,
+                      image: HOMEMADE_EGGLESS_FRUIT_IMAGES.hero as string,
+                      tags: HOMEMADE_EGGLESS_FRUIT_META.tags,
+                      prepMinutes: HOMEMADE_EGGLESS_FRUIT_META.prepMinutes,
+                      cookMinutes: HOMEMADE_EGGLESS_FRUIT_META.cookMinutes,
+                      baseServings: HOMEMADE_EGGLESS_FRUIT_META.baseServings,
+                      difficulty: 'Easy' as const,
+                      calories: 326,
+                    },
                     {
                       id: 'eggless-pineapple-cream-cake',
                       path: EGGLESS_PINEAPPLE_CREAM_PATH,
