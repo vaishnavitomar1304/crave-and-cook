@@ -714,7 +714,11 @@ export function LemonBlueberryCakePage() {
                     alt={step.imageAlt}
                     loading="lazy"
                     referrerPolicy="no-referrer"
-                    className="w-full h-auto block"
+                    className={
+                      step.stepNumber === 22 || step.stepNumber === 23
+                        ? 'w-full h-auto max-w-full block object-contain bg-white dark:bg-[#31123B]'
+                        : 'w-full h-auto block'
+                    }
                   />
                   <figcaption className="px-4 py-3 text-xs sm:text-[13px] text-[#795D7B] dark:text-[#D9BEDF] border-t border-[#76127F]/12 dark:border-[#5E286D] leading-snug">
                     {step.imageCaption}
