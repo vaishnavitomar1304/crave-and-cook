@@ -151,6 +151,11 @@ import {
   WHITE_CHOC_RASPBERRY_META,
   WHITE_CHOC_RASPBERRY_PATH,
 } from '../data/whiteChocolateRaspberryCakeArticle';
+import {
+  CHOC_RASPBERRY_IMAGES,
+  CHOC_RASPBERRY_META,
+  CHOC_RASPBERRY_PATH,
+} from '../data/chocolateRaspberryCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -536,6 +541,19 @@ export function CakeSubcategoryPage() {
                 ]
               : isFruitCakesSub
                 ? [
+                    {
+                      id: 'chocolate-raspberry-cake',
+                      path: CHOC_RASPBERRY_PATH,
+                      title: CHOC_RASPBERRY_META.title,
+                      summary: CHOC_RASPBERRY_META.shortSummary,
+                      image: CHOC_RASPBERRY_IMAGES.hero as string,
+                      tags: CHOC_RASPBERRY_META.tags,
+                      prepMinutes: CHOC_RASPBERRY_META.prepMinutes,
+                      cookMinutes: CHOC_RASPBERRY_META.cookMinutes,
+                      baseServings: CHOC_RASPBERRY_META.baseServings,
+                      difficulty: 'Medium' as const,
+                      calories: 643,
+                    },
                     {
                       id: 'white-chocolate-raspberry-cake',
                       path: WHITE_CHOC_RASPBERRY_PATH,

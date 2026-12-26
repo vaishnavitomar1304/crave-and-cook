@@ -147,6 +147,11 @@ import {
   WHITE_CHOC_RASPBERRY_META,
   WHITE_CHOC_RASPBERRY_PATH,
 } from '../data/whiteChocolateRaspberryCakeArticle';
+import {
+  CHOC_RASPBERRY_IMAGES,
+  CHOC_RASPBERRY_META,
+  CHOC_RASPBERRY_PATH,
+} from '../data/chocolateRaspberryCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -770,6 +775,24 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: whiteChocRaspberryHeroLoc,
               title: WHITE_CHOC_RASPBERRY_META.seoTitle,
               caption: WHITE_CHOC_RASPBERRY_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+  {
+    const chocRaspberryHeroLoc = toAbsoluteImageUrl(CHOC_RASPBERRY_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(CHOC_RASPBERRY_PATH),
+      lastmod: isValidIsoDate(CHOC_RASPBERRY_META.lastUpdated)
+        ? CHOC_RASPBERRY_META.lastUpdated
+        : undefined,
+      images: chocRaspberryHeroLoc
+        ? [
+            {
+              loc: chocRaspberryHeroLoc,
+              title: CHOC_RASPBERRY_META.seoTitle,
+              caption: CHOC_RASPBERRY_META.shortSummary,
             },
           ]
         : undefined,
