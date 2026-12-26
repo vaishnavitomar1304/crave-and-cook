@@ -141,6 +141,11 @@ import {
   EASY_APPLE_META,
   EASY_APPLE_PATH,
 } from '../data/easyAppleCakeArticle';
+import {
+  EASY_PINEAPPLE_IMAGES,
+  EASY_PINEAPPLE_META,
+  EASY_PINEAPPLE_PATH,
+} from '../data/easyPineappleUpsideDownCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -526,6 +531,19 @@ export function CakeSubcategoryPage() {
                 ]
               : isFruitCakesSub
                 ? [
+                    {
+                      id: 'easy-pineapple-upside-down-cake',
+                      path: EASY_PINEAPPLE_PATH,
+                      title: EASY_PINEAPPLE_META.title,
+                      summary: EASY_PINEAPPLE_META.shortSummary,
+                      image: EASY_PINEAPPLE_IMAGES.hero as string,
+                      tags: EASY_PINEAPPLE_META.tags,
+                      prepMinutes: EASY_PINEAPPLE_META.prepMinutes,
+                      cookMinutes: EASY_PINEAPPLE_META.cookMinutes,
+                      baseServings: EASY_PINEAPPLE_META.baseServings,
+                      difficulty: 'Easy' as const,
+                      calories: 356,
+                    },
                     {
                       id: 'easy-apple-cake',
                       path: EASY_APPLE_PATH,

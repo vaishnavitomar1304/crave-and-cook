@@ -137,6 +137,11 @@ import {
   EASY_APPLE_META,
   EASY_APPLE_PATH,
 } from '../data/easyAppleCakeArticle';
+import {
+  EASY_PINEAPPLE_IMAGES,
+  EASY_PINEAPPLE_META,
+  EASY_PINEAPPLE_PATH,
+} from '../data/easyPineappleUpsideDownCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -724,6 +729,24 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: easyAppleHeroLoc,
               title: EASY_APPLE_META.seoTitle,
               caption: EASY_APPLE_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+  {
+    const easyPineappleHeroLoc = toAbsoluteImageUrl(EASY_PINEAPPLE_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(EASY_PINEAPPLE_PATH),
+      lastmod: isValidIsoDate(EASY_PINEAPPLE_META.lastUpdated)
+        ? EASY_PINEAPPLE_META.lastUpdated
+        : undefined,
+      images: easyPineappleHeroLoc
+        ? [
+            {
+              loc: easyPineappleHeroLoc,
+              title: EASY_PINEAPPLE_META.seoTitle,
+              caption: EASY_PINEAPPLE_META.shortSummary,
             },
           ]
         : undefined,
