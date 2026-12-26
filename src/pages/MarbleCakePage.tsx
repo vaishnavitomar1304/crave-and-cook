@@ -152,7 +152,7 @@ export function MarbleCakePage() {
             '@type': 'ListItem',
             position: 4,
             name: MARBLE_CAKE_META.subcategoryName,
-            item: toCanonicalUrl('/recipes/category/cakes-baking/vanilla-and-sponge-cakes'),
+            item: toCanonicalUrl('/recipes/category/cakes-baking/easy-homemade-cakes'),
           },
           {
             '@type': 'ListItem',
@@ -309,7 +309,7 @@ export function MarbleCakePage() {
             {label: MARBLE_CAKE_META.categoryMainName, to: '/recipes/category/cakes-baking'},
             {
               label: MARBLE_CAKE_META.subcategoryName,
-              to: '/recipes/category/cakes-baking/vanilla-and-sponge-cakes',
+              to: '/recipes/category/cakes-baking/easy-homemade-cakes',
             },
             {label: MARBLE_CAKE_META.title},
           ]}
@@ -885,10 +885,10 @@ export function MarbleCakePage() {
               Related Recipes
             </h2>
             <Link
-              to="/recipes/category/cakes-baking/vanilla-and-sponge-cakes"
+              to="/recipes/category/cakes-baking/easy-homemade-cakes"
               className="text-sm font-bold text-[#76127F] hover:text-[#EC278F] dark:text-[#F9A8D4]"
             >
-              Browse Vanilla &amp; Sponge Cakes &rarr;
+              Browse Easy Homemade Cakes &rarr;
             </Link>
           </div>
 

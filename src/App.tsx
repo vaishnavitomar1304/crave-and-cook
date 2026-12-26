@@ -157,6 +157,8 @@ export default function App() {
               <Route path="/recipes/cakes/vanilla-cakes/super-easy-eggless-marble-cake" element={<Navigate to={EGGLESS_MARBLE_PATH} replace />} />
               <Route path="/categories/cakes-baking/vanilla-and-sponge-cakes/super-easy-eggless-marble-cake" element={<Navigate to={EGGLESS_MARBLE_PATH} replace />} />
               <Route path="/categories/cakes-baking/vanilla-cakes/super-easy-eggless-marble-cake" element={<Navigate to={EGGLESS_MARBLE_PATH} replace />} />
+              <Route path="/recipes/category/cakes-baking/easy-homemade-cakes/super-easy-eggless-marble-cake" element={<Navigate to={EGGLESS_MARBLE_PATH} replace />} />
+              <Route path="/categories/cakes-baking/easy-homemade-cakes/super-easy-eggless-marble-cake" element={<Navigate to={EGGLESS_MARBLE_PATH} replace />} />
               <Route path="/recipes/category/cakes-baking/lemon-citrus-cakes/easy-lemon-drizzle-cake" element={<Navigate to={LEMON_DRIZZLE_PATH} replace />} />
               <Route path="/recipes/cake-recipes/lemon-citrus-cakes/easy-lemon-drizzle-cake" element={<Navigate to={LEMON_DRIZZLE_PATH} replace />} />
               <Route path="/recipes/cake-recipes/lemon-and-citrus-cakes/easy-lemon-drizzle-cake" element={<Navigate to={LEMON_DRIZZLE_PATH} replace />} />

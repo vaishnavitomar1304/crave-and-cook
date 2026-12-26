@@ -326,7 +326,7 @@ export const CAKE_SUBCATEGORIES: CakeSubcategory[] = [
     name: 'Easy Homemade Cakes',
     shortDesc: 'Simple everyday marble loaves and pantry-friendly cakes for any baker.',
     intro:
-      'Approachable homemade cakes using everyday pantry staples, minimal equipment, and straightforward mixing steps. New recipes coming soon.',
+      'Approachable homemade cakes using everyday pantry staples, minimal equipment, and straightforward mixing steps.',
     seoTitle: 'Easy Homemade Cakes — Simple Everyday Cake Recipes',
     metaDescription:
       'Explore Easy Homemade Cakes on CRAVE & COOK featuring approachable pantry-friendly cakes, marble loaves, and simple baking steps.',

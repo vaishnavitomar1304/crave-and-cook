@@ -922,7 +922,7 @@ export const LEMON_DRIZZLE_RELATED_FEATURED: LemonRelatedFeatured[] = [
     image: '/src/assets/images/eggless-marble-cake-hero.webp',
     imageAlt:
       'Sliced Super Easy Eggless Marble Cake revealing distinct vanilla and chocolate swirl patterns.',
-    badge: 'Vanilla & Sponge Cakes',
+    badge: 'Easy Homemade Cakes',
     summary:
       'Soft, moist everyday egg-free vanilla and chocolate swirl cake made with yogurt, milk, neutral oil, and cocoa.',
     prepMinutes: 20,

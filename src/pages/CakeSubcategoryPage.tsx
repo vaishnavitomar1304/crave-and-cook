@@ -160,12 +160,14 @@ export function CakeSubcategoryPage() {
   const isCarrotSub = subcategory.slug === 'carrot-cakes';
   const isVanillaSpongeSub = subcategory.slug === 'vanilla-and-sponge-cakes';
   const isLemonCitrusSub = subcategory.slug === 'lemon-and-citrus-cakes';
+  const isHomemadeCakesSub = subcategory.slug === 'easy-homemade-cakes';
   const hasPublishedSubArticles =
     isChocolateSub ||
     isRedVelvetSub ||
     isCarrotSub ||
     isVanillaSpongeSub ||
-    isLemonCitrusSub;
+    isLemonCitrusSub ||
+    isHomemadeCakesSub;
   const normalizedQuery = query.trim().toLowerCase();
 
   const rawSubArticles = isChocolateSub
@@ -336,19 +338,6 @@ export function CakeSubcategoryPage() {
         : isVanillaSpongeSub
           ? [
               {
-                id: 'super-easy-eggless-marble-cake',
-                path: EGGLESS_MARBLE_PATH,
-                title: EGGLESS_MARBLE_META.title,
-                summary: EGGLESS_MARBLE_META.shortSummary,
-                image: EGGLESS_MARBLE_IMAGES.hero as string,
-                tags: EGGLESS_MARBLE_META.tags,
-                prepMinutes: EGGLESS_MARBLE_META.prepMinutes,
-                cookMinutes: EGGLESS_MARBLE_META.cookMinutes,
-                baseServings: EGGLESS_MARBLE_META.baseServings,
-                difficulty: 'Easy' as const,
-                calories: 275,
-              },
-              {
                 id: 'eggless-sponge-cake-recipe',
                 path: EGGLESS_SPONGE_PATH,
                 title: EGGLESS_SPONGE_META.title,
@@ -373,19 +362,6 @@ export function CakeSubcategoryPage() {
                 baseServings: EGGLESS_VANILLA_META.baseServings,
                 difficulty: 'Easy' as const,
                 calories: 280,
-              },
-              {
-                id: 'marble-cake-recipe',
-                path: MARBLE_CAKE_PATH,
-                title: MARBLE_CAKE_META.title,
-                summary: MARBLE_CAKE_META.shortSummary,
-                image: MARBLE_CAKE_IMAGES.hero,
-                tags: MARBLE_CAKE_META.tags,
-                prepMinutes: MARBLE_CAKE_META.prepMinutes,
-                cookMinutes: MARBLE_CAKE_META.cookMinutes,
-                baseServings: MARBLE_CAKE_META.baseServings,
-                difficulty: 'Easy' as const,
-                calories: 276,
               },
               {
                 id: 'victoria-sponge-cake-recipe',
@@ -443,7 +419,36 @@ export function CakeSubcategoryPage() {
                   calories: 399,
                 },
               ]
-            : [];
+            : isHomemadeCakesSub
+              ? [
+                  {
+                    id: 'super-easy-eggless-marble-cake',
+                    path: EGGLESS_MARBLE_PATH,
+                    title: EGGLESS_MARBLE_META.title,
+                    summary: EGGLESS_MARBLE_META.shortSummary,
+                    image: EGGLESS_MARBLE_IMAGES.hero as string,
+                    tags: EGGLESS_MARBLE_META.tags,
+                    prepMinutes: EGGLESS_MARBLE_META.prepMinutes,
+                    cookMinutes: EGGLESS_MARBLE_META.cookMinutes,
+                    baseServings: EGGLESS_MARBLE_META.baseServings,
+                    difficulty: 'Easy' as const,
+                    calories: 275,
+                  },
+                  {
+                    id: 'marble-cake-recipe',
+                    path: MARBLE_CAKE_PATH,
+                    title: MARBLE_CAKE_META.title,
+                    summary: MARBLE_CAKE_META.shortSummary,
+                    image: MARBLE_CAKE_IMAGES.hero,
+                    tags: MARBLE_CAKE_META.tags,
+                    prepMinutes: MARBLE_CAKE_META.prepMinutes,
+                    cookMinutes: MARBLE_CAKE_META.cookMinutes,
+                    baseServings: MARBLE_CAKE_META.baseServings,
+                    difficulty: 'Easy' as const,
+                    calories: 276,
+                  },
+                ]
+              : [];
 
   const chocolateArticles = rawSubArticles
     .filter((a) => {

@@ -784,7 +784,7 @@ export const EGGLESS_VANILLA_RELATED_FEATURED: RelatedFeaturedCard[] = [
     title: 'Marble Cake Recipe – Moist Vanilla & Chocolate Swirl Cake',
     summary:
       'Classic homemade vanilla and cocoa marble loaf cake with bold natural chocolate swirl ribbons.',
-    badge: 'Vanilla & Sponge Cakes',
+    badge: 'Easy Homemade Cakes',
     image: '/src/assets/images/marble-cake-hero.jpg',
     imageAlt: 'Homemade Marble Cake loaf sliced to show vanilla and rich dark chocolate swirls',
     prepMinutes: 20,
