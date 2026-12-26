@@ -116,6 +116,11 @@ import {
   LEMON_BLUEBERRY_META,
   LEMON_BLUEBERRY_PATH,
 } from '../data/lemonBlueberryCakeArticle';
+import {
+  EGGLESS_LEMON_IMAGES,
+  EGGLESS_LEMON_META,
+  EGGLESS_LEMON_PATH,
+} from '../data/easyEgglessLemonCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -415,6 +420,19 @@ export function CakeSubcategoryPage() {
             ]
           : isLemonCitrusSub
             ? [
+                {
+                  id: 'easy-eggless-lemon-cake',
+                  path: EGGLESS_LEMON_PATH,
+                  title: EGGLESS_LEMON_META.title,
+                  summary: EGGLESS_LEMON_META.shortSummary,
+                  image: EGGLESS_LEMON_IMAGES.hero as string,
+                  tags: EGGLESS_LEMON_META.tags,
+                  prepMinutes: EGGLESS_LEMON_META.prepMinutes,
+                  cookMinutes: EGGLESS_LEMON_META.cookMinutes,
+                  baseServings: EGGLESS_LEMON_META.baseServings,
+                  difficulty: 'Easy' as const,
+                  calories: 268,
+                },
                 {
                   id: 'lemon-blueberry-cake-recipe',
                   path: LEMON_BLUEBERRY_PATH,

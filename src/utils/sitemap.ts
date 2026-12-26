@@ -112,6 +112,11 @@ import {
   LEMON_BLUEBERRY_META,
   LEMON_BLUEBERRY_PATH,
 } from '../data/lemonBlueberryCakeArticle';
+import {
+  EGGLESS_LEMON_IMAGES,
+  EGGLESS_LEMON_META,
+  EGGLESS_LEMON_PATH,
+} from '../data/easyEgglessLemonCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -609,6 +614,24 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: lemonBlueberryHeroLoc,
               title: LEMON_BLUEBERRY_META.seoTitle,
               caption: LEMON_BLUEBERRY_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+  {
+    const egglessLemonHeroLoc = toAbsoluteImageUrl(EGGLESS_LEMON_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(EGGLESS_LEMON_PATH),
+      lastmod: isValidIsoDate(EGGLESS_LEMON_META.lastUpdated)
+        ? EGGLESS_LEMON_META.lastUpdated
+        : undefined,
+      images: egglessLemonHeroLoc
+        ? [
+            {
+              loc: egglessLemonHeroLoc,
+              title: EGGLESS_LEMON_META.seoTitle,
+              caption: EGGLESS_LEMON_META.shortSummary,
             },
           ]
         : undefined,
