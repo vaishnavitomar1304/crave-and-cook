@@ -146,6 +146,11 @@ import {
   EASY_PINEAPPLE_META,
   EASY_PINEAPPLE_PATH,
 } from '../data/easyPineappleUpsideDownCakeArticle';
+import {
+  WHITE_CHOC_RASPBERRY_IMAGES,
+  WHITE_CHOC_RASPBERRY_META,
+  WHITE_CHOC_RASPBERRY_PATH,
+} from '../data/whiteChocolateRaspberryCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -531,6 +536,19 @@ export function CakeSubcategoryPage() {
                 ]
               : isFruitCakesSub
                 ? [
+                    {
+                      id: 'white-chocolate-raspberry-cake',
+                      path: WHITE_CHOC_RASPBERRY_PATH,
+                      title: WHITE_CHOC_RASPBERRY_META.title,
+                      summary: WHITE_CHOC_RASPBERRY_META.shortSummary,
+                      image: WHITE_CHOC_RASPBERRY_IMAGES.hero as string,
+                      tags: WHITE_CHOC_RASPBERRY_META.tags,
+                      prepMinutes: WHITE_CHOC_RASPBERRY_META.prepMinutes,
+                      cookMinutes: WHITE_CHOC_RASPBERRY_META.cookMinutes,
+                      baseServings: WHITE_CHOC_RASPBERRY_META.baseServings,
+                      difficulty: 'Medium' as const,
+                      calories: 704,
+                    },
                     {
                       id: 'easy-pineapple-upside-down-cake',
                       path: EASY_PINEAPPLE_PATH,

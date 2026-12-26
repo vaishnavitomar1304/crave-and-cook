@@ -142,6 +142,11 @@ import {
   EASY_PINEAPPLE_META,
   EASY_PINEAPPLE_PATH,
 } from '../data/easyPineappleUpsideDownCakeArticle';
+import {
+  WHITE_CHOC_RASPBERRY_IMAGES,
+  WHITE_CHOC_RASPBERRY_META,
+  WHITE_CHOC_RASPBERRY_PATH,
+} from '../data/whiteChocolateRaspberryCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -747,6 +752,24 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: easyPineappleHeroLoc,
               title: EASY_PINEAPPLE_META.seoTitle,
               caption: EASY_PINEAPPLE_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+  {
+    const whiteChocRaspberryHeroLoc = toAbsoluteImageUrl(WHITE_CHOC_RASPBERRY_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(WHITE_CHOC_RASPBERRY_PATH),
+      lastmod: isValidIsoDate(WHITE_CHOC_RASPBERRY_META.lastUpdated)
+        ? WHITE_CHOC_RASPBERRY_META.lastUpdated
+        : undefined,
+      images: whiteChocRaspberryHeroLoc
+        ? [
+            {
+              loc: whiteChocRaspberryHeroLoc,
+              title: WHITE_CHOC_RASPBERRY_META.seoTitle,
+              caption: WHITE_CHOC_RASPBERRY_META.shortSummary,
             },
           ]
         : undefined,
