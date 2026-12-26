@@ -166,6 +166,11 @@ import {
   EGG_FREE_RASPBERRY_META,
   EGG_FREE_RASPBERRY_PATH,
 } from '../data/eggFreeRaspberryCakeArticle';
+import {
+  EGGLESS_PINEAPPLE_CREAM_IMAGES,
+  EGGLESS_PINEAPPLE_CREAM_META,
+  EGGLESS_PINEAPPLE_CREAM_PATH,
+} from '../data/egglessPineappleCreamCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -551,6 +556,19 @@ export function CakeSubcategoryPage() {
                 ]
               : isFruitCakesSub
                 ? [
+                    {
+                      id: 'eggless-pineapple-cream-cake',
+                      path: EGGLESS_PINEAPPLE_CREAM_PATH,
+                      title: EGGLESS_PINEAPPLE_CREAM_META.title,
+                      summary: EGGLESS_PINEAPPLE_CREAM_META.shortSummary,
+                      image: EGGLESS_PINEAPPLE_CREAM_IMAGES.hero as string,
+                      tags: EGGLESS_PINEAPPLE_CREAM_META.tags,
+                      prepMinutes: EGGLESS_PINEAPPLE_CREAM_META.prepMinutes,
+                      cookMinutes: EGGLESS_PINEAPPLE_CREAM_META.cookMinutes,
+                      baseServings: EGGLESS_PINEAPPLE_CREAM_META.baseServings,
+                      difficulty: 'Medium' as const,
+                      calories: 425,
+                    },
                     {
                       id: 'egg-free-raspberry-cake',
                       path: EGG_FREE_RASPBERRY_PATH,

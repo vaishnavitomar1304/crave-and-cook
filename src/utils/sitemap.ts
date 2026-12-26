@@ -162,6 +162,11 @@ import {
   EGG_FREE_RASPBERRY_META,
   EGG_FREE_RASPBERRY_PATH,
 } from '../data/eggFreeRaspberryCakeArticle';
+import {
+  EGGLESS_PINEAPPLE_CREAM_IMAGES,
+  EGGLESS_PINEAPPLE_CREAM_META,
+  EGGLESS_PINEAPPLE_CREAM_PATH,
+} from '../data/egglessPineappleCreamCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -841,6 +846,25 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: eggFreeRaspberryHeroLoc,
               title: EGG_FREE_RASPBERRY_META.seoTitle,
               caption: EGG_FREE_RASPBERRY_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+
+  {
+    const egglessPineappleCreamHeroLoc = toAbsoluteImageUrl(EGGLESS_PINEAPPLE_CREAM_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(EGGLESS_PINEAPPLE_CREAM_PATH),
+      lastmod: isValidIsoDate(EGGLESS_PINEAPPLE_CREAM_META.lastUpdated)
+        ? EGGLESS_PINEAPPLE_CREAM_META.lastUpdated
+        : undefined,
+      images: egglessPineappleCreamHeroLoc
+        ? [
+            {
+              loc: egglessPineappleCreamHeroLoc,
+              title: EGGLESS_PINEAPPLE_CREAM_META.seoTitle,
+              caption: EGGLESS_PINEAPPLE_CREAM_META.shortSummary,
             },
           ]
         : undefined,

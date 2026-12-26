@@ -39,6 +39,7 @@ import {WhiteChocolateRaspberryCakePage} from './pages/WhiteChocolateRaspberryCa
 import {ChocolateRaspberryCakePage} from './pages/ChocolateRaspberryCakePage';
 import {EgglessAppleCakePage} from './pages/EgglessAppleCakePage';
 import {EggFreeRaspberryCakePage} from './pages/EggFreeRaspberryCakePage';
+import {EgglessPineappleCreamCakePage} from './pages/EgglessPineappleCreamCakePage';
 import {RecipeDetailPage} from './pages/RecipeDetailPage';
 import {EGGLESS_CAKE_PATH} from './data/egglessChocolateCakeArticle';
 import {GERMAN_CAKE_PATH} from './data/germanChocolateCakeArticle';
@@ -72,6 +73,7 @@ import {WHITE_CHOC_RASPBERRY_PATH} from './data/whiteChocolateRaspberryCakeArtic
 import {CHOC_RASPBERRY_PATH} from './data/chocolateRaspberryCakeArticle';
 import {EGGLESS_APPLE_PATH} from './data/egglessAppleCakeArticle';
 import {EGG_FREE_RASPBERRY_PATH} from './data/eggFreeRaspberryCakeArticle';
+import {EGGLESS_PINEAPPLE_CREAM_PATH} from './data/egglessPineappleCreamCakeArticle';
 import {ArticlesPage} from './pages/ArticlesPage';
 import {ArticleDetailPage} from './pages/ArticleDetailPage';
 import {GuidesPage} from './pages/GuidesPage';
@@ -260,6 +262,12 @@ export default function App() {
               <Route path="/categories/cakes-baking/fruit-cakes/egg-free-raspberry-cake" element={<Navigate to={EGG_FREE_RASPBERRY_PATH} replace />} />
               <Route path="/recipes/category/cakes-baking/fruit-cakes/eggless-raspberry-cake" element={<Navigate to={EGG_FREE_RASPBERRY_PATH} replace />} />
               <Route path="/recipes/category/cakes-baking/fruit-cakes/homemade-egg-free-raspberry-cake" element={<Navigate to={EGG_FREE_RASPBERRY_PATH} replace />} />
+              <Route path="/recipes/category/cakes-baking/fruity-cakes/eggless-pineapple-cream-cake" element={<Navigate to={EGGLESS_PINEAPPLE_CREAM_PATH} replace />} />
+              <Route path="/recipes/cake-recipes/fruit-cakes/eggless-pineapple-cream-cake" element={<Navigate to={EGGLESS_PINEAPPLE_CREAM_PATH} replace />} />
+              <Route path="/recipes/cakes/fruit-cakes/eggless-pineapple-cream-cake" element={<Navigate to={EGGLESS_PINEAPPLE_CREAM_PATH} replace />} />
+              <Route path="/categories/cakes-baking/fruit-cakes/eggless-pineapple-cream-cake" element={<Navigate to={EGGLESS_PINEAPPLE_CREAM_PATH} replace />} />
+              <Route path="/recipes/category/cakes-baking/fruit-cakes/eggless-pineapple-cake" element={<Navigate to={EGGLESS_PINEAPPLE_CREAM_PATH} replace />} />
+              <Route path="/recipes/category/cakes-baking/fruit-cakes/eggless-pineapple-cream-cake-recipe" element={<Navigate to={EGGLESS_PINEAPPLE_CREAM_PATH} replace />} />
               <Route path="/categories/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/categories/:slug" element={<CategoryDetailPage />} />
               <Route path={EGGLESS_CAKE_PATH} element={<EgglessChocolateCakePage />} />
@@ -294,6 +302,7 @@ export default function App() {
               <Route path={CHOC_RASPBERRY_PATH} element={<ChocolateRaspberryCakePage />} />
               <Route path={EGGLESS_APPLE_PATH} element={<EgglessAppleCakePage />} />
               <Route path={EGG_FREE_RASPBERRY_PATH} element={<EggFreeRaspberryCakePage />} />
+              <Route path={EGGLESS_PINEAPPLE_CREAM_PATH} element={<EgglessPineappleCreamCakePage />} />
               <Route path="/recipes/category/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/recipes/category/:slug" element={<CategoryDetailPage />} />
               <Route path="/recipes/:slug" element={<RecipeOrCategoryResolver />} />
