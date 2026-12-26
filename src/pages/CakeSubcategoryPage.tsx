@@ -121,6 +121,11 @@ import {
   EGGLESS_LEMON_META,
   EGGLESS_LEMON_PATH,
 } from '../data/easyEgglessLemonCakeArticle';
+import {
+  FRESH_STRAWBERRY_IMAGES,
+  FRESH_STRAWBERRY_META,
+  FRESH_STRAWBERRY_PATH,
+} from '../data/freshStrawberryCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -176,13 +181,15 @@ export function CakeSubcategoryPage() {
   const isVanillaSpongeSub = subcategory.slug === 'vanilla-and-sponge-cakes';
   const isLemonCitrusSub = subcategory.slug === 'lemon-and-citrus-cakes';
   const isHomemadeCakesSub = subcategory.slug === 'easy-homemade-cakes';
+  const isFruitCakesSub = subcategory.slug === 'fruit-cakes';
   const hasPublishedSubArticles =
     isChocolateSub ||
     isRedVelvetSub ||
     isCarrotSub ||
     isVanillaSpongeSub ||
     isLemonCitrusSub ||
-    isHomemadeCakesSub;
+    isHomemadeCakesSub ||
+    isFruitCakesSub;
   const normalizedQuery = query.trim().toLowerCase();
 
   const rawSubArticles = isChocolateSub
@@ -502,7 +509,23 @@ export function CakeSubcategoryPage() {
                     calories: 276,
                   },
                 ]
-              : [];
+              : isFruitCakesSub
+                ? [
+                    {
+                      id: 'fresh-strawberry-cake',
+                      path: FRESH_STRAWBERRY_PATH,
+                      title: FRESH_STRAWBERRY_META.title,
+                      summary: FRESH_STRAWBERRY_META.shortSummary,
+                      image: FRESH_STRAWBERRY_IMAGES.hero as string,
+                      tags: FRESH_STRAWBERRY_META.tags,
+                      prepMinutes: FRESH_STRAWBERRY_META.prepMinutes,
+                      cookMinutes: FRESH_STRAWBERRY_META.cookMinutes,
+                      baseServings: FRESH_STRAWBERRY_META.baseServings,
+                      difficulty: 'Medium' as const,
+                      calories: 577,
+                    },
+                  ]
+                : [];
 
   const chocolateArticles = rawSubArticles
     .filter((a) => {
