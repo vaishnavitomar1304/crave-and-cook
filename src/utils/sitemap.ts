@@ -172,6 +172,11 @@ import {
   HOMEMADE_EGGLESS_FRUIT_META,
   HOMEMADE_EGGLESS_FRUIT_PATH,
 } from '../data/homemadeEgglessFruitCakeArticle';
+import {
+  EGGLESS_STRAWBERRY_SHORTCAKE_IMAGES,
+  EGGLESS_STRAWBERRY_SHORTCAKE_META,
+  EGGLESS_STRAWBERRY_SHORTCAKE_PATH,
+} from '../data/egglessStrawberryShortcakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -889,6 +894,27 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: homemadeEgglessFruitHeroLoc,
               title: HOMEMADE_EGGLESS_FRUIT_META.seoTitle,
               caption: HOMEMADE_EGGLESS_FRUIT_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+
+  {
+    const egglessStrawberryShortcakeHeroLoc = toAbsoluteImageUrl(
+      EGGLESS_STRAWBERRY_SHORTCAKE_IMAGES.hero,
+    );
+    pushEntry({
+      loc: toCanonicalUrl(EGGLESS_STRAWBERRY_SHORTCAKE_PATH),
+      lastmod: isValidIsoDate(EGGLESS_STRAWBERRY_SHORTCAKE_META.lastUpdated)
+        ? EGGLESS_STRAWBERRY_SHORTCAKE_META.lastUpdated
+        : undefined,
+      images: egglessStrawberryShortcakeHeroLoc
+        ? [
+            {
+              loc: egglessStrawberryShortcakeHeroLoc,
+              title: EGGLESS_STRAWBERRY_SHORTCAKE_META.seoTitle,
+              caption: EGGLESS_STRAWBERRY_SHORTCAKE_META.shortSummary,
             },
           ]
         : undefined,

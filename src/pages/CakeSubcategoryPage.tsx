@@ -176,6 +176,11 @@ import {
   HOMEMADE_EGGLESS_FRUIT_META,
   HOMEMADE_EGGLESS_FRUIT_PATH,
 } from '../data/homemadeEgglessFruitCakeArticle';
+import {
+  EGGLESS_STRAWBERRY_SHORTCAKE_IMAGES,
+  EGGLESS_STRAWBERRY_SHORTCAKE_META,
+  EGGLESS_STRAWBERRY_SHORTCAKE_PATH,
+} from '../data/egglessStrawberryShortcakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -561,6 +566,19 @@ export function CakeSubcategoryPage() {
                 ]
               : isFruitCakesSub
                 ? [
+                    {
+                      id: 'easy-eggless-strawberry-shortcake',
+                      path: EGGLESS_STRAWBERRY_SHORTCAKE_PATH,
+                      title: EGGLESS_STRAWBERRY_SHORTCAKE_META.title,
+                      summary: EGGLESS_STRAWBERRY_SHORTCAKE_META.shortSummary,
+                      image: EGGLESS_STRAWBERRY_SHORTCAKE_IMAGES.hero as string,
+                      tags: EGGLESS_STRAWBERRY_SHORTCAKE_META.tags,
+                      prepMinutes: EGGLESS_STRAWBERRY_SHORTCAKE_META.prepMinutes,
+                      cookMinutes: EGGLESS_STRAWBERRY_SHORTCAKE_META.cookMinutes,
+                      baseServings: EGGLESS_STRAWBERRY_SHORTCAKE_META.baseServings,
+                      difficulty: 'Easy' as const,
+                      calories: 470,
+                    },
                     {
                       id: 'homemade-eggless-fruit-cake',
                       path: HOMEMADE_EGGLESS_FRUIT_PATH,
