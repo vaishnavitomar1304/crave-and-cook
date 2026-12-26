@@ -1,0 +1,740 @@
+CRAVE & COOK — ORANGE FRUIT CAKE RECIPE ARTICLE
+
+Google AI Studio — Complete Website Implementation Prompt
+
+You are an expert recipe developer, food content writer, SEO specialist, food photographer and frontend developer.
+
+Create a NEW, complete and premium recipe article for the existing CRAVE & COOK website using the permanent CRAVE & COOK Universal Premium Recipe Article Master Template and the specific instructions below.
+
+Important: This Orange Fruit Cake article has not been added to the website yet. Create it as a new recipe article. Do not treat this as an update to an existing article.
+
+---
+
+PART 1 — RECIPE INFORMATION
+
+- Website: CRAVE & COOK
+- Tagline: Discover Flavours. Create Cravings.
+- Founder: Vaishnavi Tomar
+- Main Category: Recipes
+- Subcategory: Fruit Cakes
+- Recipe Name: Orange Fruit Cake
+- Article Language: English
+- Target Audience: International recipe readers
+- Primary Keyword: Orange Cake Recipe
+- Suggested SEO Title / H1:
+
+Best Orange Cake Recipe from Scratch – Moist, Soft & Fluffy with Fresh Oranges
+
+- Suggested URL slug: "orange-fruit-cake"
+- Recipe Type: Homemade fruit cake
+- Main Flavour: Fresh orange juice and orange zest
+
+Use the existing Fruit Cakes subcategory. Find and reuse its actual category ID, slug and route. Do not create a new category or change the website's category structure.
+
+PART 2 — PRESERVE THE EXISTING WEBSITE
+
+Before implementation, inspect the existing CRAVE & COOK website and reuse its existing article components and design system.
+
+The website already has a finalized premium purple-pink 3D design.
+
+Preserve the existing:
+
+- Logo and brand identity.
+- Purple-pink colour palette.
+- Header, navigation and footer.
+- Typography, buttons and cards.
+- Gradients, shadows and spacing.
+- Homepage and category layouts.
+- Search and filtering functionality.
+- Dark mode and responsive behaviour.
+- Existing routes and internal links.
+- Existing animations and functionality.
+
+Do not redesign the website. Do not change unrelated pages, categories, recipes or features.
+
+Only create the new Orange Fruit Cake article.
+
+PART 3 — RECIPE DEVELOPMENT
+
+Develop a reliable homemade orange fruit cake recipe from scratch.
+
+The cake should be:
+
+- Moist but not soggy.
+- Soft and fluffy.
+- Tender with a light crumb.
+- Rich in natural fresh-orange flavour.
+- Fragrant with orange zest.
+- Balanced in sweetness.
+- Evenly baked.
+- Finished with a suitable orange glaze.
+
+Use one round cake pan and one single round cake. Do not create a two-layer cake or show two separate cakes.
+
+Develop and specify the complete recipe formula, including:
+
+- All-purpose flour.
+- Baking powder.
+- Salt.
+- Butter.
+- Sugar.
+- Eggs.
+- Fresh oranges.
+- Fresh orange juice.
+- Orange zest.
+- Milk, if required by the formula.
+- Vanilla extract.
+- Mixed dried fruits, only if appropriate to the final fruit cake formula.
+- Glaze ingredients.
+
+Choose accurate quantities and explain the purpose of important ingredients.
+
+Do not add ingredients just to match a photograph if they do not belong in the final recipe.
+
+Give quantities in grams and practical cup measurements. Use ingredient-specific conversions.
+
+Specify:
+
+- Exact round cake pan size.
+- Oven temperature in Celsius and Fahrenheit.
+- Preparation time.
+- Baking time range.
+- Total time.
+- Original servings.
+- Batter consistency.
+- Doneness test.
+- Cooling time.
+- Orange glaze quantity and method.
+
+Do not invent testing claims. Do not claim the recipe has been tested unless it genuinely has been.
+
+PART 4 — SEO-OPTIMIZED ARTICLE OPENING
+
+Create an engaging article opening with:
+
+1. Breadcrumbs.
+2. Recipes → Fruit Cakes category navigation.
+3. H1 title.
+4. A dedicated, original Orange Fruit Cake hero photograph.
+5. Short introduction.
+6. Recipe description.
+7. Recipe highlights.
+8. Prep time.
+9. Cook time.
+10. Total time.
+11. Servings.
+12. Difficulty.
+13. Cuisine.
+14. Diet information, only when accurate.
+15. Author information.
+16. Updated date.
+
+Use the primary keyword naturally throughout the article.
+
+Include relevant secondary keywords:
+
+- Orange Cake Recipe.
+- Orange Fruit Cake.
+- Fresh Orange Cake.
+- Moist Orange Cake.
+- Soft and Fluffy Orange Cake.
+- Orange Cake from Scratch.
+- Homemade Orange Cake.
+- Fresh Orange Juice Cake.
+- Orange Zest Cake.
+- Easy Orange Cake Recipe.
+
+Write naturally for readers. Avoid keyword stuffing.
+
+Create a unique meta title, meta description, canonical URL and descriptive image alt text. Do not invent keyword search volumes or ranking data.
+
+PART 5 — COMPACT QUICK JUMP
+
+Do not create a large Table of Contents.
+
+Display exactly these five compact Quick Jump options:
+
+1. Serving Calculator
+2. Grams to Cups Converter
+3. Ingredients
+4. Recipe
+5. Nutrition & Calorie Calculator
+
+Use the existing purple-pink pill button design, suitable icons, working anchors and smooth scrolling. Make the navigation horizontally scrollable on mobile if necessary.
+
+PART 6 — ABOUT THIS ORANGE CAKE
+
+Explain:
+
+- What makes this homemade orange cake special.
+- How fresh orange juice adds flavour.
+- Why orange zest is important.
+- How the cake achieves a soft, moist and fluffy texture.
+- Why it is suitable for beginners.
+- When it can be served.
+- How the orange glaze complements the cake.
+
+Keep the introduction useful and concise.
+
+PART 7 — SERVING CALCULATOR
+
+Create a functional serving calculator with a range of 1–20.
+
+Include:
+
+- Plus and minus buttons.
+- Editable serving quantity.
+- Slider.
+- Automatic ingredient scaling.
+- Reset.
+- Copy Ingredients.
+
+Default to the actual original recipe servings.
+
+Show only the selected serving quantity and its adjusted ingredient quantities. Do not show original-versus-adjusted comparisons.
+
+Use sensible fractions and accurate rounding. Do not scale baking temperature or baking time linearly.
+
+PART 8 — GRAMS TO CUPS CONVERTER
+
+Create a working ingredient-specific converter.
+
+Include:
+
+- Grams to cups.
+- Cups to grams.
+- Grams to tablespoons and teaspoons.
+- Millilitres to cups.
+- Cups to millilitres.
+- Ounces to grams.
+- Celsius to Fahrenheit.
+- Fahrenheit to Celsius.
+
+Include relevant ingredients such as flour, granulated sugar, butter, milk, oil, orange juice and other recipe ingredients.
+
+Use ingredient-specific density values. Explain that cup measurements are approximate and weighing is more accurate for baking.
+
+PART 9 — INGREDIENTS
+
+Show a premium photograph of the actual Orange Fruit Cake ingredients arranged neatly.
+
+Group ingredients where useful:
+
+- Cake Ingredients.
+- Optional Mixed Fruit Ingredients, if used.
+- Orange Glaze Ingredients.
+
+For every ingredient show:
+
+- Name.
+- Exact quantity.
+- Unit.
+- Short explanation when useful.
+
+Include working ingredient checkboxes, quantities linked to the serving calculator and a Copy Ingredients button.
+
+Do not include unnecessary ingredients.
+
+PART 10 — KITCHEN EQUIPMENT
+
+Keep this section SHORT. Do not create a long equipment catalogue.
+
+Show only the essential equipment:
+
+1. Round Cake Pan — for baking one round orange cake.
+2. Mixing Bowl — for combining ingredients.
+3. Digital Kitchen Scale or Measuring Cups — for accurate measurements.
+4. Electric Hand Mixer or Whisk — for creaming and mixing.
+5. Fine Grater or Zester — for fresh orange zest.
+6. Sieve — for sifting dry ingredients.
+7. Spatula — for gently mixing the batter.
+8. Cooling Rack — for cooling the baked cake.
+9. Small Saucepan and Pastry Brush — only if needed for preparing and applying the orange glaze.
+
+Use a small icon or thumbnail and one short explanation per item. Do not add unnecessary equipment or lengthy descriptions.
+
+PART 11 — STEP-BY-STEP RECIPE: USE THE UPLOADED 29-STEP PHOTO COLLAGE
+
+This is a strict requirement.
+
+Use the uploaded Orange Fruit Cake 29-step collage as the visual reference for the recipe instructions.
+
+The uploaded collage contains all 29 numbered stages. Inspect it carefully and match each panel to its corresponding recipe step.
+
+Use the photographs in the exact order from Step 1 to Step 29.
+
+Critical photo presentation instructions
+
+- Extract each panel's actual food photograph from the collage.
+- Use the photograph without its purple heading strip inside the article image.
+- Do not add text, captions, labels or headings inside the photograph.
+- Display the Step Heading as normal webpage text OUTSIDE and ABOVE the photograph.
+- Put the corresponding photograph immediately below its Step Heading.
+- Put the written instruction immediately below the photograph or beside it on desktop.
+- Do not allow text to overlap the food, utensils, hands or equipment.
+- Do not crop off important parts of the cooking action.
+- Preserve the original photograph's aspect ratio.
+- Do not stretch, squeeze or distort any image.
+- Use large, clear, responsive photographs.
+- On mobile, stack each step vertically with a readable photograph.
+- Do not place all 29 photographs in a tiny grid.
+- Do not combine two or more different steps into one instruction.
+- Do not duplicate photographs.
+- Do not reorder any step.
+- Do not use the collage's Step 1 or Step 29 photograph as the separate article hero image.
+
+The photograph must be large enough for readers to understand the exact cooking action.
+
+Exact 29-step sequence and image mapping
+
+Step 1 — Fresh Orange Fruit Cake: Final Cake Preview
+
+Use collage panel 1. Show the finished single round Orange Fruit Cake with orange decoration and a visible slice.
+
+This is a preview image only. It is not the article hero photograph and must not be reused as another step photograph.
+
+Step 2 — Gather and Measure Ingredients
+
+Use panel 2. Show all actual ingredients in separate bowls, with quantities matching the final recipe formula.
+
+Step 3 — Prepare a Round Cake Pan
+
+Use panel 3. Show one round cake pan prepared with baking paper and grease, according to the recipe's pan size.
+
+Step 4 — Wash and Dry Oranges
+
+Use panel 4. Explain how to wash, drain and dry fresh oranges before zesting and juicing.
+
+Step 5 — Grate Fresh Orange Zest
+
+Use panel 5. Show the orange zest in a bowl. Explain how to grate only the orange outer peel and avoid the bitter white pith.
+
+Step 6 — Extract Fresh Orange Juice
+
+Use panel 6. Show fresh orange juice in a jug. Give the exact quantity required by the recipe.
+
+Step 7 — Soak Mixed Dried Fruits (Optional)
+
+Use panel 7. Include this step only if mixed dried fruits are actually included in the final recipe.
+
+If used, explain the soaking liquid, soaking time and draining method. If not required, retain the step position but clearly mark it as optional and not required for this formula. Never pretend the cake contains soaked fruit if it does not.
+
+Step 8 — Sift Dry Ingredients
+
+Use panel 8. Show flour, baking powder and salt being sifted together.
+
+Step 9 — Cream Butter and Sugar
+
+Use panel 9. Explain the correct butter temperature and creaming method.
+
+Step 10 — Add Eggs One at a Time
+
+Use panel 10. Explain how to add eggs gradually and mix after each addition.
+
+Step 11 — Beat Until Light and Fluffy
+
+Use panel 11. Explain the expected pale, creamy texture and avoid overbeating.
+
+Step 12 — Add Vanilla Extract
+
+Use panel 12. Add the correct measured vanilla quantity.
+
+Step 13 — Add Orange Zest
+
+Use panel 13. Add the measured fresh orange zest to the wet mixture.
+
+Step 14 — Mix in Orange Juice
+
+Use panel 14. Add the specified fresh orange juice gradually. Do not add more liquid than the recipe formula requires.
+
+Step 15 — Add Dry Ingredients in Batches (First Part)
+
+Use panel 15. Show the first portion of sifted dry ingredients being added.
+
+Step 16 — Add Milk (First Part)
+
+Use panel 16. Show the first portion of milk being added if the final formula includes milk.
+
+Step 17 — Add Remaining Dry Ingredients
+
+Use panel 17. Explain how to incorporate the remaining dry ingredients without overmixing.
+
+Step 18 — Add Remaining Milk and Mix Gently
+
+Use panel 18. Add the remaining milk, if required, and mix gently until the batter is evenly combined.
+
+Step 19 — Fold in Soaked Candied Fruits
+
+Use panel 19 only if the final recipe includes soaked or candied fruits. Explain how to fold them in evenly without overmixing.
+
+If dried fruit is not part of the final recipe, clearly identify this stage as optional and not required. Do not falsely instruct readers to add fruit that is absent from the ingredients.
+
+Step 20 — Check Batter Consistency
+
+Use panel 20. Show the finished batter falling smoothly from the spatula. Explain the correct consistency.
+
+Step 21 — Pour Batter into the Round Cake Pan
+
+Use panel 21. Show the batter being poured into ONE round cake pan.
+
+Step 22 — Level the Batter
+
+Use panel 22. Show the batter being spread evenly in the same round pan.
+
+Step 23 — Bake in a Preheated Oven
+
+Use panel 23. Show the single round cake pan inside the oven. Include the exact Celsius and Fahrenheit temperature and approximate baking time from the recipe formula.
+
+Step 24 — Check Cake Doneness
+
+Use panel 24. Show a toothpick inserted into the centre of the cake. Explain the correct doneness signs.
+
+Step 25 — Cool in the Pan
+
+Use panel 25. Show the cake cooling in its round pan for the appropriate resting time.
+
+Step 26 — Transfer to a Cooling Rack
+
+Use panel 26. Show the single cake being transferred to a wire rack and explain why it must cool completely before glazing.
+
+Step 27 — Prepare Fresh Orange Glaze
+
+Use panel 27. Show the orange glaze being prepared in a small saucepan. Include accurate ingredients and quantities.
+
+Step 28 — Brush Orange Glaze on the Cake
+
+Use panel 28. Show glaze being brushed evenly over the cooled cake. Explain the application method and quantity.
+
+Step 29 — Final Orange Fruit Cake: Decorate and Serve
+
+Use panel 29. Show the finished single round orange fruit cake with suitable orange decoration and a plated slice.
+
+Explain the final decoration, slicing and serving.
+
+Important recipe-photo accuracy
+
+The collage is a visual guide, not permission to add ingredients that do not belong in the actual recipe.
+
+Develop the final formula first. Then make the written instructions accurately match it.
+
+For optional stages such as soaking dried fruits, if the final formula does not use them, do not invent ingredients or actions just to make the picture appear applicable.
+
+Preserve all 29 step positions and their mapping. Clearly state when an optional stage is not required.
+
+If the uploaded collage cannot be accessed or an individual photograph cannot be extracted clearly, report that limitation. Do not pretend the images have been extracted or integrated.
+
+PART 12 — ORANGE GLAZE AND FINISHING
+
+Create a dedicated Orange Glaze section.
+
+Include:
+
+- Accurate glaze ingredients and quantities.
+- Preparation method.
+- Correct consistency.
+- How to apply glaze to a completely cooled cake.
+- How much glaze to use.
+- Suitable orange slices or zest decoration.
+- Approximate preparation time.
+
+Use the uploaded Step 27 and Step 28 photographs for glaze preparation and application in the step-by-step section. Do not duplicate them unnecessarily in this section.
+
+PART 13 — IMPORTANT TIPS
+
+Keep this section concise and useful.
+
+Include tips such as:
+
+- Use fresh, fragrant oranges.
+- Wash and dry oranges before zesting.
+- Avoid grating bitter white pith.
+- Measure flour accurately.
+- Use room-temperature ingredients where required.
+- Do not add excess orange juice.
+- Avoid overmixing the batter.
+- Use fresh baking powder.
+- Preheat the oven properly.
+- Do not open the oven too early.
+- Check doneness with a toothpick.
+- Cool the cake fully before applying glaze.
+
+Avoid repeating the same tip in multiple paragraphs.
+
+PART 14 — HOW TO STORE ORANGE FRUIT CAKE
+
+Provide concise, accurate storage guidance.
+
+Explain:
+
+- Room-temperature storage, only when safe for the actual ingredients and conditions.
+- Refrigerator storage.
+- Freezer storage.
+- Proper wrapping or airtight containers.
+- Safe thawing.
+- Changes in texture and freshness.
+- Signs of spoilage.
+
+Distinguish food safety from best-quality storage duration.
+
+Do not recommend unsafe storage.
+
+PART 15 — NUTRITION & CALORIE CALCULATOR
+
+Create a working nutrition calculator for 1–20 servings.
+
+Display:
+
+- Calories.
+- Protein.
+- Carbohydrates.
+- Total fat.
+- Saturated fat.
+- Fibre.
+- Sugar.
+- Sodium.
+
+Calculate using the actual cake and glaze ingredients and quantities.
+
+Show estimated per-serving nutrition and selected total nutrition.
+
+Clearly label the values as estimates. Do not invent precise nutrition figures.
+
+PART 16 — FAQ SECTION: ANSWER ALL 10 QUESTIONS
+
+The uploaded FAQ screenshot is a reference for the exact questions below.
+
+Include all 10 questions and write a helpful, complete answer for every question. Do not show unanswered questions.
+
+Use a premium accordion layout consistent with the existing website. All questions and answers must be editable by the website owner.
+
+FAQ 1. How to Make Orange Cake from Scratch?
+
+Explain how to prepare a homemade orange cake by measuring the ingredients, washing and zesting fresh oranges, extracting juice, creaming butter and sugar, adding eggs and vanilla, combining orange zest and juice with the batter, folding in dry ingredients and milk, pouring the batter into a prepared round pan, baking, cooling and finishing with orange glaze. Refer readers to the complete measurements and instructions in this recipe.
+
+FAQ 2. What Is the Best Moist Orange Cake Recipe?
+
+Explain that a good moist orange cake depends on balanced ingredient quantities, fresh orange flavour, accurate flour measurement, appropriate fat and liquid levels, gentle mixing and correct baking. Explain that excess orange juice can make a cake heavy or soggy, so readers should follow the recipe quantities.
+
+FAQ 3. How to Make a Homemade Orange Cake with Fresh Orange Juice?
+
+Explain how to use freshly squeezed orange juice and finely grated orange zest for natural orange flavour. Mention that the juice should be measured accurately and added according to the recipe's instructions. Explain why fresh zest contributes aromatic orange oils.
+
+FAQ 4. Can You Make Orange Cake Without Orange Extract?
+
+Yes. Explain that orange extract is not essential when fresh oranges are available. Fresh orange zest and freshly squeezed orange juice can provide natural orange flavour. Explain that zest adds aroma while juice contributes citrus flavour and liquid. Do not suggest adding excessive juice.
+
+FAQ 5. How to Make an Easy Orange Cake with Orange Zest?
+
+Explain how to wash and dry an orange, finely grate only its coloured outer peel, avoid the bitter white pith and add the measured zest to the wet cake mixture. Mention that zest should be evenly distributed and that the recipe's quantities should be followed.
+
+FAQ 6. What Is the Best Frosting for Orange Cake?
+
+Explain that orange glaze is a simple and suitable finish for this particular recipe. Also briefly mention alternatives such as cream cheese frosting, vanilla buttercream or whipped cream, explaining that the best choice depends on the desired sweetness and texture. Keep the main recipe focused on its orange glaze.
+
+FAQ 7. How to Make a Soft and Fluffy Orange Sponge Cake?
+
+Explain the importance of correctly measured flour, fresh leavening, room-temperature ingredients where appropriate, proper creaming, gentle mixing, accurate oven temperature and avoiding overbaking. Clarify that this recipe produces a soft, fluffy orange cake and that its texture depends on the formula and method.
+
+FAQ 8. Can You Make an Eggless Orange Cake at Home?
+
+Yes. Explain that an eggless orange cake is possible, but it requires a separately balanced eggless recipe. Yogurt, buttermilk or a suitable commercial egg replacer may be used in recipes developed for them. Do not tell readers to simply remove the eggs from this standard recipe without adjusting the formula.
+
+FAQ 9. How to Keep Homemade Orange Cake Moist?
+
+Explain how to avoid overbaking, measure ingredients accurately, avoid excess flour, use the specified amount of fat and liquid, cool the cake properly and store it in an airtight container. Explain suitable refrigeration when required by the ingredients and how to prevent the cake from drying out.
+
+FAQ 10. How Long Does Fresh Orange Cake Last in the Refrigerator?
+
+Give a realistic storage estimate based on the actual ingredients and glaze used. Explain that a properly covered plain orange cake may generally keep for around 3–5 days refrigerated, but the exact safe duration depends on ingredients, refrigerator temperature and handling. Cakes with perishable dairy toppings require stricter refrigeration. Mention spoilage signs and do not guarantee safety based only on appearance.
+
+PART 17 — RELATED RECIPES
+
+Show actual existing recipes from CRAVE & COOK.
+
+Prioritize:
+
+1. Fruit Cakes.
+2. Other orange desserts.
+3. Other fruit cakes.
+4. Relevant homemade cakes.
+
+Each card must use its actual recipe image, title, short description, preparation time and working article URL.
+
+Do not invent links or show broken or duplicate recipes.
+
+PART 18 — PRINT AND SHARE
+
+Provide functional:
+
+- Print Recipe.
+- WhatsApp Share.
+- Facebook Share.
+- Pinterest Share.
+- X Share.
+- Copy Link.
+- Native device sharing where supported.
+
+The print view must include recipe title, image where supported, times, servings, ingredients, all instructions, orange glaze and storage guidance.
+
+Hide unrelated website navigation and advertisements from the print layout.
+
+Use the actual canonical article URL for sharing.
+
+PART 19 — AUTHOR
+
+Use the existing CRAVE & COOK author section:
+
+Vaishnavi Tomar — Founder & Editor, CRAVE & COOK
+
+Use only the approved author photograph and existing biography, if available. Do not invent credentials or experience.
+
+PART 20 — UNIQUE HERO PHOTOGRAPH
+
+Create a separate, original and photorealistic hero photograph specifically for this Orange Fruit Cake article.
+
+The hero image must show ONE round orange fruit cake with:
+
+- A moist golden-orange crumb.
+- Natural fresh-orange flavour cues.
+- Attractive orange glaze.
+- Suitable fresh orange decoration.
+- A visible plated slice, if compositionally appropriate.
+- Professional natural food photography.
+
+Do not use the collage's Step 1 or Step 29 photograph as the hero image.
+
+Inspect the existing published CRAVE & COOK hero-image collection before selecting the new hero. Do not reuse another recipe's hero image or a modified crop of one.
+
+The hero must be a separate image asset from all 29 step photographs.
+
+If the existing hero collection cannot be fully inspected, do not claim that the hero is unique across the entire website.
+
+PART 21 — IMAGE ASSET IMPLEMENTATION
+
+For the uploaded collage:
+
+1. Inspect the complete 29-panel image.
+2. Extract the photograph from each numbered panel.
+3. Exclude the purple heading strip from each extracted article photograph.
+4. Preserve the entire relevant food action and equipment.
+5. Save each photograph as a separate asset with a descriptive filename, such as "orange-fruit-cake-step-01.webp" through "orange-fruit-cake-step-29.webp".
+6. Connect each asset to its matching step.
+7. Add accurate alt text.
+8. Verify that every image loads on the actual article page.
+
+Do not put any heading or text inside the extracted photographs.
+
+The article's Step Heading must appear as webpage text above the photograph.
+
+Do not use the FAQ screenshot as a food photograph. It is only the question reference.
+
+Do not use placeholders, fake image URLs or one repeated photograph for all steps.
+
+If image extraction, image generation or asset integration is unavailable, clearly report what could not be completed. Never claim that an image has been saved or integrated unless it has actually been done.
+
+PART 22 — SEO AND STRUCTURED DATA
+
+Implement:
+
+- Unique SEO title.
+- Meta description.
+- Canonical URL.
+- Correct breadcrumbs.
+- Relevant keywords.
+- Descriptive image alt text.
+- Internal links.
+- Open Graph metadata.
+- Valid Schema.org Recipe JSON-LD.
+- Accurate publication and modification dates.
+
+Use only actual recipe information.
+
+Include accurate recipe name, author, ingredients, instructions, preparation time, cook time, total time, yield, category and nutrition where available.
+
+Use correct ISO 8601 durations.
+
+Do not invent ratings, reviews, testimonials or nutrition values.
+
+Visible article information and structured data must match.
+
+PART 23 — REUSABLE ARTICLE IMPLEMENTATION
+
+Use the existing CRAVE & COOK reusable recipe article architecture.
+
+Keep recipe content editable and separate from presentation where the existing architecture allows.
+
+The owner must be able to edit:
+
+- Title and description.
+- SEO metadata.
+- Ingredients and quantities.
+- Serving count.
+- Instructions and step headings.
+- All 29 step photographs.
+- Equipment.
+- Orange glaze.
+- Storage information.
+- Nutrition information.
+- All 10 FAQ questions and answers.
+- Related recipes.
+- Hero photograph.
+
+Do not create an unmanageable monolithic component.
+
+PART 24 — FINAL QUALITY CHECK
+
+Before declaring the new article complete, verify:
+
+1. Article is created as a new recipe.
+2. It appears under Recipes → Fruit Cakes.
+3. Correct article title and slug are used.
+4. Existing website design is preserved.
+5. No large Table of Contents exists.
+6. Exactly five Quick Jump options work.
+7. Serving calculator works from 1 to 20.
+8. Ingredient quantities update correctly.
+9. Measurement converter works.
+10. Ingredients and quantities match the recipe.
+11. Equipment list remains short.
+12. Exactly one round cake is used.
+13. All 29 step photographs are mapped in order.
+14. Each step photograph is correctly matched.
+15. The purple heading strips have been excluded from article photographs.
+16. No text is overlaid on the food or equipment.
+17. No important cooking action is cropped out.
+18. No duplicate or unrelated step photograph is used.
+19. Hero photograph is separate from the 29 step photographs.
+20. Orange glaze instructions are accurate.
+21. All 10 FAQs have complete answers.
+22. Nutrition calculator works.
+23. Storage advice is accurate.
+24. Related recipe links work.
+25. Print and share functions work.
+26. Mobile and desktop layouts work.
+27. Dark mode works.
+28. All images load correctly.
+29. SEO metadata and Recipe JSON-LD are correct.
+30. Direct article URL and refresh work on Vercel.
+31. No unrelated website functionality has been changed.
+
+Do not claim that tests have passed unless they have actually been performed.
+
+---
+
+FINAL INSTRUCTION
+
+Create the complete Best Orange Cake Recipe from Scratch – Moist, Soft & Fluffy with Fresh Oranges article for CRAVE & COOK.
+
+Use the existing Fruit Cakes subcategory.
+
+Use the uploaded 29-step Orange Fruit Cake collage in exact chronological order. Display the photographs without the purple heading strips and without any text overlay inside the photographs. Put each step name as normal webpage text above its photograph.
+
+Answer all 10 supplied FAQs.
+
+Keep the Kitchen Equipment section short and practical.
+
+Use one round cake, not two cakes or two cake layers.
+
+Preserve the existing CRAVE & COOK design and functionality.
+
+Create the article as a complete, editable, premium and responsive recipe page. Report honestly if any photograph could not be extracted, integrated or verified.

@@ -122,6 +122,11 @@ import {
   FRESH_STRAWBERRY_META,
   FRESH_STRAWBERRY_PATH,
 } from '../data/freshStrawberryCakeArticle';
+import {
+  ORANGE_FRUIT_IMAGES,
+  ORANGE_FRUIT_META,
+  ORANGE_FRUIT_PATH,
+} from '../data/orangeFruitCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -655,6 +660,24 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: freshStrawberryHeroLoc,
               title: FRESH_STRAWBERRY_META.seoTitle,
               caption: FRESH_STRAWBERRY_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+  {
+    const orangeFruitHeroLoc = toAbsoluteImageUrl(ORANGE_FRUIT_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(ORANGE_FRUIT_PATH),
+      lastmod: isValidIsoDate(ORANGE_FRUIT_META.lastUpdated)
+        ? ORANGE_FRUIT_META.lastUpdated
+        : undefined,
+      images: orangeFruitHeroLoc
+        ? [
+            {
+              loc: orangeFruitHeroLoc,
+              title: ORANGE_FRUIT_META.seoTitle,
+              caption: ORANGE_FRUIT_META.shortSummary,
             },
           ]
         : undefined,

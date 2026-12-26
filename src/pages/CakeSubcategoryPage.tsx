@@ -126,6 +126,11 @@ import {
   FRESH_STRAWBERRY_META,
   FRESH_STRAWBERRY_PATH,
 } from '../data/freshStrawberryCakeArticle';
+import {
+  ORANGE_FRUIT_IMAGES,
+  ORANGE_FRUIT_META,
+  ORANGE_FRUIT_PATH,
+} from '../data/orangeFruitCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -511,6 +516,19 @@ export function CakeSubcategoryPage() {
                 ]
               : isFruitCakesSub
                 ? [
+                    {
+                      id: 'orange-fruit-cake',
+                      path: ORANGE_FRUIT_PATH,
+                      title: ORANGE_FRUIT_META.title,
+                      summary: ORANGE_FRUIT_META.shortSummary,
+                      image: ORANGE_FRUIT_IMAGES.hero as string,
+                      tags: ORANGE_FRUIT_META.tags,
+                      prepMinutes: ORANGE_FRUIT_META.prepMinutes,
+                      cookMinutes: ORANGE_FRUIT_META.cookMinutes,
+                      baseServings: ORANGE_FRUIT_META.baseServings,
+                      difficulty: 'Easy' as const,
+                      calories: 351,
+                    },
                     {
                       id: 'fresh-strawberry-cake',
                       path: FRESH_STRAWBERRY_PATH,
