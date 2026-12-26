@@ -131,6 +131,11 @@ import {
   ORANGE_FRUIT_META,
   ORANGE_FRUIT_PATH,
 } from '../data/orangeFruitCakeArticle';
+import {
+  EASY_BLUEBERRY_IMAGES,
+  EASY_BLUEBERRY_META,
+  EASY_BLUEBERRY_PATH,
+} from '../data/easyBlueberryCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -516,6 +521,19 @@ export function CakeSubcategoryPage() {
                 ]
               : isFruitCakesSub
                 ? [
+                    {
+                      id: 'easy-blueberry-cake',
+                      path: EASY_BLUEBERRY_PATH,
+                      title: EASY_BLUEBERRY_META.title,
+                      summary: EASY_BLUEBERRY_META.shortSummary,
+                      image: EASY_BLUEBERRY_IMAGES.hero as string,
+                      tags: EASY_BLUEBERRY_META.tags,
+                      prepMinutes: EASY_BLUEBERRY_META.prepMinutes,
+                      cookMinutes: EASY_BLUEBERRY_META.cookMinutes,
+                      baseServings: EASY_BLUEBERRY_META.baseServings,
+                      difficulty: 'Easy' as const,
+                      calories: 285,
+                    },
                     {
                       id: 'orange-fruit-cake',
                       path: ORANGE_FRUIT_PATH,
