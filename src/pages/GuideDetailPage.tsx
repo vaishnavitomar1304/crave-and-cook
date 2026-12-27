@@ -18,7 +18,7 @@ export function GuideDetailPage() {
           to="/guides"
           className="px-6 py-3 rounded-xl bg-cc-purple-btn dark:bg-[#EC278F] text-white dark:text-white text-sm font-semibold inline-block"
         >
-          Browse All 15 Cooking Guides
+          Browse All {COOKING_GUIDES.length} Cooking Guides
         </Link>
       </div>
     );

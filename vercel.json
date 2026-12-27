@@ -67,7 +67,23 @@
   ],
   "rewrites": [
     {
-      "source": "/((?!api/|sitemap\\.xml$|robots\\.txt$|ads\\.txt$|app-ads\\.txt$|favicon\\.svg$|favicon\\.ico$|apple-touch-icon\\.png$|manifest\\.webmanifest$|manifest\\.json$|browserconfig\\.xml$|google[a-z0-9]+\\.html$|assets/|src/assets/|recipes/category/festive/?$|categories/festive/?$).*)",
+      "source": "/articles/(15-easy-healthy-breakfast-ideas|ultimate-guide-to-indian-spices|20-quick-delicious-dinner-recipes|how-to-plan-balanced-weekly-meal-plan)/?",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/guides/(food-storage-guides|baking-guides|kitchen-tips-tricks|cooking-basics)/?",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/(sesame-ginger-crispy-tofu-noodles|blood-orange-pistachio-almond-tart|strawberry-fig-cardamom-oat-bowl|citrus-tahini-sweet-potato-harvest-bowl|spiced-chickpea-red-lentil-masala|roasted-garlic-basil-tagliatelle|classic-kanda-poha|creamy-mango-smoothie|crispy-aloo-paratha|soft-homemade-sandwich-bread|velvet-blueberry-smoothie|fluffy-vanilla-oat-pancakes|creamy-tomato-soup|classic-mushroom-soup|chicken-noodle-soup|grilled-chicken|creamy-paneer-butter-masala|garlic-butter-steak|grilled-ribeye-steak|beef-steak-roasted-vegetables|sparkling-virgin-mojito|sweet-corn-soup|pepper-steak|garlic-butter-shrimp|grilled-salmon|crispy-baked-chicken|garlic-butter-chicken|chicken-curry|fish-and-chips|lemon-butter-fish|berry-pink-chocolate-cupcakes|blue-lagoon-party-mocktail)/?",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/(recipes/category|categories)/festive/?",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/((?!api/|sitemap\\.xml$|robots\\.txt$|ads\\.txt$|app-ads\\.txt$|favicon\\.svg$|favicon\\.ico$|apple-touch-icon\\.png$|manifest\\.webmanifest$|manifest\\.json$|browserconfig\\.xml$|google[a-z0-9]+\\.html$|assets/|src/assets/).*)",
       "destination": "/index.html"
     }
   ]

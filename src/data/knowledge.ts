@@ -52,8 +52,8 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
         storageTip: 'Refrigerate in a single layer and enjoy within 2–3 days.',
       },
     ],
-    relatedGuideSlug: 'food-storage-guides',
-    relatedRecipeSlugs: ['strawberry-fig-cardamom-oat-bowl', 'blood-orange-pistachio-almond-tart'],
+    relatedGuideSlug: 'food-safety',
+    relatedRecipeSlugs: ['citrus-ginger-berry-sunrise-smoothie', 'fresh-fruit-cream-cups'],
   },
   {
     slug: 'vegetables',
@@ -90,7 +90,7 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
       },
     ],
     relatedGuideSlug: 'cooking-techniques',
-    relatedRecipeSlugs: ['citrus-tahini-sweet-potato-harvest-bowl', 'herb-roasted-cauliflower-lemon-bowl'],
+    relatedRecipeSlugs: ['herb-roasted-cauliflower-lemon-bowl', 'savory-vegetable-rava-upma'],
   },
   {
     slug: 'grains',
@@ -126,8 +126,8 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
         storageTip: 'Airtight container away from moisture; aged basmati absorbs slightly more water.',
       },
     ],
-    relatedGuideSlug: 'cooking-basics',
-    relatedRecipeSlugs: ['citrus-tahini-sweet-potato-harvest-bowl', 'strawberry-fig-cardamom-oat-bowl'],
+    relatedGuideSlug: 'food-preparation',
+    relatedRecipeSlugs: ['spiced-oat-almond-crunch-cookies', 'savory-vegetable-rava-upma'],
   },
   {
     slug: 'pulses',
@@ -164,7 +164,7 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
       },
     ],
     relatedGuideSlug: 'meal-preparation',
-    relatedRecipeSlugs: ['spiced-chickpea-red-lentil-masala', 'charred-corn-black-bean-lime-tacos'],
+    relatedRecipeSlugs: ['crispy-spiced-masala-chickpea-snack', 'charred-corn-black-bean-lime-tacos'],
   },
   {
     slug: 'herbs',
@@ -201,7 +201,7 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
       },
     ],
     relatedGuideSlug: 'food-preparation',
-    relatedRecipeSlugs: ['roasted-garlic-basil-tagliatelle', 'spiced-chickpea-red-lentil-masala'],
+    relatedRecipeSlugs: ['herb-paneer-veggie-sandwich', 'herb-roasted-cauliflower-lemon-bowl'],
   },
   {
     slug: 'spices',
@@ -237,8 +237,8 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
         storageTip: 'Store cool and away from bright light to preserve colour.',
       },
     ],
-    relatedGuideSlug: 'kitchen-tips-tricks',
-    relatedRecipeSlugs: ['spiced-chickpea-red-lentil-masala', 'crispy-spiced-masala-chickpea-snack'],
+    relatedGuideSlug: 'cooking-techniques',
+    relatedRecipeSlugs: ['crispy-spiced-masala-chickpea-snack', 'smoky-tandoori-paneer-tikka'],
   },
   {
     slug: 'nuts-and-seeds',
@@ -274,8 +274,8 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
         storageTip: 'Sealed glass jars in a cool pantry.',
       },
     ],
-    relatedGuideSlug: 'baking-guides',
-    relatedRecipeSlugs: ['blood-orange-pistachio-almond-tart', 'citrus-tahini-sweet-potato-harvest-bowl'],
+    relatedGuideSlug: 'ingredient-substitutions',
+    relatedRecipeSlugs: ['spiced-oat-almond-crunch-cookies', 'chewy-walnut-chocolate-brownies'],
   },
   {
     slug: 'dairy-products',
@@ -312,7 +312,7 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
       },
     ],
     relatedGuideSlug: 'ingredient-substitutions',
-    relatedRecipeSlugs: ['spiced-oat-almond-crunch-cookies', 'roasted-garlic-basil-tagliatelle'],
+    relatedRecipeSlugs: ['spiced-oat-almond-crunch-cookies', 'smoky-tandoori-paneer-tikka'],
   },
   {
     slug: 'plant-based-ingredients',
@@ -349,7 +349,7 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
       },
     ],
     relatedGuideSlug: 'healthy-eating-guides',
-    relatedRecipeSlugs: ['sesame-ginger-crispy-tofu-noodles', 'citrus-tahini-sweet-potato-harvest-bowl'],
+    relatedRecipeSlugs: ['charred-corn-black-bean-lime-tacos', 'herb-roasted-cauliflower-lemon-bowl'],
   },
   {
     slug: 'cooking-oils',
@@ -385,8 +385,8 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
         storageTip: 'Avoid reusing overheated oil.',
       },
     ],
-    relatedGuideSlug: 'cooking-basics',
-    relatedRecipeSlugs: ['roasted-garlic-basil-tagliatelle', 'sesame-ginger-crispy-tofu-noodles'],
+    relatedGuideSlug: 'cooking-techniques',
+    relatedRecipeSlugs: ['herb-roasted-cauliflower-lemon-bowl', 'crispy-spiced-masala-chickpea-snack'],
   },
   {
     slug: 'food-nutrition',
@@ -416,7 +416,7 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
       },
     ],
     relatedGuideSlug: 'nutrition-guides',
-    relatedRecipeSlugs: ['citrus-tahini-sweet-potato-harvest-bowl', 'spiced-chickpea-red-lentil-masala'],
+    relatedRecipeSlugs: ['herb-roasted-cauliflower-lemon-bowl', 'green-spinach-mango-wellness-drink'],
   },
   {
     slug: 'international-cuisine',
@@ -453,6 +453,6 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
       },
     ],
     relatedGuideSlug: 'advanced-cooking',
-    relatedRecipeSlugs: ['roasted-garlic-basil-tagliatelle', 'sesame-ginger-crispy-tofu-noodles'],
+    relatedRecipeSlugs: ['charred-corn-black-bean-lime-tacos', 'crispy-masala-dosa'],
   },
 ];

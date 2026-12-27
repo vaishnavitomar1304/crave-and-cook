@@ -40,7 +40,7 @@ export const EGGLESS_SPONGE_META = {
   subcategorySlug: 'vanilla-and-sponge-cakes',
   authorName: 'Vaishnavi Tomar',
   authorRole: 'Founder & Editor, CRAVE & COOK',
-  authorEmail: 'craveandcook01@gmail.com',
+  authorEmail: 'vaishnavitomar1304@gmail.com',
   publishedAt: '2026-12-25',
   lastUpdated: '2026-12-25',
   prepMinutes: 15,

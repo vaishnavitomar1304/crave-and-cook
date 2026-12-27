@@ -33,7 +33,7 @@ import {
   EgglessCakeNutritionCalculator,
   EgglessCakeServingCalculator,
 } from '../components/EgglessCakeCalculators';
-import {RecipeCard} from '../components/RecipeCard';
+import {RelatedCakeRecipesSection} from '../components/RelatedCakeRecipesSection';
 import {SeoHead} from '../components/SeoHead';
 import {
   calculateEgglessCakeNutrition,
@@ -54,7 +54,6 @@ import {
   type QuickJumpItem,
   RELATED_RECIPE_SLUGS,
 } from '../data/egglessChocolateCakeArticle';
-import {RECIPES} from '../data/recipes';
 import {toAbsoluteImageUrl, toCanonicalUrl} from '../utils/siteConfig';
 
 function QuickJumpIcon({iconKey}: {iconKey: QuickJumpItem['iconKey']}) {
@@ -104,12 +103,6 @@ export function EgglessChocolateCakePage() {
     [],
   );
 
-  const relatedRecipes = useMemo(() => {
-    const bySlug = new Map(RECIPES.map((r) => [r.slug, r]));
-    return RELATED_RECIPE_SLUGS.map((slug) => bySlug.get(slug)).filter(
-      (r): r is NonNullable<typeof r> => Boolean(r),
-    );
-  }, []);
 
   const canonicalUrl = toCanonicalUrl(EGGLESS_CAKE_PATH);
   const heroAbsUrl = toAbsoluteImageUrl(EGGLESS_CAKE_IMAGES.hero);
@@ -741,25 +734,11 @@ export function EgglessChocolateCakePage() {
         </section>
 
         {/* RELATED RECIPES */}
-        <section id="related-recipes" className="scroll-mt-24 no-print">
-          <div className="flex flex-wrap items-end justify-between gap-3 mb-5">
-            <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#241426] dark:text-[#FDF4FA]">
-              Related Recipes
-            </h2>
-            <Link
-              to="/recipes"
-              className="text-sm font-bold text-[#76127F] hover:text-[#EC278F] dark:text-[#F9A8D4]"
-            >
-              Browse All Recipes &rarr;
-            </Link>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {relatedRecipes.map((recipe) => (
-              <RecipeCard key={recipe.slug} recipe={recipe} />
-            ))}
-          </div>
-        </section>
+        <RelatedCakeRecipesSection
+          currentPath={EGGLESS_CAKE_PATH}
+          browseTo="/recipes/category/cakes-baking/chocolate-cakes"
+          browseLabel="Browse Chocolate Cakes"
+        />
 
         {/* PRINT & SHARE */}
         <section

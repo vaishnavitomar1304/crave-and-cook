@@ -1050,11 +1050,11 @@ export const OrangeFruitCakePage: React.FC = () => {
 
               <div className="flex flex-wrap items-center gap-4 pt-1 text-xs font-semibold">
                 <a
-                  href="mailto:craveandcookofficial@gmail.com"
+                  href="mailto:vaishnavitomar1304@gmail.com"
                   className="inline-flex items-center gap-1.5 text-[#76127F] hover:text-[#EC278F] dark:text-[#F9A8D4]"
                 >
                   <Mail className="h-3.5 w-3.5" aria-hidden="true" />
-                  craveandcookofficial@gmail.com
+                  vaishnavitomar1304@gmail.com
                 </a>
                 <Link
                   to="/about"

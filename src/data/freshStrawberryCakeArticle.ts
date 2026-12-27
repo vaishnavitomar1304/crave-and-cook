@@ -982,7 +982,7 @@ export const FRESH_STRAWBERRY_RELATED: FreshStrawberryRelatedRecipe[] = [
   },
   {
     title: 'Red Velvet Cake Recipe – Soft, Moist & Classic Cream Cheese Layers',
-    path: '/recipes/category/cakes-baking/red-velvet-cakes/red-velvet-cake-recipe',
+    path: '/recipes/category/cakes-baking/red-velvet-cakes/homemade-red-velvet-cake',
     image: '/src/assets/images/red_velvet_hero_v3_1798088644644.jpg',
     categoryLabel: 'Red Velvet Cakes',
     summary: 'Celebration-ready two-layer velvety cocoa-buttermilk cake frosted in rich cream cheese icing.',

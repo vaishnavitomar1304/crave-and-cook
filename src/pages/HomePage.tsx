@@ -7,11 +7,12 @@ import {
   Utensils,
   Calculator,
   BookOpen,
+  Clock,
+  Users,
 } from 'lucide-react';
 import {SeoHead} from '../components/SeoHead';
 import {FloatingFoodAtmosphere} from '../components/FloatingFoodAtmosphere';
 import {FoodImage} from '../components/FoodImage';
-import {RecipeCard} from '../components/RecipeCard';
 import {GlobalRecipeSearchBar} from '../components/GlobalRecipeSearchBar';
 import {CategoryCarousel} from '../components/CategoryCarousel';
 import {NewsletterSection} from '../components/NewsletterSection';
@@ -20,6 +21,11 @@ import {RECIPES} from '../data/recipes';
 import {CALCULATORS} from '../data/calculators';
 import {COOKING_GUIDES} from '../data/guides';
 import {ARTICLES} from '../data/articles';
+import {
+  CAKE_CATALOG,
+  FEATURED_ARTICLE_CAKE_SLUGS,
+  TRENDING_CAKE_SLUGS,
+} from '../data/cakeCatalog';
 import {SITE_URL} from '../utils/siteConfig';
 
 const QUICK_NAV_ITEMS = [
@@ -118,7 +124,12 @@ const FEATURE_SHORTCUTS = [
 export function HomePage() {
   const navigate = useNavigate();
 
-  const trendingRecipes = RECIPES.filter((r) => r.trending).slice(0, 6);
+  const trendingCakes = TRENDING_CAKE_SLUGS.map((slug) =>
+    CAKE_CATALOG.find((c) => c.slug === slug),
+  ).filter((c): c is NonNullable<typeof c> => Boolean(c));
+  const featuredCakeArticles = FEATURED_ARTICLE_CAKE_SLUGS.map((slug) =>
+    CAKE_CATALOG.find((c) => c.slug === slug),
+  ).filter((c): c is NonNullable<typeof c> => Boolean(c));
   const featuredCalculators = CALCULATORS.slice(0, 6);
   const featuredGuides = COOKING_GUIDES.slice(0, 4);
 
@@ -292,14 +303,60 @@ export function HomePage() {
             to="/recipes"
             className="inline-flex items-center gap-1.5 text-sm font-bold text-[#76127F] dark:text-[#F9A8D4] hover:text-[#EC278F] transition-colors whitespace-nowrap shrink-0"
           >
-            Browse All {RECIPES.length} Recipes
+            Browse All {RECIPES.length + CAKE_CATALOG.length} Recipes
             <ArrowRight className="w-4 h-4" aria-hidden="true" />
           </Link>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {trendingRecipes.map((recipe) => (
-            <RecipeCard key={recipe.slug} recipe={recipe} />
+          {trendingCakes.map((cake) => (
+            <article
+              key={cake.slug}
+              className="group rounded-[24px] bg-white dark:bg-[#31123B] border border-[#76127F]/12 dark:border-[#5E286D] shadow-cc-card overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-1 hover:border-[#EC278F]/40"
+            >
+              <Link to={cake.path} className="block overflow-hidden">
+                <FoodImage src={cake.image} alt={cake.title} />
+              </Link>
+              <div className="p-5 flex-1 flex flex-col justify-between">
+                <div>
+                  <div className="flex items-center justify-between gap-2 text-xs mb-2">
+                    <span className="font-bold text-[#76127F] dark:text-[#F9A8D4]">
+                      {cake.subcategoryName}
+                    </span>
+                    {cake.eggless && (
+                      <span className="text-[11px] font-semibold text-[#EC278F]">
+                        Eggless
+                      </span>
+                    )}
+                  </div>
+                  <h3 className="font-display text-lg sm:text-xl font-bold text-[#241426] dark:text-[#FDF4FA] leading-snug mb-2 group-hover:text-[#EC278F] transition-colors line-clamp-2">
+                    <Link to={cake.path}>{cake.title}</Link>
+                  </h3>
+                  <p className="text-xs sm:text-sm text-[#795D7B] dark:text-[#D9BEDF] line-clamp-2 leading-relaxed mb-4">
+                    {cake.summary}
+                  </p>
+                </div>
+                <div className="pt-3 border-t border-[#76127F]/10 dark:border-[#5E286D] flex items-center justify-between gap-2 text-xs text-[#795D7B] dark:text-[#D9BEDF]">
+                  <div className="flex items-center gap-3">
+                    <span className="inline-flex items-center gap-1 font-mono-tabular">
+                      <Clock className="w-3.5 h-3.5 text-[#EC278F]" aria-hidden="true" />
+                      {cake.totalMinutes} mins
+                    </span>
+                    <span className="inline-flex items-center gap-1 font-mono-tabular">
+                      <Users className="w-3.5 h-3.5 text-[#76127F] dark:text-[#F9A8D4]" aria-hidden="true" />
+                      {cake.baseServings} servings
+                    </span>
+                  </div>
+                  <Link
+                    to={cake.path}
+                    className="inline-flex items-center gap-1 font-bold text-[#EC278F] hover:underline whitespace-nowrap"
+                  >
+                    View Recipe
+                    <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                  </Link>
+                </div>
+              </div>
+            </article>
           ))}
         </div>
       </section>
@@ -425,38 +482,71 @@ export function HomePage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {ARTICLES.map((article) => (
-              <Link
-                key={article.slug}
-                to={`/articles/${article.slug}`}
-                className="group rounded-[26px] bg-white dark:bg-[#31123B] border border-[#76127F]/12 dark:border-[#5E286D] shadow-cc-card overflow-hidden grid grid-cols-1 sm:grid-cols-12 items-stretch transition-all duration-300 hover:-translate-y-1 hover:border-[#EC278F]/40"
-              >
-                <div className="sm:col-span-5 min-w-0">
-                  <FoodImage
-                    src={article.image}
-                    alt={article.imageAlt}
-                    aspectClass="aspect-[4/3] sm:h-full"
-                  />
-                </div>
-                <div className="sm:col-span-7 min-w-0 p-5 sm:p-6 flex flex-col justify-between">
-                  <div>
-                    <div className="text-xs font-semibold text-[#76127F] dark:text-[#F9A8D4] mb-2">
-                      {article.category} &middot; {article.readTime}
+            {ARTICLES.length > 0
+              ? ARTICLES.map((article) => (
+                  <Link
+                    key={article.slug}
+                    to={`/articles/${article.slug}`}
+                    className="group rounded-[26px] bg-white dark:bg-[#31123B] border border-[#76127F]/12 dark:border-[#5E286D] shadow-cc-card overflow-hidden grid grid-cols-1 sm:grid-cols-12 items-stretch transition-all duration-300 hover:-translate-y-1 hover:border-[#EC278F]/40"
+                  >
+                    <div className="sm:col-span-5 min-w-0">
+                      <FoodImage
+                        src={article.image}
+                        alt={article.imageAlt}
+                        aspectClass="aspect-[4/3] sm:h-full"
+                      />
                     </div>
-                    <h3 className="font-display text-xl font-bold text-[#241426] dark:text-[#FDF4FA] leading-snug mb-2 group-hover:text-[#EC278F] transition-colors">
-                      {article.title}
-                    </h3>
-                    <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] line-clamp-2 leading-relaxed">
-                      {article.subtitle}
-                    </p>
-                  </div>
-                  <span className="mt-4 inline-flex items-center gap-1.5 text-xs font-bold text-[#EC278F]">
-                    Read Full Article
-                    <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
-                  </span>
-                </div>
-              </Link>
-            ))}
+                    <div className="sm:col-span-7 min-w-0 p-5 sm:p-6 flex flex-col justify-between">
+                      <div>
+                        <div className="text-xs font-semibold text-[#76127F] dark:text-[#F9A8D4] mb-2">
+                          {article.category} &middot; {article.readTime}
+                        </div>
+                        <h3 className="font-display text-xl font-bold text-[#241426] dark:text-[#FDF4FA] leading-snug mb-2 group-hover:text-[#EC278F] transition-colors">
+                          {article.title}
+                        </h3>
+                        <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] line-clamp-2 leading-relaxed">
+                          {article.subtitle}
+                        </p>
+                      </div>
+                      <span className="mt-4 inline-flex items-center gap-1.5 text-xs font-bold text-[#EC278F]">
+                        Read Full Article
+                        <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                      </span>
+                    </div>
+                  </Link>
+                ))
+              : featuredCakeArticles.map((cake) => (
+                  <Link
+                    key={cake.slug}
+                    to={cake.path}
+                    className="group rounded-[26px] bg-white dark:bg-[#31123B] border border-[#76127F]/12 dark:border-[#5E286D] shadow-cc-card overflow-hidden grid grid-cols-1 sm:grid-cols-12 items-stretch transition-all duration-300 hover:-translate-y-1 hover:border-[#EC278F]/40"
+                  >
+                    <div className="sm:col-span-5 min-w-0">
+                      <FoodImage
+                        src={cake.image}
+                        alt={cake.title}
+                        aspectClass="aspect-[4/3] sm:h-full"
+                      />
+                    </div>
+                    <div className="sm:col-span-7 min-w-0 p-5 sm:p-6 flex flex-col justify-between">
+                      <div>
+                        <div className="text-xs font-semibold text-[#76127F] dark:text-[#F9A8D4] mb-2">
+                          {cake.subcategoryName} &middot; {cake.totalMinutes} mins
+                        </div>
+                        <h3 className="font-display text-xl font-bold text-[#241426] dark:text-[#FDF4FA] leading-snug mb-2 group-hover:text-[#EC278F] transition-colors line-clamp-2">
+                          {cake.title}
+                        </h3>
+                        <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] line-clamp-2 leading-relaxed">
+                          {cake.summary}
+                        </p>
+                      </div>
+                      <span className="mt-4 inline-flex items-center gap-1.5 text-xs font-bold text-[#EC278F]">
+                        Read Full Recipe Guide
+                        <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                      </span>
+                    </div>
+                  </Link>
+                ))}
           </div>
         </div>
       </section>

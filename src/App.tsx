@@ -100,13 +100,19 @@ import {ContactPage} from './pages/ContactPage';
 import {DisclaimerPage, PrivacyPolicyPage, TermsPage} from './pages/LegalPages';
 import {CATEGORIES} from './data/categories';
 import {RECIPES} from './data/recipes';
+import {CakeBilingualArticle} from './components/CakeBilingualArticle';
+import {GonePage} from './pages/GonePage';
+import {ALL_REMOVED_GONE_PATHS, isRemovedGonePath} from './data/removedUrls';
 
 /**
  * Supports both /recipes/:categorySlug (e.g. /recipes/indian)
- * and /recipes/:recipeSlug (e.g. /recipes/roasted-garlic-basil-tagliatelle).
+ * and /recipes/:recipeSlug (e.g. /recipes/classic-masala-chai).
  */
 function RecipeOrCategoryResolver() {
   const {slug = ''} = useParams();
+  if (isRemovedGonePath(`/recipes/${slug}`)) {
+    return <GonePage />;
+  }
   const isCategory = CATEGORIES.some((c) => c.slug === slug);
   if (isCategory) {
     return <CategoryDetailPage overrideSlug={slug} />;
@@ -312,44 +318,47 @@ export default function App() {
               <Route path="/recipes/category/cakes-baking/oreo-and-cookies-cakes/no-bake-oreo-cake" element={<Navigate to={THREE_ING_OREO_PATH} replace />} />
               <Route path="/categories/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/categories/:slug" element={<CategoryDetailPage />} />
-              <Route path={EGGLESS_CAKE_PATH} element={<EgglessChocolateCakePage />} />
-              <Route path={GERMAN_CAKE_PATH} element={<GermanChocolateCakePage />} />
-              <Route path={FUDGE_CAKE_PATH} element={<ChocolateFudgeCakePage />} />
-              <Route path={TRIPLE_CAKE_PATH} element={<TripleChocolateCakePage />} />
-              <Route path={LAVA_CAKE_PATH} element={<ChocolateLavaCakePage />} />
-              <Route path={GANACHE_CAKE_PATH} element={<ChocolateGanacheCakePage />} />
-              <Route path={RED_VELVET_PATH} element={<RedVelvetCakePage />} />
-              <Route path={RV_CHEESECAKE_PATH} element={<RedVelvetCheesecakePage />} />
-              <Route path={EGGLESS_RV_PATH} element={<EgglessRedVelvetCakePage />} />
-              <Route path={CARROT_CAKE_PATH} element={<CarrotCakePage />} />
-              <Route path={MOIST_CARROT_CAKE_PATH} element={<MoistCarrotCakePage />} />
-              <Route path={EGGLESS_CARROT_PATH} element={<EgglessCarrotCakePage />} />
-              <Route path={VANILLA_SPONGE_PATH} element={<VanillaSpongeCakePage />} />
-              <Route path={MOIST_VANILLA_PATH} element={<MoistVanillaCakePage />} />
-              <Route path={VICTORIA_SPONGE_PATH} element={<VictoriaSpongeCakePage />} />
-              <Route path={MARBLE_CAKE_PATH} element={<MarbleCakePage />} />
-              <Route path={EGGLESS_VANILLA_PATH} element={<EgglessVanillaCakePage />} />
-              <Route path={EGGLESS_SPONGE_PATH} element={<EgglessSpongeCakePage />} />
-              <Route path={EGGLESS_MARBLE_PATH} element={<EgglessMarbleCakePage />} />
-              <Route path={LEMON_DRIZZLE_PATH} element={<LemonDrizzleCakePage />} />
-              <Route path={LEMON_POUND_PATH} element={<LemonPoundCakePage />} />
-              <Route path={LEMON_BLUEBERRY_PATH} element={<LemonBlueberryCakePage />} />
-              <Route path={EGGLESS_LEMON_PATH} element={<EasyEgglessLemonCakePage />} />
-              <Route path={FRESH_STRAWBERRY_PATH} element={<FreshStrawberryCakePage />} />
-              <Route path={ORANGE_FRUIT_PATH} element={<OrangeFruitCakePage />} />
-              <Route path={EASY_BLUEBERRY_PATH} element={<EasyBlueberryCakePage />} />
-              <Route path={EASY_APPLE_PATH} element={<EasyAppleCakePage />} />
-              <Route path={EASY_PINEAPPLE_PATH} element={<EasyPineappleUpsideDownCakePage />} />
-              <Route path={WHITE_CHOC_RASPBERRY_PATH} element={<WhiteChocolateRaspberryCakePage />} />
-              <Route path={CHOC_RASPBERRY_PATH} element={<ChocolateRaspberryCakePage />} />
-              <Route path={EGGLESS_APPLE_PATH} element={<EgglessAppleCakePage />} />
-              <Route path={EGG_FREE_RASPBERRY_PATH} element={<EggFreeRaspberryCakePage />} />
-              <Route path={EGGLESS_PINEAPPLE_CREAM_PATH} element={<EgglessPineappleCreamCakePage />} />
-              <Route path={HOMEMADE_EGGLESS_FRUIT_PATH} element={<HomemadeEgglessFruitCakePage />} />
-              <Route path={EGGLESS_STRAWBERRY_SHORTCAKE_PATH} element={<EgglessStrawberryShortcakePage />} />
-              <Route path={EGGLESS_ORANGE_CAKE_PATH} element={<EgglessOrangeCakePage />} />
-              <Route path={EGGLESS_LEMON_BLUEBERRY_PATH} element={<EgglessLemonBlueberryCakePage />} />
-              <Route path={THREE_ING_OREO_PATH} element={<ThreeIngredientOreoCakePage />} />
+              {ALL_REMOVED_GONE_PATHS.map((gonePath) => (
+                <Route key={gonePath} path={gonePath} element={<GonePage />} />
+              ))}
+              <Route path={EGGLESS_CAKE_PATH} element={<CakeBilingualArticle><EgglessChocolateCakePage /></CakeBilingualArticle>} />
+              <Route path={GERMAN_CAKE_PATH} element={<CakeBilingualArticle><GermanChocolateCakePage /></CakeBilingualArticle>} />
+              <Route path={FUDGE_CAKE_PATH} element={<CakeBilingualArticle><ChocolateFudgeCakePage /></CakeBilingualArticle>} />
+              <Route path={TRIPLE_CAKE_PATH} element={<CakeBilingualArticle><TripleChocolateCakePage /></CakeBilingualArticle>} />
+              <Route path={LAVA_CAKE_PATH} element={<CakeBilingualArticle><ChocolateLavaCakePage /></CakeBilingualArticle>} />
+              <Route path={GANACHE_CAKE_PATH} element={<CakeBilingualArticle><ChocolateGanacheCakePage /></CakeBilingualArticle>} />
+              <Route path={RED_VELVET_PATH} element={<CakeBilingualArticle><RedVelvetCakePage /></CakeBilingualArticle>} />
+              <Route path={RV_CHEESECAKE_PATH} element={<CakeBilingualArticle><RedVelvetCheesecakePage /></CakeBilingualArticle>} />
+              <Route path={EGGLESS_RV_PATH} element={<CakeBilingualArticle><EgglessRedVelvetCakePage /></CakeBilingualArticle>} />
+              <Route path={CARROT_CAKE_PATH} element={<CakeBilingualArticle><CarrotCakePage /></CakeBilingualArticle>} />
+              <Route path={MOIST_CARROT_CAKE_PATH} element={<CakeBilingualArticle><MoistCarrotCakePage /></CakeBilingualArticle>} />
+              <Route path={EGGLESS_CARROT_PATH} element={<CakeBilingualArticle><EgglessCarrotCakePage /></CakeBilingualArticle>} />
+              <Route path={VANILLA_SPONGE_PATH} element={<CakeBilingualArticle><VanillaSpongeCakePage /></CakeBilingualArticle>} />
+              <Route path={MOIST_VANILLA_PATH} element={<CakeBilingualArticle><MoistVanillaCakePage /></CakeBilingualArticle>} />
+              <Route path={VICTORIA_SPONGE_PATH} element={<CakeBilingualArticle><VictoriaSpongeCakePage /></CakeBilingualArticle>} />
+              <Route path={MARBLE_CAKE_PATH} element={<CakeBilingualArticle><MarbleCakePage /></CakeBilingualArticle>} />
+              <Route path={EGGLESS_VANILLA_PATH} element={<CakeBilingualArticle><EgglessVanillaCakePage /></CakeBilingualArticle>} />
+              <Route path={EGGLESS_SPONGE_PATH} element={<CakeBilingualArticle><EgglessSpongeCakePage /></CakeBilingualArticle>} />
+              <Route path={EGGLESS_MARBLE_PATH} element={<CakeBilingualArticle><EgglessMarbleCakePage /></CakeBilingualArticle>} />
+              <Route path={LEMON_DRIZZLE_PATH} element={<CakeBilingualArticle><LemonDrizzleCakePage /></CakeBilingualArticle>} />
+              <Route path={LEMON_POUND_PATH} element={<CakeBilingualArticle><LemonPoundCakePage /></CakeBilingualArticle>} />
+              <Route path={LEMON_BLUEBERRY_PATH} element={<CakeBilingualArticle><LemonBlueberryCakePage /></CakeBilingualArticle>} />
+              <Route path={EGGLESS_LEMON_PATH} element={<CakeBilingualArticle><EasyEgglessLemonCakePage /></CakeBilingualArticle>} />
+              <Route path={FRESH_STRAWBERRY_PATH} element={<CakeBilingualArticle><FreshStrawberryCakePage /></CakeBilingualArticle>} />
+              <Route path={ORANGE_FRUIT_PATH} element={<CakeBilingualArticle><OrangeFruitCakePage /></CakeBilingualArticle>} />
+              <Route path={EASY_BLUEBERRY_PATH} element={<CakeBilingualArticle><EasyBlueberryCakePage /></CakeBilingualArticle>} />
+              <Route path={EASY_APPLE_PATH} element={<CakeBilingualArticle><EasyAppleCakePage /></CakeBilingualArticle>} />
+              <Route path={EASY_PINEAPPLE_PATH} element={<CakeBilingualArticle><EasyPineappleUpsideDownCakePage /></CakeBilingualArticle>} />
+              <Route path={WHITE_CHOC_RASPBERRY_PATH} element={<CakeBilingualArticle><WhiteChocolateRaspberryCakePage /></CakeBilingualArticle>} />
+              <Route path={CHOC_RASPBERRY_PATH} element={<CakeBilingualArticle><ChocolateRaspberryCakePage /></CakeBilingualArticle>} />
+              <Route path={EGGLESS_APPLE_PATH} element={<CakeBilingualArticle><EgglessAppleCakePage /></CakeBilingualArticle>} />
+              <Route path={EGG_FREE_RASPBERRY_PATH} element={<CakeBilingualArticle><EggFreeRaspberryCakePage /></CakeBilingualArticle>} />
+              <Route path={EGGLESS_PINEAPPLE_CREAM_PATH} element={<CakeBilingualArticle><EgglessPineappleCreamCakePage /></CakeBilingualArticle>} />
+              <Route path={HOMEMADE_EGGLESS_FRUIT_PATH} element={<CakeBilingualArticle><HomemadeEgglessFruitCakePage /></CakeBilingualArticle>} />
+              <Route path={EGGLESS_STRAWBERRY_SHORTCAKE_PATH} element={<CakeBilingualArticle><EgglessStrawberryShortcakePage /></CakeBilingualArticle>} />
+              <Route path={EGGLESS_ORANGE_CAKE_PATH} element={<CakeBilingualArticle><EgglessOrangeCakePage /></CakeBilingualArticle>} />
+              <Route path={EGGLESS_LEMON_BLUEBERRY_PATH} element={<CakeBilingualArticle><EgglessLemonBlueberryCakePage /></CakeBilingualArticle>} />
+              <Route path={THREE_ING_OREO_PATH} element={<CakeBilingualArticle><ThreeIngredientOreoCakePage /></CakeBilingualArticle>} />
               <Route path="/recipes/category/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/recipes/category/:slug" element={<CategoryDetailPage />} />
               <Route path="/recipes/:slug" element={<RecipeOrCategoryResolver />} />

@@ -37,7 +37,7 @@ export const LEMON_POUND_META = {
   subcategorySlug: 'lemon-and-citrus-cakes',
   authorName: 'Vaishnavi Tomar',
   authorRole: 'Founder & Editor — CRAVE & COOK',
-  authorEmail: 'craveandcook01@gmail.com',
+  authorEmail: 'vaishnavitomar1304@gmail.com',
   publishedAt: '2026-12-25',
   lastUpdated: '2026-12-25',
   prepMinutes: 20,

@@ -195,6 +195,7 @@ import {
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
+import {isRemovedGonePath} from '../data/removedUrls';
 import {SITE_URL, toAbsoluteImageUrl, toCanonicalUrl} from './siteConfig';
 
 export {SITE_URL, toAbsoluteImageUrl, toCanonicalUrl};
@@ -251,6 +252,12 @@ export function getSitemapEntries(): SitemapEntry[] {
   const entries: SitemapEntry[] = [];
 
   const pushEntry = (entry: SitemapEntry) => {
+    try {
+      const parsedPath = new URL(entry.loc).pathname;
+      if (isRemovedGonePath(parsedPath)) return;
+    } catch {
+      // Ignore URL parse error and continue
+    }
     if (seenLocs.has(entry.loc)) return;
     seenLocs.add(entry.loc);
     entries.push(entry);

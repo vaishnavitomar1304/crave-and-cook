@@ -4,6 +4,7 @@ import path from 'path';
 import {fileURLToPath} from 'url';
 import dotenv from 'dotenv';
 import {generateRobotsTxt, generateSitemapXml} from './src/utils/sitemap';
+import {isRemovedGonePath} from './src/data/removedUrls';
 
 dotenv.config();
 
@@ -62,19 +63,20 @@ async function startServer() {
     next();
   });
 
-  // Removed Festive Recipes category: return explicit 410 Gone
-  app.get(['/recipes/category/festive', '/recipes/category/festive/', '/categories/festive', '/categories/festive/'], (_req, res) => {
-    const distIndex = path.resolve(__dirname, 'dist', 'index.html');
-    res.status(410);
-    if (process.env.NODE_ENV === 'production' && fs.existsSync(distIndex)) {
-      res.sendFile(distIndex);
+  // Permanently removed articles, guides, recipes, and legacy categories: return explicit HTTP 410 Gone
+  app.use((req, res, next) => {
+    if ((req.method === 'GET' || req.method === 'HEAD') && isRemovedGonePath(req.path)) {
+      res.status(410);
+      res.setHeader('X-Robots-Tag', 'noindex, follow');
+      res.setHeader('Cache-Control', 'public, max-age=3600');
+      res
+        .type('text/html; charset=utf-8')
+        .send(
+          '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, follow"><title>410 Gone — Page Permanently Removed | CRAVE &amp; COOK</title><style>body{font-family:system-ui,-apple-system,sans-serif;background:#FDF6FE;color:#241426;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;padding:24px}main{max-width:560px;background:#fff;border:1px solid rgba(118,18,127,.18);border-radius:24px;padding:40px 32px;text-align:center;box-shadow:0 12px 32px rgba(118,18,127,.08)}h1{margin:8px 0 12px;font-size:28px;color:#4D075B}p{color:#5E3A64;line-height:1.6}a{display:inline-block;margin:8px 6px 0;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:14px}.primary{background:#EC278F;color:#fff}.secondary{border:1px solid rgba(118,18,127,.3);color:#4D075B}</style></head><body><main><p style="color:#EC278F;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin:0">HTTP 410 Gone</p><h1>Page Permanently Removed</h1><p>This page has been permanently removed from CRAVE &amp; COOK. Explore our original homemade cake recipes and kitchen calculators below.</p><a class="primary" href="/recipes/category/cakes-baking">Explore Cake Recipes</a><a class="secondary" href="/recipes">Browse All Recipes</a></main></body></html>',
+        );
       return;
     }
-    res
-      .type('text/html; charset=utf-8')
-      .send(
-        '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, follow"><title>Category Removed | CRAVE &amp; COOK</title></head><body><h1>410 — Category Removed</h1><p>The Festive Recipes category has been removed from CRAVE &amp; COOK.</p><p><a href="/categories">Browse all recipe categories</a></p></body></html>',
-      );
+    next();
   });
 
   // Health endpoint

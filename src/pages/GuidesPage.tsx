@@ -22,8 +22,8 @@ export function GuidesPage() {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
       <SeoHead
-        title="Cooking Guides — 15 Culinary Technique & Kitchen Foundations"
-        description="Explore 15 detailed cooking guides on CRAVE & COOK covering cooking basics, baking, food storage, substitutions, food safety, and meal prep."
+        title={`Cooking Guides — ${COOKING_GUIDES.length} Culinary Technique & Kitchen Foundations`}
+        description={`Explore ${COOKING_GUIDES.length} detailed cooking guides on CRAVE & COOK covering ingredient substitutions, healthy eating, nutrition, kitchen equipment, food safety, and meal prep.`}
         canonicalPath="/guides"
       />
 
@@ -32,7 +32,7 @@ export function GuidesPage() {
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
         <div>
           <p className="text-xs tracking-[0.16em] uppercase text-[#795D7B] dark:text-[#EC278F] font-medium mb-2">
-            15 Essential Handbooks
+            {COOKING_GUIDES.length} Essential Handbooks
           </p>
           <h1 className="font-display text-4xl sm:text-5xl font-semibold text-[#241426] dark:text-[#FDF4FA] mb-3">
             Cooking Guides

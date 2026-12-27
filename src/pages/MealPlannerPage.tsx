@@ -58,15 +58,15 @@ function createSampleWeek(): WeekPlan {
   const plan = createEmptyWeek();
   plan.Monday.Breakfast = {
     id: 'm-b',
-    title: 'Strawberry, Fig & Cardamom Morning Oat Bowl',
-    recipeSlug: 'strawberry-fig-cardamom-oat-bowl',
-    estimatedCalories: 365,
+    title: 'Soft Rava Idli with Coconut Chutney',
+    recipeSlug: 'soft-rava-idli-coconut-chutney',
+    estimatedCalories: 310,
   };
   plan.Monday.Lunch = {
     id: 'm-l',
-    title: 'Citrus Tahini & Roasted Sweet Potato Harvest Bowl',
-    recipeSlug: 'citrus-tahini-sweet-potato-harvest-bowl',
-    estimatedCalories: 495,
+    title: 'Herb Paneer & Veggie Grilled Sandwich',
+    recipeSlug: 'herb-paneer-veggie-sandwich',
+    estimatedCalories: 410,
   };
   plan.Monday['Evening Snack'] = {
     id: 'm-s',
@@ -76,9 +76,9 @@ function createSampleWeek(): WeekPlan {
   };
   plan.Monday.Dinner = {
     id: 'm-d',
-    title: 'Spiced Chickpea & Red Lentil Masala',
-    recipeSlug: 'spiced-chickpea-red-lentil-masala',
-    estimatedCalories: 325,
+    title: 'Smoky Tandoori Paneer Tikka',
+    recipeSlug: 'smoky-tandoori-paneer-tikka',
+    estimatedCalories: 340,
   };
   plan.Tuesday.Breakfast = {
     id: 't-b',
@@ -94,15 +94,15 @@ function createSampleWeek(): WeekPlan {
   };
   plan.Tuesday.Dinner = {
     id: 't-d',
-    title: 'Roasted Garlic & Fresh Basil Tagliatelle',
-    recipeSlug: 'roasted-garlic-basil-tagliatelle',
-    estimatedCalories: 540,
+    title: 'Crispy Masala Dosa',
+    recipeSlug: 'crispy-masala-dosa',
+    estimatedCalories: 380,
   };
   plan.Wednesday.Dinner = {
     id: 'w-d',
-    title: 'Sesame Ginger Crispy Noodle Bowl',
-    recipeSlug: 'sesame-ginger-crispy-tofu-noodles',
-    estimatedCalories: 440,
+    title: 'Savory Vegetable Rava Upma',
+    recipeSlug: 'savory-vegetable-rava-upma',
+    estimatedCalories: 295,
   };
   plan.Thursday.Dinner = {
     id: 'th-d',
@@ -112,9 +112,9 @@ function createSampleWeek(): WeekPlan {
   };
   plan.Sunday['Evening Snack'] = {
     id: 'su-s',
-    title: 'Blood Orange & Pistachio Almond Tart',
-    recipeSlug: 'blood-orange-pistachio-almond-tart',
-    estimatedCalories: 380,
+    title: 'Brown-Butter Oat & Almond Spice Cookies',
+    recipeSlug: 'spiced-oat-almond-crunch-cookies',
+    estimatedCalories: 175,
   };
   return plan;
 }
@@ -173,7 +173,7 @@ export function MealPlannerPage() {
       setCustomTitle(existing.title);
       setCustomCalories(String(existing.estimatedCalories));
     } else {
-      setSelectedRecipeSlug(RECIPES[0].slug);
+      setSelectedRecipeSlug(RECIPES[0]?.slug ?? 'custom');
       setCustomTitle('');
       setCustomCalories('350');
     }

@@ -23,180 +23,6 @@ export interface CookingGuide {
 
 export const COOKING_GUIDES: CookingGuide[] = [
   {
-    slug: 'cooking-basics',
-    title: 'Essential Cooking Basics: Heat, Salt & Knife Confidence',
-    subcategory: 'Cooking Basics',
-    readTime: '8 min guide',
-    image: '/src/assets/images/hero_editorial_table_1797411767401.jpg',
-    imageAlt: 'Editorial kitchen table with pasta, fresh herbs, citrus, and vegetables',
-    seoTitle: 'Cooking Basics — Heat Control, Seasoning & Knife Foundations',
-    metaDescription:
-      'Learn essential cooking basics on CRAVE & COOK: pan preheating, layered seasoning, and safe everyday knife technique.',
-    intro:
-      'Great home cooking rests on three quiet habits rather than expensive gadgets: preheating pans properly, seasoning in layers as ingredients enter the pot, and cutting food into uniform sizes so everything finishes cooking together.',
-    sections: [
-      {
-        id: 'heat-control',
-        heading: 'Understanding Pan Heat & Preheating',
-        body: [
-          'Always warm a dry pan for 60–90 seconds before adding cooking oil, then let the oil shimmer gently before adding onions or vegetables. Cold pans cause sticking and soggy absorption.',
-          'Listen to your skillet: a calm, steady sizzle means moisture is evaporating properly for browning; violent smoking means the burner is too high.',
-        ],
-      },
-      {
-        id: 'seasoning-layers',
-        heading: 'Seasoning in Layers vs Salting at the End',
-        body: [
-          'Adding a small pinch of salt when sautéing onions draws out moisture so they caramelise faster. Adding final salt after sauces reduce prevents overly salty bowls.',
-          'Remember that acidity (lemon juice, lime, vinegar, yogurt) wakes up flat flavours just as effectively as extra salt.',
-        ],
-      },
-    ],
-    steps: [
-      'Read the entire recipe twice and measure ingredients before turning on the stove (mise en place).',
-      'Curl fingertips inward like a gentle claw when holding produce to guide your chef knife safely.',
-      'Preheat the pan over medium heat, add oil, wait until fluid and shimmering, then add aromatics.',
-      'Taste the dish 2 minutes before serving and adjust salt, pepper, or citrus brightness.',
-    ],
-    tips: [
-      'A damp folded towel under your cutting board keeps it rock-steady on smooth countertops.',
-      'Keep a small bowl beside your cutting board for peels and stems so your workspace stays uncluttered.',
-    ],
-    faqs: [
-      {
-        question: 'Why does food stick to stainless steel pans?',
-        answer: 'Either the pan was not warm enough before adding oil, or you tried flipping ingredients before a natural seared crust released from the metal.',
-      },
-    ],
-    relatedSlugs: ['beginner-cooking', 'food-preparation', 'cooking-techniques'],
-  },
-  {
-    slug: 'kitchen-tips-tricks',
-    title: 'Smart Kitchen Tips & Tricks for Faster Everyday Cooking',
-    subcategory: 'Kitchen Tips & Tricks',
-    readTime: '6 min guide',
-    image: '/src/assets/images/recipe_truffle_pasta_1797411767425.jpg',
-    imageAlt: 'Artisanal pasta tossed with olive oil, garlic, and fresh basil',
-    seoTitle: 'Kitchen Tips & Tricks — Time-Saving Everyday Culinary Habits',
-    metaDescription:
-      'Practical kitchen tips and tricks on CRAVE & COOK to save pasta water, zest citrus cleanly, and revive wilted herbs.',
-    intro:
-      'Small adjustments save remarkable amounts of time and rescue dishes right before serving. Here are dependable everyday techniques tested in home kitchens.',
-    sections: [
-      {
-        id: 'sauce-rescuers',
-        heading: 'The Magic of Starchy Pasta Water & Citrus Zest',
-        body: [
-          'Before draining pasta, always scoop out half a mug of cloudy cooking water. Its dissolved starch emulsifies olive oil and grated cheese into glossy sauces.',
-          'Grating citrus zest directly over finished soups, roasted vegetables, or oats delivers intense aroma without watering down texture.',
-        ],
-      },
-      {
-        id: 'cleanup-speed',
-        heading: 'Clean-As-You-Go Workflow',
-        body: [
-          'Fill your sink or a large mixing bowl with warm soapy water at the start—rinse knives and measuring cups during the 5 minutes onions simmer.',
-        ],
-      },
-    ],
-    steps: [
-      'Keep a dedicated mug next to your colander so you never forget to save pasta water.',
-      'Warm whole spices dry for 30 seconds in a skillet before crushing for brighter aroma.',
-      'Roll firm lemons or limes under your palm on the counter before slicing to extract more juice.',
-    ],
-    tips: [
-      'Store ginger root in the freezer—it grates effortlessly straight from frozen with zero fibrous strings.',
-    ],
-    faqs: [
-      {
-        question: 'How do I fix a soup that tastes slightly flat?',
-        answer: 'Try adding 1/2 tsp lemon juice or vinegar before reaching for more salt—acidity lifts muted flavours immediately.',
-      },
-    ],
-    relatedSlugs: ['cooking-basics', 'kitchen-organization', 'food-storage-guides'],
-  },
-  {
-    slug: 'baking-guides',
-    title: 'Precision Baking Guide: Ratios, Oven Heat & Tender Crumb',
-    subcategory: 'Baking Guides',
-    readTime: '9 min guide',
-    image: '/src/assets/images/recipe_artisan_tart_1797411767281.jpg',
-    imageAlt: 'Baked blood orange and pistachio almond tart on stoneware plate',
-    seoTitle: 'Baking Guides — Weight Measurements, Oven Temperatures & Crust Tips',
-    metaDescription:
-      'Master accurate baking with gram weights, cold vs room-temperature butter science, and oven temperature guidance on CRAVE & COOK.',
-    intro:
-      'Cooking invites improvisation, while baking rewards gentle accuracy. Understanding why recipes specify grams, room-temperature eggs, or chilled pastry lets you bake consistently in any home oven.',
-    sections: [
-      {
-        id: 'weight-vs-volume',
-        heading: 'Why Gram Weights Beat Measuring Cups',
-        body: [
-          'Scooping flour straight from a bag packs up to 25% more flour into a cup, creating dense, dry cakes. Measuring by weight (grams) or spooning-and-levelling guarantees consistent hydration.',
-        ],
-      },
-      {
-        id: 'temperature-cues',
-        heading: 'Cold Butter for Flakiness, Soft Butter for Creaming',
-        body: [
-          'Tart shells and flaky biscuits rely on cold pea-sized butter pockets that release steam in a hot oven. Pound cakes and frangipane rely on cool-soft butter (18–20°C) whipped with sugar to trap fine air bubbles.',
-        ],
-      },
-    ],
-    steps: [
-      'Preheat your oven at least 15 minutes before trays go inside.',
-      'Position racks in the centre of the oven unless a tart recipe asks for the lower-middle rack.',
-      'Use the CRAVE & COOK Grams to Cups and Oven Temperature Converters before mixing.',
-    ],
-    tips: [
-      'Never open the oven door during the first 60% of cake baking time—sudden cool air can collapse delicate batters.',
-    ],
-    faqs: [
-      {
-        question: 'How do I convert fan (convection) oven temperatures?',
-        answer: 'Generally reduce conventional recipe temperature by about 15–20°C (25°F) when using a fan-assisted setting, and check a few minutes early.',
-      },
-    ],
-    relatedSlugs: ['ingredient-substitutions', 'cooking-basics', 'kitchen-equipment-guides'],
-  },
-  {
-    slug: 'food-storage-guides',
-    title: 'Food Storage Guide: Keeping Produce, Herbs & Pantry Staples Fresh',
-    subcategory: 'Food Storage Guides',
-    readTime: '7 min guide',
-    image: '/src/assets/images/recipe_harvest_bowl_1797411768348.jpg',
-    imageAlt: 'Fresh colourful produce, herbs, and roasted vegetables',
-    seoTitle: 'Food Storage Guides — Extend Freshness & Reduce Kitchen Waste',
-    metaDescription:
-      'Learn how to store leafy greens, fresh herbs, citrus, grains, and cooked leftovers safely to reduce food waste.',
-    intro:
-      'Proper storage stretches your grocery budget and preserves crunch, colour, and nutrition. Small changes in moisture control and fridge placement double the lifespan of produce.',
-    sections: [
-      {
-        id: 'moisture-balance',
-        heading: 'Managing Moisture & Ethylene Gas',
-        body: [
-          'Keep washed greens dry with a breathable paper towel inside a vented box. Keep ethylene producers (apples, bananas, tomatoes) separate from ethylene-sensitive greens and broccoli.',
-        ],
-      },
-      {
-        id: 'pantry-vs-fridge',
-        heading: 'What Stays Out vs What Goes Cold',
-        body: [
-          'Potatoes, sweet potatoes, whole onions, garlic, and uncut winter squash prefer cool, dark, ventilated cupboards—refrigeration turns potato starches sugary and alters texture.',
-        ],
-      },
-    ],
-    steps: [
-      'Trim fresh coriander or parsley stems and stand upright in a glass with 2 cm water in the refrigerator.',
-      'Cool cooked leftovers before sealing in shallow containers and refrigerate within 2 hours.',
-      'Label freezer bags or tubs with dish name and date.',
-    ],
-    tips: ['Freeze leftover tomato paste or minced ginger in 1-tablespoon portions on parchment paper.'],
-    faqs: [{question: 'How long do cooked grains keep in the fridge?', answer: 'Cooked rice, quinoa, and pasta typically keep safely for 3 to 4 days when cooled promptly and refrigerated at or below 4°C.'}],
-    relatedSlugs: ['food-safety', 'meal-preparation', 'kitchen-organization'],
-  },
-  {
     slug: 'ingredient-substitutions',
     title: 'Smart Ingredient Substitutions When Your Pantry Runs Short',
     subcategory: 'Ingredient Substitutions',
@@ -233,7 +59,7 @@ export const COOKING_GUIDES: CookingGuide[] = [
     ],
     tips: ['Lime juice, apple cider vinegar, or tamarind pulp can stand in for lemon juice in savoury cooking.'],
     faqs: [{question: 'Can I swap baking powder for baking soda directly?', answer: 'Not 1:1—baking soda is roughly 3–4× stronger and needs an acidic ingredient (yogurt, lemon, brown sugar) to activate.'}],
-    relatedSlugs: ['baking-guides', 'cooking-basics', 'healthy-eating-guides'],
+    relatedSlugs: ['healthy-eating-guides'],
   },
   {
     slug: 'healthy-eating-guides',
@@ -263,7 +89,7 @@ export const COOKING_GUIDES: CookingGuide[] = [
     ],
     tips: ['Season healthy bowls boldly with spices, herbs, and citrus so nourishing food is genuinely delicious.'],
     faqs: [{question: 'Are all fats unhealthy?', answer: 'No—unsaturated fats from olive oil, avocado, nuts, and seeds support fullness and absorb fat-soluble vitamins A, D, E, and K.'}],
-    relatedSlugs: ['nutrition-guides', 'meal-preparation', 'cooking-basics'],
+    relatedSlugs: ['nutrition-guides', 'meal-preparation'],
   },
   {
     slug: 'nutrition-guides',
@@ -300,7 +126,7 @@ export const COOKING_GUIDES: CookingGuide[] = [
     ],
     tips: ['Combining legumes and whole grains across your day easily covers essential amino acids in plant-forward diets.'],
     faqs: [{question: 'Does cooking change food nutrition?', answer: 'Gentle steaming or sautéing preserves water-soluble vitamins like vitamin C, while cooking tomatoes actually increases lycopene availability.'}],
-    relatedSlugs: ['healthy-eating-guides', 'food-safety', 'cooking-basics'],
+    relatedSlugs: ['healthy-eating-guides', 'food-safety'],
   },
   {
     slug: 'kitchen-equipment-guides',
@@ -330,7 +156,7 @@ export const COOKING_GUIDES: CookingGuide[] = [
     ],
     tips: ['Avoid storing non-stick skillets stacked bare against metal cookware to protect coatings.'],
     faqs: [{question: 'Do I need a stand mixer to start baking?', answer: 'Not at all—a balloon whisk, silicone spatula, and wooden spoon handle tarts, cookies, quick breads, and muffins effortlessly.'}],
-    relatedSlugs: ['baking-guides', 'kitchen-organization', 'beginner-cooking'],
+    relatedSlugs: ['kitchen-organization', 'beginner-cooking'],
   },
   {
     slug: 'food-preparation',
@@ -360,7 +186,7 @@ export const COOKING_GUIDES: CookingGuide[] = [
     ],
     tips: ['Keep a compost or scrap bowl right beside your board during prep.'],
     faqs: [{question: 'What does mise en place mean?', answer: 'A classic French culinary phrase meaning "everything in its place"—preparing and organising ingredients before cooking begins.'}],
-    relatedSlugs: ['cooking-basics', 'meal-preparation', 'kitchen-tips-tricks'],
+    relatedSlugs: ['meal-preparation'],
   },
   {
     slug: 'cooking-techniques',
@@ -391,7 +217,7 @@ export const COOKING_GUIDES: CookingGuide[] = [
     ],
     tips: ['Pat moist foods dry before searing so energy browns the surface instead of steaming it.'],
     faqs: [{question: 'What is the difference between simmering and boiling?', answer: 'Boiling has vigorous rolling bubbles (~100°C); simmering has gentle sporadic bubbles (~85–95°C) ideal for dals, sauces, and delicate textures.'}],
-    relatedSlugs: ['advanced-cooking', 'cooking-basics', 'baking-guides'],
+    relatedSlugs: ['advanced-cooking'],
   },
   {
     slug: 'beginner-cooking',
@@ -421,7 +247,7 @@ export const COOKING_GUIDES: CookingGuide[] = [
     ],
     tips: ['Mistakes happen to experienced cooks too—taste early so adjustments stay small.'],
     faqs: [{question: 'What is the easiest cuisine to start learning?', answer: 'Simple pasta dishes, grain bowls, and split red lentil (masoor) dals are fast, affordable, and very forgiving.'}],
-    relatedSlugs: ['cooking-basics', 'food-preparation', 'kitchen-equipment-guides'],
+    relatedSlugs: ['food-preparation', 'kitchen-equipment-guides'],
   },
   {
     slug: 'advanced-cooking',
@@ -451,7 +277,7 @@ export const COOKING_GUIDES: CookingGuide[] = [
     ],
     tips: ['Keep a jar of toasted seeds and quick pickled red onions in your fridge to elevate any weeknight plate in seconds.'],
     faqs: [{question: 'How do restaurant dishes taste brighter?', answer: 'Often through finishing touches added right before plating: flaky salt, fresh citrus zest, good olive oil, and freshly torn herbs.'}],
-    relatedSlugs: ['cooking-techniques', 'baking-guides', 'kitchen-tips-tricks'],
+    relatedSlugs: ['cooking-techniques'],
   },
   {
     slug: 'food-safety',
@@ -482,7 +308,7 @@ export const COOKING_GUIDES: CookingGuide[] = [
     ],
     tips: ['Divide large pots of hot curry or soup into shallow containers so they cool rapidly in the refrigerator.'],
     faqs: [{question: 'Should I wash mushrooms or wipe them?', answer: 'A quick rinse right before cooking followed by patting dry works fine—avoid soaking mushrooms in water.'}],
-    relatedSlugs: ['food-storage-guides', 'meal-preparation', 'kitchen-organization'],
+    relatedSlugs: ['meal-preparation', 'kitchen-organization'],
   },
   {
     slug: 'meal-preparation',
@@ -512,7 +338,7 @@ export const COOKING_GUIDES: CookingGuide[] = [
     ],
     tips: ['Keep crunchy toppings (seeds, nuts, roasted chickpeas) in dry jars at room temperature to sprinkle fresh each day.'],
     faqs: [{question: 'Which days are best for meal prepping?', answer: 'Sunday for Monday–Wednesday meals, plus a quick 20-minute Wednesday evening refresh if needed.'}],
-    relatedSlugs: ['food-storage-guides', 'healthy-eating-guides', 'kitchen-organization'],
+    relatedSlugs: ['healthy-eating-guides', 'kitchen-organization'],
   },
   {
     slug: 'kitchen-organization',
@@ -542,6 +368,6 @@ export const COOKING_GUIDES: CookingGuide[] = [
     ],
     tips: ['Label glass spice lids with a permanent marker or masking tape if storing in a deep drawer.'],
     faqs: [{question: 'How often should I audit my pantry?', answer: 'A quick 5-minute check once a month before meal planning prevents duplicate spice or lentil purchases.'}],
-    relatedSlugs: ['food-storage-guides', 'food-preparation', 'kitchen-equipment-guides'],
+    relatedSlugs: ['food-preparation', 'kitchen-equipment-guides'],
   },
 ];

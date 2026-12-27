@@ -766,24 +766,24 @@ export const THREE_ING_OREO_FAQS: ThreeIngOreoFaq[] = [
 // PART 17 — 6 VERIFIED EXISTING CRAVE & COOK RELATED RECIPES (NO-BAKE BISCUIT & CHOCOLATE CAKES)
 export const THREE_ING_OREO_RELATED: ThreeIngOreoRelatedRecipe[] = [
   {
-    title: 'No-Bake Chocolate Biscuit Cake',
-    path: '/recipes/no-bake-chocolate-biscuit-cake',
-    image: '/src/assets/images/cat_chocolate_cake_1797699375057.jpg',
-    categoryLabel: 'No-Bake Cakes',
-    timeLabel: '15 mins + chill',
+    title: 'Easy Homemade Chocolate Lava Cake – Warm & Molten Center',
+    path: '/recipes/category/cakes-baking/chocolate-cakes/easy-homemade-chocolate-lava-cake',
+    image: '/src/assets/images/lava_cake_hero_1798047664023.jpg',
+    categoryLabel: 'Chocolate Cakes',
+    timeLabel: '25 mins',
     difficultyLabel: 'Easy',
     summary:
-      'Crisp crushed tea biscuits folded into silky dark chocolate ganache and chilled into effortless oven-free slices.',
+      'Quick individual chocolate cakes with a tender baked shell and a rich, flowing molten dark chocolate center.',
   },
   {
-    title: 'No-Bake Creamy Vanilla Cheesecake',
-    path: '/recipes/easy-no-bake-berry-cheesecake',
-    image: '/src/assets/images/cat_cheesecake_berry_1797699373687.jpg',
-    categoryLabel: 'No-Bake Cakes',
-    timeLabel: '20 mins + chill',
+    title: 'Super Easy Eggless Marble Cake – Soft Vanilla & Chocolate Swirl',
+    path: '/recipes/category/cakes-baking/easy-homemade-cakes/super-easy-eggless-marble-cake',
+    image: '/src/assets/images/eggless-marble-cake-hero.jpg',
+    categoryLabel: 'Easy Homemade Cakes',
+    timeLabel: '50 mins',
     difficultyLabel: 'Easy',
     summary:
-      'Smooth chilled vanilla cream cheese filling set over a buttery biscuit crust without turning on the oven.',
+      'Tender egg-free homemade sponge swirled with rich cocoa and fragrant vanilla batters for everyday slicing.',
   },
   {
     title: 'Easy Homemade Eggless Chocolate Cake',

@@ -109,12 +109,20 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
 
   const relatedSuggestions = useMemo(() => {
     if (results.length > 0) return [];
-    return getRelatedRecipeSuggestions(
-      scope === 'category' ? category.slug : null,
-      [],
-      3,
-    );
-  }, [results.length, scope, category.slug]);
+    // When a category itself has zero recipes, show only the clean empty state (no unrelated fallback cards)
+    if (scope === 'category' && !debouncedQuery.trim() && !quickFilterId && prepTime === 'all' && dietary === 'all' && difficulty === 'all') {
+      return [];
+    }
+    if (scope === 'category') {
+      const inCategory = searchRecipes({
+        query: '',
+        categorySlug: category.slug,
+        sortBy: 'newest',
+      });
+      return inCategory.slice(0, 3);
+    }
+    return getRelatedRecipeSuggestions(null, [], 3);
+  }, [results.length, scope, category.slug, debouncedQuery, quickFilterId, prepTime, dietary, difficulty]);
 
   const hasActiveFilters =
     Boolean(quickFilterId) ||

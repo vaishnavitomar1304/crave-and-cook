@@ -35,7 +35,7 @@ import {
   FudgeCakeNutritionCalculator,
   FudgeCakeServingCalculator,
 } from '../components/ChocolateFudgeCakeCalculators';
-import {RecipeCard} from '../components/RecipeCard';
+import {RelatedCakeRecipesSection} from '../components/RelatedCakeRecipesSection';
 import {SeoHead} from '../components/SeoHead';
 import {
   calculateFudgeCakeNutrition,
@@ -57,7 +57,6 @@ import {
   FUDGE_RELATED_RECIPES,
   type QuickJumpItem,
 } from '../data/chocolateFudgeCakeArticle';
-import {RECIPES} from '../data/recipes';
 import {toAbsoluteImageUrl, toCanonicalUrl} from '../utils/siteConfig';
 
 function QuickJumpIcon({iconKey}: {iconKey: QuickJumpItem['iconKey']}) {
@@ -108,12 +107,6 @@ export function ChocolateFudgeCakePage() {
     [],
   );
 
-  const relatedCatalogRecipes = useMemo(() => {
-    const bySlug = new Map(RECIPES.map((r) => [r.slug, r]));
-    return FUDGE_RELATED_RECIPE_SLUGS.map((slug) => bySlug.get(slug)).filter(
-      (r): r is NonNullable<typeof r> => Boolean(r),
-    );
-  }, []);
 
   const canonicalUrl = toCanonicalUrl(FUDGE_CAKE_PATH);
   const heroAbsUrl = toAbsoluteImageUrl(FUDGE_CAKE_IMAGES.hero);
@@ -863,70 +856,11 @@ export function ChocolateFudgeCakePage() {
         </section>
 
         {/* RELATED RECIPES */}
-        <section id="related-recipes" className="scroll-mt-24 no-print">
-          <div className="flex flex-wrap items-end justify-between gap-3 mb-5">
-            <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#241426] dark:text-[#FDF4FA]">
-              Related Recipes
-            </h2>
-            <Link
-              to="/recipes"
-              className="text-sm font-bold text-[#76127F] hover:text-[#EC278F] dark:text-[#F9A8D4]"
-            >
-              Browse All Recipes &rarr;
-            </Link>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {FUDGE_RELATED_RECIPES.map((featured) => (
-              <article
-                key={featured.to}
-                className="group rounded-[24px] bg-white dark:bg-[#31123B] border border-[#76127F]/12 dark:border-[#5E286D] shadow-cc-card overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-1 hover:border-[#EC278F]/35"
-              >
-                <Link to={featured.to} className="block overflow-hidden">
-                  <img
-                    src={featured.image}
-                    alt={featured.imageAlt}
-                    referrerPolicy="no-referrer"
-                    className="w-full aspect-[4/3] object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  />
-                </Link>
-                <div className="p-5 flex-1 flex flex-col min-w-0">
-                  <p className="text-xs font-medium text-[#76127F] dark:text-[#F9A8D4] mb-1.5">
-                    {featured.badge}
-                  </p>
-                  <h3 className="font-display text-lg font-bold text-[#241426] dark:text-[#FDF4FA] leading-snug mb-2">
-                    <Link
-                      to={featured.to}
-                      className="hover:text-[#EC278F] dark:hover:text-[#F9A8D4] transition-colors"
-                    >
-                      {featured.title}
-                    </Link>
-                  </h3>
-                  <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] line-clamp-2 mb-4 flex-1 leading-relaxed">
-                    {featured.summary}
-                  </p>
-                  <div className="pt-3 border-t border-[#76127F]/10 dark:border-[#5E286D] flex items-center justify-between gap-3">
-                    <span className="inline-flex items-center gap-1 text-xs font-mono-tabular text-[#795D7B] dark:text-[#D9BEDF]">
-                      <Clock className="w-3.5 h-3.5 text-[#EC278F]" aria-hidden="true" />
-                      {featured.prepMinutes + featured.cookMinutes}m
-                    </span>
-                    <Link
-                      to={featured.to}
-                      className="inline-flex items-center gap-1.5 text-xs font-bold text-[#EC278F] dark:text-[#F9A8D4] hover:text-[#76127F] whitespace-nowrap"
-                    >
-                      View Recipe
-                      <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
-                    </Link>
-                  </div>
-                </div>
-              </article>
-            ))}
-
-            {relatedCatalogRecipes.map((recipe) => (
-              <RecipeCard key={recipe.slug} recipe={recipe} />
-            ))}
-          </div>
-        </section>
+        <RelatedCakeRecipesSection
+          currentPath={FUDGE_CAKE_PATH}
+          browseTo="/recipes/category/cakes-baking/chocolate-cakes"
+          browseLabel="Browse Chocolate Cakes"
+        />
 
         {/* PRINT & SHARE */}
         <section
