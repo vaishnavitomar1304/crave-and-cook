@@ -177,6 +177,16 @@ import {
   EGGLESS_STRAWBERRY_SHORTCAKE_META,
   EGGLESS_STRAWBERRY_SHORTCAKE_PATH,
 } from '../data/egglessStrawberryShortcakeArticle';
+import {
+  EGGLESS_ORANGE_CAKE_IMAGES,
+  EGGLESS_ORANGE_CAKE_META,
+  EGGLESS_ORANGE_CAKE_PATH,
+} from '../data/egglessOrangeCakeArticle';
+import {
+  EGGLESS_LEMON_BLUEBERRY_IMAGES,
+  EGGLESS_LEMON_BLUEBERRY_META,
+  EGGLESS_LEMON_BLUEBERRY_PATH,
+} from '../data/egglessLemonBlueberryCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -915,6 +925,44 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: egglessStrawberryShortcakeHeroLoc,
               title: EGGLESS_STRAWBERRY_SHORTCAKE_META.seoTitle,
               caption: EGGLESS_STRAWBERRY_SHORTCAKE_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+
+  {
+    const egglessOrangeCakeHeroLoc = toAbsoluteImageUrl(EGGLESS_ORANGE_CAKE_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(EGGLESS_ORANGE_CAKE_PATH),
+      lastmod: isValidIsoDate(EGGLESS_ORANGE_CAKE_META.lastUpdated)
+        ? EGGLESS_ORANGE_CAKE_META.lastUpdated
+        : undefined,
+      images: egglessOrangeCakeHeroLoc
+        ? [
+            {
+              loc: egglessOrangeCakeHeroLoc,
+              title: EGGLESS_ORANGE_CAKE_META.seoTitle,
+              caption: EGGLESS_ORANGE_CAKE_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+
+  {
+    const egglessLemonBlueberryHeroLoc = toAbsoluteImageUrl(EGGLESS_LEMON_BLUEBERRY_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(EGGLESS_LEMON_BLUEBERRY_PATH),
+      lastmod: isValidIsoDate(EGGLESS_LEMON_BLUEBERRY_META.lastUpdated)
+        ? EGGLESS_LEMON_BLUEBERRY_META.lastUpdated
+        : undefined,
+      images: egglessLemonBlueberryHeroLoc
+        ? [
+            {
+              loc: egglessLemonBlueberryHeroLoc,
+              title: EGGLESS_LEMON_BLUEBERRY_META.seoTitle,
+              caption: EGGLESS_LEMON_BLUEBERRY_META.shortSummary,
             },
           ]
         : undefined,

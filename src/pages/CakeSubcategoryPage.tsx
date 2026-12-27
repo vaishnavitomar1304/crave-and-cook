@@ -181,6 +181,16 @@ import {
   EGGLESS_STRAWBERRY_SHORTCAKE_META,
   EGGLESS_STRAWBERRY_SHORTCAKE_PATH,
 } from '../data/egglessStrawberryShortcakeArticle';
+import {
+  EGGLESS_ORANGE_CAKE_IMAGES,
+  EGGLESS_ORANGE_CAKE_META,
+  EGGLESS_ORANGE_CAKE_PATH,
+} from '../data/egglessOrangeCakeArticle';
+import {
+  EGGLESS_LEMON_BLUEBERRY_IMAGES,
+  EGGLESS_LEMON_BLUEBERRY_META,
+  EGGLESS_LEMON_BLUEBERRY_PATH,
+} from '../data/egglessLemonBlueberryCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -566,6 +576,32 @@ export function CakeSubcategoryPage() {
                 ]
               : isFruitCakesSub
                 ? [
+                    {
+                      id: 'eggless-lemon-blueberry-cake',
+                      path: EGGLESS_LEMON_BLUEBERRY_PATH,
+                      title: EGGLESS_LEMON_BLUEBERRY_META.title,
+                      summary: EGGLESS_LEMON_BLUEBERRY_META.shortSummary,
+                      image: EGGLESS_LEMON_BLUEBERRY_IMAGES.hero as string,
+                      tags: EGGLESS_LEMON_BLUEBERRY_META.tags,
+                      prepMinutes: EGGLESS_LEMON_BLUEBERRY_META.prepMinutes,
+                      cookMinutes: EGGLESS_LEMON_BLUEBERRY_META.cookMinutes,
+                      baseServings: EGGLESS_LEMON_BLUEBERRY_META.baseServings,
+                      difficulty: 'Easy' as const,
+                      calories: 279,
+                    },
+                    {
+                      id: 'eggless-orange-cake',
+                      path: EGGLESS_ORANGE_CAKE_PATH,
+                      title: EGGLESS_ORANGE_CAKE_META.title,
+                      summary: EGGLESS_ORANGE_CAKE_META.shortSummary,
+                      image: EGGLESS_ORANGE_CAKE_IMAGES.hero as string,
+                      tags: EGGLESS_ORANGE_CAKE_META.tags,
+                      prepMinutes: EGGLESS_ORANGE_CAKE_META.prepMinutes,
+                      cookMinutes: EGGLESS_ORANGE_CAKE_META.cookMinutes,
+                      baseServings: EGGLESS_ORANGE_CAKE_META.baseServings,
+                      difficulty: 'Easy' as const,
+                      calories: 275,
+                    },
                     {
                       id: 'easy-eggless-strawberry-shortcake',
                       path: EGGLESS_STRAWBERRY_SHORTCAKE_PATH,
