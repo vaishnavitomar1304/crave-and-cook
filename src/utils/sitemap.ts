@@ -187,6 +187,11 @@ import {
   EGGLESS_LEMON_BLUEBERRY_META,
   EGGLESS_LEMON_BLUEBERRY_PATH,
 } from '../data/egglessLemonBlueberryCakeArticle';
+import {
+  THREE_ING_OREO_IMAGES,
+  THREE_ING_OREO_META,
+  THREE_ING_OREO_PATH,
+} from '../data/threeIngredientOreoCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -963,6 +968,25 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: egglessLemonBlueberryHeroLoc,
               title: EGGLESS_LEMON_BLUEBERRY_META.seoTitle,
               caption: EGGLESS_LEMON_BLUEBERRY_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+
+  {
+    const threeIngOreoHeroLoc = toAbsoluteImageUrl(THREE_ING_OREO_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(THREE_ING_OREO_PATH),
+      lastmod: isValidIsoDate(THREE_ING_OREO_META.lastUpdated)
+        ? THREE_ING_OREO_META.lastUpdated
+        : undefined,
+      images: threeIngOreoHeroLoc
+        ? [
+            {
+              loc: threeIngOreoHeroLoc,
+              title: THREE_ING_OREO_META.seoTitle,
+              caption: THREE_ING_OREO_META.shortSummary,
             },
           ]
         : undefined,

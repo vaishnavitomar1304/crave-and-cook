@@ -191,6 +191,11 @@ import {
   EGGLESS_LEMON_BLUEBERRY_META,
   EGGLESS_LEMON_BLUEBERRY_PATH,
 } from '../data/egglessLemonBlueberryCakeArticle';
+import {
+  THREE_ING_OREO_IMAGES,
+  THREE_ING_OREO_META,
+  THREE_ING_OREO_PATH,
+} from '../data/threeIngredientOreoCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -247,6 +252,7 @@ export function CakeSubcategoryPage() {
   const isLemonCitrusSub = subcategory.slug === 'lemon-and-citrus-cakes';
   const isHomemadeCakesSub = subcategory.slug === 'easy-homemade-cakes';
   const isFruitCakesSub = subcategory.slug === 'fruit-cakes';
+  const isOreoCookiesSub = subcategory.slug === 'oreo-and-cookies-cakes';
   const hasPublishedSubArticles =
     isChocolateSub ||
     isRedVelvetSub ||
@@ -254,7 +260,8 @@ export function CakeSubcategoryPage() {
     isVanillaSpongeSub ||
     isLemonCitrusSub ||
     isHomemadeCakesSub ||
-    isFruitCakesSub;
+    isFruitCakesSub ||
+    isOreoCookiesSub;
   const normalizedQuery = query.trim().toLowerCase();
 
   const rawSubArticles = isChocolateSub
@@ -759,7 +766,23 @@ export function CakeSubcategoryPage() {
                       calories: 577,
                     },
                   ]
-                : [];
+                : isOreoCookiesSub
+                  ? [
+                      {
+                        id: '3-ingredient-oreo-cake',
+                        path: THREE_ING_OREO_PATH,
+                        title: THREE_ING_OREO_META.title,
+                        summary: THREE_ING_OREO_META.shortSummary,
+                        image: THREE_ING_OREO_IMAGES.hero as string,
+                        tags: THREE_ING_OREO_META.tags,
+                        prepMinutes: THREE_ING_OREO_META.prepMinutes,
+                        cookMinutes: THREE_ING_OREO_META.cookMinutes,
+                        baseServings: THREE_ING_OREO_META.baseServings,
+                        difficulty: 'Easy' as const,
+                        calories: 376,
+                      },
+                    ]
+                  : [];
 
   const chocolateArticles = rawSubArticles
     .filter((a) => {
@@ -1014,7 +1037,9 @@ export function CakeSubcategoryPage() {
                   <div className="flex flex-wrap items-center gap-4 text-xs font-mono-tabular text-[#795D7B] dark:text-[#D9BEDF] mb-5">
                     <span className="inline-flex items-center gap-1.5">
                       <Clock className="h-3.5 w-3.5 text-[#EC278F]" aria-hidden="true" />
-                      Prep {article.prepMinutes}m · Bake {article.cookMinutes}m
+                      {article.cookMinutes === 0
+                        ? `Prep ${article.prepMinutes}m · Chill 4h (No-Bake)`
+                        : `Prep ${article.prepMinutes}m · Bake ${article.cookMinutes}m`}
                     </span>
                     <span className="inline-flex items-center gap-1.5">
                       <Users

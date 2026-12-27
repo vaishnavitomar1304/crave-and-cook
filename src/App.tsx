@@ -44,6 +44,7 @@ import {HomemadeEgglessFruitCakePage} from './pages/HomemadeEgglessFruitCakePage
 import {EgglessStrawberryShortcakePage} from './pages/EgglessStrawberryShortcakePage';
 import {EgglessOrangeCakePage} from './pages/EgglessOrangeCakePage';
 import {EgglessLemonBlueberryCakePage} from './pages/EgglessLemonBlueberryCakePage';
+import {ThreeIngredientOreoCakePage} from './pages/ThreeIngredientOreoCakePage';
 import {RecipeDetailPage} from './pages/RecipeDetailPage';
 import {EGGLESS_CAKE_PATH} from './data/egglessChocolateCakeArticle';
 import {GERMAN_CAKE_PATH} from './data/germanChocolateCakeArticle';
@@ -82,6 +83,7 @@ import {HOMEMADE_EGGLESS_FRUIT_PATH} from './data/homemadeEgglessFruitCakeArticl
 import {EGGLESS_STRAWBERRY_SHORTCAKE_PATH} from './data/egglessStrawberryShortcakeArticle';
 import {EGGLESS_ORANGE_CAKE_PATH} from './data/egglessOrangeCakeArticle';
 import {EGGLESS_LEMON_BLUEBERRY_PATH} from './data/egglessLemonBlueberryCakeArticle';
+import {THREE_ING_OREO_PATH} from './data/threeIngredientOreoCakeArticle';
 import {ArticlesPage} from './pages/ArticlesPage';
 import {ArticleDetailPage} from './pages/ArticleDetailPage';
 import {GuidesPage} from './pages/GuidesPage';
@@ -302,6 +304,12 @@ export default function App() {
               <Route path="/categories/cakes-baking/fruit-cakes/eggless-lemon-blueberry-cake" element={<Navigate to={EGGLESS_LEMON_BLUEBERRY_PATH} replace />} />
               <Route path="/recipes/category/cakes-baking/fruit-cakes/eggless-lemon-blueberry-cake-recipe" element={<Navigate to={EGGLESS_LEMON_BLUEBERRY_PATH} replace />} />
               <Route path="/recipes/category/cakes-baking/fruit-cakes/lemon-blueberry-cake-without-eggs" element={<Navigate to={EGGLESS_LEMON_BLUEBERRY_PATH} replace />} />
+              <Route path="/recipes/category/cakes-baking/oreo-cookies-cakes/3-ingredient-oreo-cake" element={<Navigate to={THREE_ING_OREO_PATH} replace />} />
+              <Route path="/recipes/cake-recipes/oreo-and-cookies-cakes/3-ingredient-oreo-cake" element={<Navigate to={THREE_ING_OREO_PATH} replace />} />
+              <Route path="/recipes/cakes/oreo-and-cookies-cakes/3-ingredient-oreo-cake" element={<Navigate to={THREE_ING_OREO_PATH} replace />} />
+              <Route path="/categories/cakes-baking/oreo-and-cookies-cakes/3-ingredient-oreo-cake" element={<Navigate to={THREE_ING_OREO_PATH} replace />} />
+              <Route path="/recipes/category/cakes-baking/oreo-and-cookies-cakes/3-ingredient-oreo-cake-recipe" element={<Navigate to={THREE_ING_OREO_PATH} replace />} />
+              <Route path="/recipes/category/cakes-baking/oreo-and-cookies-cakes/no-bake-oreo-cake" element={<Navigate to={THREE_ING_OREO_PATH} replace />} />
               <Route path="/categories/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/categories/:slug" element={<CategoryDetailPage />} />
               <Route path={EGGLESS_CAKE_PATH} element={<EgglessChocolateCakePage />} />
@@ -341,6 +349,7 @@ export default function App() {
               <Route path={EGGLESS_STRAWBERRY_SHORTCAKE_PATH} element={<EgglessStrawberryShortcakePage />} />
               <Route path={EGGLESS_ORANGE_CAKE_PATH} element={<EgglessOrangeCakePage />} />
               <Route path={EGGLESS_LEMON_BLUEBERRY_PATH} element={<EgglessLemonBlueberryCakePage />} />
+              <Route path={THREE_ING_OREO_PATH} element={<ThreeIngredientOreoCakePage />} />
               <Route path="/recipes/category/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/recipes/category/:slug" element={<CategoryDetailPage />} />
               <Route path="/recipes/:slug" element={<RecipeOrCategoryResolver />} />
