@@ -1,19 +1,20 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/(.*)",
+      "source": "/:path*",
       "has": [
         {
           "type": "host",
           "value": "craveandcook.online"
         }
       ],
-      "destination": "https://www.craveandcook.online/$1",
+      "destination": "https://www.craveandcook.online/:path*",
       "statusCode": 301
     },
     {
-      "source": "/(.*)",
+      "source": "/:path*",
       "has": [
         {
           "type": "host",
@@ -25,7 +26,7 @@
           "value": "http"
         }
       ],
-      "destination": "https://www.craveandcook.online/$1",
+      "destination": "https://www.craveandcook.online/:path*",
       "statusCode": 301
     }
   ],
@@ -67,23 +68,199 @@
   ],
   "rewrites": [
     {
-      "source": "/articles/(15-easy-healthy-breakfast-ideas|ultimate-guide-to-indian-spices|20-quick-delicious-dinner-recipes|how-to-plan-balanced-weekly-meal-plan)/?",
+      "source": "/articles/15-easy-healthy-breakfast-ideas",
       "destination": "/api/gone"
     },
     {
-      "source": "/guides/(food-storage-guides|baking-guides|kitchen-tips-tricks|cooking-basics)/?",
+      "source": "/articles/ultimate-guide-to-indian-spices",
       "destination": "/api/gone"
     },
     {
-      "source": "/recipes/(sesame-ginger-crispy-tofu-noodles|blood-orange-pistachio-almond-tart|strawberry-fig-cardamom-oat-bowl|citrus-tahini-sweet-potato-harvest-bowl|spiced-chickpea-red-lentil-masala|roasted-garlic-basil-tagliatelle|classic-kanda-poha|creamy-mango-smoothie|crispy-aloo-paratha|soft-homemade-sandwich-bread|velvet-blueberry-smoothie|fluffy-vanilla-oat-pancakes|creamy-tomato-soup|classic-mushroom-soup|chicken-noodle-soup|grilled-chicken|creamy-paneer-butter-masala|garlic-butter-steak|grilled-ribeye-steak|beef-steak-roasted-vegetables|sparkling-virgin-mojito|sweet-corn-soup|pepper-steak|garlic-butter-shrimp|grilled-salmon|crispy-baked-chicken|garlic-butter-chicken|chicken-curry|fish-and-chips|lemon-butter-fish|berry-pink-chocolate-cupcakes|blue-lagoon-party-mocktail)/?",
+      "source": "/articles/20-quick-delicious-dinner-recipes",
       "destination": "/api/gone"
     },
     {
-      "source": "/(recipes/category|categories)/festive/?",
+      "source": "/articles/how-to-plan-balanced-weekly-meal-plan",
       "destination": "/api/gone"
     },
     {
-      "source": "/((?!api/|sitemap\\.xml$|robots\\.txt$|ads\\.txt$|app-ads\\.txt$|favicon\\.svg$|favicon\\.ico$|apple-touch-icon\\.png$|manifest\\.webmanifest$|manifest\\.json$|browserconfig\\.xml$|google[a-z0-9]+\\.html$|assets/|src/assets/).*)",
+      "source": "/guides/food-storage-guides",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/guides/baking-guides",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/guides/kitchen-tips-tricks",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/guides/cooking-basics",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/sesame-ginger-crispy-tofu-noodles",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/blood-orange-pistachio-almond-tart",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/strawberry-fig-cardamom-oat-bowl",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/citrus-tahini-sweet-potato-harvest-bowl",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/spiced-chickpea-red-lentil-masala",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/roasted-garlic-basil-tagliatelle",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/classic-kanda-poha",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/creamy-mango-smoothie",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/crispy-aloo-paratha",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/soft-homemade-sandwich-bread",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/velvet-blueberry-smoothie",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/fluffy-vanilla-oat-pancakes",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/creamy-tomato-soup",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/classic-mushroom-soup",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/chicken-noodle-soup",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/grilled-chicken",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/creamy-paneer-butter-masala",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/garlic-butter-steak",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/grilled-ribeye-steak",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/beef-steak-roasted-vegetables",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/sparkling-virgin-mojito",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/sweet-corn-soup",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/pepper-steak",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/garlic-butter-shrimp",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/grilled-salmon",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/crispy-baked-chicken",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/garlic-butter-chicken",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/chicken-curry",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/fish-and-chips",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/lemon-butter-fish",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/berry-pink-chocolate-cupcakes",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/blue-lagoon-party-mocktail",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/category/festive",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/categories/festive",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "/api/:path*"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/sitemap.xml"
+    },
+    {
+      "source": "/robots.txt",
+      "destination": "/robots.txt"
+    },
+    {
+      "source": "/favicon.svg",
+      "destination": "/favicon.svg"
+    },
+    {
+      "source": "/assets/:path*",
+      "destination": "/assets/:path*"
+    },
+    {
+      "source": "/src/assets/:path*",
+      "destination": "/src/assets/:path*"
+    },
+    {
+      "source": "/:path*",
       "destination": "/index.html"
     }
   ]
