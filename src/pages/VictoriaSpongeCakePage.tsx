@@ -28,7 +28,6 @@ import {
 } from 'lucide-react';
 import {useMemo, useState} from 'react';
 import {Link} from 'react-router-dom';
-import {AdsterraBanner} from '../components/AdsterraBanner';
 import {BrandLogo} from '../components/BrandLogo';
 import {Breadcrumbs} from '../components/Breadcrumbs';
 import {RecipeCard} from '../components/RecipeCard';
@@ -711,11 +710,6 @@ export function VictoriaSpongeCakePage() {
           </ol>
         </section>
 
-        {/* Mid-article Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="300x250" placementKey={VICTORIA_SPONGE_META.subcategorySlug} />
-        </div>
-
         {/* JAM, CREAM & ASSEMBLY GUIDE */}
         <section
           id="assembly-guide"
@@ -859,11 +853,6 @@ export function VictoriaSpongeCakePage() {
             })}
           </div>
         </section>
-
-        {/* Lower Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="320x50" placementKey={VICTORIA_SPONGE_META.subcategorySlug} />
-        </div>
 
         {/* RELATED RECIPES */}
         <section id="related-recipes" className="scroll-mt-24 no-print">

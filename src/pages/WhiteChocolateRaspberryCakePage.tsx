@@ -34,7 +34,6 @@ import {
 } from 'lucide-react';
 import {SeoHead} from '../components/SeoHead';
 import {BrandLogo} from '../components/BrandLogo';
-import {AdsterraBanner} from '../components/AdsterraBanner';
 import {
   WhiteChocRaspberryGramsToCupsConverter,
   WhiteChocRaspberryNutritionCalculator,
@@ -529,11 +528,6 @@ export const WhiteChocolateRaspberryCakePage: React.FC = () => {
           <WhiteChocRaspberryGramsToCupsConverter />
         </section>
 
-        {/* Top-mid Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="320x50" placementKey={WHITE_CHOC_RASPBERRY_META.subcategorySlug} />
-        </div>
-
         {/* PART 9 — INGREDIENTS WITH DEDICATED ARRANGED PHOTOGRAPH */}
         <section
           id="ingredients"
@@ -869,11 +863,6 @@ export const WhiteChocolateRaspberryCakePage: React.FC = () => {
             ))}
           </div>
         </section>
-
-        {/* Mid-article Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="300x250" placementKey={WHITE_CHOC_RASPBERRY_META.subcategorySlug} />
-        </div>
 
         {/* PART 13 — IMPORTANT TIPS */}
         <section

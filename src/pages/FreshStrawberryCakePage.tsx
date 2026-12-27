@@ -28,7 +28,6 @@ import {
 } from 'lucide-react';
 import {SeoHead} from '../components/SeoHead';
 import {BrandLogo} from '../components/BrandLogo';
-import {AdsterraBanner} from '../components/AdsterraBanner';
 import {
   FreshStrawberryGramsToCupsConverter,
   FreshStrawberryNutritionCalculator,
@@ -485,11 +484,6 @@ export const FreshStrawberryCakePage: React.FC = () => {
           <FreshStrawberryGramsToCupsConverter />
         </section>
 
-        {/* Top-mid Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="320x50" placementKey={FRESH_STRAWBERRY_META.subcategorySlug} />
-        </div>
-
         {/* PART 10 — INGREDIENTS */}
         <section
           id="ingredients"
@@ -709,11 +703,6 @@ export const FreshStrawberryCakePage: React.FC = () => {
             ))}
           </ol>
         </section>
-
-        {/* Mid-article Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="300x250" placementKey={FRESH_STRAWBERRY_META.subcategorySlug} />
-        </div>
 
         {/* PART 18 — HOMEMADE STRAWBERRY FROSTING & DECORATION */}
         <section

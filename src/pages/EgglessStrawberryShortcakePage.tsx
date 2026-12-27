@@ -36,7 +36,6 @@ import {
 } from 'lucide-react';
 import {SeoHead} from '../components/SeoHead';
 import {BrandLogo} from '../components/BrandLogo';
-import {AdsterraBanner} from '../components/AdsterraBanner';
 import {
   EgglessStrawberryShortcakeGramsToCupsConverter,
   EgglessStrawberryShortcakeNutritionCalculator,
@@ -544,14 +543,6 @@ export const EgglessStrawberryShortcakePage: React.FC = () => {
           <EgglessStrawberryShortcakeGramsToCupsConverter />
         </section>
 
-        {/* Top-mid Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner
-            unit="320x50"
-            placementKey={EGGLESS_STRAWBERRY_SHORTCAKE_META.subcategorySlug}
-          />
-        </div>
-
         {/* INGREDIENTS WITH DEDICATED OVERHEAD FLAT-LAY PHOTOGRAPH */}
         <section
           id="ingredients"
@@ -924,14 +915,6 @@ export const EgglessStrawberryShortcakePage: React.FC = () => {
             {EGGLESS_STRAWBERRY_SHORTCAKE_ASSEMBLY_GUIDE.timingNote}
           </div>
         </section>
-
-        {/* Mid-article Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner
-            unit="300x250"
-            placementKey={EGGLESS_STRAWBERRY_SHORTCAKE_META.subcategorySlug}
-          />
-        </div>
 
         {/* PART 12 — IMPORTANT TIPS */}
         <section

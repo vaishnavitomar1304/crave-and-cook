@@ -36,7 +36,6 @@ import {
 } from 'lucide-react';
 import {SeoHead} from '../components/SeoHead';
 import {BrandLogo} from '../components/BrandLogo';
-import {AdsterraBanner} from '../components/AdsterraBanner';
 import {
   HomemadeEgglessFruitGramsToCupsConverter,
   HomemadeEgglessFruitNutritionCalculator,
@@ -598,11 +597,6 @@ export const HomemadeEgglessFruitCakePage: React.FC = () => {
           <HomemadeEgglessFruitGramsToCupsConverter />
         </section>
 
-        {/* Top-mid Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="320x50" placementKey={HOMEMADE_EGGLESS_FRUIT_META.subcategorySlug} />
-        </div>
-
         {/* PART 7 — INGREDIENTS WITH DEDICATED OVERHEAD FLAT-LAY PHOTOGRAPH */}
         <section
           id="ingredients"
@@ -881,11 +875,6 @@ export const HomemadeEgglessFruitCakePage: React.FC = () => {
             ))}
           </div>
         </section>
-
-        {/* Mid-article Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="300x250" placementKey={HOMEMADE_EGGLESS_FRUIT_META.subcategorySlug} />
-        </div>
 
         {/* PART 12 — IMPORTANT TIPS */}
         <section

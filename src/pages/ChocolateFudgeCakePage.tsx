@@ -28,7 +28,6 @@ import {
 } from 'lucide-react';
 import {useMemo, useState} from 'react';
 import {Link} from 'react-router-dom';
-import {AdsterraBanner} from '../components/AdsterraBanner';
 import {BrandLogo} from '../components/BrandLogo';
 import {Breadcrumbs} from '../components/Breadcrumbs';
 import {
@@ -702,11 +701,6 @@ export function ChocolateFudgeCakePage() {
           </ol>
         </section>
 
-        {/* Non-intrusive mid-article Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="300x250" placementKey={FUDGE_CAKE_META.subcategorySlug} />
-        </div>
-
         {/* EXPERT BAKING TIPS */}
         <section
           id="tips"
@@ -867,11 +861,6 @@ export function ChocolateFudgeCakePage() {
             })}
           </div>
         </section>
-
-        {/* Non-intrusive lower Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="320x50" placementKey={FUDGE_CAKE_META.subcategorySlug} />
-        </div>
 
         {/* RELATED RECIPES */}
         <section id="related-recipes" className="scroll-mt-24 no-print">

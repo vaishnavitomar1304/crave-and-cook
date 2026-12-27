@@ -28,7 +28,6 @@ import {
 } from 'lucide-react';
 import {SeoHead} from '../components/SeoHead';
 import {BrandLogo} from '../components/BrandLogo';
-import {AdsterraBanner} from '../components/AdsterraBanner';
 import {
   OrangeFruitGramsToCupsConverter,
   OrangeFruitNutritionCalculator,
@@ -486,11 +485,6 @@ export const OrangeFruitCakePage: React.FC = () => {
           <OrangeFruitGramsToCupsConverter />
         </section>
 
-        {/* Top-mid Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="320x50" placementKey={ORANGE_FRUIT_META.subcategorySlug} />
-        </div>
-
         {/* INGREDIENTS */}
         <section
           id="ingredients"
@@ -702,11 +696,6 @@ export const OrangeFruitCakePage: React.FC = () => {
             ))}
           </ol>
         </section>
-
-        {/* Mid-article Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="300x250" placementKey={ORANGE_FRUIT_META.subcategorySlug} />
-        </div>
 
         {/* FRESH ORANGE GLAZE & FINISHING GUIDE */}
         <section

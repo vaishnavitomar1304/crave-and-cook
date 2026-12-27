@@ -28,7 +28,6 @@ import {
 } from 'lucide-react';
 import {SeoHead} from '../components/SeoHead';
 import {BrandLogo} from '../components/BrandLogo';
-import {AdsterraBanner} from '../components/AdsterraBanner';
 import {
   EasyEgglessLemonGramsToCupsConverter,
   EasyEgglessLemonNutritionCalculator,
@@ -484,11 +483,6 @@ export const EasyEgglessLemonCakePage: React.FC = () => {
           <EasyEgglessLemonGramsToCupsConverter />
         </section>
 
-        {/* Top-mid Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="320x50" placementKey={EGGLESS_LEMON_META.subcategorySlug} />
-        </div>
-
         {/* PART 9 — INGREDIENTS */}
         <section
           id="ingredients"
@@ -710,11 +704,6 @@ export const EasyEgglessLemonCakePage: React.FC = () => {
             ))}
           </ol>
         </section>
-
-        {/* Mid-article Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="300x250" placementKey={EGGLESS_LEMON_META.subcategorySlug} />
-        </div>
 
         {/* PART 14 — OPTIONAL LEMON GLAZE & DECORATION */}
         <section

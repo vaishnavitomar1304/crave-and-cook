@@ -32,7 +32,6 @@ import {
 } from 'lucide-react';
 import {SeoHead} from '../components/SeoHead';
 import {BrandLogo} from '../components/BrandLogo';
-import {AdsterraBanner} from '../components/AdsterraBanner';
 import {
   EgglessAppleGramsToCupsConverter,
   EgglessAppleNutritionCalculator,
@@ -522,11 +521,6 @@ export const EgglessAppleCakePage: React.FC = () => {
           <EgglessAppleGramsToCupsConverter />
         </section>
 
-        {/* Top-mid Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="320x50" placementKey={EGGLESS_APPLE_META.subcategorySlug} />
-        </div>
-
         {/* PART 9 — INGREDIENTS WITH DEDICATED ARRANGED PHOTOGRAPH */}
         <section
           id="ingredients"
@@ -843,11 +837,6 @@ export const EgglessAppleCakePage: React.FC = () => {
             ))}
           </div>
         </section>
-
-        {/* Mid-article Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="300x250" placementKey={EGGLESS_APPLE_META.subcategorySlug} />
-        </div>
 
         {/* PART 14 — IMPORTANT TIPS */}
         <section

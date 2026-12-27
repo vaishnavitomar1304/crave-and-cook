@@ -28,7 +28,6 @@ import {
 } from 'lucide-react';
 import {useMemo, useState} from 'react';
 import {Link} from 'react-router-dom';
-import {AdsterraBanner} from '../components/AdsterraBanner';
 import {BrandLogo} from '../components/BrandLogo';
 import {Breadcrumbs} from '../components/Breadcrumbs';
 import {
@@ -671,11 +670,6 @@ export function EgglessSpongeCakePage() {
           </ol>
         </section>
 
-        {/* Mid-article Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="300x250" placementKey={EGGLESS_SPONGE_META.subcategorySlug} />
-        </div>
-
         {/* OPTIONAL FROSTING & DECORATION */}
         <section
           id="optional-finishes"
@@ -848,11 +842,6 @@ export function EgglessSpongeCakePage() {
             })}
           </div>
         </section>
-
-        {/* Lower Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="320x50" placementKey={EGGLESS_SPONGE_META.subcategorySlug} />
-        </div>
 
         {/* RELATED RECIPES */}
         <section id="related-recipes" className="scroll-mt-24 no-print">

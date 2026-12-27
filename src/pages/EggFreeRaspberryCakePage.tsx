@@ -33,7 +33,6 @@ import {
 } from 'lucide-react';
 import {SeoHead} from '../components/SeoHead';
 import {BrandLogo} from '../components/BrandLogo';
-import {AdsterraBanner} from '../components/AdsterraBanner';
 import {
   EggFreeRaspberryGramsToCupsConverter,
   EggFreeRaspberryNutritionCalculator,
@@ -529,11 +528,6 @@ export const EggFreeRaspberryCakePage: React.FC = () => {
           <EggFreeRaspberryGramsToCupsConverter />
         </section>
 
-        {/* Top-mid Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="320x50" placementKey={EGG_FREE_RASPBERRY_META.subcategorySlug} />
-        </div>
-
         {/* PART 9 — INGREDIENTS WITH DEDICATED ARRANGED PHOTOGRAPH */}
         <section
           id="ingredients"
@@ -842,11 +836,6 @@ export const EggFreeRaspberryCakePage: React.FC = () => {
             {EGG_FREE_RASPBERRY_PART13.veganAdaptationNote}
           </div>
         </section>
-
-        {/* Mid-article Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="300x250" placementKey={EGG_FREE_RASPBERRY_META.subcategorySlug} />
-        </div>
 
         {/* PART 14 — IMPORTANT TIPS */}
         <section

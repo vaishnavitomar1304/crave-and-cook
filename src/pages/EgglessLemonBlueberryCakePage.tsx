@@ -31,7 +31,6 @@ import {
 } from 'lucide-react';
 import {SeoHead} from '../components/SeoHead';
 import {BrandLogo} from '../components/BrandLogo';
-import {AdsterraBanner} from '../components/AdsterraBanner';
 import {
   EgglessLemonBlueberryGramsToCupsConverter,
   EgglessLemonBlueberryNutritionCalculator,
@@ -519,14 +518,6 @@ export const EgglessLemonBlueberryCakePage: React.FC = () => {
           <EgglessLemonBlueberryGramsToCupsConverter />
         </section>
 
-        {/* Top-mid Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner
-            unit="320x50"
-            placementKey={EGGLESS_LEMON_BLUEBERRY_META.subcategorySlug}
-          />
-        </div>
-
         {/* INGREDIENTS WITH DEDICATED OVERHEAD PHOTOGRAPH */}
         <section
           id="ingredients"
@@ -812,14 +803,6 @@ export const EgglessLemonBlueberryCakePage: React.FC = () => {
             </div>
           </div>
         </section>
-
-        {/* Mid-article Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner
-            unit="300x250"
-            placementKey={EGGLESS_LEMON_BLUEBERRY_META.subcategorySlug}
-          />
-        </div>
 
         {/* SHORT IMPORTANT TIPS */}
         <section

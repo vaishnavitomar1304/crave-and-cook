@@ -28,7 +28,6 @@ import {
 } from 'lucide-react';
 import {useMemo, useState} from 'react';
 import {Link} from 'react-router-dom';
-import {AdsterraBanner} from '../components/AdsterraBanner';
 import {BrandLogo} from '../components/BrandLogo';
 import {Breadcrumbs} from '../components/Breadcrumbs';
 import {
@@ -706,11 +705,6 @@ export function LemonPoundCakePage() {
           </ol>
         </section>
 
-        {/* Mid-article Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="300x250" placementKey={LEMON_POUND_META.subcategorySlug} />
-        </div>
-
         {/* DEDICATED LEMON GLAZE & FINISHING SECTION */}
         <section
           id="lemon-glaze"
@@ -893,11 +887,6 @@ export function LemonPoundCakePage() {
             })}
           </div>
         </section>
-
-        {/* Lower Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="320x50" placementKey={LEMON_POUND_META.subcategorySlug} />
-        </div>
 
         {/* RELATED RECIPES */}
         <section id="related-recipes" className="scroll-mt-24 no-print">

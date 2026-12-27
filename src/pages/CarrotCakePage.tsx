@@ -28,7 +28,6 @@ import {
 } from 'lucide-react';
 import {useMemo, useState} from 'react';
 import {Link} from 'react-router-dom';
-import {AdsterraBanner} from '../components/AdsterraBanner';
 import {BrandLogo} from '../components/BrandLogo';
 import {Breadcrumbs} from '../components/Breadcrumbs';
 import {
@@ -677,11 +676,6 @@ export function CarrotCakePage() {
           </ol>
         </section>
 
-        {/* Non-intrusive mid-article Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="300x250" placementKey={CARROT_CAKE_META.subcategorySlug} />
-        </div>
-
         {/* FROSTING & DECORATION */}
         <section
           id="frosting-guide"
@@ -825,11 +819,6 @@ export function CarrotCakePage() {
             })}
           </div>
         </section>
-
-        {/* Lower Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="320x50" placementKey={CARROT_CAKE_META.subcategorySlug} />
-        </div>
 
         {/* RELATED RECIPES */}
         <section id="related-recipes" className="scroll-mt-24 no-print">

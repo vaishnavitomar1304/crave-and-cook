@@ -28,7 +28,6 @@ import {
 } from 'lucide-react';
 import {useMemo, useState} from 'react';
 import {Link} from 'react-router-dom';
-import {AdsterraBanner} from '../components/AdsterraBanner';
 import {BrandLogo} from '../components/BrandLogo';
 import {Breadcrumbs} from '../components/Breadcrumbs';
 import {
@@ -739,11 +738,6 @@ export function LemonBlueberryCakePage() {
           </ol>
         </section>
 
-        {/* Mid-article Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="300x250" placementKey={LEMON_BLUEBERRY_META.subcategorySlug} />
-        </div>
-
         {/* PART 14 — CREAM CHEESE FROSTING & DECORATION GUIDE */}
         <section
           id="cream-cheese-frosting"
@@ -937,11 +931,6 @@ export function LemonBlueberryCakePage() {
             })}
           </div>
         </section>
-
-        {/* Lower Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="320x50" placementKey={LEMON_BLUEBERRY_META.subcategorySlug} />
-        </div>
 
         {/* PART 19 — RELATED RECIPES */}
         <section id="related-recipes" className="scroll-mt-24 no-print">

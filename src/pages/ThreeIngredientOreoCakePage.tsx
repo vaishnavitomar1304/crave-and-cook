@@ -29,7 +29,6 @@ import {
 } from 'lucide-react';
 import {SeoHead} from '../components/SeoHead';
 import {BrandLogo} from '../components/BrandLogo';
-import {AdsterraBanner} from '../components/AdsterraBanner';
 import {
   ThreeIngOreoGramsToCupsConverter,
   ThreeIngOreoNutritionCalculator,
@@ -509,11 +508,6 @@ export const ThreeIngredientOreoCakePage: React.FC = () => {
           <ThreeIngOreoGramsToCupsConverter />
         </section>
 
-        {/* Top-mid Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="320x50" placementKey={THREE_ING_OREO_META.subcategorySlug} />
-        </div>
-
         {/* PART 9 — INGREDIENTS WITH DEDICATED 3-INGREDIENT PHOTOGRAPH */}
         <section
           id="ingredients"
@@ -782,11 +776,6 @@ export const ThreeIngredientOreoCakePage: React.FC = () => {
             ))}
           </div>
         </section>
-
-        {/* Mid-article Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="300x250" placementKey={THREE_ING_OREO_META.subcategorySlug} />
-        </div>
 
         {/* PART 13 — IMPORTANT TIPS */}
         <section

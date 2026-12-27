@@ -33,7 +33,6 @@ import {
 } from 'lucide-react';
 import {SeoHead} from '../components/SeoHead';
 import {BrandLogo} from '../components/BrandLogo';
-import {AdsterraBanner} from '../components/AdsterraBanner';
 import {
   EgglessPineappleGramsToCupsConverter,
   EgglessPineappleNutritionCalculator,
@@ -537,11 +536,6 @@ export const EgglessPineappleCreamCakePage: React.FC = () => {
           <EgglessPineappleGramsToCupsConverter />
         </section>
 
-        {/* Top-mid Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="320x50" placementKey={EGGLESS_PINEAPPLE_CREAM_META.subcategorySlug} />
-        </div>
-
         {/* INGREDIENTS WITH DEDICATED OVERHEAD FLAT-LAY PHOTOGRAPH */}
         <section
           id="ingredients"
@@ -853,11 +847,6 @@ export const EgglessPineappleCreamCakePage: React.FC = () => {
             {EGGLESS_PINEAPPLE_SECTION12.veganAdaptationNote}
           </div>
         </section>
-
-        {/* Mid-article Adsterra placement */}
-        <div className="no-print">
-          <AdsterraBanner unit="300x250" placementKey={EGGLESS_PINEAPPLE_CREAM_META.subcategorySlug} />
-        </div>
 
         {/* IMPORTANT TIPS */}
         <section
