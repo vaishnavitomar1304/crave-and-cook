@@ -56,7 +56,7 @@ export const CATEGORIES: CategoryItem[] = [
     image: '/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg',
     iconKey: 'coffee',
     featuredOnHome: true,
-    relatedSlugs: ['healthy', 'smoothies-juices', 'quick-meals'],
+    relatedSlugs: ['healthy', 'smoothies-juices', 'lunch'],
   },
   {
     slug: 'lunch',
@@ -71,7 +71,7 @@ export const CATEGORIES: CategoryItem[] = [
     trimBorder: true,
     iconKey: 'utensils',
     featuredOnHome: true,
-    relatedSlugs: ['salads-bowls', 'quick-meals', 'healthy', 'budget-friendly'],
+    relatedSlugs: ['salads-bowls', 'healthy', 'budget-friendly', 'dinner'],
   },
   {
     slug: 'dinner',
@@ -86,92 +86,7 @@ export const CATEGORIES: CategoryItem[] = [
     trimBorder: true,
     iconKey: 'chef-hat',
     featuredOnHome: true,
-    relatedSlugs: ['italian', 'indian', 'quick-meals', 'vegetarian'],
-  },
-  {
-    slug: 'quick-meals',
-    name: 'Quick Meal Recipes',
-    shortDesc: '20-minute weeknight pastas, 15-minute grain bowls, and pantry rescue skillets.',
-    intro:
-      'Designed for busy evenings and student schedules—every dish here moves from chopping board to table in thirty minutes or less.',
-    seoTitle: 'Quick Meal Recipes — 15 to 30 Minute Recipes for Busy Days',
-    metaDescription:
-      'Cook delicious meals in under 30 minutes with CRAVE & COOK quick recipes and pantry shortcuts.',
-    image: '/assets/aistudio/IMG_20261220_000911_395_64428811.jpg',
-    trimBorder: true,
-    iconKey: 'zap',
-    relatedSlugs: ['dinner', 'lunch', 'budget-friendly', 'breakfast'],
-  },
-  {
-    slug: 'chicken',
-    name: 'Chicken Recipes',
-    shortDesc: 'Crispy baked chicken, garlic butter skillet chicken, homestyle curry, and herb-grilled plates.',
-    intro:
-      'Dependable, flavour-packed poultry dinners ranging from crisp golden oven bakes and lemon-herb grills to aromatic spiced curries ready for busy weeknights.',
-    seoTitle: 'Chicken Recipes — Crispy Baked, Garlic Butter, Curry & Grilled Chicken',
-    metaDescription:
-      'Discover juicy chicken recipes on CRAVE & COOK including crispy baked chicken, garlic butter chicken, comforting chicken curry, and grilled chicken.',
-    image: '/src/assets/images/cat_chicken_roast_1797701571521.jpg',
-    iconKey: 'drumstick',
-    featuredOnHome: true,
-    relatedSlugs: ['dinner', 'healthy', 'soup', 'steak-beef-dinner'],
-  },
-  {
-    slug: 'steak-beef-dinner',
-    name: 'Steak & Beef Dinner Recipes',
-    shortDesc: 'Garlic butter steak, grilled ribeye, roasted vegetable plates, and black pepper steak.',
-    intro:
-      'Steakhouse-quality dinners perfected in a home skillet or grill—high-heat searing, aromatic herb butter basting, and tender sliced cuts paired with vibrant sides.',
-    seoTitle: 'Steak & Beef Dinner Recipes — Garlic Butter, Ribeye & Pepper Steak',
-    metaDescription:
-      'Master juicy steak dinners on CRAVE & COOK including garlic butter steak, grilled ribeye, roasted vegetable steak, and savoury pepper steak.',
-    image: '/src/assets/images/cat_steak_dinner_1797701571041.jpg',
-    iconKey: 'beef',
-    featuredOnHome: true,
-    relatedSlugs: ['dinner', 'healthy', 'cakes-baking'],
-  },
-  {
-    slug: 'seafood',
-    name: 'Seafood Recipes',
-    shortDesc: 'Garlic butter shrimp, grilled salmon, crispy fish and chips, and lemon butter fish.',
-    intro:
-      'Bright, fast-cooking coastal favourites pairing flaky fish and plump prawns with fresh citrus, garlic herb butter, and crisp golden finishes.',
-    seoTitle: 'Seafood Recipes — Garlic Butter Shrimp, Salmon, Fish & Chips & More',
-    metaDescription:
-      'Explore simple seafood dinners on CRAVE & COOK including garlic butter shrimp, grilled salmon, classic fish and chips, and lemon butter fish.',
-    image: '/src/assets/images/cat_seafood_platter_1797701570761.jpg',
-    iconKey: 'fish',
-    featuredOnHome: true,
-    relatedSlugs: ['dinner', 'healthy', 'quick-meals'],
-  },
-  {
-    slug: 'vegetarian',
-    name: 'Vegetarian Recipes',
-    shortDesc: 'Plant-forward mains, lentil stews, herb pastas, and seasonal vegetable feasts.',
-    intro:
-      'Vegetarian cooking shines when vegetables, legumes, herbs, paneer, and nuts are treated as the centrepiece. Explore bold textures and deeply savoury dishes.',
-    seoTitle: 'Vegetarian Recipes — Flavour-Forward Plant & Dairy Classics',
-    metaDescription:
-      'Discover vegetarian recipes across Indian, Italian, Mexican, and Asian cuisines on CRAVE & COOK with serving calculators.',
-    image: '/assets/aistudio/IMG_20261220_002906_863_b8f9c3c5.jpg',
-    trimBorder: true,
-    iconKey: 'leaf',
-    featuredOnHome: true,
-    relatedSlugs: ['vegan', 'indian', 'salads-bowls', 'healthy'],
-  },
-  {
-    slug: 'vegan',
-    name: 'Vegan Recipes',
-    shortDesc: '100% plant-based curries, tahini bowls, oat bakes, and dairy-free desserts.',
-    intro:
-      'Wholesome plant-based dishes built with legumes, whole grains, cold-pressed oils, nuts, and fresh herbs—crafted for vibrant texture and everyday kitchen practicality.',
-    seoTitle: 'Vegan Recipes — Whole-Food Plant-Based Meals & Desserts',
-    metaDescription:
-      'Explore 100% plant-based vegan recipes on CRAVE & COOK, complete with substitutions and step-by-step instructions.',
-    image: '/src/assets/images/recipe_spiced_masala_1797411765767.jpg',
-    iconKey: 'sprout',
-    featuredOnHome: true,
-    relatedSlugs: ['vegetarian', 'gluten-free', 'healthy', 'salads-bowls'],
+    relatedSlugs: ['international', 'pasta', 'casserole', 'soup'],
   },
   {
     slug: 'low-carb',
@@ -200,7 +115,7 @@ export const CATEGORIES: CategoryItem[] = [
     trimBorder: true,
     iconKey: 'heart-pulse',
     featuredOnHome: true,
-    relatedSlugs: ['salads-bowls', 'low-carb', 'breakfast'],
+    relatedSlugs: ['salads-bowls', 'low-carb', 'breakfast', 'gluten-free'],
   },
   {
     slug: 'gluten-free',
@@ -214,77 +129,37 @@ export const CATEGORIES: CategoryItem[] = [
     image: '/assets/aistudio/IMG_20261220_010424_195_98131c7b.jpg',
     trimBorder: true,
     iconKey: 'wheat-off',
-    relatedSlugs: ['vegan', 'healthy', 'indian', 'salads-bowls'],
+    relatedSlugs: ['healthy', 'low-carb', 'salads-bowls', 'international'],
   },
   {
-    slug: 'mexican',
-    name: 'Mexican Recipes',
-    shortDesc: 'Charred bean bowls, lime-bright salsas, spiced corn tacos, and vibrant sides.',
+    slug: 'international',
+    name: 'International Recipes',
+    shortDesc: 'A delicious collection of popular global cuisines...',
     intro:
-      'Bright acidity from lime, smoky dried chillies, earthy cumin, and creamy avocado come together in versatile weekday bowls and tacos.',
-    seoTitle: 'Mexican Recipes — Vibrant Bowls, Tacos & Fresh Salsas',
+      'Explore beloved dishes from around the world—from wok-tossed noodles and zesty tacos to creamy herb pastas and vibrant street-style plates crafted for home kitchens.',
+    seoTitle: 'International Recipes — Popular Global Cuisines & World Classics',
     metaDescription:
-      'Explore Mexican-inspired bowls, tacos, and pantry-friendly bean dishes on CRAVE & COOK.',
-    image: '/assets/aistudio/IMG_20261219_234859_715_f01cd664.jpg',
+      'Explore International Recipes on CRAVE & COOK featuring a delicious collection of popular global cuisines, noodles, tacos, pasta, and everyday world favourites.',
+    image: '/assets/aistudio/category-international-recipes.png',
     trimBorder: true,
-    iconKey: 'citrus',
-    relatedSlugs: ['lunch', 'vegan', 'quick-meals', 'gluten-free'],
-  },
-  {
-    slug: 'asian',
-    name: 'Asian Recipes',
-    shortDesc: 'Noodle bowls, miso-glazed greens, fragrant curries, and crisp ginger dressings.',
-    intro:
-      'A broad pantry of ginger, garlic, soy, miso, sesame, and fresh herbs powers weeknight dishes across East and Southeast Asian home kitchens.',
-    seoTitle: 'Asian Recipes — Noodles, Rice Bowls & Aromatic Stir-Fries',
-    metaDescription:
-      'Discover Asian-inspired noodle dishes, fragrant curries, and rice bowls on CRAVE & COOK.',
-    image: '/assets/aistudio/IMG_20261219_235450_341_581cef15.jpg',
-    trimBorder: true,
-    iconKey: 'globe',
-    relatedSlugs: ['chinese', 'indian', 'quick-meals', 'dinner'],
-  },
-  {
-    slug: 'chinese',
-    name: 'Chinese Recipes',
-    shortDesc: 'High-heat wok stir-fries, fragrant sesame noodles, and ginger-scallion broths.',
-    intro:
-      'Quick aromatics, crisp vegetables, and balanced umami sauces define home-style Chinese cooking. Learn timing and prep mise-en-place for fast, crisp results.',
-    seoTitle: 'Chinese Recipes — Wok Stir-Fries, Sesame Noodles & Broths',
-    metaDescription:
-      'Cook fast, flavourful Chinese-inspired stir-fries, noodles, and soups with clear step-by-step prep on CRAVE & COOK.',
-    image: '/assets/aistudio/IMG_20261220_000031_279_47b2765e.jpg',
-    trimBorder: true,
-    iconKey: 'soup',
-    relatedSlugs: ['asian', 'quick-meals', 'dinner', 'street-food'],
-  },
-  {
-    slug: 'italian',
-    name: 'Italian Recipes',
-    shortDesc: 'Silky emulsions, handmade-style pasta, olive-oil roasted vegetables, and citrus tarts.',
-    intro:
-      'Italian cuisine celebrates restraint and ingredient quality—letting slow-roasted garlic, good olive oil, starchy pasta water, and fresh basil speak with clarity.',
-    seoTitle: 'Italian Recipes — Classic Pasta, Sauces & Seasonal Bakes',
-    metaDescription:
-      'Explore authentic-inspired Italian recipes on CRAVE & COOK including silky garlic basil tagliatelle, risottos, and tarts.',
-    image: '/src/assets/images/recipe_truffle_pasta_1797411767425.jpg',
-    iconKey: 'pizza',
+    iconKey: 'chef-hat',
     featuredOnHome: true,
-    relatedSlugs: ['dinner', 'vegetarian', 'bread-baking', 'quick-meals'],
+    relatedSlugs: ['pasta', 'pizza', 'dinner', 'street-food'],
   },
   {
-    slug: 'indian',
-    name: 'Indian Recipes',
-    shortDesc: 'Aromatic dals, slow-simmered curries, spice-tempered flatbreads, and regional classics.',
+    slug: 'indian-sweets',
+    name: 'Indian Sweets',
+    shortDesc: 'Traditional and popular Indian sweet recipes...',
     intro:
-      'Indian home cooking balances whole roasted spices, bright citrus, slow-caramelised aromatics, and comforting grains or flatbreads. Explore everyday dals, vibrant curries, and celebratory dishes.',
-    seoTitle: 'Indian Recipes — Authentic Everyday Curries, Dal & Spice-Tempered Dishes',
+      'Celebrate timeless Indian mithai made cleanly at home—from warm syrup-soaked gulab jamun and crispy jalebi to festive motichoor laddu, kaju katli, rasgulla, and cardamom peda.',
+    seoTitle: 'Indian Sweets — Traditional Mithai, Festive Laddus & Classic Desserts',
     metaDescription:
-      'Discover approachable Indian recipes on CRAVE & COOK, from slow-simmered dals and spiced paneer butter masala to fragrant street food.',
-    image: '/src/assets/images/recipe_spiced_masala_1797411765767.jpg',
-    iconKey: 'flame',
+      'Discover traditional and popular Indian sweet recipes on CRAVE & COOK including gulab jamun, laddu, kaju katli, peda, rasgulla, and festive mithai.',
+    image: '/assets/aistudio/category-indian-sweets.png',
+    trimBorder: true,
+    iconKey: 'sparkles',
     featuredOnHome: true,
-    relatedSlugs: ['vegetarian', 'vegan', 'cakes-baking', 'street-food'],
+    relatedSlugs: ['cakes-baking', 'no-bake', 'cookies', 'street-food'],
   },
   {
     slug: 'pizza',
@@ -299,7 +174,7 @@ export const CATEGORIES: CategoryItem[] = [
     trimBorder: true,
     iconKey: 'pizza',
     featuredOnHome: true,
-    relatedSlugs: ['italian', 'bread-baking', 'dinner', 'casserole'],
+    relatedSlugs: ['international', 'bread-baking', 'dinner', 'casserole'],
   },
   {
     slug: 'pasta',
@@ -314,7 +189,7 @@ export const CATEGORIES: CategoryItem[] = [
     trimBorder: true,
     iconKey: 'utensils',
     featuredOnHome: true,
-    relatedSlugs: ['italian', 'pizza', 'dinner', 'casserole'],
+    relatedSlugs: ['international', 'pizza', 'dinner', 'casserole'],
   },
   {
     slug: 'casserole',
@@ -328,7 +203,7 @@ export const CATEGORIES: CategoryItem[] = [
     image: '/assets/aistudio/IMG_20261220_224124_973_b6bb29d5.jpg',
     iconKey: 'utensils',
     featuredOnHome: true,
-    relatedSlugs: ['dinner', 'pizza', 'air-fryer', 'vegetarian'],
+    relatedSlugs: ['dinner', 'pizza', 'air-fryer', 'crockpot'],
   },
   {
     slug: 'air-fryer',
@@ -342,7 +217,7 @@ export const CATEGORIES: CategoryItem[] = [
     image: '/assets/aistudio/IMG_20261220_224126_780_a10e8322.jpg',
     iconKey: 'zap',
     featuredOnHome: true,
-    relatedSlugs: ['quick-meals', 'casserole', 'pizza', 'healthy'],
+    relatedSlugs: ['casserole', 'pizza', 'healthy', 'dinner'],
   },
   {
     slug: 'crockpot',
@@ -371,7 +246,7 @@ export const CATEGORIES: CategoryItem[] = [
     image: '/src/assets/images/cat_soup_bowl_1797701569632.jpg',
     iconKey: 'soup',
     featuredOnHome: true,
-    relatedSlugs: ['dinner', 'lunch', 'healthy', 'chicken'],
+    relatedSlugs: ['dinner', 'lunch', 'healthy', 'crockpot'],
   },
   {
     slug: 'salads-bowls',
@@ -385,7 +260,7 @@ export const CATEGORIES: CategoryItem[] = [
     image: '/assets/aistudio/IMG_20261219_234044_326_a4b33d10.jpg',
     trimBorder: true,
     iconKey: 'salad',
-    relatedSlugs: ['healthy', 'lunch', 'vegetarian', 'vegan'],
+    relatedSlugs: ['healthy', 'lunch', 'low-carb', 'gluten-free'],
   },
   {
     slug: 'kids-friendly',
@@ -412,7 +287,7 @@ export const CATEGORIES: CategoryItem[] = [
       'Recreate vibrant street food classics at home with CRAVE & COOK step-by-step recipes.',
     image: '/src/assets/images/cat_burger_snacks_1797699373512.jpg',
     iconKey: 'sparkles',
-    relatedSlugs: ['indian', 'mexican', 'quick-meals'],
+    relatedSlugs: ['indian-sweets', 'international', 'budget-friendly'],
   },
   {
     slug: 'budget-friendly',
@@ -425,7 +300,7 @@ export const CATEGORIES: CategoryItem[] = [
       'Save on groceries without sacrificing flavour using CRAVE & COOK budget recipes and cost calculators.',
     image: '/src/assets/images/recipe_spiced_masala_1797411765767.jpg',
     iconKey: 'wallet',
-    relatedSlugs: ['quick-meals', 'indian', 'vegetarian', 'dinner'],
+    relatedSlugs: ['lunch', 'dinner', 'pasta', 'street-food'],
   },
   {
     slug: 'cookies',
@@ -439,7 +314,7 @@ export const CATEGORIES: CategoryItem[] = [
     image: '/assets/aistudio/IMG_20261219_231743_063_4b4b56c7.jpg',
     trimBorder: true,
     iconKey: 'cookie',
-    relatedSlugs: ['cakes-baking', 'brownies-bars', 'kids-friendly'],
+    relatedSlugs: ['cakes-baking', 'brownies-bars', 'kids-friendly', 'indian-sweets'],
   },
   {
     slug: 'cakes-baking',
@@ -510,7 +385,7 @@ export const CATEGORIES: CategoryItem[] = [
     image: '/src/assets/images/cat_bakery_bread_1797699374669.jpg',
     iconKey: 'croissant',
     featuredOnHome: true,
-    relatedSlugs: ['cakes-baking', 'breakfast', 'cookies', 'italian'],
+    relatedSlugs: ['cakes-baking', 'breakfast', 'cookies', 'pizza'],
   },
   {
     slug: 'ice-cream-frozen',
@@ -539,7 +414,7 @@ export const CATEGORIES: CategoryItem[] = [
     image: '/assets/aistudio/IMG_20261219_232226_796_a1eff4c5.jpg',
     trimBorder: true,
     iconKey: 'snowflake',
-    relatedSlugs: ['cakes-baking', 'cheesecakes', 'ice-cream-frozen', 'quick-meals'],
+    relatedSlugs: ['cakes-baking', 'cheesecakes', 'ice-cream-frozen', 'indian-sweets'],
   },
   {
     slug: 'smoothies-juices',
@@ -554,21 +429,7 @@ export const CATEGORIES: CategoryItem[] = [
     trimBorder: true,
     iconKey: 'glass',
     featuredOnHome: true,
-    relatedSlugs: ['mocktails-party-drinks', 'breakfast', 'healthy'],
-  },
-  {
-    slug: 'mocktails-party-drinks',
-    name: 'Mocktail & Party Drinks Recipes',
-    shortDesc: 'Virgin mojito, blue lagoon mocktail, strawberry fizz, and tropical sunrise coolers.',
-    intro:
-      'Alcohol-free celebration coolers bursting with fresh citrus, crushed berries, garden mint, and sparkling bubbles—crafted for parties and warm evenings.',
-    seoTitle: 'Mocktail & Party Drinks Recipes — Virgin Mojito, Blue Lagoon & Coolers',
-    metaDescription:
-      'Shake refreshing virgin mojito, blue lagoon mocktail, strawberry mocktail, and tropical sunrise mocktail on CRAVE & COOK.',
-    image: '/src/assets/images/cat_mocktail_drinks_1797699374516.jpg',
-    iconKey: 'martini',
-    featuredOnHome: true,
-    relatedSlugs: ['smoothies-juices', 'cakes-baking', 'quick-meals'],
+    relatedSlugs: ['breakfast', 'healthy', 'ice-cream-frozen'],
   },
 ];
 

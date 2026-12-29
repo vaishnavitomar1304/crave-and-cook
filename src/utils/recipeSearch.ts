@@ -441,21 +441,38 @@ export function getCategoryQuickFilters(categorySlug: string): CategoryQuickFilt
         match: (r) => r.prepMinutes <= 20,
       },
     ],
-    'mocktails-party-drinks': [
+    international: [
       {
-        id: 'citrus-mocktail',
-        label: 'Citrus & Mint',
-        match: (r) => recipeMatchesKeywords(r, ['mojito', 'lime', 'lemon', 'lagoon']),
+        id: 'noodles-pasta',
+        label: 'Noodles & Pasta',
+        match: (r) => recipeMatchesKeywords(r, ['noodle', 'pasta', 'penne', 'tagliatelle']),
       },
       {
-        id: 'berry-mocktail',
-        label: 'Berry & Tropical',
-        match: (r) => recipeMatchesKeywords(r, ['strawberry', 'tropical', 'sunrise', 'mango']),
+        id: 'tacos-bowls',
+        label: 'Tacos & Bowls',
+        match: (r) => recipeMatchesKeywords(r, ['taco', 'bowl', 'rice', 'stir fry']),
       },
       {
-        id: 'quick-drink',
-        label: 'Ready in 5 Mins',
-        match: (r) => r.prepMinutes <= 5,
+        id: 'quick-intl',
+        label: 'Under 30 Mins',
+        match: (r) => r.prepMinutes + r.cookMinutes <= 30,
+      },
+    ],
+    'indian-sweets': [
+      {
+        id: 'festive-mithai',
+        label: 'Festive Mithai',
+        match: (r) => recipeMatchesKeywords(r, ['gulab jamun', 'laddu', 'barfi', 'katli', 'peda', 'jalebi', 'mithai']),
+      },
+      {
+        id: 'quick-sweets',
+        label: 'Quick Sweets',
+        match: (r) => r.prepMinutes + r.cookMinutes <= 30,
+      },
+      {
+        id: 'no-bake-sweets',
+        label: 'No-Bake',
+        match: (r) => r.categories.includes('no-bake') || r.cookMinutes === 0,
       },
     ],
     soup: [
@@ -473,57 +490,6 @@ export function getCategoryQuickFilters(categorySlug: string): CategoryQuickFilt
         id: 'veg-soup',
         label: 'Vegetarian',
         match: (r) => r.dietary.includes('Vegetarian'),
-      },
-    ],
-    'steak-beef-dinner': [
-      {
-        id: 'butter-steak',
-        label: 'Garlic Butter',
-        match: (r) => recipeMatchesKeywords(r, ['garlic butter', 'herb butter']),
-      },
-      {
-        id: 'grilled-steak',
-        label: 'Grilled & Ribeye',
-        match: (r) => recipeMatchesKeywords(r, ['ribeye', 'grilled']),
-      },
-      {
-        id: 'quick-steak',
-        label: 'Under 25 Mins',
-        match: (r) => r.prepMinutes + r.cookMinutes <= 25,
-      },
-    ],
-    seafood: [
-      {
-        id: 'shrimp-prawns',
-        label: 'Shrimp & Prawns',
-        match: (r) => recipeMatchesKeywords(r, ['shrimp', 'prawn']),
-      },
-      {
-        id: 'fish-fillets',
-        label: 'Salmon & Fish',
-        match: (r) => recipeMatchesKeywords(r, ['salmon', 'fish', 'cod', 'lemon butter']),
-      },
-      {
-        id: 'quick-seafood',
-        label: 'Under 20 Mins',
-        match: (r) => r.prepMinutes + r.cookMinutes <= 20,
-      },
-    ],
-    chicken: [
-      {
-        id: 'baked-grilled-chicken',
-        label: 'Baked & Grilled',
-        match: (r) => recipeMatchesKeywords(r, ['baked', 'grilled', 'roast']),
-      },
-      {
-        id: 'curry-skillet-chicken',
-        label: 'Curry & Skillet',
-        match: (r) => recipeMatchesKeywords(r, ['curry', 'garlic butter', 'skillet']),
-      },
-      {
-        id: 'soup-chicken',
-        label: 'Chicken Soup',
-        match: (r) => r.categories.includes('soup'),
       },
     ],
   };

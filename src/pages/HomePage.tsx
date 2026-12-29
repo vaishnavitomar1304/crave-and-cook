@@ -115,7 +115,7 @@ const QUICK_NAV_ITEMS = [
 ];
 
 const FEATURE_SHORTCUTS = [
-  {label: 'Easy Recipes', to: '/categories/quick-meals', icon: ChefHat},
+  {label: 'Easy Recipes', to: '/recipes', icon: ChefHat},
   {label: 'Healthy Options', to: '/categories/healthy', icon: Leaf},
   {label: 'Quick Meals', to: '/recipes?prep=20', icon: Timer},
   {label: 'Kitchen Tools', to: '/calculators', icon: Utensils},

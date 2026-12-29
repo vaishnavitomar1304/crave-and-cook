@@ -172,20 +172,17 @@ export function GlobalRecipeSearchBar({className = ''}: {className?: string}) {
           </div>
           <div className="grid grid-cols-2 gap-2 mb-4">
             {[
-              {label: 'Quick Meals', to: '/categories/quick-meals'},
+              {label: 'International Recipes', to: '/categories/international'},
+              {label: 'Indian Sweets', to: '/categories/indian-sweets'},
               {label: 'Healthy Recipes', to: '/categories/healthy'},
-              {label: 'Vegetarian', to: '/categories/vegetarian'},
-              {label: 'Vegan', to: '/categories/vegan'},
               {label: 'Cake Recipes', to: '/categories/cakes-baking'},
               {label: 'No-Bake Treats', to: '/categories/no-bake'},
-              {label: 'Mocktails', to: '/categories/mocktails-party-drinks'},
               {label: 'Soup Recipes', to: '/categories/soup'},
-              {label: 'Steak & Beef', to: '/categories/steak-beef-dinner'},
-              {label: 'Seafood', to: '/categories/seafood'},
-              {label: 'Chicken Recipes', to: '/categories/chicken'},
               {label: 'Pizza Recipe', to: '/categories/pizza'},
+              {label: 'Pasta Recipe', to: '/categories/pasta'},
               {label: 'Casserole Recipe', to: '/categories/casserole'},
               {label: 'Air Fryer Recipe', to: '/categories/air-fryer'},
+              {label: 'Drinks & Smoothies', to: '/categories/smoothies-juices'},
               {label: `All ${CATEGORIES.length} Categories`, to: '/categories'},
             ].map((item) => (
               <Link

@@ -125,7 +125,9 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
     }
   };
 
-  const primaryCategory = CATEGORIES.find((c) => c.slug === recipe.categories[0]);
+  const primaryCategory = recipe.categories
+    .map((catSlug) => CATEGORIES.find((c) => c.slug === catSlug))
+    .find((c): c is NonNullable<typeof c> => Boolean(c));
   const recipeUrl = toCanonicalUrl(`/recipes/${recipe.slug}`);
   const recipeImageUrl = toAbsoluteImageUrl(recipe.image);
 

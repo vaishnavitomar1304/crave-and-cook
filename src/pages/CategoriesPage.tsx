@@ -34,7 +34,7 @@ export function CategoriesPage() {
     <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
       <SeoHead
         title={`${CATEGORIES.length} Recipe Categories — Global Cuisines, Bakery, Meals & Drinks`}
-        description={`Browse all ${CATEGORIES.length} curated recipe categories on CRAVE & COOK including Breakfast, Lunch, Dinner, Non-Veg, Vegetarian, Cakes, Drinks & Smoothies, and Mocktails.`}
+        description={`Browse all ${CATEGORIES.length} curated recipe categories on CRAVE & COOK including Breakfast, Lunch, Dinner, International Recipes, Indian Sweets, Cakes, No-Bake Treats, and Drinks & Smoothies.`}
         canonicalPath="/categories"
       />
 
@@ -49,7 +49,7 @@ export function CategoriesPage() {
             {CATEGORIES.length} Recipe Categories
           </h1>
           <p className="text-sm sm:text-base text-[#795D7B] dark:text-[#D9BEDF] max-w-2xl leading-relaxed">
-            Explore every collection with circular previews and live recipe counts — from everyday breakfasts and world cuisines to bakery cakes, no-bake treats, and party mocktails.
+            Explore every collection with circular previews and live recipe counts — from everyday breakfasts and international cuisines to Indian sweets, bakery cakes, no-bake treats, and refreshing drinks.
           </p>
         </div>
 
