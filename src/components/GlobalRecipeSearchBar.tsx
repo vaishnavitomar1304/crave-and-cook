@@ -2,6 +2,7 @@ import React, {useEffect, useMemo, useRef, useState} from 'react';
 import {Link, useNavigate} from 'react-router-dom';
 import {ArrowRight, Clock, History, Search, SlidersHorizontal, TrendingUp, X} from 'lucide-react';
 import {CATEGORIES} from '../data/categories';
+import {CATEGORY_SUBCATEGORIES} from '../data/categorySubcategories';
 import {getRecipeSuggestions, normalizeText} from '../utils/recipeSearch';
 
 const RECENT_STORAGE_KEY = 'crave-and-cook-recent-searches';
@@ -76,9 +77,27 @@ export function GlobalRecipeSearchBar({className = ''}: {className?: string}) {
   const categorySuggestions = useMemo(() => {
     const norm = normalizeText(query);
     if (!norm) return [];
-    return CATEGORIES.filter((cat) =>
+    const mainMatches = CATEGORIES.filter((cat) =>
       normalizeText(`${cat.name} ${cat.slug.replace(/-/g, ' ')} ${cat.shortDesc}`).includes(norm),
-    ).slice(0, 3);
+    ).map((cat) => ({
+      slug: cat.slug,
+      name: cat.name,
+      image: cat.image,
+      trimBorder: cat.trimBorder,
+      to: `/categories/${cat.slug}`,
+      badge: 'Category',
+    }));
+    const subMatches = CATEGORY_SUBCATEGORIES.filter((sub) =>
+      normalizeText(`${sub.name} ${sub.slug.replace(/-/g, ' ')} ${sub.shortDesc}`).includes(norm),
+    ).map((sub) => ({
+      slug: `${sub.parentSlug}-${sub.slug}`,
+      name: sub.name,
+      image: sub.image,
+      trimBorder: sub.trimBorder,
+      to: `/recipes/category/${sub.parentSlug}/${sub.slug}`,
+      badge: 'Subcategory',
+    }));
+    return [...mainMatches, ...subMatches].slice(0, 4);
   }, [query]);
 
   const executeSearch = (value: string) => {
@@ -179,7 +198,7 @@ export function GlobalRecipeSearchBar({className = ''}: {className?: string}) {
               {label: 'No-Bake Treats', to: '/categories/no-bake'},
               {label: 'Soup Recipes', to: '/categories/soup'},
               {label: 'Pizza Recipe', to: '/categories/pizza'},
-              {label: 'Pasta Recipe', to: '/categories/pasta'},
+              {label: 'Breakfast Recipes', to: '/categories/breakfast'},
               {label: 'Casserole Recipe', to: '/categories/casserole'},
               {label: 'Air Fryer Recipe', to: '/categories/air-fryer'},
               {label: 'Drinks & Smoothies', to: '/categories/smoothies-juices'},
@@ -325,7 +344,7 @@ export function GlobalRecipeSearchBar({className = ''}: {className?: string}) {
                   {categorySuggestions.map((cat) => (
                     <Link
                       key={cat.slug}
-                      to={`/categories/${cat.slug}`}
+                      to={cat.to}
                       onClick={() => setOpen(false)}
                       className="flex items-center gap-3 px-2.5 py-2 rounded-2xl hover:bg-[#F5E8F7] dark:hover:bg-[#31123B] transition-colors text-sm"
                     >
@@ -342,7 +361,7 @@ export function GlobalRecipeSearchBar({className = ''}: {className?: string}) {
                         {cat.name}
                       </span>
                       <span className="text-xs font-bold text-[#EC278F] shrink-0">
-                        Category
+                        {cat.badge}
                       </span>
                     </Link>
                   ))}

@@ -86,7 +86,7 @@ export const CATEGORIES: CategoryItem[] = [
     trimBorder: true,
     iconKey: 'chef-hat',
     featuredOnHome: true,
-    relatedSlugs: ['international', 'pasta', 'casserole', 'soup'],
+    relatedSlugs: ['international', 'pizza', 'casserole', 'soup'],
   },
   {
     slug: 'low-carb',
@@ -144,7 +144,7 @@ export const CATEGORIES: CategoryItem[] = [
     trimBorder: true,
     iconKey: 'chef-hat',
     featuredOnHome: true,
-    relatedSlugs: ['pasta', 'pizza', 'dinner', 'street-food'],
+    relatedSlugs: ['pizza', 'dinner', 'street-food', 'soup'],
   },
   {
     slug: 'indian-sweets',
@@ -175,21 +175,6 @@ export const CATEGORIES: CategoryItem[] = [
     iconKey: 'pizza',
     featuredOnHome: true,
     relatedSlugs: ['international', 'bread-baking', 'dinner', 'casserole'],
-  },
-  {
-    slug: 'pasta',
-    name: 'Pasta Recipe',
-    shortDesc: 'Silky tomato penne, creamy herb sauces, roasted garlic tagliatelle, and comforting pasta bowls.',
-    intro:
-      'Explore approachable pasta dishes built on properly salted boiling water, glossy emulsified sauces, ripe cherry tomatoes, fresh basil, and crisp grated cheese.',
-    seoTitle: 'Pasta Recipe — Creamy Sauces, Tomato Penne & Weeknight Pasta Bowls',
-    metaDescription:
-      'Discover delicious Pasta Recipe ideas on CRAVE & COOK with clear boiling times, silky sauce tips, and serving scalers.',
-    image: '/assets/aistudio/IMG_20261220_230002_577_c627f2e2.jpg',
-    trimBorder: true,
-    iconKey: 'utensils',
-    featuredOnHome: true,
-    relatedSlugs: ['international', 'pizza', 'dinner', 'casserole'],
   },
   {
     slug: 'casserole',
@@ -300,7 +285,7 @@ export const CATEGORIES: CategoryItem[] = [
       'Save on groceries without sacrificing flavour using CRAVE & COOK budget recipes and cost calculators.',
     image: '/src/assets/images/recipe_spiced_masala_1797411765767.jpg',
     iconKey: 'wallet',
-    relatedSlugs: ['lunch', 'dinner', 'pasta', 'street-food'],
+    relatedSlugs: ['lunch', 'dinner', 'international', 'street-food'],
   },
   {
     slug: 'cookies',

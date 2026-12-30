@@ -2,6 +2,7 @@ import {ARTICLES} from '../data/articles';
 import {CALCULATORS} from '../data/calculators';
 import {CATEGORIES} from '../data/categories';
 import {CAKE_SUBCATEGORIES} from '../data/cakeSubcategories';
+import {CATEGORY_SUBCATEGORIES} from '../data/categorySubcategories';
 import {
   EGGLESS_CAKE_IMAGES,
   EGGLESS_CAKE_META,
@@ -292,6 +293,23 @@ export function getSitemapEntries(): SitemapEntry[] {
     const imgLoc = toAbsoluteImageUrl(subcategory.image);
     pushEntry({
       loc: toCanonicalUrl(`/recipes/category/cakes-baking/${subcategory.slug}`),
+      images: imgLoc
+        ? [
+            {
+              loc: imgLoc,
+              title: subcategory.name,
+              caption: subcategory.shortDesc,
+            },
+          ]
+        : undefined,
+    });
+  }
+
+  // 2b2. Meal & Low-Carb category subcategory pages (/recipes/category/:parentSlug/:subSlug)
+  for (const subcategory of CATEGORY_SUBCATEGORIES) {
+    const imgLoc = toAbsoluteImageUrl(subcategory.image);
+    pushEntry({
+      loc: toCanonicalUrl(`/recipes/category/${subcategory.parentSlug}/${subcategory.slug}`),
       images: imgLoc
         ? [
             {

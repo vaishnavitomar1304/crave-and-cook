@@ -6,6 +6,7 @@ import {HomePage} from './pages/HomePage';
 import {RecipesPage} from './pages/RecipesPage';
 import {CategoriesPage} from './pages/CategoriesPage';
 import {CategoryDetailPage} from './pages/CategoryDetailPage';
+import {CategorySubcategoryPage} from './pages/CategorySubcategoryPage';
 import {CakeSubcategoryPage} from './pages/CakeSubcategoryPage';
 import {EgglessChocolateCakePage} from './pages/EgglessChocolateCakePage';
 import {GermanChocolateCakePage} from './pages/GermanChocolateCakePage';
@@ -317,6 +318,7 @@ export default function App() {
               <Route path="/recipes/category/cakes-baking/oreo-and-cookies-cakes/3-ingredient-oreo-cake-recipe" element={<Navigate to={THREE_ING_OREO_PATH} replace />} />
               <Route path="/recipes/category/cakes-baking/oreo-and-cookies-cakes/no-bake-oreo-cake" element={<Navigate to={THREE_ING_OREO_PATH} replace />} />
               <Route path="/categories/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
+              <Route path="/categories/:parentSlug/:subSlug" element={<CategorySubcategoryPage />} />
               <Route path="/categories/:slug" element={<CategoryDetailPage />} />
               {ALL_REMOVED_GONE_PATHS.map((gonePath) => (
                 <Route key={gonePath} path={gonePath} element={<GonePage />} />
@@ -360,6 +362,7 @@ export default function App() {
               <Route path={EGGLESS_LEMON_BLUEBERRY_PATH} element={<CakeBilingualArticle><EgglessLemonBlueberryCakePage /></CakeBilingualArticle>} />
               <Route path={THREE_ING_OREO_PATH} element={<CakeBilingualArticle><ThreeIngredientOreoCakePage /></CakeBilingualArticle>} />
               <Route path="/recipes/category/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
+              <Route path="/recipes/category/:parentSlug/:subSlug" element={<CategorySubcategoryPage />} />
               <Route path="/recipes/category/:slug" element={<CategoryDetailPage />} />
               <Route path="/recipes/:slug" element={<RecipeOrCategoryResolver />} />
 

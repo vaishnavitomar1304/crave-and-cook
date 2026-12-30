@@ -5,6 +5,7 @@ import {SeoHead} from '../components/SeoHead';
 import {Breadcrumbs} from '../components/Breadcrumbs';
 import {RECIPES} from '../data/recipes';
 import {CATEGORIES} from '../data/categories';
+import {CATEGORY_SUBCATEGORIES} from '../data/categorySubcategories';
 import {ARTICLES} from '../data/articles';
 import {COOKING_GUIDES} from '../data/guides';
 import {CALCULATORS} from '../data/calculators';
@@ -92,6 +93,17 @@ export function SearchPage() {
         subtitle: c.shortDesc,
         to: `/recipes/category/${c.slug}`,
         searchableText: `${c.name} ${c.shortDesc} ${c.intro}`.toLowerCase(),
+      });
+    });
+
+    CATEGORY_SUBCATEGORIES.forEach((sub) => {
+      items.push({
+        id: `subcat-${sub.parentSlug}-${sub.slug}`,
+        type: 'Category',
+        title: sub.name,
+        subtitle: sub.shortDesc,
+        to: `/recipes/category/${sub.parentSlug}/${sub.slug}`,
+        searchableText: `${sub.name} ${sub.shortDesc} ${sub.intro}`.toLowerCase(),
       });
     });
 
