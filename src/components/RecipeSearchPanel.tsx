@@ -24,9 +24,10 @@ import {
 
 interface RecipeSearchPanelProps {
   category: CategoryItem;
+  subcategoryContent?: React.ReactNode;
 }
 
-export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
+export function RecipeSearchPanel({category, subcategoryContent}: RecipeSearchPanelProps) {
   const navigate = useNavigate();
   const containerRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -124,12 +125,19 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
     return getRelatedRecipeSuggestions(null, [], 3);
   }, [results.length, scope, category.slug, debouncedQuery, quickFilterId, prepTime, dietary, difficulty]);
 
+  const hasSubcategories = Boolean(subcategoryContent);
   const hasActiveFilters =
     Boolean(quickFilterId) ||
     prepTime !== 'all' ||
     dietary !== 'all' ||
     difficulty !== 'all' ||
     sortBy !== 'relevance';
+  const isSearchOrFilterActive =
+    Boolean(debouncedQuery.trim()) ||
+    isSearching ||
+    scope === 'global' ||
+    hasActiveFilters;
+  const shouldShowRecipeResults = !hasSubcategories || isSearchOrFilterActive;
 
   const clearSearch = () => {
     setRawQuery('');
@@ -142,6 +150,9 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
   const resetAll = () => {
     setRawQuery('');
     setDebouncedQuery('');
+    if (hasSubcategories) {
+      setScope('category');
+    }
     setQuickFilterId(null);
     setPrepTime('all');
     setDietary('all');
@@ -468,7 +479,7 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
                 <option value="alphabetical">Sort: Alphabetical (A–Z)</option>
               </select>
 
-              {(hasActiveFilters || rawQuery) && (
+              {(hasActiveFilters || rawQuery || (hasSubcategories && scope === 'global')) && (
                 <button
                   type="button"
                   onClick={resetAll}
@@ -526,101 +537,108 @@ export function RecipeSearchPanel({category}: RecipeSearchPanelProps) {
         </div>
       </div>
 
-      {/* Results Grid or Empty State */}
-      {isSearching ? (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" aria-busy="true">
-          {[1, 2, 3].map((n) => (
-            <div
-              key={n}
-              className="rounded-[24px] bg-white dark:bg-[#31123B] border border-[#76127F]/12 dark:border-[#5E286D] overflow-hidden animate-pulse"
-            >
-              <div className="aspect-[16/10] bg-[#F9DDF2]/60 dark:bg-[#260E2E]" />
-              <div className="p-5 space-y-3">
-                <div className="h-3 w-28 rounded bg-[#F9DDF2] dark:bg-[#260E2E]" />
-                <div className="h-5 w-3/4 rounded bg-[#F9DDF2] dark:bg-[#260E2E]" />
-                <div className="h-3 w-full rounded bg-[#F9DDF2]/70 dark:bg-[#260E2E]" />
-              </div>
-            </div>
-          ))}
-        </div>
-      ) : visibleResults.length === 0 ? (
-        <div className="space-y-8">
-          <div className="rounded-[28px] bg-white dark:bg-[#31123B] border border-[#76127F]/14 dark:border-[#5E286D] shadow-cc-card p-8 sm:p-12 text-center">
-            <Search
-              className="w-9 h-9 text-[#EC278F] mx-auto mb-3 opacity-85"
-              aria-hidden="true"
-            />
-            <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#241426] dark:text-[#FDF4FA] mb-2">
-              No recipes found.
-            </h2>
-            <p className="text-sm sm:text-base text-[#795D7B] dark:text-[#D9BEDF] max-w-md mx-auto mb-6">
-              Try another dish name, ingredient or keyword.
-            </p>
-            <div className="flex flex-wrap items-center justify-center gap-3">
-              <button
-                type="button"
-                onClick={resetAll}
-                className="bg-cc-cta px-6 py-2.5 rounded-full text-white text-xs font-bold cursor-pointer shadow-sm hover:brightness-105"
-              >
-                Clear Search
-              </button>
-              <Link
-                to="/recipes"
-                className="px-6 py-2.5 rounded-full bg-[#F5E8F7] dark:bg-[#260E2E] border border-[#76127F]/20 dark:border-[#5E286D] text-[#4D075B] dark:text-[#FDF4FA] text-xs font-bold hover:border-[#EC278F] transition-colors"
-              >
-                Browse All Recipes
-              </Link>
-              {scope === 'category' && rawQuery.trim() && (
-                <button
-                  type="button"
-                  onClick={() => {
-                    setScope('global');
-                    setQuickFilterId(null);
-                  }}
-                  className="px-6 py-2.5 rounded-full border border-[#EC278F]/60 text-[#EC278F] text-xs font-bold cursor-pointer hover:bg-[#F9DDF2]/50"
+      {/* Results Grid or Empty State (hidden in default subcategory-only view until user searches/filters/sorts) */}
+      {shouldShowRecipeResults && (
+        <div className={hasSubcategories ? 'mb-10' : ''}>
+          {isSearching ? (
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" aria-busy="true">
+              {[1, 2, 3].map((n) => (
+                <div
+                  key={n}
+                  className="rounded-[24px] bg-white dark:bg-[#31123B] border border-[#76127F]/12 dark:border-[#5E286D] overflow-hidden animate-pulse"
                 >
-                  Search All Categories
-                </button>
+                  <div className="aspect-[16/10] bg-[#F9DDF2]/60 dark:bg-[#260E2E]" />
+                  <div className="p-5 space-y-3">
+                    <div className="h-3 w-28 rounded bg-[#F9DDF2] dark:bg-[#260E2E]" />
+                    <div className="h-5 w-3/4 rounded bg-[#F9DDF2] dark:bg-[#260E2E]" />
+                    <div className="h-3 w-full rounded bg-[#F9DDF2]/70 dark:bg-[#260E2E]" />
+                  </div>
+                </div>
+              ))}
+            </div>
+          ) : visibleResults.length === 0 ? (
+            <div className="space-y-8">
+              <div className="rounded-[28px] bg-white dark:bg-[#31123B] border border-[#76127F]/14 dark:border-[#5E286D] shadow-cc-card p-8 sm:p-12 text-center">
+                <Search
+                  className="w-9 h-9 text-[#EC278F] mx-auto mb-3 opacity-85"
+                  aria-hidden="true"
+                />
+                <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#241426] dark:text-[#FDF4FA] mb-2">
+                  No recipes found.
+                </h2>
+                <p className="text-sm sm:text-base text-[#795D7B] dark:text-[#D9BEDF] max-w-md mx-auto mb-6">
+                  Try another dish name, ingredient or keyword.
+                </p>
+                <div className="flex flex-wrap items-center justify-center gap-3">
+                  <button
+                    type="button"
+                    onClick={resetAll}
+                    className="bg-cc-cta px-6 py-2.5 rounded-full text-white text-xs font-bold cursor-pointer shadow-sm hover:brightness-105"
+                  >
+                    Clear Search
+                  </button>
+                  <Link
+                    to="/recipes"
+                    className="px-6 py-2.5 rounded-full bg-[#F5E8F7] dark:bg-[#260E2E] border border-[#76127F]/20 dark:border-[#5E286D] text-[#4D075B] dark:text-[#FDF4FA] text-xs font-bold hover:border-[#EC278F] transition-colors"
+                  >
+                    Browse All Recipes
+                  </Link>
+                  {scope === 'category' && rawQuery.trim() && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setScope('global');
+                        setQuickFilterId(null);
+                      }}
+                      className="px-6 py-2.5 rounded-full border border-[#EC278F]/60 text-[#EC278F] text-xs font-bold cursor-pointer hover:bg-[#F9DDF2]/50"
+                    >
+                      Search All Categories
+                    </button>
+                  )}
+                </div>
+              </div>
+
+              {relatedSuggestions.length > 0 && (
+                <div>
+                  <h3 className="font-display text-2xl font-extrabold text-[#241426] dark:text-[#FDF4FA] mb-5">
+                    {scope === 'category'
+                      ? `Popular in ${category.name}`
+                      : 'You May Also Like'}
+                  </h3>
+                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    {relatedSuggestions.map((recipe) => (
+                      <RecipeCard key={recipe.slug} recipe={recipe} />
+                    ))}
+                  </div>
+                </div>
               )}
             </div>
-          </div>
-
-          {relatedSuggestions.length > 0 && (
-            <div>
-              <h3 className="font-display text-2xl font-extrabold text-[#241426] dark:text-[#FDF4FA] mb-5">
-                {scope === 'category'
-                  ? `Popular in ${category.name}`
-                  : 'You May Also Like'}
-              </h3>
+          ) : (
+            <>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                {relatedSuggestions.map((recipe) => (
+                {visibleResults.map((recipe) => (
                   <RecipeCard key={recipe.slug} recipe={recipe} />
                 ))}
               </div>
-            </div>
+
+              {visibleCount < results.length && (
+                <div className="text-center mt-10">
+                  <button
+                    type="button"
+                    onClick={() => setVisibleCount((n) => n + 6)}
+                    className="bg-cc-purple-btn px-7 py-3 rounded-full text-sm font-bold text-white shadow-cc-nav hover:brightness-110 transition-all cursor-pointer"
+                  >
+                    Load More Recipes ({results.length - visibleCount} remaining)
+                  </button>
+                </div>
+              )}
+            </>
           )}
         </div>
-      ) : (
-        <>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {visibleResults.map((recipe) => (
-              <RecipeCard key={recipe.slug} recipe={recipe} />
-            ))}
-          </div>
-
-          {visibleCount < results.length && (
-            <div className="text-center mt-10">
-              <button
-                type="button"
-                onClick={() => setVisibleCount((n) => n + 6)}
-                className="bg-cc-purple-btn px-7 py-3 rounded-full text-sm font-bold text-white shadow-cc-nav hover:brightness-110 transition-all cursor-pointer"
-              >
-                Load More Recipes ({results.length - visibleCount} remaining)
-              </button>
-            </div>
-          )}
-        </>
       )}
+
+      {/* Circular Subcategory Cards immediately below Search & Filter panel */}
+      {subcategoryContent}
     </div>
   );
 }

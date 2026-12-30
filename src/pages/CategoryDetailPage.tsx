@@ -106,44 +106,46 @@ export function CategoryDetailPage({overrideSlug}: {overrideSlug?: string}) {
         </div>
       </div>
 
-      {/* Category Subcategories (when defined for this main category) */}
-      {subcategories.length > 0 && (
-        <section className="mb-10" aria-label={`${category.name} subcategories`}>
-          <div className="flex flex-wrap items-end justify-between gap-3 mb-5">
-            <div>
-              <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#76127F] dark:text-[#F9A8D4] mb-1">
-                Browse Collections
-              </p>
-              <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#241426] dark:text-[#FDF4FA]">
-                {category.name} Subcategories
-              </h2>
-            </div>
-            <p className="text-xs sm:text-sm font-semibold text-[#795D7B] dark:text-[#D9BEDF]">
-              <span className="font-mono-tabular">{subcategories.length}</span> subcategories
-            </p>
-          </div>
-
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
-            {subcategories.map((sub) => (
-              <CircularCategoryCard
-                key={sub.slug}
-                category={sub}
-                recipeCount={getSubcategoryRecipes(sub).length}
-                onClick={() => navigate(`/recipes/category/${category.slug}/${sub.slug}`)}
-                size="md"
-                showDescription
-                className="h-full w-full"
-              />
-            ))}
-          </div>
-        </section>
-      )}
-
-      {/* Category Content: 18 circular subcategories for Cake Recipes, standard search panel for all other categories */}
+      {/* Category Content: 18 circular subcategories for Cake Recipes, Search & Filter panel (with circular subcategories below when defined) for all other categories */}
       {category.slug === 'cakes-baking' ? (
         <CakeSubcategoryBrowser />
       ) : (
-        <RecipeSearchPanel category={category} />
+        <RecipeSearchPanel
+          category={category}
+          subcategoryContent={
+            subcategories.length > 0 ? (
+              <section aria-label={`${category.name} subcategories`}>
+                <div className="flex flex-wrap items-end justify-between gap-3 mb-5">
+                  <div>
+                    <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#76127F] dark:text-[#F9A8D4] mb-1">
+                      Browse Collections
+                    </p>
+                    <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#241426] dark:text-[#FDF4FA]">
+                      {category.name} Subcategories
+                    </h2>
+                  </div>
+                  <p className="text-xs sm:text-sm font-semibold text-[#795D7B] dark:text-[#D9BEDF]">
+                    <span className="font-mono-tabular">{subcategories.length}</span> subcategories
+                  </p>
+                </div>
+
+                <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
+                  {subcategories.map((sub) => (
+                    <CircularCategoryCard
+                      key={sub.slug}
+                      category={sub}
+                      recipeCount={getSubcategoryRecipes(sub).length}
+                      onClick={() => navigate(`/recipes/category/${category.slug}/${sub.slug}`)}
+                      size="md"
+                      showDescription
+                      className="h-full w-full"
+                    />
+                  ))}
+                </div>
+              </section>
+            ) : undefined
+          }
+        />
       )}
 
       {/* Related Categories with Circular Thumbnails */}
