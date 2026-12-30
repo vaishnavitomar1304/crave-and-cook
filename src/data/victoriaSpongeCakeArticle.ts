@@ -814,9 +814,7 @@ export const VICTORIA_SPONGE_RELATED_FEATURED: RelatedFeaturedCard[] = [
 ];
 
 export const VICTORIA_SPONGE_RELATED_SLUGS: string[] = [
-  'classic-vanilla-celebration-cake',
   'classic-black-forest-cake',
-  'rich-dark-chocolate-fudge-cake',
 ];
 
 export interface CalculatedBatchNutrition {

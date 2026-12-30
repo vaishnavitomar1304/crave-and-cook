@@ -1,7 +1,7 @@
 import type {CategoryItem} from './categories';
 import {RECIPES, type Recipe} from './recipes';
 
-export type SubcategoryParentSlug = 'breakfast' | 'lunch' | 'dinner' | 'low-carb';
+export type SubcategoryParentSlug = 'breakfast' | 'dinner' | 'low-carb';
 
 export interface CategorySubcategory extends CategoryItem {
   parentSlug: SubcategoryParentSlug;
@@ -60,41 +60,7 @@ export const CATEGORY_SUBCATEGORIES: CategorySubcategory[] = [
     matchRecipe: (r) => r.categories.includes('breakfast') && isSouthIndianBreakfast(r),
   },
 
-  // 2. LUNCH RECIPES (2 subcategories)
-  {
-    slug: 'indian-lunch-recipes',
-    parentSlug: 'lunch',
-    name: 'Indian Lunch Recipes',
-    shortDesc: 'Balanced Indian thalis, comforting dal tadka, seasonal sabzis, rice, and warm rotis.',
-    intro:
-      'Nourishing everyday Indian lunch dishes combining protein-rich lentils, spiced vegetables, fresh chutneys, and warm flatbreads for a satisfying midday meal.',
-    seoTitle: 'Indian Lunch Recipes — Everyday Dal, Sabzi, Thali & Midday Classics',
-    metaDescription:
-      'Explore wholesome Indian Lunch Recipes on CRAVE & COOK featuring everyday dals, vegetable sabzis, paneer dishes, rice, and practical midday meals.',
-    image: '/assets/aistudio/IMG-20261229-WA0037_1__31f37dc0.jpg',
-    trimBorder: true,
-    iconKey: 'utensils',
-    relatedSlugs: ['vegetarian-lunch-recipes'],
-    matchRecipe: (r) => r.categories.includes('lunch') && isIndianRecipe(r),
-  },
-  {
-    slug: 'vegetarian-lunch-recipes',
-    parentSlug: 'lunch',
-    name: 'Vegetarian Lunch Recipes',
-    shortDesc: 'Vibrant plant-forward lunches, paneer curries, harvest bowls, wraps, and fresh raitas.',
-    intro:
-      'Flavour-packed vegetarian lunch recipes pairing fresh seasonal produce, legumes, paneer, and whole grains for balanced afternoon energy.',
-    seoTitle: 'Vegetarian Lunch Recipes — Fresh Bowls, Paneer Plates & Plant-Forward Meals',
-    metaDescription:
-      'Browse Vegetarian Lunch Recipes on CRAVE & COOK with clear prep times, serving scalers, and fresh seasonal midday favourites.',
-    image: '/assets/aistudio/IMG-20261229-WA0038_cdd5dac5.jpg',
-    trimBorder: true,
-    iconKey: 'leaf',
-    relatedSlugs: ['indian-lunch-recipes'],
-    matchRecipe: (r) => r.categories.includes('lunch') && isVegetarianRecipe(r),
-  },
-
-  // 3. DINNER RECIPES (2 subcategories)
+  // 2. DINNER RECIPES (2 subcategories)
   {
     slug: 'indian-dinner-recipes',
     parentSlug: 'dinner',

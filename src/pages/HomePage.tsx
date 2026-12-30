@@ -46,20 +46,6 @@ const QUICK_NAV_ITEMS = [
     ),
   },
   {
-    label: 'Lunch',
-    to: '/categories/lunch',
-    svg: (
-      <svg viewBox="0 0 56 56" className="w-11 h-11 sm:w-12 sm:h-12" fill="none" aria-hidden="true">
-        <ellipse cx="28" cy="43" rx="18" ry="5" fill="#E9D1EE" />
-        <path d="M10 27C10 38 18 43 28 43C38 43 46 38 46 27H10Z" fill="#76127F" />
-        <ellipse cx="28" cy="27" rx="18" ry="5.5" fill="#FBBF24" />
-        <path d="M16 27C20 22 28 22 33 27M24 28C28 23 36 23 40 28" stroke="#EC278F" strokeWidth="2.4" strokeLinecap="round" />
-        <path d="M34 12L26 26M40 13L31 27" stroke="#4D075B" strokeWidth="2.4" strokeLinecap="round" />
-        <circle cx="21" cy="25" r="2.2" fill="#22C55E" />
-      </svg>
-    ),
-  },
-  {
     label: 'Dinner',
     to: '/categories/dinner',
     svg: (
@@ -206,12 +192,12 @@ export function HomePage() {
           </div>
         </section>
 
-        {/* 2. FIVE QUICK NAVIGATION CATEGORIES STRIP */}
+        {/* 2. QUICK NAVIGATION CATEGORIES STRIP */}
         <section
           aria-label="Quick meal categories"
           className="rounded-[26px] bg-white dark:bg-[#31123B] border border-[#76127F]/12 dark:border-[#5E286D] shadow-cc-card px-2 py-3 sm:px-4 sm:py-4"
         >
-          <div className="grid grid-cols-5 divide-x divide-[#76127F]/10 dark:divide-[#5E286D]">
+          <div className="grid grid-cols-4 divide-x divide-[#76127F]/10 dark:divide-[#5E286D]">
             {QUICK_NAV_ITEMS.map((item) => (
               <Link
                 key={item.label}

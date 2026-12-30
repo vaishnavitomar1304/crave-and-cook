@@ -1219,7 +1219,6 @@ export const CARROT_CAKE_RELATED_FEATURED: RelatedFeaturedCard[] = [
 ];
 
 export const CARROT_CAKE_RELATED_SLUGS: string[] = [
-  'classic-vanilla-celebration-cake',
   'classic-baked-vanilla-cheesecake',
   'classic-black-forest-cake',
 ];

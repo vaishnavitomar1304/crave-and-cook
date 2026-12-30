@@ -674,7 +674,6 @@ export const RED_VELVET_RELATED_RECIPES: Array<{
 ];
 
 export const RED_VELVET_RELATED_RECIPE_SLUGS: string[] = [
-  'classic-vanilla-celebration-cake',
   'classic-baked-vanilla-cheesecake',
   'classic-black-forest-cake',
 ];

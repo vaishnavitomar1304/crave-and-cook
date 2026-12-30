@@ -23,142 +23,6 @@ export interface CookingGuide {
 
 export const COOKING_GUIDES: CookingGuide[] = [
   {
-    slug: 'ingredient-substitutions',
-    title: 'Smart Ingredient Substitutions When Your Pantry Runs Short',
-    subcategory: 'Ingredient Substitutions',
-    readTime: '7 min guide',
-    image: '/src/assets/images/recipe_spiced_masala_1797411765767.jpg',
-    imageAlt: 'Pantry spices, lentils, and wholesome ingredients',
-    seoTitle: 'Ingredient Substitutions — Reliable Swaps for Baking & Cooking',
-    metaDescription:
-      'Reliable culinary substitutions for dairy, eggs, flours, acids, herbs, and spices without sacrificing texture or flavour.',
-    intro:
-      'Running out of buttermilk, fresh lemon, or a specific spice mid-recipe rarely requires a trip to the store when you understand the culinary role each ingredient plays.',
-    sections: [
-      {
-        id: 'dairy-acid-swaps',
-        heading: 'Dairy, Buttermilk & Acid Swaps',
-        body: [
-          'Need 240 ml buttermilk? Stir 1 tbsp lemon juice or white vinegar into 240 ml milk (or soy milk) and rest 5 minutes.',
-          'Plain yogurt thinned with a splash of milk stands in seamlessly for sour cream or heavy cream in warm curries.',
-        ],
-      },
-      {
-        id: 'egg-baking-swaps',
-        heading: 'Simple Egg & Herb Swaps',
-        body: [
-          'In quick breads and muffins, 1 tbsp ground flaxseed whisked with 3 tbsp warm water (rested 5 minutes) mimics 1 binding egg.',
-          'Dried herbs are roughly three times more concentrated than fresh: swap 1 tbsp fresh chopped herbs for 1 tsp dried.',
-        ],
-      },
-    ],
-    steps: [
-      'Identify the ingredient’s role first: structure, moisture, fat, acid, or aroma.',
-      'Substitute moisture-for-moisture and acid-for-acid rather than random quantities.',
-      'Taste and adjust seasoning after substituting salted vs unsalted ingredients.',
-    ],
-    tips: ['Lime juice, apple cider vinegar, or tamarind pulp can stand in for lemon juice in savoury cooking.'],
-    faqs: [{question: 'Can I swap baking powder for baking soda directly?', answer: 'Not 1:1—baking soda is roughly 3–4× stronger and needs an acidic ingredient (yogurt, lemon, brown sugar) to activate.'}],
-    relatedSlugs: ['healthy-eating-guides'],
-  },
-  {
-    slug: 'healthy-eating-guides',
-    title: 'Healthy Eating Guide: Building Satisfying, Balanced Plates',
-    subcategory: 'Healthy Eating Guides',
-    readTime: '8 min guide',
-    image: '/src/assets/images/recipe_harvest_bowl_1797411768348.jpg',
-    imageAlt: 'Balanced harvest bowl with vegetables, quinoa, avocado, and seeds',
-    seoTitle: 'Healthy Eating Guides — Balanced Plate Architecture & Practical Habits',
-    metaDescription:
-      'Build nourishing everyday plates with CRAVE & COOK: balancing fibre, protein, whole grains, and healthy fats without strict dieting.',
-    intro:
-      'Sustainable healthy eating feels inviting rather than restrictive. When meals include vibrant produce, satisfying protein, whole-food carbohydrates, and flavourful fats, fullness happens naturally.',
-    sections: [
-      {
-        id: 'balanced-plate',
-        heading: 'The Half-Quarter-Quarter Visual Plate',
-        body: [
-          'Aim roughly for half your plate in colourful vegetables or greens, one quarter in protein-rich foods (lentils, chickpeas, tofu, paneer, eggs, fish), and one quarter in whole grains or starchy roots, accented with olive oil, nuts, or tahini.',
-        ],
-      },
-    ],
-    steps: [
-      'Include a visible vegetable or fruit at every meal without forcing bland steamed platters—roast, sear, or dress brightly.',
-      'Pair sweet fruit snacks with nuts, seeds, or yogurt to steady afternoon energy.',
-      'Stay hydrated across the day using water, herbal infusions, and hydrating foods.',
-    ],
-    tips: ['Season healthy bowls boldly with spices, herbs, and citrus so nourishing food is genuinely delicious.'],
-    faqs: [{question: 'Are all fats unhealthy?', answer: 'No—unsaturated fats from olive oil, avocado, nuts, and seeds support fullness and absorb fat-soluble vitamins A, D, E, and K.'}],
-    relatedSlugs: ['nutrition-guides', 'meal-preparation'],
-  },
-  {
-    slug: 'nutrition-guides',
-    title: 'Practical Food Nutrition Guide: Macros, Fibre & Micronutrients',
-    subcategory: 'Nutrition Guides',
-    readTime: '9 min guide',
-    image: '/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg',
-    imageAlt: 'Nutrient-rich breakfast oat bowl with berries, figs, yogurt, and almonds',
-    seoTitle: 'Nutrition Guides — Understanding Protein, Carbs, Fats & Estimates',
-    metaDescription:
-      'Clear, non-clinical overview of macronutrients, dietary fibre, and how to use CRAVE & COOK nutrition calculators responsibly.',
-    intro:
-      'Understanding basic nutrition empowers better grocery choices without falling for diet fads. Here is how macronutrients and micronutrients contribute to everyday cooking.',
-    sections: [
-      {
-        id: 'macros-overview',
-        heading: 'Carbohydrates, Proteins & Fats Explained',
-        body: [
-          'Carbohydrates (~4 kcal/g) fuel movement and brain activity; proteins (~4 kcal/g) maintain tissue and promote fullness; fats (~9 kcal/g) provide concentrated energy and carry fat-soluble vitamins.',
-        ],
-      },
-      {
-        id: 'estimates-note',
-        heading: 'Why Home Nutrition Figures Are Always Estimates',
-        body: [
-          'Soil variation, ripeness, cooking oil absorption, and exact portion weights mean recipe nutrition labels are practical reference estimates—never diagnostic clinical metrics.',
-        ],
-      },
-    ],
-    steps: [
-      'Use our Calorie, Protein, Macro, and Hydration calculators as general educational benchmarks.',
-      'Focus on weekly dietary variety rather than stressing over a single meal.',
-      'Consult a registered dietitian or healthcare clinician for personal medical nutrition guidance.',
-    ],
-    tips: ['Combining legumes and whole grains across your day easily covers essential amino acids in plant-forward diets.'],
-    faqs: [{question: 'Does cooking change food nutrition?', answer: 'Gentle steaming or sautéing preserves water-soluble vitamins like vitamin C, while cooking tomatoes actually increases lycopene availability.'}],
-    relatedSlugs: ['healthy-eating-guides', 'food-safety'],
-  },
-  {
-    slug: 'kitchen-equipment-guides',
-    title: 'Essential Kitchen Equipment: Buy Less, Cook Better',
-    subcategory: 'Kitchen Equipment Guides',
-    readTime: '7 min guide',
-    image: '/src/assets/images/hero_editorial_table_1797411767401.jpg',
-    imageAlt: 'Well-prepared kitchen meal with stoneware bowls and simple cutlery',
-    seoTitle: 'Kitchen Equipment Guides — Essential Knives, Pans & Measuring Tools',
-    metaDescription:
-      'Learn which few versatile kitchen tools actually matter for daily home cooking and baking.',
-    intro:
-      'You do not need a drawer overflowing with single-use gadgets. Ten thoughtful essentials handle almost every recipe on CRAVE & COOK.',
-    sections: [
-      {
-        id: 'core-tools',
-        heading: 'The Core Seven Tools Worth Investing In',
-        body: [
-          'A sharp 20 cm chef knife, sturdy wooden or composite cutting board, heavy-bottomed 26 cm skillet, 4-litre saucepan/Dutch oven, rimmed sheet pan, digital kitchen scale, and microplane zester handle 90% of culinary tasks.',
-        ],
-      },
-    ],
-    steps: [
-      'Keep your chef knife sharp—a dull blade slips easily and slows prep.',
-      'Choose heavy-bottomed pans that hold steady heat without hot spots.',
-      'Use a digital scale for baking accuracy and effortless recipe scaling.',
-    ],
-    tips: ['Avoid storing non-stick skillets stacked bare against metal cookware to protect coatings.'],
-    faqs: [{question: 'Do I need a stand mixer to start baking?', answer: 'Not at all—a balloon whisk, silicone spatula, and wooden spoon handle tarts, cookies, quick breads, and muffins effortlessly.'}],
-    relatedSlugs: ['kitchen-organization', 'beginner-cooking'],
-  },
-  {
     slug: 'food-preparation',
     title: 'Food Preparation & Mise en Place Mastery',
     subcategory: 'Food Preparation',
@@ -247,7 +111,7 @@ export const COOKING_GUIDES: CookingGuide[] = [
     ],
     tips: ['Mistakes happen to experienced cooks too—taste early so adjustments stay small.'],
     faqs: [{question: 'What is the easiest cuisine to start learning?', answer: 'Simple pasta dishes, grain bowls, and split red lentil (masoor) dals are fast, affordable, and very forgiving.'}],
-    relatedSlugs: ['food-preparation', 'kitchen-equipment-guides'],
+    relatedSlugs: ['food-preparation', 'kitchen-organization'],
   },
   {
     slug: 'advanced-cooking',
@@ -338,7 +202,7 @@ export const COOKING_GUIDES: CookingGuide[] = [
     ],
     tips: ['Keep crunchy toppings (seeds, nuts, roasted chickpeas) in dry jars at room temperature to sprinkle fresh each day.'],
     faqs: [{question: 'Which days are best for meal prepping?', answer: 'Sunday for Monday–Wednesday meals, plus a quick 20-minute Wednesday evening refresh if needed.'}],
-    relatedSlugs: ['healthy-eating-guides', 'kitchen-organization'],
+    relatedSlugs: ['food-safety', 'kitchen-organization'],
   },
   {
     slug: 'kitchen-organization',
@@ -368,6 +232,6 @@ export const COOKING_GUIDES: CookingGuide[] = [
     ],
     tips: ['Label glass spice lids with a permanent marker or masking tape if storing in a deep drawer.'],
     faqs: [{question: 'How often should I audit my pantry?', answer: 'A quick 5-minute check once a month before meal planning prevents duplicate spice or lentil purchases.'}],
-    relatedSlugs: ['food-preparation', 'kitchen-equipment-guides'],
+    relatedSlugs: ['food-preparation', 'meal-preparation'],
   },
 ];

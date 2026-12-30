@@ -648,11 +648,8 @@ export const EGGLESS_CAKE_FAQS: RecipeFaqEntry[] = [
  * Valid existing CRAVE & COOK recipe slugs for the Related Recipes section.
  */
 export const RELATED_RECIPE_SLUGS: string[] = [
-  'rich-dark-chocolate-fudge-cake',
   'classic-black-forest-cake',
   'no-bake-chocolate-biscuit-cake',
-  'velvety-red-velvet-cake',
-  'classic-vanilla-celebration-cake',
   'chewy-walnut-chocolate-brownies',
 ];
 

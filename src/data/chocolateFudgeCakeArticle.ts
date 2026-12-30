@@ -725,8 +725,6 @@ export const FUDGE_RELATED_RECIPES: Array<{
 
 export const FUDGE_RELATED_RECIPE_SLUGS: string[] = [
   'classic-black-forest-cake',
-  'velvety-red-velvet-cake',
-  'classic-vanilla-celebration-cake',
   'chewy-walnut-chocolate-brownies',
 ];
 

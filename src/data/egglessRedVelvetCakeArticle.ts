@@ -879,7 +879,6 @@ export const EGGLESS_RV_RELATED_FEATURED: Array<{
 ];
 
 export const EGGLESS_RV_RELATED_SLUGS: string[] = [
-  'classic-vanilla-celebration-cake',
   'classic-baked-vanilla-cheesecake',
   'classic-black-forest-cake',
 ];

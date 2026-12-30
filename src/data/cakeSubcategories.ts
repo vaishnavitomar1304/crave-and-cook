@@ -44,7 +44,6 @@ export const CAKE_SUBCATEGORIES: CakeSubcategory[] = [
     iconKey: 'cake',
     group: 'classic',
     recipeSlugs: [
-      'rich-dark-chocolate-fudge-cake',
       'classic-black-forest-cake',
       'no-bake-chocolate-biscuit-cake',
     ],
@@ -65,7 +64,7 @@ export const CAKE_SUBCATEGORIES: CakeSubcategory[] = [
     hasBakedBorder: true,
     iconKey: 'cake',
     group: 'classic',
-    recipeSlugs: ['velvety-red-velvet-cake'],
+    recipeSlugs: [],
     relatedSlugs: ['chocolate-cakes', 'vanilla-and-sponge-cakes', 'birthday-cakes', 'european-and-classic-cakes'],
   },
   {
@@ -101,7 +100,7 @@ export const CAKE_SUBCATEGORIES: CakeSubcategory[] = [
     hasBakedBorder: true,
     iconKey: 'cake',
     group: 'classic',
-    recipeSlugs: ['classic-vanilla-celebration-cake'],
+    recipeSlugs: [],
     relatedSlugs: ['birthday-cakes', 'fruit-cakes', 'lemon-and-citrus-cakes', 'easy-homemade-cakes'],
   },
   {
@@ -191,7 +190,7 @@ export const CAKE_SUBCATEGORIES: CakeSubcategory[] = [
     hasBakedBorder: true,
     iconKey: 'cake',
     group: 'classic',
-    recipeSlugs: ['classic-black-forest-cake', 'classic-vanilla-celebration-cake'],
+    recipeSlugs: ['classic-black-forest-cake'],
     relatedSlugs: ['chocolate-cakes', 'coffee-and-tiramisu-cakes', 'vanilla-and-sponge-cakes', 'trending-flavour-cakes'],
   },
   {
@@ -227,7 +226,7 @@ export const CAKE_SUBCATEGORIES: CakeSubcategory[] = [
     hasBakedBorder: true,
     iconKey: 'party',
     group: 'occasion',
-    recipeSlugs: ['classic-vanilla-celebration-cake', 'rich-dark-chocolate-fudge-cake'],
+    recipeSlugs: ['classic-black-forest-cake'],
     relatedSlugs: ['chocolate-cakes', 'vanilla-and-sponge-cakes', 'red-velvet-cakes', 'holiday-and-christmas-cakes'],
   },
   {

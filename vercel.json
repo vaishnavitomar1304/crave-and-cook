@@ -100,6 +100,22 @@
       "destination": "/api/gone"
     },
     {
+      "source": "/guides/ingredient-substitutions",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/guides/healthy-eating-guides",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/guides/nutrition-guides",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/guides/kitchen-equipment-guides",
+      "destination": "/api/gone"
+    },
+    {
       "source": "/recipes/sesame-ginger-crispy-tofu-noodles",
       "destination": "/api/gone"
     },
@@ -228,11 +244,171 @@
       "destination": "/api/gone"
     },
     {
+      "source": "/recipes/herb-paneer-veggie-sandwich",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/cafe-frothy-iced-coffee",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/savory-vegetable-rava-upma",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/silky-dark-chocolate-chia-pudding",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/green-spinach-mango-wellness-drink",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/fresh-orange-carrot-ginger-juice",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/citrus-ginger-berry-sunrise-smoothie",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/soft-rava-idli-coconut-chutney",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/herb-roasted-cauliflower-lemon-bowl",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/charred-corn-black-bean-lime-tacos",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/ground-beef-tacos",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/ground-beef-skillet",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/beef-stuffed-peppers",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/smoky-tandoori-paneer-tikka",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/crispy-masala-dosa",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/classic-beef-meatballs",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/golden-mango-sorbet",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/velvety-chocolate-ice-cream",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/sparkling-strawberry-mocktail",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/classic-vanilla-celebration-cake",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/strawberry-swirl-cheesecake",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/no-churn-vanilla-bean-ice-cream",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/crispy-herb-garlic-bread",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/velvety-red-velvet-cake",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/rich-dark-chocolate-fudge-cake",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/blueberry-compote-cheesecake",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/warm-banana-cinnamon-muffins",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/fresh-fruit-cream-cups",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/bright-lemon-dessert-bars",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/warm-cardamom-gulab-jamun",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/classic-chocolate-almond-milkshake",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/crispy-spiced-masala-chickpea-snack",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/crispy-street-style-pani-puri",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/spiced-oat-almond-crunch-cookies",
+      "destination": "/api/gone"
+    },
+    {
       "source": "/recipes/category/festive",
       "destination": "/api/gone"
     },
     {
       "source": "/categories/festive",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/categories/lunch",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/category/lunch",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/categories/lunch/indian-lunch-recipes",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/categories/lunch/vegetarian-lunch-recipes",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/category/lunch/indian-lunch-recipes",
+      "destination": "/api/gone"
+    },
+    {
+      "source": "/recipes/category/lunch/vegetarian-lunch-recipes",
       "destination": "/api/gone"
     },
     {

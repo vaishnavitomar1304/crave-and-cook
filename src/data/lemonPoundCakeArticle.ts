@@ -810,8 +810,6 @@ export const LEMON_POUND_RELATED_FEATURED: LemonPoundRelatedCard[] = [
 ];
 
 export const LEMON_POUND_RELATED_SLUGS: string[] = [
-  'classic-vanilla-celebration-cake',
-  'rich-dark-chocolate-fudge-cake',
   'classic-black-forest-cake',
 ];
 

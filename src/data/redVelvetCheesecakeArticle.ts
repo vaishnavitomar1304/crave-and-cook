@@ -837,8 +837,6 @@ export const RV_CHEESECAKE_RELATED_FEATURED: Array<{
 
 export const RV_CHEESECAKE_RELATED_SLUGS: string[] = [
   'classic-baked-vanilla-cheesecake',
-  'strawberry-swirl-cheesecake',
-  'blueberry-compote-cheesecake',
   'easy-no-bake-berry-cheesecake',
 ];
 

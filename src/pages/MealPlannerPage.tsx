@@ -58,63 +58,57 @@ function createSampleWeek(): WeekPlan {
   const plan = createEmptyWeek();
   plan.Monday.Breakfast = {
     id: 'm-b',
-    title: 'Soft Rava Idli with Coconut Chutney',
-    recipeSlug: 'soft-rava-idli-coconut-chutney',
+    title: 'Flaky Butter Croissants & Fresh Fruit',
+    recipeSlug: 'flaky-butter-croissants',
     estimatedCalories: 310,
   };
   plan.Monday.Lunch = {
     id: 'm-l',
-    title: 'Herb Paneer & Veggie Grilled Sandwich',
-    recipeSlug: 'herb-paneer-veggie-sandwich',
+    title: 'Warm Vegetable Grain Bowl',
     estimatedCalories: 410,
   };
   plan.Monday['Evening Snack'] = {
     id: 'm-s',
-    title: 'Crispy Roasted Masala Chickpeas',
-    recipeSlug: 'crispy-spiced-masala-chickpea-snack',
-    estimatedCalories: 185,
+    title: 'Tropical Sunrise Mocktail',
+    recipeSlug: 'tropical-sunrise-mocktail',
+    estimatedCalories: 140,
   };
   plan.Monday.Dinner = {
     id: 'm-d',
-    title: 'Smoky Tandoori Paneer Tikka',
-    recipeSlug: 'smoky-tandoori-paneer-tikka',
-    estimatedCalories: 340,
+    title: 'Spiced Lentil Soup & Flatbread',
+    estimatedCalories: 390,
   };
   plan.Tuesday.Breakfast = {
     id: 't-b',
-    title: 'Citrus Ginger & Strawberry Morning Smoothie',
-    recipeSlug: 'citrus-ginger-berry-sunrise-smoothie',
-    estimatedCalories: 210,
+    title: 'Bakery-Style Blueberry Muffins',
+    recipeSlug: 'bakery-blueberry-muffins',
+    estimatedCalories: 280,
   };
   plan.Tuesday.Lunch = {
     id: 't-l',
-    title: 'Herb-Roasted Cauliflower & Lemon Quinoa Salad',
-    recipeSlug: 'herb-roasted-cauliflower-lemon-bowl',
-    estimatedCalories: 260,
+    title: 'Garden Salad with Roasted Chickpeas',
+    estimatedCalories: 320,
   };
   plan.Tuesday.Dinner = {
     id: 't-d',
-    title: 'Crispy Masala Dosa',
-    recipeSlug: 'crispy-masala-dosa',
-    estimatedCalories: 380,
+    title: 'Vegetable Stir-Fry with Steamed Rice',
+    estimatedCalories: 420,
   };
   plan.Wednesday.Dinner = {
     id: 'w-d',
-    title: 'Savory Vegetable Rava Upma',
-    recipeSlug: 'savory-vegetable-rava-upma',
-    estimatedCalories: 295,
+    title: 'Roasted Vegetable Pasta',
+    estimatedCalories: 440,
   };
   plan.Thursday.Dinner = {
     id: 'th-d',
-    title: 'Charred Corn & Black Bean Lime Tacos',
-    recipeSlug: 'charred-corn-black-bean-lime-tacos',
-    estimatedCalories: 390,
+    title: 'Homemade Veggie Curry & Rice',
+    estimatedCalories: 430,
   };
   plan.Sunday['Evening Snack'] = {
     id: 'su-s',
-    title: 'Brown-Butter Oat & Almond Spice Cookies',
-    recipeSlug: 'spiced-oat-almond-crunch-cookies',
-    estimatedCalories: 175,
+    title: 'Chewy Walnut Chocolate Brownies',
+    recipeSlug: 'chewy-walnut-chocolate-brownies',
+    estimatedCalories: 240,
   };
   return plan;
 }

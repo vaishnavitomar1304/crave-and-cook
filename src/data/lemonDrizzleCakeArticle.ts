@@ -943,9 +943,9 @@ export const LEMON_DRIZZLE_RELATED_FEATURED: LemonRelatedFeatured[] = [
 ];
 
 export const LEMON_DRIZZLE_RELATED_SLUGS: string[] = [
-  'classic-vanilla-celebration-cake',
-  'velvety-red-velvet-cake',
-  'rich-dark-chocolate-fudge-cake',
+  'classic-black-forest-cake',
+  'classic-baked-vanilla-cheesecake',
+  'fluffy-vanilla-cupcakes',
 ];
 
 export function formatLemonScaledQuantity(value: number): string {

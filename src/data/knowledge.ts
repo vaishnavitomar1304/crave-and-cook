@@ -53,7 +53,7 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
       },
     ],
     relatedGuideSlug: 'food-safety',
-    relatedRecipeSlugs: ['citrus-ginger-berry-sunrise-smoothie', 'fresh-fruit-cream-cups'],
+    relatedRecipeSlugs: ['tropical-sunrise-mocktail', 'mango-cream-dessert-cups'],
   },
   {
     slug: 'vegetables',
@@ -90,7 +90,7 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
       },
     ],
     relatedGuideSlug: 'cooking-techniques',
-    relatedRecipeSlugs: ['herb-roasted-cauliflower-lemon-bowl', 'savory-vegetable-rava-upma'],
+    relatedRecipeSlugs: [],
   },
   {
     slug: 'grains',
@@ -127,7 +127,7 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
       },
     ],
     relatedGuideSlug: 'food-preparation',
-    relatedRecipeSlugs: ['spiced-oat-almond-crunch-cookies', 'savory-vegetable-rava-upma'],
+    relatedRecipeSlugs: ['bakery-blueberry-muffins', 'flaky-butter-croissants'],
   },
   {
     slug: 'pulses',
@@ -164,7 +164,7 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
       },
     ],
     relatedGuideSlug: 'meal-preparation',
-    relatedRecipeSlugs: ['crispy-spiced-masala-chickpea-snack', 'charred-corn-black-bean-lime-tacos'],
+    relatedRecipeSlugs: [],
   },
   {
     slug: 'herbs',
@@ -201,7 +201,7 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
       },
     ],
     relatedGuideSlug: 'food-preparation',
-    relatedRecipeSlugs: ['herb-paneer-veggie-sandwich', 'herb-roasted-cauliflower-lemon-bowl'],
+    relatedRecipeSlugs: [],
   },
   {
     slug: 'spices',
@@ -238,7 +238,7 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
       },
     ],
     relatedGuideSlug: 'cooking-techniques',
-    relatedRecipeSlugs: ['crispy-spiced-masala-chickpea-snack', 'smoky-tandoori-paneer-tikka'],
+    relatedRecipeSlugs: ['glazed-cinnamon-rolls'],
   },
   {
     slug: 'nuts-and-seeds',
@@ -274,8 +274,8 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
         storageTip: 'Sealed glass jars in a cool pantry.',
       },
     ],
-    relatedGuideSlug: 'ingredient-substitutions',
-    relatedRecipeSlugs: ['spiced-oat-almond-crunch-cookies', 'chewy-walnut-chocolate-brownies'],
+    relatedGuideSlug: 'food-preparation',
+    relatedRecipeSlugs: ['chewy-walnut-chocolate-brownies'],
   },
   {
     slug: 'dairy-products',
@@ -311,8 +311,8 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
         storageTip: 'Keep wrapped well away from strong-smelling fridge foods; freezes cleanly.',
       },
     ],
-    relatedGuideSlug: 'ingredient-substitutions',
-    relatedRecipeSlugs: ['spiced-oat-almond-crunch-cookies', 'smoky-tandoori-paneer-tikka'],
+    relatedGuideSlug: 'cooking-techniques',
+    relatedRecipeSlugs: ['classic-baked-vanilla-cheesecake', 'strawberry-frozen-yogurt'],
   },
   {
     slug: 'plant-based-ingredients',
@@ -348,8 +348,8 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
         storageTip: 'Refrigerate covered; keeps for many months.',
       },
     ],
-    relatedGuideSlug: 'healthy-eating-guides',
-    relatedRecipeSlugs: ['charred-corn-black-bean-lime-tacos', 'herb-roasted-cauliflower-lemon-bowl'],
+    relatedGuideSlug: 'meal-preparation',
+    relatedRecipeSlugs: ['tropical-sunrise-mocktail'],
   },
   {
     slug: 'cooking-oils',
@@ -386,7 +386,7 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
       },
     ],
     relatedGuideSlug: 'cooking-techniques',
-    relatedRecipeSlugs: ['herb-roasted-cauliflower-lemon-bowl', 'crispy-spiced-masala-chickpea-snack'],
+    relatedRecipeSlugs: [],
   },
   {
     slug: 'food-nutrition',
@@ -415,8 +415,8 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
         storageTip: 'Increase fibre gradually alongside adequate daily water intake.',
       },
     ],
-    relatedGuideSlug: 'nutrition-guides',
-    relatedRecipeSlugs: ['herb-roasted-cauliflower-lemon-bowl', 'green-spinach-mango-wellness-drink'],
+    relatedGuideSlug: 'food-safety',
+    relatedRecipeSlugs: ['strawberry-frozen-yogurt', 'tropical-sunrise-mocktail'],
   },
   {
     slug: 'international-cuisine',
@@ -453,6 +453,6 @@ export const KNOWLEDGE_TOPICS: KnowledgeTopic[] = [
       },
     ],
     relatedGuideSlug: 'advanced-cooking',
-    relatedRecipeSlugs: ['charred-corn-black-bean-lime-tacos', 'crispy-masala-dosa'],
+    relatedRecipeSlugs: ['flaky-butter-croissants', 'classic-black-forest-cake'],
   },
 ];

@@ -832,10 +832,7 @@ export const GERMAN_RELATED_RECIPES: Array<{
 ];
 
 export const GERMAN_RELATED_RECIPE_SLUGS: string[] = [
-  'rich-dark-chocolate-fudge-cake',
   'classic-black-forest-cake',
-  'velvety-red-velvet-cake',
-  'classic-vanilla-celebration-cake',
   'chewy-walnut-chocolate-brownies',
 ];
 

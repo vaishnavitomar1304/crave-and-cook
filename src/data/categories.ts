@@ -56,22 +56,7 @@ export const CATEGORIES: CategoryItem[] = [
     image: '/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg',
     iconKey: 'coffee',
     featuredOnHome: true,
-    relatedSlugs: ['healthy', 'smoothies-juices', 'lunch'],
-  },
-  {
-    slug: 'lunch',
-    name: 'Lunch Recipes',
-    shortDesc: 'Balanced grain bowls, vibrant salads, warm wraps, and midday pasta plates.',
-    intro:
-      'Midday meals should satisfy without weighing down the afternoon. Explore layered harvest bowls, grilled paneer sandwiches, and quick skillet meals.',
-    seoTitle: 'Lunch Recipes — Balanced Bowls, Salads & Midday Comforts',
-    metaDescription:
-      'Find fresh, practical lunch recipes on CRAVE & COOK with clear prep times, scaling tools, and estimated nutrition details.',
-    image: '/assets/aistudio/IMG_20261220_003140_601_7f857826.jpg',
-    trimBorder: true,
-    iconKey: 'utensils',
-    featuredOnHome: true,
-    relatedSlugs: ['salads-bowls', 'healthy', 'budget-friendly', 'dinner'],
+    relatedSlugs: ['healthy', 'smoothies-juices', 'dinner'],
   },
   {
     slug: 'dinner',
@@ -231,7 +216,7 @@ export const CATEGORIES: CategoryItem[] = [
     image: '/src/assets/images/cat_soup_bowl_1797701569632.jpg',
     iconKey: 'soup',
     featuredOnHome: true,
-    relatedSlugs: ['dinner', 'lunch', 'healthy', 'crockpot'],
+    relatedSlugs: ['dinner', 'healthy', 'crockpot'],
   },
   {
     slug: 'salads-bowls',
@@ -245,7 +230,7 @@ export const CATEGORIES: CategoryItem[] = [
     image: '/assets/aistudio/IMG_20261219_234044_326_a4b33d10.jpg',
     trimBorder: true,
     iconKey: 'salad',
-    relatedSlugs: ['healthy', 'lunch', 'low-carb', 'gluten-free'],
+    relatedSlugs: ['healthy', 'low-carb', 'gluten-free', 'dinner'],
   },
   {
     slug: 'kids-friendly',
@@ -285,7 +270,7 @@ export const CATEGORIES: CategoryItem[] = [
       'Save on groceries without sacrificing flavour using CRAVE & COOK budget recipes and cost calculators.',
     image: '/src/assets/images/recipe_spiced_masala_1797411765767.jpg',
     iconKey: 'wallet',
-    relatedSlugs: ['lunch', 'dinner', 'international', 'street-food'],
+    relatedSlugs: ['dinner', 'international', 'street-food', 'breakfast'],
   },
   {
     slug: 'cookies',

@@ -745,8 +745,6 @@ export const VANILLA_SPONGE_RELATED_FEATURED: RelatedFeaturedCard[] = [
 ];
 
 export const VANILLA_SPONGE_RELATED_SLUGS: string[] = [
-  'classic-vanilla-celebration-cake',
-  'rich-dark-chocolate-fudge-cake',
   'classic-black-forest-cake',
 ];
 

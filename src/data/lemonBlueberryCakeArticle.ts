@@ -992,8 +992,6 @@ export const LEMON_BLUEBERRY_RELATED_FEATURED: LemonBlueberryRelatedCard[] = [
 ];
 
 export const LEMON_BLUEBERRY_RELATED_SLUGS: string[] = [
-  'classic-vanilla-celebration-cake',
-  'rich-dark-chocolate-fudge-cake',
   'classic-black-forest-cake',
 ];
 

@@ -763,7 +763,6 @@ export const TRIPLE_RELATED_RECIPES: Array<{
 
 export const TRIPLE_RELATED_RECIPE_SLUGS: string[] = [
   'classic-black-forest-cake',
-  'velvety-red-velvet-cake',
   'chewy-walnut-chocolate-brownies',
 ];
 
