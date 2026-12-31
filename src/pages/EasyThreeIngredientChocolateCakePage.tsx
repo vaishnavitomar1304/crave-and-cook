@@ -252,8 +252,8 @@ export const EasyThreeIngredientChocolateCakePage: React.FC = () => {
     const lines: string[] = [
       title,
       isHi
-        ? `तैयारी: ${EASY_3ING_CHOC_META.prepMinutes} मिनट | बेकिंग: ${EASY_3ING_CHOC_META.cookMinutes} मिनट (170°C / 340°F) | ${servings} स्लाइस`
-        : `Prep: ${EASY_3ING_CHOC_META.prepMinutes} mins | Bake: ${EASY_3ING_CHOC_META.cookMinutes} mins (170°C / 340°F) | ${servings} ${servings === 1 ? 'slice' : 'slices'}`,
+        ? `तैयारी: ${EASY_3ING_CHOC_META.prepMinutes} मिनट | बेकिंग: ${EASY_3ING_CHOC_META.cookMinutes} मिनट (170°C / 340°F) | ठंडा समय: ${EASY_3ING_CHOC_META.coolingMinutes} मिनट | कुल समय: ${EASY_3ING_CHOC_META.totalMinutes} मिनट | ${servings} स्लाइस`
+        : `Prep: ${EASY_3ING_CHOC_META.prepMinutes} mins | Bake: ${EASY_3ING_CHOC_META.cookMinutes} mins at 170°C (340°F) | Cooling: ${EASY_3ING_CHOC_META.coolingMinutes} mins | Total: ${EASY_3ING_CHOC_META.totalMinutes} mins | ${servings} ${servings === 1 ? 'slice' : 'slices'}`,
       '',
       isHi ? 'विधि:' : 'Instructions:',
     ];
@@ -422,8 +422,8 @@ export const EasyThreeIngredientChocolateCakePage: React.FC = () => {
             </Link>
             <span className="inline-flex items-center gap-1 rounded-full border border-[#76127F]/18 bg-[#FDF6FE] px-3 py-1 text-xs font-bold text-[#4D075B] dark:border-[#5E286D] dark:bg-[#260E2E] dark:text-[#F9DDF2]">
               {isHi
-                ? 'सिर्फ 3 सामग्री · बिना तेल · झटपट बेक'
-                : 'Only 3 Ingredients · Oil-Free · Quick 34-Min Bake'}
+                ? 'सिर्फ 3 सामग्री · बिना तेल, बिना मक्खन · 25 मिनट बेकिंग'
+                : 'Only 3 Ingredients · No Oil, No Butter · 25-Min Bake'}
             </span>
           </div>
 
@@ -462,49 +462,61 @@ export const EasyThreeIngredientChocolateCakePage: React.FC = () => {
             </span>
           </div>
 
-          {/* Dedicated 9:16 Vertical Web Story-Ready Hero Photograph */}
-          <figure className="mt-6 mx-auto max-w-md overflow-hidden rounded-[24px] border border-[#76127F]/18 bg-[#FDF6FE] shadow-md dark:border-[#5E286D] dark:bg-[#260E2E]">
-            <img
-              src={EASY_3ING_CHOC_IMAGES.hero}
-              alt={isHi ? EASY_3ING_CHOC_META.heroAltHi : EASY_3ING_CHOC_META.heroAlt}
-              fetchPriority="high"
-              referrerPolicy="no-referrer"
-              className="w-full h-auto max-w-full block object-contain"
-            />
+          {/* Dedicated 16:9 Landscape High-Resolution Hero Photograph */}
+          <figure className="mt-6 w-full overflow-hidden rounded-[24px] border border-[#76127F]/18 bg-[#FDF6FE] shadow-md dark:border-[#5E286D] dark:bg-[#260E2E]">
+            <div className="aspect-video w-full overflow-hidden bg-[#FDF6FE] dark:bg-[#260E2E]">
+              <img
+                src={EASY_3ING_CHOC_IMAGES.hero}
+                alt={isHi ? EASY_3ING_CHOC_META.heroAltHi : EASY_3ING_CHOC_META.heroAlt}
+                width={1376}
+                height={768}
+                fetchPriority="high"
+                referrerPolicy="no-referrer"
+                className="h-full w-full block object-cover object-center"
+              />
+            </div>
             <figcaption className="px-4 py-3 text-xs sm:text-[13px] text-[#795D7B] dark:text-[#D9BEDF] border-t border-[#76127F]/12 dark:border-[#5E286D] text-center">
               {isHi
-                ? 'ताज़ा बेक किया 6 इंच का आसान 3-सामग्री चॉकलेट केक—सॉफ्ट, रिच और हल्की कोको डस्टिंग के साथ सर्व करने के लिए तैयार।'
-                : 'Freshly baked 6-inch Easy 3-Ingredient Chocolate Cake with a light cocoa powder dusting and a neat slice showing its soft, tender chocolate crumb.'}
+                ? 'ताज़ा बेक किया 6 इंच का बिना तेल, बिना मक्खन 3-सामग्री चॉकलेट केक—हल्की कोको डस्टिंग और सॉफ्ट चॉकलेट क्रम्ब के साथ।'
+                : 'Freshly baked 6-inch no-oil, no-butter 3-ingredient chocolate cake with a light cocoa powder dusting beside a neatly cut slice showing its soft dark chocolate crumb.'}
             </figcaption>
           </figure>
 
-          {/* Honest Recipe Metadata Grid */}
+          {/* Consistent Recipe Metadata Grid */}
           <div className="mt-6 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
             {[
               {
                 label: isHi ? 'तैयारी समय' : 'Prep Time',
-                value: isHi ? '10 मिनट' : `${EASY_3ING_CHOC_META.prepMinutes} mins`,
+                value: isHi
+                  ? `${EASY_3ING_CHOC_META.prepMinutes} मिनट`
+                  : `${EASY_3ING_CHOC_META.prepMinutes} mins`,
                 icon: Clock,
               },
               {
                 label: isHi ? 'बेकिंग समय' : 'Bake Time',
-                value: isHi ? '22–25 मिनट' : '22–25 mins',
+                value: isHi
+                  ? `${EASY_3ING_CHOC_META.cookMinutes} मिनट`
+                  : `${EASY_3ING_CHOC_META.cookMinutes} mins`,
                 icon: Flame,
               },
               {
                 label: isHi ? 'ठंडा समय' : 'Cooling',
-                value: isHi ? '25 मिनट' : `${EASY_3ING_CHOC_META.coolingMinutes} mins`,
+                value: isHi
+                  ? `${EASY_3ING_CHOC_META.coolingMinutes} मिनट`
+                  : `${EASY_3ING_CHOC_META.coolingMinutes} mins`,
                 icon: Clock,
               },
               {
-                label: isHi ? 'तापमान' : 'Oven Temp',
-                value: '170°C / 340°F',
-                icon: Sparkles,
+                label: isHi ? 'कुल समय' : 'Total Time',
+                value: isHi
+                  ? `${EASY_3ING_CHOC_META.totalMinutes} मिनट`
+                  : `${EASY_3ING_CHOC_META.totalMinutes} mins`,
+                icon: Clock,
               },
               {
-                label: isHi ? 'केक टिन' : 'Tin Size',
-                value: isHi ? '6 इंच गोल' : '6-inch Round',
-                icon: Circle,
+                label: isHi ? 'ओवन तापमान' : 'Oven Temp',
+                value: '170°C (340°F)',
+                icon: Sparkles,
               },
               {
                 label: isHi ? 'सर्विंग' : 'Yield',
@@ -536,13 +548,13 @@ export const EasyThreeIngredientChocolateCakePage: React.FC = () => {
               ? [
                   'केवल 3 मुख्य सामग्री—डार्क चॉकलेट, रूम टेम्परेचर अंडे और सेल्फ-रेज़िंग मैदा',
                   'पूरी तरह बिना तेल और बिना मक्खन के तैयार रिच व मुलायम चॉकलेट केक',
-                  'सिर्फ 10 मिनट की तैयारी और 22–25 मिनट में ओवन या कढ़ाई में आसानी से बेक',
+                  '10 मिनट तैयारी, 170°C (340°F) पर 25 मिनट बेकिंग और 25 मिनट ठंडा समय (कुल 60 मिनट)',
                   'सर्व करने से पहले वैकल्पिक कोको डस्टिंग या पिघली डार्क चॉकलेट से सजाएं',
                 ]
               : [
                   'Strictly 3 everyday ingredients—dark chocolate, room-temperature eggs, and self-raising flour',
                   'Naturally oil-free and butter-free with a rich cocoa flavour and soft, tender crumb',
-                  'Mixed in 10 minutes and baked in 22–25 minutes at 170°C (or stovetop kadhai)',
+                  '10 mins prep, 25 mins bake at 170°C (340°F), and 25 mins cooling (60 mins total)',
                   'Delicious plain, or finish with optional cocoa powder dusting or melted chocolate drizzle',
                 ]
             ).map((highlight) => (
@@ -602,14 +614,14 @@ export const EasyThreeIngredientChocolateCakePage: React.FC = () => {
           </div>
         </div>
 
-        {/* ABOUT THIS RECIPE — EXACT OWNER-PROVIDED SECTION */}
+        {/* MY PERSONAL EXPERIENCE — PRESERVES GENUINE OWNER-PROVIDED COPY WITHOUT FABRICATION */}
         <section className="mb-8 rounded-[28px] border border-[#76127F]/14 bg-white/95 p-5 sm:p-8 shadow-cc-card dark:border-[#5E286D] dark:bg-[#31123B]">
-          <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#EC278F] dark:text-[#F9A8D4] mb-1">
+          <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#241426] dark:text-[#FDF4FA] mb-1.5">
             {EASY_3ING_CHOC_ABOUT.sectionTitle[lang]}
-          </span>
-          <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#241426] dark:text-[#FDF4FA] mb-3">
-            {EASY_3ING_CHOC_ABOUT.subheading[lang]}
           </h2>
+          <p className="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#EC278F] dark:text-[#F9A8D4] mb-3">
+            {EASY_3ING_CHOC_ABOUT.subheading[lang]}
+          </p>
           <p className="text-sm sm:text-base text-[#241426]/90 dark:text-[#FDF4FA]/90 leading-relaxed">
             {EASY_3ING_CHOC_ABOUT.body[lang]}
           </p>
@@ -806,15 +818,16 @@ export const EasyThreeIngredientChocolateCakePage: React.FC = () => {
                 <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] mt-1">
                   {isHi ? (
                     <>
-                      तैयारी: <strong>10 मिनट</strong> · बेकिंग: <strong>22–25 मिनट</strong> (
-                      <strong>170°C / 340°F</strong>) · टिन: <strong>6 इंच गोल</strong> · ठंडा समय:{' '}
-                      <strong>25 मिनट</strong>
+                      तैयारी: <strong>10 मिनट</strong> · बेकिंग: <strong>25 मिनट</strong> (
+                      <strong>170°C / 340°F</strong>) · ठंडा समय: <strong>25 मिनट</strong> · कुल समय:{' '}
+                      <strong>60 मिनट</strong> · टिन: <strong>6 इंच गोल</strong>
                     </>
                   ) : (
                     <>
-                      Active Prep: <strong>10 minutes</strong> · Oven Bake:{' '}
-                      <strong>22–25 minutes at 170°C (340°F)</strong> · Tin:{' '}
-                      <strong>6-inch (15 cm) round</strong> · Cooling: <strong>25 minutes</strong>.
+                      Prep: <strong>10 minutes</strong> · Oven Bake:{' '}
+                      <strong>25 minutes at 170°C (340°F)</strong> · Cooling:{' '}
+                      <strong>25 minutes</strong> · Total: <strong>60 minutes</strong> · Tin:{' '}
+                      <strong>6-inch (15 cm) round</strong>.
                     </>
                   )}
                 </p>

@@ -48,13 +48,13 @@ export const Easy3IngChocServingCalculator: React.FC<ServingCalculatorProps> = (
   const panAndBakeAdvice = useMemo(() => {
     if (servings <= 4) {
       return isHi
-        ? 'छोटा बैच (1–4 स्लाइस): 4 से 5 इंच (10–13 सेमी) का पार्चमेंट लगा टिन या 2–4 रमैकिन इस्तेमाल करें और 170°C पर 16–20 मिनट बेक करें।'
-        : 'Small batch (1–4 slices): bake in a 4- to 5-inch (10–13 cm) lined round tin or 2–4 ramekins at 170°C (340°F) for 16–20 minutes until a skewer comes out clean.';
+        ? 'छोटा बैच (1–4 स्लाइस): 4 से 5 इंच (10–13 सेमी) का पार्चमेंट लगा टिन या 2–4 रमैकिन इस्तेमाल करें और 170°C (340°F) पर 16–20 मिनट बेक करें (टूथपिक से चेक करें)।'
+        : 'Small batch (1–4 slices): bake in a 4- to 5-inch (10–13 cm) lined round tin or 2–4 ramekins at 170°C (340°F) for 16–20 minutes until a toothpick comes out clean.';
     }
     if (servings <= 10) {
       return isHi
-        ? 'स्टैंडर्ड बैच (5–10 स्लाइस): 6 इंच (15 सेमी) का पार्चमेंट लगा गोल केक टिन इस्तेमाल करें और 170°C (340°F) पर 22–25 मिनट बेक करें।'
-        : 'Standard batch (5–10 slices): bake in one 6-inch (15 cm) parchment-lined round cake tin at 170°C (340°F) for 22–25 minutes—check around minute 21.';
+        ? 'स्टैंडर्ड बैच (5–10 स्लाइस): 6 इंच (15 सेमी) का पार्चमेंट लगा गोल केक टिन इस्तेमाल करें और 170°C (340°F) पर 25 मिनट बेक करें (22वें मिनट से टूथपिक से चेक करें)।'
+        : 'Standard batch (5–10 slices): bake in one 6-inch (15 cm) parchment-lined round cake tin at 170°C (340°F) for 25 minutes—begin checking for doneness at minute 22.';
     }
     if (servings <= 14) {
       return isHi
@@ -62,8 +62,8 @@ export const Easy3IngChocServingCalculator: React.FC<ServingCalculatorProps> = (
         : 'Medium-large batch (11–14 slices): bake in one 8-inch (20 cm) lined round cake tin at 170°C (340°F) for 26–30 minutes (baking time does not double with batch size).';
     }
     return isHi
-      ? 'पार्टी बैच (15–20 स्लाइस): बैटर को दो 6 इंच (15 सेमी) गोल टिन में बराबर बांटें और 170°C (340°F) पर 24–28 मिनट बेक करें (ओवन तापमान हमेशा 170°C ही रखें)।'
-      : 'Party batch (15–20 slices): divide batter evenly between two 6-inch (15 cm) lined round tins and bake at 170°C (340°F) for 24–28 minutes—keep oven temperature constant at 170°C.';
+      ? 'पार्टी बैच (15–20 स्लाइस): बैटर को दो 6 इंच (15 सेमी) गोल टिन में बराबर बांटें और 170°C (340°F) पर 25–28 मिनट बेक करें (ओवन तापमान हमेशा 170°C / 340°F ही रखें)।'
+      : 'Party batch (15–20 slices): divide batter evenly between two 6-inch (15 cm) lined round tins and bake at 170°C (340°F) for 25–28 minutes—keep oven temperature constant at 170°C (340°F).';
   }, [servings, isHi]);
 
   const baseThreeIngredients = EASY_3ING_CHOC_INGREDIENTS.filter((i) => !i.optional);
@@ -530,8 +530,8 @@ export const Easy3IngChocGramsToCupsConverter: React.FC<{lang: Easy3IngChocLang}
           </div>
           <p className="text-xs text-[#795D7B] dark:text-[#D9BEDF]">
             {isHi
-              ? 'इस केक के लिए सही बेकिंग तापमान: 170°C / 340°F (कन्वेक्शन या फैन ओवन में 155–160°C)।'
-              : 'Recommended baking temp for this cake: 170°C / 340°F (155–160°C for fan-forced ovens).'}
+              ? 'इस केक के लिए सही बेकिंग तापमान: 170°C (340°F), बेकिंग समय: 25 मिनट।'
+              : 'Baking temperature for this cake: 170°C (340°F), bake time: 25 minutes.'}
           </p>
         </div>
       </div>

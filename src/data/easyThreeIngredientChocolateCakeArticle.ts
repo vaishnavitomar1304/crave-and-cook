@@ -41,7 +41,7 @@ export const EASY_3ING_CHOC_PATH =
   '/recipes/category/cakes-baking/chocolate-cakes/easy-3-ingredient-chocolate-cake';
 
 export const EASY_3ING_CHOC_IMAGES = {
-  hero: '/src/assets/images/choc_3ing_hero_1798725161954.jpg',
+  hero: '/src/assets/images/choc_3ing_hero_landscape_1798739257035.jpg',
   ingredients: '/src/assets/images/choc_3ing_ingredients_1798725161774.jpg',
   stepMelt: '/src/assets/images/choc_3ing_step_melt_1798725161956.jpg',
   stepBatter: '/src/assets/images/choc_3ing_step_batter_1798725162841.jpg',
@@ -52,24 +52,25 @@ export const EASY_3ING_CHOC_IMAGES = {
 export const EASY_3ING_CHOC_META = {
   slug: EASY_3ING_CHOC_SLUG,
   path: EASY_3ING_CHOC_PATH,
-  title: 'Busy Day Dessert! Easy 3-Ingredient Chocolate Cake',
-  titleHi: 'व्यस्त दिन का आसान डेज़र्ट! 3 सामग्री वाला चॉकलेट केक',
-  webStoryTitle: 'Easy 3-Ingredient Chocolate Cake',
-  seoTitle: 'Busy Day Dessert! Easy 3-Ingredient Chocolate Cake Recipe | CRAVE & COOK',
+  title: 'No Oil, No Butter: This 3-Ingredient Chocolate Cake Tastes Straight Out of a Bakery',
+  titleHi: 'बिना तेल, बिना मक्खन: सिर्फ 3 सामग्री से बना बेकरी जैसा स्वादिष्ट चॉकलेट केक',
+  webStoryTitle: 'No Oil, No Butter: 3-Ingredient Chocolate Cake',
+  seoTitle:
+    'No Oil, No Butter: This 3-Ingredient Chocolate Cake Tastes Straight Out of a Bakery | CRAVE & COOK',
   metaDescription:
-    'Make this easy 3-ingredient chocolate cake in just 34 minutes of prep and baking—rich, soft, oil-free homemade chocolate cake using dark chocolate, eggs, and self-raising flour.',
+    'Make this no-oil, no-butter 3-ingredient chocolate cake with 10 mins prep, 25 mins baking at 170°C (340°F), and 25 mins cooling (60 mins total)—rich, soft, and simple.',
   shortSummary:
-    'A rich, soft, oil-free 3-ingredient chocolate cake made with dark chocolate, room-temperature eggs, and self-raising flour—mixed in 10 minutes and baked to tender perfection.',
+    'A rich, soft, oil-free and butter-free 3-ingredient chocolate cake made with dark chocolate, room-temperature eggs, and self-raising flour—10 minutes prep and 25 minutes in the oven at 170°C (340°F).',
   shortSummaryHi:
-    'सिर्फ 3 साधारण चीज़ों—डार्क चॉकलेट, अंडे और सेल्फ-रेज़िंग मैदा—से बना बेहद सॉफ्ट, रिच और बिना तेल वाला होममेड चॉकलेट केक। मात्र 10 मिनट में बैटर तैयार करें और झटपट बेक करें।',
+    'सिर्फ 3 साधारण चीज़ों—डार्क चॉकलेट, रूम टेम्परेचर अंडे और सेल्फ-रेज़िंग मैदा—से बना बेहद सॉफ्ट, रिच और बिना तेल व बिना मक्खन वाला होममेड चॉकलेट केक। 10 मिनट तैयारी और 170°C (340°F) पर 25 मिनट बेकिंग।',
   primaryKeyword: 'easy 3-ingredient chocolate cake',
   secondaryKeywords: [
     '3-ingredient chocolate cake',
     '3 ingredients chocolate cake',
+    'no oil no butter chocolate cake',
     'simple chocolate cake recipe',
     'quick homemade chocolate cake',
     'oil-free chocolate cake',
-    'busy day chocolate dessert',
   ],
   categoryName: 'Cake Recipes',
   categoryNameHi: 'केक रेसिपीज़',
@@ -84,10 +85,10 @@ export const EASY_3ING_CHOC_META = {
   dietLabel: 'Oil-Free · Butter-Free · Vegetarian (Contains Eggs)',
   dietLabelHi: 'बिना तेल · बिना मक्खन · अंडे सहित',
   prepMinutes: 10,
-  cookMinutes: 24,
+  cookMinutes: 25,
   coolingMinutes: 25,
-  totalMinutes: 34,
-  tableReadyMinutes: 59,
+  totalMinutes: 60,
+  tableReadyMinutes: 60,
   baseServings: 8,
   minServings: 1,
   maxServings: 20,
@@ -100,11 +101,11 @@ export const EASY_3ING_CHOC_META = {
   authorRoleHi: 'संस्थापक एवं संपादक, CRAVE & COOK',
   publishedDate: '2026-12-31',
   lastUpdated: '2026-12-31',
-  tags: ['Chocolate', '3-Ingredient', 'Quick Bake', 'Oil-Free', 'Easy', 'Bilingual'],
+  tags: ['Chocolate', '3-Ingredient', 'No Oil', 'No Butter', 'Easy', 'Bilingual'],
   heroAlt:
-    'Freshly baked 6-inch easy 3-ingredient dark chocolate cake with a light cocoa powder dusting on a cream ceramic cake stand beside a neatly cut slice on a plate showing soft, moist chocolate crumb.',
+    'Wide 16:9 landscape view of a freshly baked 6-inch round 3-ingredient dark chocolate cake with a light cocoa powder dusting on a cream ceramic cake stand beside a neatly cut slice on a plate with a brass fork showing soft, moist dark chocolate crumb.',
   heroAltHi:
-    'क्रीम सेरामिक केक स्टैंड पर रखा ताज़ा बेक किया हुआ 6 इंच का 3-सामग्री डार्क चॉकलेट केक, हल्की कोको डस्टिंग और पास की प्लेट में कटे हुए सॉफ्ट स्लाइस के साथ।',
+    'क्रीम सेरामिक केक स्टैंड पर रखा ताज़ा बेक किया हुआ 6 इंच का 3-सामग्री डार्क चॉकलेट केक, हल्की कोको डस्टिंग और पास की प्लेट में कटे हुए सॉफ्ट स्लाइस व ब्रास फोर्क के साथ।',
   ingredientsAlt:
     'Overhead vertical flat-lay of the three main cake ingredients in separate white bowls on light marble: chopped dark chocolate chunks, four whole brown eggs, and sifted self-raising flour with a measuring spoon.',
   ingredientsAltHi:
@@ -112,13 +113,13 @@ export const EASY_3ING_CHOC_META = {
 } as const;
 
 /**
- * Exact Owner-Provided "About This Recipe" Section (preserved verbatim in English,
- * naturally translated in Hindi).
+ * Owner-provided intro text preserved verbatim under the requested
+ * "My Personal Experience" heading (truthful, with no fabricated story).
  */
 export const EASY_3ING_CHOC_ABOUT = {
   sectionTitle: {
-    en: 'About This Recipe',
-    hi: 'इस रेसिपी के बारे में',
+    en: 'My Personal Experience',
+    hi: 'मेरा व्यक्तिगत अनुभव',
   },
   subheading: {
     en: 'A Little Chocolate Happiness',
@@ -496,13 +497,13 @@ export const EASY_3ING_CHOC_STEPS: Easy3IngChocStep[] = [
   {
     stepNumber: 1,
     stageLabel: {en: 'Preparation', hi: 'तैयारी'},
-    durationHint: {en: '3 mins', hi: '3 मिनट'},
+    durationHint: {en: '2 mins', hi: '2 मिनट'},
     title: {
       en: 'Preheat the Oven & Line the Cake Tin',
       hi: 'ओवन प्रीहीट करें और केक टिन तैयार करें',
     },
     instruction: {
-      en: 'Preheat your oven to 170°C (340°F / Gas Mark 3) with a rack positioned in the centre. Line the base and sides of a 6-inch (15 cm) round cake tin neatly with baking parchment so the baked cake lifts out effortlessly without sticking.',
+      en: 'Preheat your oven to 170°C (340°F) with a rack positioned in the centre. Line the base and sides of a 6-inch (15 cm) round cake tin neatly with baking parchment so the baked cake lifts out effortlessly without sticking.',
       hi: 'ओवन को 170°C (340°F) पर प्रीहीट करें और रैक को बीच में रखें। 6 इंच (15 सेमी) के गोल केक टिन के तल और किनारों पर बेकिंग पार्चमेंट पेपर अच्छी तरह लगा लें ताकि बेक होने के बाद केक आसानी से बाहर निकल आए।',
     },
   },
@@ -562,14 +563,14 @@ export const EASY_3ING_CHOC_STEPS: Easy3IngChocStep[] = [
   {
     stepNumber: 5,
     stageLabel: {en: 'Pan & Bake', hi: 'टिन में डालकर बेक करें'},
-    durationHint: {en: '22–25 mins', hi: '22–25 मिनट'},
+    durationHint: {en: '25 mins', hi: '25 मिनट'},
     title: {
-      en: 'Pour into the Lined Tin, Tap Gently & Bake',
-      hi: 'पार्चमेंट लगे टिन में डालें, हल्का टैप करें और बेक करें',
+      en: 'Pour into the Lined Tin, Tap Gently & Bake at 170°C (340°F)',
+      hi: 'पार्चमेंट लगे टिन में डालें, हल्का टैप करें और 170°C (340°F) पर बेक करें',
     },
     instruction: {
-      en: 'Pour the smooth chocolate batter into your prepared 6-inch lined cake tin and level the top gently with the spatula. Tap the tin lightly on the counter 2–3 times to release large trapped air bubbles. Bake on the centre rack at 170°C (340°F) for 22–25 minutes. Check closely from minute 21 onward—the cake is ready when the top springs back lightly to the touch and a wooden skewer inserted in the centre comes out clean or with just a couple of soft moist crumbs.',
-      hi: 'स्मूद चॉकलेट बैटर को तैयार 6 इंच के टिन में डालें और ऊपर से बराबर कर लें। बड़े एयर बबल्स निकालने के लिए टिन को काउंटर पर हल्के से 2–3 बार टैप करें। अब 170°C (340°F) पर बीच वाले रैक में 22–25 मिनट तक बेक करें। 21वें मिनट से केक पर नज़र रखें—जब ऊपरी सतह हल्के दबाने पर वापस उठे और बीच में टूथपिक डालने पर साफ या 1–2 मुलायम क्रम्ब्स के साथ बाहर आए, तब केक तैयार है।',
+      en: 'Pour the smooth chocolate batter into your prepared 6-inch lined cake tin and level the top gently with the spatula. Tap the tin lightly on the counter 2–3 times to release large trapped air bubbles. Bake on the centre rack at 170°C (340°F) for 25 minutes. Begin checking for doneness at minute 22—the cake is fully baked when the top looks set, springs back lightly when gently pressed, and a wooden toothpick or skewer inserted in the centre comes out clean or with 1–2 soft moist crumbs (no wet batter).',
+      hi: 'स्मूद चॉकलेट बैटर को तैयार 6 इंच के टिन में डालें और ऊपर से बराबर कर लें। बड़े एयर बबल्स निकालने के लिए टिन को काउंटर पर हल्के से 2–3 बार टैप करें। अब 170°C (340°F) पर बीच वाले रैक में 25 मिनट तक बेक करें। 22वें मिनट से केक चेक करना शुरू करें—जब ऊपरी सतह सेट दिखे, हल्के दबाने पर वापस उठे और बीच में टूथपिक या सींक डालने पर वह साफ या 1–2 मुलायम क्रम्ब्स के साथ बाहर आए (गीला बैटर न लगा हो), तब केक पूरी तरह बेक हो चुका है।',
     },
     image: EASY_3ING_CHOC_IMAGES.stepPan,
     imageAlt: {
@@ -586,8 +587,8 @@ export const EASY_3ING_CHOC_STEPS: Easy3IngChocStep[] = [
       hi: 'वायर रैक पर ठंडा करें, मनपसंद फिनिश दें और स्लाइस काटें',
     },
     instruction: {
-      en: 'Let the cake rest in its tin for 10 minutes after removing from the oven, then lift out by the parchment edges onto a wire rack and cool completely (about 15–20 more minutes) before slicing so every wedge holds its neat shape. Enjoy it plain for pure 3-ingredient simplicity, or add a light dusting of cocoa powder or a drizzle of melted dark chocolate right before serving.',
-      hi: 'ओवन से निकालने के बाद केक को टिन में 10 मिनट आराम करने दें, फिर पार्चमेंट पेपर पकड़कर वायर कूलिंग रैक पर निकालें और पूरी तरह ठंडा होने दें (लगभग 15–20 मिनट)। गर्म केक बिल्कुल न काटें ताकि हर स्लाइस साफ और सुंदर निकले। इसे सादा सर्व करें या सर्व करने से पहले हल्का कोको पाउडर छिड़कें या थोड़ी पिघली डार्क चॉकलेट ड्रिज़ल करें।',
+      en: 'Let the cake rest in its tin for 10 minutes after removing from the oven, then lift out by the parchment edges onto a wire rack and cool for 15 more minutes (25 minutes total cooling) before slicing so every wedge holds its neat shape. Enjoy it plain for pure 3-ingredient simplicity, or add a light dusting of cocoa powder or a drizzle of melted dark chocolate right before serving.',
+      hi: 'ओवन से निकालने के बाद केक को टिन में 10 मिनट आराम करने दें, फिर पार्चमेंट पेपर पकड़कर वायर कूलिंग रैक पर निकालें और 15 मिनट और (कुल 25 मिनट) पूरी तरह ठंडा होने दें। गर्म केक बिल्कुल न काटें ताकि हर स्लाइस साफ और सुंदर निकले। इसे सादा सर्व करें या सर्व करने से पहले हल्का कोको पाउडर छिड़कें या थोड़ी पिघली डार्क चॉकलेट ड्रिज़ल करें।',
     },
     image: EASY_3ING_CHOC_IMAGES.stepBaked,
     imageAlt: {
@@ -843,8 +844,8 @@ export const EASY_3ING_CHOC_FAQS: Easy3IngChocFaq[] = [
       hi: '3-सामग्री वाला चॉकलेट केक बनाने में कुल कितना समय लगता है?',
     },
     answer: {
-      en: 'Active preparation takes about 10 minutes (melting the chocolate, whipping the eggs, and folding in the sifted self-raising flour) and oven baking takes 22–25 minutes—around 34 minutes from start to out of the oven. Allow an extra 25 minutes of cooling time before slicing so the cake sets neatly (about 1 hour total before serving).',
-      hi: 'बैटर तैयार करने में करीब 10 मिनट लगते हैं (चॉकलेट पिघलाना, अंडे फेंटना और मैदा मिलाना) और ओवन में बेक होने में 22–25 मिनट लगते हैं—यानी करीब 34 मिनट में केक बेक हो जाता है। साफ स्लाइस काटने के लिए लगभग 25 मिनट ठंडा होने दें, जिससे सर्व करने तक कुल करीब 1 घंटा लगता है।',
+      en: 'Preparation takes 10 minutes (preheating the oven to 170°C / 340°F, melting the chocolate, whipping the eggs, and folding in the sifted self-raising flour), oven baking takes 25 minutes, and cooling takes 25 minutes before slicing—60 minutes (1 hour) total from start to serving.',
+      hi: 'तैयारी में 10 मिनट लगते हैं (ओवन को 170°C / 340°F पर प्रीहीट करना, चॉकलेट पिघलाना, अंडे फेंटना और मैदा मिलाना), ओवन में बेक होने में 25 मिनट लगते हैं और साफ स्लाइस काटने से पहले ठंडा करने में 25 मिनट लगते हैं—यानी शुरू से सर्व करने तक कुल 60 मिनट (1 घंटा) लगते हैं।',
     },
   },
   {
@@ -854,8 +855,8 @@ export const EASY_3ING_CHOC_FAQS: Easy3IngChocFaq[] = [
       hi: 'मुझे कैसे पता चलेगा कि मेरा चॉकलेट केक पूरी तरह बेक हो चुका है?',
     },
     answer: {
-      en: 'Start checking around 21–22 minutes. Your chocolate cake is fully baked when the top looks set and matte rather than glossy, springs back gently when lightly touched in the centre, and a wooden toothpick or skewer inserted into the middle comes out clean or with just one or two soft, dry-ish crumbs (no wet liquid batter). Avoid overbaking so the crumb stays tender and rich.',
-      hi: '21–22 मिनट पर केक चेक करना शुरू करें। जब केक की ऊपरी सतह गीली चमक के बजाय सेट दिखे, बीच में हल्के दबाने पर वापस उठे और बीच में टूथपिक या सींक डालने पर वह साफ या 1–2 नरम क्रम्ब्स के साथ बाहर आए (गीला बैटर न लगा हो), तो समझ लें कि केक पूरी तरह बेक हो चुका है। ज़रूरत से ज़्यादा बेक न करें ताकि केक सॉफ्ट बना रहे।',
+      en: 'Begin checking at 22 minutes during the 25-minute bake at 170°C (340°F). Your chocolate cake is fully baked when the top looks set and matte rather than glossy, springs back lightly when gently pressed in the centre, and a wooden toothpick or skewer inserted into the middle comes out clean or with 1–2 soft moist crumbs (no wet batter). Avoid overbaking so the crumb stays tender and rich.',
+      hi: '170°C (340°F) पर 25 मिनट की बेकिंग के दौरान 22वें मिनट से केक चेक करना शुरू करें। जब ऊपरी सतह गीली चमक के बजाय सेट दिखे, बीच में हल्के दबाने पर वापस उठे और बीच में टूथपिक या सींक डालने पर वह साफ या 1–2 मुलायम क्रम्ब्स के साथ बाहर आए (गीला बैटर न लगा हो), तो समझ लें कि केक पूरी तरह बेक हो चुका है। ज़रूरत से ज़्यादा बेक न करें ताकि केक सॉफ्ट बना रहे।',
     },
   },
 ];
