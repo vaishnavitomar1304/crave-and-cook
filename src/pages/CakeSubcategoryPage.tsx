@@ -196,6 +196,12 @@ import {
   THREE_ING_OREO_META,
   THREE_ING_OREO_PATH,
 } from '../data/threeIngredientOreoCakeArticle';
+import {
+  EASY_3ING_CHOC_IMAGES,
+  EASY_3ING_CHOC_META,
+  EASY_3ING_CHOC_PATH,
+  EASY_3ING_CHOC_SLUG,
+} from '../data/easyThreeIngredientChocolateCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -266,6 +272,19 @@ export function CakeSubcategoryPage() {
 
   const rawSubArticles = isChocolateSub
     ? [
+        {
+          id: EASY_3ING_CHOC_SLUG,
+          path: EASY_3ING_CHOC_PATH,
+          title: EASY_3ING_CHOC_META.title,
+          summary: EASY_3ING_CHOC_META.shortSummary,
+          image: EASY_3ING_CHOC_IMAGES.hero,
+          tags: EASY_3ING_CHOC_META.tags,
+          prepMinutes: EASY_3ING_CHOC_META.prepMinutes,
+          cookMinutes: EASY_3ING_CHOC_META.cookMinutes,
+          baseServings: EASY_3ING_CHOC_META.baseServings,
+          difficulty: 'Easy' as const,
+          calories: 201,
+        },
         {
           id: 'easy-chocolate-ganache-cake',
           path: GANACHE_CAKE_PATH,
