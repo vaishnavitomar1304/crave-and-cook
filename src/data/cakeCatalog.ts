@@ -188,6 +188,12 @@ import {
   THREE_ING_OREO_META,
   THREE_ING_OREO_PATH,
 } from './threeIngredientOreoCakeArticle';
+import {
+  EASY_3ING_CHOC_IMAGES,
+  EASY_3ING_CHOC_META,
+  EASY_3ING_CHOC_PATH,
+  EASY_3ING_CHOC_SLUG,
+} from './easyThreeIngredientChocolateCakeArticle';
 
 export interface CakeCatalogEntry {
   slug: string;
@@ -302,6 +308,22 @@ export const CAKE_CATALOG: CakeCatalogEntry[] = [
     tags: GANACHE_CAKE_META.tags,
     eggless: false,
     flavorGroup: ['chocolate', 'ganache'],
+  },
+  {
+    slug: EASY_3ING_CHOC_SLUG,
+    path: EASY_3ING_CHOC_PATH,
+    title: EASY_3ING_CHOC_META.title,
+    summary: EASY_3ING_CHOC_META.shortSummary,
+    image: EASY_3ING_CHOC_IMAGES.hero,
+    subcategoryName: 'Chocolate Cakes',
+    subcategorySlug: 'chocolate-cakes',
+    prepMinutes: EASY_3ING_CHOC_META.prepMinutes,
+    cookMinutes: EASY_3ING_CHOC_META.cookMinutes,
+    totalMinutes: EASY_3ING_CHOC_META.totalMinutes,
+    baseServings: EASY_3ING_CHOC_META.baseServings,
+    tags: EASY_3ING_CHOC_META.tags,
+    eggless: false,
+    flavorGroup: ['chocolate', 'quick', 'oil-free'],
   },
   {
     slug: 'homemade-red-velvet-cake',

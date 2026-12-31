@@ -193,6 +193,11 @@ import {
   THREE_ING_OREO_META,
   THREE_ING_OREO_PATH,
 } from '../data/threeIngredientOreoCakeArticle';
+import {
+  EASY_3ING_CHOC_IMAGES,
+  EASY_3ING_CHOC_META,
+  EASY_3ING_CHOC_PATH,
+} from '../data/easyThreeIngredientChocolateCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -1012,6 +1017,25 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: threeIngOreoHeroLoc,
               title: THREE_ING_OREO_META.seoTitle,
               caption: THREE_ING_OREO_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+
+  {
+    const easy3IngChocHeroLoc = toAbsoluteImageUrl(EASY_3ING_CHOC_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(EASY_3ING_CHOC_PATH),
+      lastmod: isValidIsoDate(EASY_3ING_CHOC_META.lastUpdated)
+        ? EASY_3ING_CHOC_META.lastUpdated
+        : undefined,
+      images: easy3IngChocHeroLoc
+        ? [
+            {
+              loc: easy3IngChocHeroLoc,
+              title: EASY_3ING_CHOC_META.seoTitle,
+              caption: EASY_3ING_CHOC_META.shortSummary,
             },
           ]
         : undefined,
