@@ -43,7 +43,9 @@ export const EASY_3ING_CHOC_PATH =
 export const EASY_3ING_CHOC_IMAGES = {
   hero: '/src/assets/images/choc_3ing_hero_landscape_1798739257035.jpg',
   ingredients: '/src/assets/images/choc_3ing_ingredients_1798725161774.jpg',
+  stepPrep: '/src/assets/images/choc_3ing_step_prep_1798740508997.jpg',
   stepMelt: '/src/assets/images/choc_3ing_step_melt_1798725161956.jpg',
+  stepFold: '/src/assets/images/choc_3ing_step_fold_1798740510288.jpg',
   stepBatter: '/src/assets/images/choc_3ing_step_batter_1798725162841.jpg',
   stepPan: '/src/assets/images/choc_3ing_step_pan_1798725164919.jpg',
   stepBaked: '/src/assets/images/choc_3ing_step_baked_1798725165036.jpg',
@@ -488,7 +490,7 @@ export interface Easy3IngChocStep {
   title: BilingualText;
   instruction: BilingualText;
   tip?: BilingualText;
-  /** Unique 9:16 photo assigned strictly once to its matching baking stage; omitted on steps without a dedicated photo. */
+  /** Unique 9:16 stage photograph assigned strictly once to its matching baking step. */
   image?: string;
   imageAlt?: BilingualText;
 }
@@ -505,6 +507,11 @@ export const EASY_3ING_CHOC_STEPS: Easy3IngChocStep[] = [
     instruction: {
       en: 'Preheat your oven to 170°C (340°F) with a rack positioned in the centre. Line the base and sides of a 6-inch (15 cm) round cake tin neatly with baking parchment so the baked cake lifts out effortlessly without sticking.',
       hi: 'ओवन को 170°C (340°F) पर प्रीहीट करें और रैक को बीच में रखें। 6 इंच (15 सेमी) के गोल केक टिन के तल और किनारों पर बेकिंग पार्चमेंट पेपर अच्छी तरह लगा लें ताकि बेक होने के बाद केक आसानी से बाहर निकल आए।',
+    },
+    image: EASY_3ING_CHOC_IMAGES.stepPrep,
+    imageAlt: {
+      en: 'Empty 6-inch round silver cake tin neatly lined along its base and sides with crisp white baking parchment beside a parchment roll and kitchen scissors on veined cream marble.',
+      hi: 'क्रीम मार्बल काउंटर पर पार्चमेंट रोल और कैंची के साथ बेकिंग पार्चमेंट पेपर से अच्छी तरह सजा हुआ 6 इंच का गोल सिल्वर केक टिन।',
     },
   },
   {
@@ -540,6 +547,11 @@ export const EASY_3ING_CHOC_STEPS: Easy3IngChocStep[] = [
     instruction: {
       en: 'Slowly pour the lukewarm melted dark chocolate down the side of the bowl of whipped eggs. Using a silicone spatula, gently fold from the bottom up in steady, unhurried strokes until the chocolate and eggs blend into a uniform, velvety brown mixture with no streaks.',
       hi: 'हल्की गुनगुनी पिघली डार्क चॉकलेट को धीरे-धीरे फेंटे हुए अंडों के बाउल में डालें। सिलिकॉन स्पैचुला की मदद से नीचे से ऊपर की ओर हल्के हाथों से आराम से फोल्ड करें जब तक दोनों पूरी तरह एकसार और मखमली न हो जाएं।',
+    },
+    image: EASY_3ING_CHOC_IMAGES.stepFold,
+    imageAlt: {
+      en: 'Matte white ceramic mixing bowl showing glossy melted dark chocolate gently swirled and folded into pale whipped eggs with a wooden-handled silicone spatula on cream marble.',
+      hi: 'सफेद सेरामिक बाउल में फेंटे हुए हल्के अंडों के साथ सिलिकॉन स्पैचुला से फोल्ड होती चमकदार पिघली डार्क चॉकलेट।',
     },
   },
   {
@@ -794,8 +806,8 @@ export function calculateEasy3IngChocNutrition(
 }
 
 /**
- * Exact Owner-Provided 5 FAQ Questions (preserved verbatim in English,
- * naturally translated into Hindi, with accurate, honest baking answers).
+ * Complete bilingual FAQs: preserves all 5 original questions unchanged and adds
+ * only the 5 missing questions from the required 7-question checklist (zero duplicates).
  */
 export interface Easy3IngChocFaq {
   id: string;
@@ -804,6 +816,28 @@ export interface Easy3IngChocFaq {
 }
 
 export const EASY_3ING_CHOC_FAQS: Easy3IngChocFaq[] = [
+  {
+    id: 'faq-only-3-ingredients',
+    question: {
+      en: 'Can I make a chocolate cake with only 3 ingredients?',
+      hi: 'क्या मैं केवल 3 सामग्री से चॉकलेट केक बना सकता/सकती हूँ?',
+    },
+    answer: {
+      en: 'Yes! You can bake a soft, rich chocolate cake with just 3 everyday ingredients—dark or semi-sweet chocolate, large room-temperature eggs, and self-raising flour. Whipping the eggs builds light structure and lift while the melted dark chocolate brings deep cocoa flavour, sweetness, and natural cocoa butter moisture, so no oil, butter, or extra sugar is required.',
+      hi: 'हाँ, बिल्कुल! आप सिर्फ 3 रोज़मर्रा की सामग्री—डार्क या सेमी-स्वीट चॉकलेट, रूम टेम्परेचर के बड़े अंडे और सेल्फ-रेज़िंग मैदा—से बेहद सॉफ्ट और रिच चॉकलेट केक बना सकते हैं। फेंटे हुए अंडे केक को हल्कापन और फुलावट देते हैं, जबकि पिघली डार्क चॉकलेट गहरा स्वाद, मिठास और प्राकृतिक कोको बटर की नमी देती है—इसलिए तेल, मक्खन या अलग से चीनी की ज़रूरत नहीं पड़ती।',
+    },
+  },
+  {
+    id: 'faq-three-ingredients-list',
+    question: {
+      en: 'What are the three ingredients in a 3 ingredient chocolate cake?',
+      hi: '3-सामग्री चॉकलेट केक में वे तीन सामग्री कौन-सी होती हैं?',
+    },
+    answer: {
+      en: 'This 6-inch (8-slice) cake base uses strictly three ingredients: 200 g (1¼ cups) finely chopped dark or semi-sweet chocolate (50–55% cocoa), 4 large room-temperature eggs (200 g), and 65 g (½ cup) sifted self-raising flour. Any cocoa powder dusting or melted chocolate drizzle is completely optional for finishing and not part of the 3-ingredient cake base.',
+      hi: 'इस 6 इंच (8 स्लाइस) केक बेस में केवल तीन मुख्य सामग्री लगती हैं: 200 ग्राम (1¼ कप) बारीक कटी डार्क या सेमी-स्वीट चॉकलेट (50–55% कोको), 4 बड़े रूम टेम्परेचर अंडे (200 ग्राम), और 65 ग्राम (½ कप) छना हुआ सेल्फ-रेज़िंग मैदा। ऊपर से कोको पाउडर छिड़कना या पिघली चॉकलेट ड्रिज़ल करना पूरी तरह वैकल्पिक है और मुख्य 3 सामग्री का हिस्सा नहीं है।',
+    },
+  },
   {
     id: 'faq-without-oven',
     question: {
@@ -857,6 +891,39 @@ export const EASY_3ING_CHOC_FAQS: Easy3IngChocFaq[] = [
     answer: {
       en: 'Begin checking at 22 minutes during the 25-minute bake at 170°C (340°F). Your chocolate cake is fully baked when the top looks set and matte rather than glossy, springs back lightly when gently pressed in the centre, and a wooden toothpick or skewer inserted into the middle comes out clean or with 1–2 soft moist crumbs (no wet batter). Avoid overbaking so the crumb stays tender and rich.',
       hi: '170°C (340°F) पर 25 मिनट की बेकिंग के दौरान 22वें मिनट से केक चेक करना शुरू करें। जब ऊपरी सतह गीली चमक के बजाय सेट दिखे, बीच में हल्के दबाने पर वापस उठे और बीच में टूथपिक या सींक डालने पर वह साफ या 1–2 मुलायम क्रम्ब्स के साथ बाहर आए (गीला बैटर न लगा हो), तो समझ लें कि केक पूरी तरह बेक हो चुका है। ज़रूरत से ज़्यादा बेक न करें ताकि केक सॉफ्ट बना रहे।',
+    },
+  },
+  {
+    id: 'faq-oreo-substitution',
+    question: {
+      en: 'Can I use Oreos instead of regular chocolate biscuits?',
+      hi: 'क्या मैं साधारण चॉकलेट बिस्किट की जगह ओरियो (Oreos) इस्तेमाल कर सकता/सकती हूँ?',
+    },
+    answer: {
+      en: 'This specific cake recipe is made with melted dark chocolate, eggs, and self-raising flour rather than biscuits, so crushed Oreos should not be swapped directly into this batter. However, if you are making a biscuit-based 3-ingredient cake, yes—you can use Oreos instead of plain chocolate biscuits. Because Oreo cookies include a sweet cream filling, the finished cake will taste sweeter and have a slightly denser, fudgier texture than one made with plain chocolate biscuits. For a dedicated cookie version, try our 3-Ingredient Oreo Cake in the Related Recipes below.',
+      hi: 'यह खास केक रेसिपी बिस्किट के बजाय पिघली डार्क चॉकलेट, अंडों और सेल्फ-रेज़िंग मैदे से बनती है, इसलिए इस बैटर में सीधे पिसे हुए ओरियो नहीं बदलने चाहिए। हाँ, अगर आप बिस्किट-आधारित 3-सामग्री केक बना रहे हैं, तो साधारण चॉकलेट बिस्किट की जगह ओरियो का उपयोग किया जा सकता है। ओरियो की मीठी क्रीम फिलिंग के कारण केक थोड़ा ज़्यादा मीठा और टेक्सचर में हल्का अधिक फजी व घना बनता है। इसके लिए आप नीचे संबंधित रेसिपीज़ में हमारी खास 3-सामग्री ओरियो केक रेसिपी देख सकते हैं।',
+    },
+  },
+  {
+    id: 'faq-how-to-store',
+    question: {
+      en: 'How should I store a 3 ingredient chocolate cake?',
+      hi: '3-सामग्री चॉकलेट केक को कैसे स्टोर करना चाहिए?',
+    },
+    answer: {
+      en: 'Once the cake has cooled completely, keep it in an airtight container at cool room temperature (below 22°C) for up to 2 days. In warm or humid weather, store it tightly covered in the refrigerator for up to 5 days and let slices sit at room temperature for about 15 minutes before serving so the crumb softens back up. You can also wrap individual cooled slices tightly and freeze them for up to 1 month, thawing overnight in the refrigerator.',
+      hi: 'केक के पूरी तरह ठंडा होने के बाद इसे एयरटाइट डिब्बे में ठंडे रूम टेम्परेचर (22°C से कम) पर 2 दिन तक रख सकते हैं। गर्म या उमस वाले मौसम में इसे अच्छी तरह ढककर फ्रिज में 5 दिन तक स्टोर करें और सर्व करने से करीब 15 मिनट पहले बाहर निकाल लें ताकि स्लाइस फिर से मुलायम हो जाएं। आप ठंडे स्लाइस को अलग-अलग लपेटकर 1 महीने तक फ्रीज़र में भी रख सकते हैं और खाने से पहले रातभर फ्रिज में थॉ कर लें।',
+    },
+  },
+  {
+    id: 'faq-ganache-decoration',
+    question: {
+      en: 'Can I decorate a 3 ingredient chocolate cake with chocolate ganache?',
+      hi: 'क्या मैं 3-सामग्री चॉकलेट केक को चॉकलेट गनाश से सजा सकता/सकती हूँ?',
+    },
+    answer: {
+      en: 'Yes! Topping this cake with a smooth chocolate ganache is a delicious optional way to dress it up for birthdays or gatherings while keeping the original 3-ingredient cake base (dark chocolate, eggs, and self-raising flour) completely unchanged. Just let the baked cake cool fully on a wire rack first so the ganache sets neatly instead of melting into the warm crumb—or keep it effortless with a light cocoa powder dusting or melted dark chocolate drizzle.',
+      hi: 'हाँ, बिल्कुल! आप मूल 3-सामग्री केक बेस (डार्क चॉकलेट, अंडे और सेल्फ-रेज़िंग मैदा) को बिल्कुल बदले बिना, जन्मदिन या खास मौकों के लिए तैयार केक को स्मूद चॉकलेट गनाश से सजा सकते हैं। बस ध्यान रखें कि गनाश लगाने से पहले केक वायर रैक पर पूरी तरह ठंडा हो चुका हो ताकि गनाश पिघलने के बजाय सुंदर तरीके से सेट हो—या आप हल्की कोको पाउडर डस्टिंग या पिघली डार्क चॉकलेट ड्रिज़ल भी चुन सकते हैं।',
     },
   },
 ];

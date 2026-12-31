@@ -410,7 +410,7 @@ export const EasyThreeIngredientChocolateCakePage: React.FC = () => {
           </span>
         </nav>
 
-        {/* ARTICLE HEADER & VERTICAL 9:16 HERO PHOTOGRAPH */}
+        {/* ARTICLE HEADER & 16:9 LANDSCAPE HERO PHOTOGRAPH */}
         <header className="mb-8 rounded-[30px] border border-[#76127F]/16 bg-white/95 p-5 sm:p-8 shadow-cc-card dark:border-[#5E286D] dark:bg-[#31123B]">
           <div className="flex flex-wrap items-center gap-2 mb-3">
             <Link
@@ -803,7 +803,7 @@ export const EasyThreeIngredientChocolateCakePage: React.FC = () => {
             </ul>
           </section>
 
-          {/* STEP-BY-STEP RECIPE WITH 4 UNIQUE 9:16 STAGE PHOTOGRAPHS + COPY BUTTON */}
+          {/* STEP-BY-STEP RECIPE WITH 6 UNIQUE 9:16 STAGE PHOTOGRAPHS + COPY BUTTON */}
           <section
             id="instructions"
             className="scroll-mt-24 rounded-[28px] border border-[#76127F]/14 bg-white/95 p-5 sm:p-8 shadow-cc-card dark:border-[#5E286D] dark:bg-[#31123B]"
@@ -1018,7 +1018,7 @@ export const EasyThreeIngredientChocolateCakePage: React.FC = () => {
             />
           </section>
 
-          {/* FREQUENTLY ASKED QUESTIONS — EXACT 5 OWNER QUESTIONS */}
+          {/* FREQUENTLY ASKED QUESTIONS — COMPLETE BILINGUAL FAQS (CONSISTENT WITH FAQPAGE JSON-LD) */}
           <section
             id="faqs"
             className="scroll-mt-24 rounded-[28px] border border-[#76127F]/14 bg-white/95 p-5 sm:p-8 shadow-cc-card dark:border-[#5E286D] dark:bg-[#31123B]"

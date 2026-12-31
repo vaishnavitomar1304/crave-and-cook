@@ -330,9 +330,11 @@ export const Easy3IngChocGramsToCupsConverter: React.FC<{lang: Easy3IngChocLang}
   const convertedTemp = useMemo(() => {
     if (tempValue.trim() === '' || Number.isNaN(numericTemp)) return '—';
     if (tempFrom === 'C') {
-      return `${Math.round((numericTemp * 9) / 5 + 32)}°F`;
+      const roundedOvenF = Math.round(((numericTemp * 9) / 5 + 32) / 5) * 5;
+      return `${roundedOvenF}°F`;
     }
-    return `${Math.round(((numericTemp - 32) * 5) / 9)}°C`;
+    const roundedOvenC = Math.round((((numericTemp - 32) * 5) / 9) / 5) * 5;
+    return `${roundedOvenC}°C`;
   }, [tempValue, numericTemp, tempFrom]);
 
   const handleSwapDirection = () => {
@@ -518,7 +520,16 @@ export const Easy3IngChocGramsToCupsConverter: React.FC<{lang: Easy3IngChocLang}
               />
               <button
                 type="button"
-                onClick={() => setTempFrom((prev) => (prev === 'C' ? 'F' : 'C'))}
+                onClick={() => {
+                  if (tempValue.trim() !== '' && !Number.isNaN(numericTemp)) {
+                    const nextVal =
+                      tempFrom === 'C'
+                        ? Math.round(((numericTemp * 9) / 5 + 32) / 5) * 5
+                        : Math.round((((numericTemp - 32) * 5) / 9) / 5) * 5;
+                    setTempValue(String(nextVal));
+                  }
+                  setTempFrom((prev) => (prev === 'C' ? 'F' : 'C'));
+                }}
                 className="rounded-xl border border-[#76127F]/20 bg-white px-3 py-2 text-xs font-bold text-[#4D075B] hover:border-[#EC278F] cursor-pointer dark:border-[#5E286D] dark:bg-[#31123B] dark:text-[#FDF4FA]"
               >
                 °{tempFrom} → °{tempFrom === 'C' ? 'F' : 'C'}
