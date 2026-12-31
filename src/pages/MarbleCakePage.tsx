@@ -37,6 +37,8 @@ import {
 } from '../components/MarbleCakeCalculators';
 import {RelatedCakeRecipesSection} from '../components/RelatedCakeRecipesSection';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {
   calculateMarbleCakeNutrition,
   type EquipmentItem,
@@ -179,6 +181,7 @@ export function MarbleCakePage() {
         ),
         recipeInstructions: MARBLE_CAKE_STEPS.map((step) => ({
           '@type': 'HowToStep',
+          position: step.stepNumber,
           name: step.title,
           text: step.instruction,
           url: `${canonicalUrl}#step-${step.stepNumber}`,
@@ -858,6 +861,12 @@ export function MarbleCakePage() {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(MARBLE_CAKE_PATH)}
+          recipeTitle={MARBLE_CAKE_META.title}
+        />
 
         {/* RELATED RECIPES */}
         <RelatedCakeRecipesSection

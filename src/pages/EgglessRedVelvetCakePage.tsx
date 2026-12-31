@@ -37,6 +37,8 @@ import {
 } from '../components/EgglessRedVelvetCakeCalculators';
 import {RelatedCakeRecipesSection} from '../components/RelatedCakeRecipesSection';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {
   calculateEgglessRvNutrition,
   EGGLESS_RV_EQUIPMENT,
@@ -181,6 +183,7 @@ export function EgglessRedVelvetCakePage() {
         ),
         recipeInstructions: EGGLESS_RV_STEPS.map((step) => ({
           '@type': 'HowToStep',
+          position: step.stepNumber,
           name: step.title,
           text: step.instruction,
           url: `${canonicalUrl}#step-${step.stepNumber}`,
@@ -808,6 +811,12 @@ export function EgglessRedVelvetCakePage() {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(EGGLESS_RV_PATH)}
+          recipeTitle={EGGLESS_RV_META.title}
+        />
 
         {/* RELATED RECIPES */}
         <RelatedCakeRecipesSection

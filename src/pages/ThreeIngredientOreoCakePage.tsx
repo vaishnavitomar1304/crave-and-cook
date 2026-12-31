@@ -28,6 +28,8 @@ import {
   Utensils,
 } from 'lucide-react';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {BrandLogo} from '../components/BrandLogo';
 import {
   ThreeIngOreoGramsToCupsConverter,
@@ -175,7 +177,7 @@ export const ThreeIngredientOreoCakePage: React.FC = () => {
             position: step.stepNumber,
             name: step.title,
             text: step.instruction,
-            image: `${SITE_URL}${step.image}`,
+            ...(step.image ? {image: `${SITE_URL}${step.image}`} : {}),
             url: `${canonicalUrl}#step-${step.stepNumber}`,
           })),
           nutrition: {
@@ -917,6 +919,12 @@ export const ThreeIngredientOreoCakePage: React.FC = () => {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(THREE_ING_OREO_PATH)}
+          recipeTitle={THREE_ING_OREO_META.title}
+        />
 
         {/* PART 17 — RELATED RECIPES */}
         <section id="related-recipes" className="scroll-mt-24 no-print">

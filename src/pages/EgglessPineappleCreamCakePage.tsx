@@ -32,6 +32,8 @@ import {
   UtensilsCrossed,
 } from 'lucide-react';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {BrandLogo} from '../components/BrandLogo';
 import {
   EgglessPineappleGramsToCupsConverter,
@@ -189,7 +191,7 @@ export const EgglessPineappleCreamCakePage: React.FC = () => {
             position: step.stepNumber,
             name: step.title,
             text: step.instruction,
-            image: `${SITE_URL}${step.image}`,
+            ...(step.image ? {image: `${SITE_URL}${step.image}`} : {}),
             url: `${canonicalUrl}#step-${step.stepNumber}`,
           })),
           nutrition: {
@@ -993,6 +995,12 @@ export const EgglessPineappleCreamCakePage: React.FC = () => {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(EGGLESS_PINEAPPLE_CREAM_PATH)}
+          recipeTitle={EGGLESS_PINEAPPLE_CREAM_META.title}
+        />
 
         {/* RELATED RECIPES */}
         <section id="related-recipes" className="scroll-mt-24 no-print">

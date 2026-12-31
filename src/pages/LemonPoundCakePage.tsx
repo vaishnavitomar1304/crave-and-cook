@@ -37,6 +37,8 @@ import {
 } from '../components/LemonPoundCakeCalculators';
 import {RelatedCakeRecipesSection} from '../components/RelatedCakeRecipesSection';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {
   calculateLemonPoundNutrition,
   formatLemonPoundScaledQuantity,
@@ -57,7 +59,7 @@ import {
   type LemonPoundIngredientGroup,
   type LemonPoundQuickJumpItem,
 } from '../data/lemonPoundCakeArticle';
-import {toCanonicalUrl} from '../utils/siteConfig';
+import {toCanonicalUrl, toAbsoluteImageUrl} from '../utils/siteConfig';
 
 function QuickJumpIcon({iconKey}: {iconKey: LemonPoundQuickJumpItem['iconKey']}) {
   const cls = 'h-3.5 w-3.5 shrink-0';
@@ -113,7 +115,7 @@ export function LemonPoundCakePage() {
 
 
   const canonicalUrl = toCanonicalUrl(LEMON_POUND_PATH);
-  const heroCanonicalUrl = toCanonicalUrl(LEMON_POUND_IMAGES.hero);
+  const heroCanonicalUrl = toAbsoluteImageUrl(LEMON_POUND_IMAGES.hero) ?? '';
 
   const recipeJsonLd = useMemo(
     () => [
@@ -161,8 +163,8 @@ export function LemonPoundCakePage() {
         description: LEMON_POUND_META.metaDescription,
         image: [
           heroCanonicalUrl,
-          toCanonicalUrl(LEMON_POUND_IMAGES.step01),
-          toCanonicalUrl(LEMON_POUND_IMAGES.step16),
+          toAbsoluteImageUrl(LEMON_POUND_IMAGES.step01),
+          toAbsoluteImageUrl(LEMON_POUND_IMAGES.step16),
         ],
         author: {
           '@type': 'Person',
@@ -183,9 +185,10 @@ export function LemonPoundCakePage() {
         ),
         recipeInstructions: LEMON_POUND_STEPS.map((step) => ({
           '@type': 'HowToStep',
+          position: step.stepNumber,
           name: step.title,
           text: step.instruction,
-          image: toCanonicalUrl(step.image),
+          ...(step.image ? {image: toAbsoluteImageUrl(step.image)} : {}),
           url: `${canonicalUrl}#step-${step.stepNumber}`,
         })),
         nutrition: {
@@ -879,6 +882,12 @@ export function LemonPoundCakePage() {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(LEMON_POUND_PATH)}
+          recipeTitle={LEMON_POUND_META.title}
+        />
 
         {/* RELATED RECIPES */}
         <RelatedCakeRecipesSection

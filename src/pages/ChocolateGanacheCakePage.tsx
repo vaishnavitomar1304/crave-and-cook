@@ -37,6 +37,8 @@ import {
 } from '../components/ChocolateGanacheCakeCalculators';
 import {RelatedCakeRecipesSection} from '../components/RelatedCakeRecipesSection';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {
   calculateGanacheCakeNutrition,
   type EquipmentItem,
@@ -182,6 +184,7 @@ export function ChocolateGanacheCakePage() {
         ),
         recipeInstructions: GANACHE_CAKE_STEPS.map((step) => ({
           '@type': 'HowToStep',
+          position: step.stepNumber,
           name: step.title,
           text: step.instruction,
           url: `${canonicalUrl}#step-${step.stepNumber}`,
@@ -805,6 +808,12 @@ export function ChocolateGanacheCakePage() {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(GANACHE_CAKE_PATH)}
+          recipeTitle={GANACHE_CAKE_META.title}
+        />
 
         {/* RELATED RECIPES */}
         <RelatedCakeRecipesSection

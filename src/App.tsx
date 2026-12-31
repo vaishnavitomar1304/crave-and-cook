@@ -1,6 +1,7 @@
 import {BrowserRouter, Navigate, Route, Routes, useParams} from 'react-router-dom';
 import {ThemeProvider} from './context/ThemeContext';
 import {FavouritesProvider} from './context/FavouritesContext';
+import {RecipeRatingProvider} from './context/RecipeRatingContext';
 import {Layout} from './components/Layout';
 import {HomePage} from './pages/HomePage';
 import {RecipesPage} from './pages/RecipesPage';
@@ -103,6 +104,7 @@ import {CATEGORIES} from './data/categories';
 import {RECIPES} from './data/recipes';
 import {CakeBilingualArticle} from './components/CakeBilingualArticle';
 import {GonePage} from './pages/GonePage';
+import {AdminReviewsPage} from './pages/AdminReviewsPage';
 import {ALL_REMOVED_GONE_PATHS, isRemovedGonePath} from './data/removedUrls';
 
 /**
@@ -133,9 +135,10 @@ export default function App() {
   return (
     <ThemeProvider>
       <FavouritesProvider>
-        <BrowserRouter>
-          <Layout>
-            <Routes>
+        <RecipeRatingProvider>
+          <BrowserRouter>
+            <Layout>
+              <Routes>
               <Route path="/" element={<HomePage />} />
               <Route path="/recipes" element={<RecipesPage />} />
               <Route path="/categories" element={<CategoriesPage />} />
@@ -389,10 +392,13 @@ export default function App() {
               <Route path="/terms" element={<TermsPage />} />
               <Route path="/disclaimer" element={<DisclaimerPage />} />
 
+              <Route path="/admin/reviews" element={<AdminReviewsPage />} />
+
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
           </Layout>
         </BrowserRouter>
+        </RecipeRatingProvider>
       </FavouritesProvider>
     </ThemeProvider>
   );

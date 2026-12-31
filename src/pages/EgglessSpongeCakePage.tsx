@@ -37,6 +37,8 @@ import {
 } from '../components/EgglessSpongeCakeCalculators';
 import {RelatedCakeRecipesSection} from '../components/RelatedCakeRecipesSection';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {
   calculateEgglessSpongeNutrition,
   EGGLESS_SPONGE_EQUIPMENT,
@@ -57,7 +59,7 @@ import {
   formatEgglessSpongeScaledQuantity,
   type QuickJumpItem,
 } from '../data/egglessSpongeCakeArticle';
-import {toCanonicalUrl} from '../utils/siteConfig';
+import {toCanonicalUrl, toAbsoluteImageUrl} from '../utils/siteConfig';
 
 function QuickJumpIcon({iconKey}: {iconKey: QuickJumpItem['iconKey']}) {
   const cls = 'h-3.5 w-3.5 shrink-0';
@@ -155,8 +157,8 @@ export function EgglessSpongeCakePage() {
         headline: EGGLESS_SPONGE_META.seoTitle,
         description: EGGLESS_SPONGE_META.metaDescription,
         image: [
-          toCanonicalUrl(EGGLESS_SPONGE_IMAGES.hero),
-          toCanonicalUrl(EGGLESS_SPONGE_IMAGES.ingredients),
+          toAbsoluteImageUrl(EGGLESS_SPONGE_IMAGES.hero),
+          toAbsoluteImageUrl(EGGLESS_SPONGE_IMAGES.ingredients),
         ],
         author: {
           '@type': 'Person',
@@ -177,9 +179,10 @@ export function EgglessSpongeCakePage() {
         ),
         recipeInstructions: EGGLESS_SPONGE_STEPS.map((step) => ({
           '@type': 'HowToStep',
+          position: step.stepNumber,
           name: step.title,
           text: step.instruction,
-          ...(step.image ? {image: toCanonicalUrl(step.image)} : {}),
+          ...(step.image ? {image: toAbsoluteImageUrl(step.image)} : {}),
           url: `${canonicalUrl}#step-${step.stepNumber}`,
         })),
         nutrition: {
@@ -834,6 +837,12 @@ export function EgglessSpongeCakePage() {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(EGGLESS_SPONGE_PATH)}
+          recipeTitle={EGGLESS_SPONGE_META.title}
+        />
 
         {/* RELATED RECIPES */}
         <RelatedCakeRecipesSection

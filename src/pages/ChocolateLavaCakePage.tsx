@@ -37,6 +37,8 @@ import {
 } from '../components/ChocolateLavaCakeCalculators';
 import {RelatedCakeRecipesSection} from '../components/RelatedCakeRecipesSection';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {
   calculateLavaCakeNutrition,
   type EquipmentItem,
@@ -182,6 +184,7 @@ export function ChocolateLavaCakePage() {
         ),
         recipeInstructions: LAVA_CAKE_STEPS.map((step) => ({
           '@type': 'HowToStep',
+          position: step.stepNumber,
           name: step.title,
           text: step.instruction,
           url: `${canonicalUrl}#step-${step.stepNumber}`,
@@ -817,6 +820,12 @@ export function ChocolateLavaCakePage() {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(LAVA_CAKE_PATH)}
+          recipeTitle={LAVA_CAKE_META.title}
+        />
 
         {/* RELATED RECIPES */}
         <RelatedCakeRecipesSection

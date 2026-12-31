@@ -37,6 +37,8 @@ import {
 } from '../components/LemonDrizzleCakeCalculators';
 import {RelatedCakeRecipesSection} from '../components/RelatedCakeRecipesSection';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {
   calculateLemonDrizzleNutrition,
   formatLemonScaledQuantity,
@@ -57,7 +59,7 @@ import {
   type LemonIngredientGroup,
   type LemonQuickJumpItem,
 } from '../data/lemonDrizzleCakeArticle';
-import {toCanonicalUrl} from '../utils/siteConfig';
+import {toCanonicalUrl, toAbsoluteImageUrl} from '../utils/siteConfig';
 
 function QuickJumpIcon({iconKey}: {iconKey: LemonQuickJumpItem['iconKey']}) {
   const cls = 'h-3.5 w-3.5 shrink-0';
@@ -113,7 +115,7 @@ export function LemonDrizzleCakePage() {
 
 
   const canonicalUrl = toCanonicalUrl(LEMON_DRIZZLE_PATH);
-  const heroCanonicalUrl = toCanonicalUrl(LEMON_DRIZZLE_IMAGES.hero);
+  const heroCanonicalUrl = toAbsoluteImageUrl(LEMON_DRIZZLE_IMAGES.hero) ?? '';
 
   const recipeJsonLd = useMemo(
     () => [
@@ -161,8 +163,8 @@ export function LemonDrizzleCakePage() {
         description: LEMON_DRIZZLE_META.metaDescription,
         image: [
           heroCanonicalUrl,
-          toCanonicalUrl(LEMON_DRIZZLE_IMAGES.ingredients),
-          toCanonicalUrl(LEMON_DRIZZLE_IMAGES.finalServing),
+          toAbsoluteImageUrl(LEMON_DRIZZLE_IMAGES.ingredients),
+          toAbsoluteImageUrl(LEMON_DRIZZLE_IMAGES.finalServing),
         ],
         author: {
           '@type': 'Person',
@@ -183,9 +185,10 @@ export function LemonDrizzleCakePage() {
         ),
         recipeInstructions: LEMON_DRIZZLE_STEPS.map((step) => ({
           '@type': 'HowToStep',
+          position: step.stepNumber,
           name: step.title,
           text: step.instruction,
-          image: toCanonicalUrl(step.image),
+          ...(step.image ? {image: toAbsoluteImageUrl(step.image)} : {}),
           url: `${canonicalUrl}#step-${step.stepNumber}`,
         })),
         nutrition: {
@@ -938,6 +941,12 @@ export function LemonDrizzleCakePage() {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(LEMON_DRIZZLE_PATH)}
+          recipeTitle={LEMON_DRIZZLE_META.title}
+        />
 
         {/* RELATED RECIPES */}
         <RelatedCakeRecipesSection

@@ -37,6 +37,8 @@ import {
   RvCheesecakeServingCalculator,
 } from '../components/RedVelvetCheesecakeCalculators';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {
   calculateRvCheesecakeNutrition,
   type EquipmentItem,
@@ -183,6 +185,7 @@ export function RedVelvetCheesecakePage() {
         ),
         recipeInstructions: RV_CHEESECAKE_STEPS.map((step) => ({
           '@type': 'HowToStep',
+          position: step.stepNumber,
           name: step.title,
           text: step.instruction,
           url: `${canonicalUrl}#step-${step.stepNumber}`,
@@ -833,6 +836,12 @@ export function RedVelvetCheesecakePage() {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(RV_CHEESECAKE_PATH)}
+          recipeTitle={RV_CHEESECAKE_META.title}
+        />
 
         {/* RELATED RECIPES */}
         <RelatedCakeRecipesSection

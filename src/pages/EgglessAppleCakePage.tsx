@@ -31,6 +31,8 @@ import {
   Utensils,
 } from 'lucide-react';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {BrandLogo} from '../components/BrandLogo';
 import {
   EgglessAppleGramsToCupsConverter,
@@ -183,7 +185,7 @@ export const EgglessAppleCakePage: React.FC = () => {
             position: step.stepNumber,
             name: step.title,
             text: step.instruction,
-            image: `${SITE_URL}${step.image}`,
+            ...(step.image ? {image: `${SITE_URL}${step.image}`} : {}),
             url: `${canonicalUrl}#step-${step.stepNumber}`,
           })),
           nutrition: {
@@ -983,6 +985,12 @@ export const EgglessAppleCakePage: React.FC = () => {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(EGGLESS_APPLE_PATH)}
+          recipeTitle={EGGLESS_APPLE_META.title}
+        />
 
         {/* PART 18 — RELATED RECIPES */}
         <section id="related-recipes" className="scroll-mt-24 no-print">

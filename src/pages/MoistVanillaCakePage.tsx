@@ -37,6 +37,8 @@ import {
 } from '../components/MoistVanillaCakeCalculators';
 import {RelatedCakeRecipesSection} from '../components/RelatedCakeRecipesSection';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {
   calculateMoistVanillaNutrition,
   type EquipmentItem,
@@ -189,6 +191,7 @@ export function MoistVanillaCakePage() {
         ),
         recipeInstructions: MOIST_VANILLA_STEPS.map((step) => ({
           '@type': 'HowToStep',
+          position: step.stepNumber,
           name: step.title,
           text: step.instruction,
           url: `${canonicalUrl}#step-${step.stepNumber}`,
@@ -840,6 +843,12 @@ export function MoistVanillaCakePage() {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(MOIST_VANILLA_PATH)}
+          recipeTitle={MOIST_VANILLA_META.title}
+        />
 
         {/* RELATED RECIPES */}
         <RelatedCakeRecipesSection

@@ -14,10 +14,19 @@ import {SeoHead} from '../components/SeoHead';
 import {Breadcrumbs} from '../components/Breadcrumbs';
 import {FoodImage} from '../components/FoodImage';
 import {RecipeCard} from '../components/RecipeCard';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
 import {RECIPES} from '../data/recipes';
 import {CATEGORIES} from '../data/categories';
 import {useFavourites} from '../context/FavouritesContext';
 import {toAbsoluteImageUrl, toCanonicalUrl} from '../utils/siteConfig';
+
+function deriveStepHeading(instruction: string, index: number): string {
+  const cleaned = instruction.trim();
+  if (!cleaned) return `Step ${index + 1}`;
+  const firstClause = cleaned.split(/[.;:–—]/)[0]?.trim() || cleaned;
+  if (firstClause.length <= 68) return firstClause;
+  return `${firstClause.slice(0, 65).trimEnd()}...`;
+}
 
 function formatScaledAmount(amount: number): string {
   if (amount <= 0) return '0';
@@ -131,8 +140,48 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
   const recipeUrl = toCanonicalUrl(`/recipes/${recipe.slug}`);
   const recipeImageUrl = toAbsoluteImageUrl(recipe.image);
 
+  const breadcrumbSchema: Record<string, unknown> = {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Home',
+        item: toCanonicalUrl('/'),
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'Recipes',
+        item: toCanonicalUrl('/recipes'),
+      },
+      ...(primaryCategory
+        ? [
+            {
+              '@type': 'ListItem',
+              position: 3,
+              name: primaryCategory.name,
+              item: toCanonicalUrl(`/recipes/category/${primaryCategory.slug}`),
+            },
+            {
+              '@type': 'ListItem',
+              position: 4,
+              name: recipe.title,
+              item: recipeUrl,
+            },
+          ]
+        : [
+            {
+              '@type': 'ListItem',
+              position: 3,
+              name: recipe.title,
+              item: recipeUrl,
+            },
+          ]),
+    ],
+  };
+
   const recipeSchema: Record<string, unknown> = {
-    '@context': 'https://schema.org',
     '@type': 'Recipe',
     url: recipeUrl,
     mainEntityOfPage: {
@@ -145,8 +194,10 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
     author: {
       '@type': 'Person',
       name: recipe.author,
+      url: toCanonicalUrl('/about'),
     },
     datePublished: recipe.publishedAt,
+    dateModified: recipe.publishedAt,
     prepTime: `PT${recipe.prepMinutes}M`,
     cookTime: `PT${recipe.cookMinutes}M`,
     totalTime: `PT${totalMinutes}M`,
@@ -162,7 +213,7 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
     recipeInstructions: recipe.instructions.map((step, index) => ({
       '@type': 'HowToStep',
       position: index + 1,
-      name: `Step ${index + 1}`,
+      name: deriveStepHeading(step, index),
       text: step,
       url: `${recipeUrl}#step-${index + 1}`,
     })),
@@ -176,6 +227,26 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
     },
   };
 
+  const fullSchemas: Record<string, unknown>[] = [
+    breadcrumbSchema,
+    recipeSchema,
+    ...(recipe.faqs.length > 0
+      ? [
+          {
+            '@type': 'FAQPage',
+            mainEntity: recipe.faqs.map((faq) => ({
+              '@type': 'Question',
+              name: faq.question,
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: faq.answer,
+              },
+            })),
+          },
+        ]
+      : []),
+  ];
+
   return (
     <article className="w-full max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14 print-full min-w-0">
       <SeoHead
@@ -183,7 +254,9 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
         description={recipe.summary}
         canonicalPath={`/recipes/${recipe.slug}`}
         ogType="article"
-        schema={recipeSchema}
+        ogImage={recipeImageUrl ?? undefined}
+        recipeId={recipe.slug}
+        schema={fullSchemas}
       />
 
       <div className="no-print">
@@ -499,6 +572,13 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
           )}
         </section>
       </div>
+
+      {/* Rate This Recipe & Reader Reviews */}
+      <RecipeRatingSection
+        recipeId={recipe.slug}
+        recipeTitle={recipe.title}
+        className="mb-12"
+      />
 
       {/* Related Recipes */}
       {relatedRecipes.length > 0 && (

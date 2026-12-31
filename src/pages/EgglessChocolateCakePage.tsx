@@ -35,6 +35,8 @@ import {
 } from '../components/EgglessCakeCalculators';
 import {RelatedCakeRecipesSection} from '../components/RelatedCakeRecipesSection';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {
   calculateEgglessCakeNutrition,
   EGGLESS_CAKE_EQUIPMENT,
@@ -178,10 +180,11 @@ export function EgglessChocolateCakePage() {
         ),
         recipeInstructions: EGGLESS_CAKE_STEPS.map((step) => ({
           '@type': 'HowToStep',
+          position: step.stepNumber,
           name: step.title,
           text: step.instruction,
           url: `${canonicalUrl}#step-${step.stepNumber}`,
-          image: toAbsoluteImageUrl(step.image),
+          ...(step.image ? {image: toAbsoluteImageUrl(step.image)} : {}),
         })),
         nutrition: {
           '@type': 'NutritionInformation',
@@ -732,6 +735,12 @@ export function EgglessChocolateCakePage() {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(EGGLESS_CAKE_PATH)}
+          recipeTitle={EGGLESS_CAKE_META.title}
+        />
 
         {/* RELATED RECIPES */}
         <RelatedCakeRecipesSection

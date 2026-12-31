@@ -37,6 +37,8 @@ import {
   RedVelvetServingCalculator,
 } from '../components/RedVelvetCakeCalculators';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {
   calculateRedVelvetNutrition,
   type EquipmentItem,
@@ -182,6 +184,7 @@ export function RedVelvetCakePage() {
         ),
         recipeInstructions: RED_VELVET_STEPS.map((step) => ({
           '@type': 'HowToStep',
+          position: step.stepNumber,
           name: step.title,
           text: step.instruction,
           url: `${canonicalUrl}#step-${step.stepNumber}`,
@@ -803,6 +806,12 @@ export function RedVelvetCakePage() {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(RED_VELVET_PATH)}
+          recipeTitle={RED_VELVET_META.title}
+        />
 
         {/* RELATED RECIPES */}
         <RelatedCakeRecipesSection

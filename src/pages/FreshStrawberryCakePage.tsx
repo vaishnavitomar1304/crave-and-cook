@@ -27,6 +27,8 @@ import {
   Utensils,
 } from 'lucide-react';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {BrandLogo} from '../components/BrandLogo';
 import {
   FreshStrawberryGramsToCupsConverter,
@@ -155,7 +157,7 @@ export const FreshStrawberryCakePage: React.FC = () => {
             position: step.stepNumber,
             name: step.title,
             text: step.instruction,
-            image: `${SITE_URL}${step.image}`,
+            ...(step.image ? {image: `${SITE_URL}${step.image}`} : {}),
             url: `${canonicalUrl}#step-${step.stepNumber}`,
           })),
           nutrition: {
@@ -937,6 +939,12 @@ export const FreshStrawberryCakePage: React.FC = () => {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(FRESH_STRAWBERRY_PATH)}
+          recipeTitle={FRESH_STRAWBERRY_META.title}
+        />
 
         {/* PART 24 — RELATED RECIPES */}
         <section id="related-recipes" className="scroll-mt-24 no-print">

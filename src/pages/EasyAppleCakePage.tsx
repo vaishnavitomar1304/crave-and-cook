@@ -32,6 +32,8 @@ import {
   UtensilsCrossed,
 } from 'lucide-react';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {BrandLogo} from '../components/BrandLogo';
 import {
   EasyAppleGramsToCupsConverter,
@@ -189,7 +191,7 @@ export const EasyAppleCakePage: React.FC = () => {
             position: step.stepNumber,
             name: step.title,
             text: step.instruction,
-            image: `${SITE_URL}${step.image}`,
+            ...(step.image ? {image: `${SITE_URL}${step.image}`} : {}),
             url: `${canonicalUrl}#step-${step.stepNumber}`,
           })),
           nutrition: {
@@ -890,6 +892,12 @@ export const EasyAppleCakePage: React.FC = () => {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(EASY_APPLE_PATH)}
+          recipeTitle={EASY_APPLE_META.title}
+        />
 
         {/* PART 16 — RELATED RECIPES */}
         <section id="related-recipes" className="scroll-mt-24 no-print">

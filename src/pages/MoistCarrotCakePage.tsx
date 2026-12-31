@@ -37,6 +37,8 @@ import {
 } from '../components/MoistCarrotCakeCalculators';
 import {RelatedCakeRecipesSection} from '../components/RelatedCakeRecipesSection';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {
   calculateMoistCarrotCakeNutrition,
   type EquipmentItem,
@@ -186,6 +188,7 @@ export function MoistCarrotCakePage() {
         ),
         recipeInstructions: MOIST_CARROT_CAKE_STEPS.map((step) => ({
           '@type': 'HowToStep',
+          position: step.stepNumber,
           name: step.title,
           text: step.instruction,
           url: `${canonicalUrl}#step-${step.stepNumber}`,
@@ -833,6 +836,12 @@ export function MoistCarrotCakePage() {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(MOIST_CARROT_CAKE_PATH)}
+          recipeTitle={MOIST_CARROT_CAKE_META.title}
+        />
 
         {/* RELATED RECIPES */}
         <RelatedCakeRecipesSection

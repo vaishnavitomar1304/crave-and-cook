@@ -37,6 +37,8 @@ import {
 } from '../components/LemonBlueberryCakeCalculators';
 import {RelatedCakeRecipesSection} from '../components/RelatedCakeRecipesSection';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {
   calculateLemonBlueberryNutrition,
   formatLemonBlueberryScaledQuantity,
@@ -57,7 +59,7 @@ import {
   type LemonBlueberryIngredientGroup,
   type LemonBlueberryQuickJumpItem,
 } from '../data/lemonBlueberryCakeArticle';
-import {toCanonicalUrl} from '../utils/siteConfig';
+import {toCanonicalUrl, toAbsoluteImageUrl} from '../utils/siteConfig';
 
 function QuickJumpIcon({iconKey}: {iconKey: LemonBlueberryQuickJumpItem['iconKey']}) {
   const cls = 'h-3.5 w-3.5 shrink-0';
@@ -113,7 +115,7 @@ export function LemonBlueberryCakePage() {
 
 
   const canonicalUrl = toCanonicalUrl(LEMON_BLUEBERRY_PATH);
-  const heroCanonicalUrl = toCanonicalUrl(LEMON_BLUEBERRY_IMAGES.hero);
+  const heroCanonicalUrl = toAbsoluteImageUrl(LEMON_BLUEBERRY_IMAGES.hero) ?? '';
 
   const recipeJsonLd = useMemo(
     () => [
@@ -161,8 +163,8 @@ export function LemonBlueberryCakePage() {
         description: LEMON_BLUEBERRY_META.metaDescription,
         image: [
           heroCanonicalUrl,
-          toCanonicalUrl(LEMON_BLUEBERRY_IMAGES.ingredients),
-          toCanonicalUrl(LEMON_BLUEBERRY_IMAGES.step23),
+          toAbsoluteImageUrl(LEMON_BLUEBERRY_IMAGES.ingredients),
+          toAbsoluteImageUrl(LEMON_BLUEBERRY_IMAGES.step23),
         ],
         author: {
           '@type': 'Person',
@@ -183,9 +185,10 @@ export function LemonBlueberryCakePage() {
         ),
         recipeInstructions: LEMON_BLUEBERRY_STEPS.map((step) => ({
           '@type': 'HowToStep',
+          position: step.stepNumber,
           name: step.title,
           text: step.instruction,
-          image: toCanonicalUrl(step.image),
+          ...(step.image ? {image: toAbsoluteImageUrl(step.image)} : {}),
           url: `${canonicalUrl}#step-${step.stepNumber}`,
         })),
         nutrition: {
@@ -923,6 +926,12 @@ export function LemonBlueberryCakePage() {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(LEMON_BLUEBERRY_PATH)}
+          recipeTitle={LEMON_BLUEBERRY_META.title}
+        />
 
         {/* PART 19 — RELATED RECIPES */}
         <RelatedCakeRecipesSection

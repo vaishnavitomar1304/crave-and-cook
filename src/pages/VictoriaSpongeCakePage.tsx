@@ -32,6 +32,8 @@ import {BrandLogo} from '../components/BrandLogo';
 import {Breadcrumbs} from '../components/Breadcrumbs';
 import {RelatedCakeRecipesSection} from '../components/RelatedCakeRecipesSection';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {
   VictoriaSpongeGramsToCupsConverter,
   VictoriaSpongeNutritionCalculator,
@@ -189,6 +191,7 @@ export function VictoriaSpongeCakePage() {
         ),
         recipeInstructions: VICTORIA_SPONGE_STEPS.map((step) => ({
           '@type': 'HowToStep',
+          position: step.stepNumber,
           name: step.title,
           text: step.instruction,
           url: `${canonicalUrl}#step-${step.stepNumber}`,
@@ -845,6 +848,12 @@ export function VictoriaSpongeCakePage() {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(VICTORIA_SPONGE_PATH)}
+          recipeTitle={VICTORIA_SPONGE_META.title}
+        />
 
         {/* RELATED RECIPES */}
         <RelatedCakeRecipesSection

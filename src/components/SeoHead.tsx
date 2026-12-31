@@ -1,12 +1,20 @@
 import {useEffect} from 'react';
 import {normalizeRoutePath, SITE_URL} from '../utils/siteConfig';
+import {
+  buildNormalizedJsonLd,
+  deriveRecipeIdFromPath,
+  resolveValidAbsoluteImageUrl,
+} from '../utils/recipeSchema';
+import {useRecipeRatingContext} from '../context/RecipeRatingContext';
 
 interface SeoHeadProps {
   title: string;
   description: string;
   canonicalPath?: string;
   ogType?: 'website' | 'article';
+  ogImage?: string;
   noIndex?: boolean;
+  recipeId?: string;
   schema?: Record<string, unknown> | Record<string, unknown>[];
 }
 
@@ -15,9 +23,17 @@ export function SeoHead({
   description,
   canonicalPath,
   ogType = 'website',
+  ogImage,
   noIndex = false,
+  recipeId,
   schema,
 }: SeoHeadProps) {
+  const {getSummary} = useRecipeRatingContext();
+
+  const resolvedPath = canonicalPath ?? (typeof window !== 'undefined' ? window.location.pathname : '/');
+  const effectiveRecipeId = recipeId || deriveRecipeIdFromPath(resolvedPath);
+  const liveRating = getSummary(effectiveRecipeId);
+
   useEffect(() => {
     const fullTitle = title.includes('CRAVE & COOK') ? title : `${title} | CRAVE & COOK`;
     document.title = fullTitle;
@@ -36,6 +52,10 @@ export function SeoHead({
       el.setAttribute('content', content);
     };
 
+    const removeMeta = (selector: string) => {
+      document.querySelectorAll(selector).forEach((node) => node.remove());
+    };
+
     setMeta('meta[name="description"]', 'name', 'description', description);
     setMeta('meta[name="robots"]', 'name', 'robots', noIndex ? 'noindex, follow' : 'index, follow');
     setMeta('meta[property="og:title"]', 'property', 'og:title', fullTitle);
@@ -50,6 +70,7 @@ export function SeoHead({
     const rawPath = canonicalPath ?? window.location.pathname;
     const normalizedPath = normalizeRoutePath(rawPath);
     const url = `${origin}${normalizedPath}`;
+    const canonicalUrl = `${SITE_URL}${normalizedPath === '/' ? '/' : normalizedPath}`;
 
     setMeta('meta[property="og:url"]', 'property', 'og:url', url);
 
@@ -65,8 +86,16 @@ export function SeoHead({
     }
     canonical.setAttribute('href', url);
 
+    // Ensure no duplicate dynamic JSON-LD script tags exist
     const scriptId = 'cc-dynamic-jsonld';
-    let scriptEl = document.getElementById(scriptId) as HTMLScriptElement | null;
+    const existingScripts = document.querySelectorAll(`script#${scriptId}`);
+    let scriptEl = existingScripts[0] as HTMLScriptElement | null;
+    for (let i = 1; i < existingScripts.length; i += 1) {
+      existingScripts[i].remove();
+    }
+
+    let resolvedOgImage = resolveValidAbsoluteImageUrl(ogImage);
+
     if (schema) {
       if (!scriptEl) {
         scriptEl = document.createElement('script');
@@ -74,24 +103,31 @@ export function SeoHead({
         scriptEl.type = 'application/ld+json';
         document.head.appendChild(scriptEl);
       }
-      const orgSchema = {
-        '@context': 'https://schema.org',
-        '@type': 'Organization',
-        name: 'CRAVE & COOK',
-        url: origin,
-        email: 'vaishnavitomar1304@gmail.com',
-        founder: {
-          '@type': 'Person',
-          name: 'Vaishnavi Tomar',
-          alumniOf: 'BA Honours in Philosophy (Final Year)',
-        },
-      };
-      const payload = Array.isArray(schema) ? [orgSchema, ...schema] : [orgSchema, schema];
-      scriptEl.textContent = JSON.stringify(payload);
+
+      const {graphPayload, primaryImage} = buildNormalizedJsonLd(schema, {
+        origin,
+        canonicalUrl,
+        fallbackImage: ogImage,
+        liveRating,
+      });
+
+      if (!resolvedOgImage && primaryImage) {
+        resolvedOgImage = primaryImage;
+      }
+
+      scriptEl.textContent = JSON.stringify(graphPayload);
     } else if (scriptEl) {
       scriptEl.remove();
     }
-  }, [title, description, canonicalPath, ogType, noIndex, schema]);
+
+    if (resolvedOgImage) {
+      setMeta('meta[property="og:image"]', 'property', 'og:image', resolvedOgImage);
+      setMeta('meta[name="twitter:image"]', 'name', 'twitter:image', resolvedOgImage);
+    } else {
+      removeMeta('meta[property="og:image"]');
+      removeMeta('meta[name="twitter:image"]');
+    }
+  }, [title, description, canonicalPath, ogType, ogImage, noIndex, schema, liveRating]);
 
   return null;
 }

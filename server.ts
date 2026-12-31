@@ -5,6 +5,12 @@ import {fileURLToPath} from 'url';
 import dotenv from 'dotenv';
 import {generateRobotsTxt, generateSitemapXml} from './src/utils/sitemap';
 import {isRemovedGonePath} from './src/data/removedUrls';
+import {
+  handleAdminAuthRequest,
+  handleAdminReviewsRequest,
+  handlePublicReviewsRequest,
+  type GenericApiResponse,
+} from './src/server/reviewsHandlers';
 
 dotenv.config();
 
@@ -14,6 +20,13 @@ const __dirname = path.dirname(__filename);
 const PORT = 3000;
 const DATA_DIR = path.resolve(__dirname, 'data');
 const SUBSCRIBERS_FILE = path.join(DATA_DIR, 'newsletter-subscribers.json');
+
+function sendGenericApiResponse(res: express.Response, result: GenericApiResponse) {
+  for (const [key, value] of Object.entries(result.headers)) {
+    res.setHeader(key, value);
+  }
+  res.status(result.statusCode).json(result.body);
+}
 
 function ensureSubscriberStore() {
   if (!fs.existsSync(DATA_DIR)) {
@@ -47,7 +60,8 @@ function writeSubscribers(records: SubscriberRecord[]) {
 
 async function startServer() {
   const app = express();
-  app.use(express.json());
+  app.set('trust proxy', 1);
+  app.use(express.json({limit: '32kb'}));
 
   // Canonical host/HTTPS enforcement (only applies to craveandcook.online domains)
   app.use((req, res, next) => {
@@ -82,6 +96,37 @@ async function startServer() {
   // Health endpoint
   app.get('/api/health', (_req, res) => {
     res.json({status: 'ok', brand: 'CRAVE & COOK'});
+  });
+
+  // Recipe Rating & Review System API (shared with Vercel Serverless Functions)
+  app.all('/api/reviews', async (req, res) => {
+    const result = await handlePublicReviewsRequest({
+      method: req.method,
+      headers: req.headers as Record<string, string | string[] | undefined>,
+      query: req.query as Record<string, string | string[] | undefined>,
+      body: req.body,
+    });
+    sendGenericApiResponse(res, result);
+  });
+
+  app.all('/api/admin/auth', async (req, res) => {
+    const result = await handleAdminAuthRequest({
+      method: req.method,
+      headers: req.headers as Record<string, string | string[] | undefined>,
+      query: req.query as Record<string, string | string[] | undefined>,
+      body: req.body,
+    });
+    sendGenericApiResponse(res, result);
+  });
+
+  app.all('/api/admin/reviews', async (req, res) => {
+    const result = await handleAdminReviewsRequest({
+      method: req.method,
+      headers: req.headers as Record<string, string | string[] | undefined>,
+      query: req.query as Record<string, string | string[] | undefined>,
+      body: req.body,
+    });
+    sendGenericApiResponse(res, result);
   });
 
   // Dynamic XML Sitemap & robots.txt (always served before Vite/SPA fallback)

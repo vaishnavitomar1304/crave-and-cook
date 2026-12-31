@@ -37,6 +37,8 @@ import {
 } from '../components/EgglessVanillaCakeCalculators';
 import {RelatedCakeRecipesSection} from '../components/RelatedCakeRecipesSection';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {
   calculateEgglessVanillaNutrition,
   EGGLESS_VANILLA_EQUIPMENT,
@@ -179,6 +181,7 @@ export function EgglessVanillaCakePage() {
         ),
         recipeInstructions: EGGLESS_VANILLA_STEPS.map((step) => ({
           '@type': 'HowToStep',
+          position: step.stepNumber,
           name: step.title,
           text: step.instruction,
           url: `${canonicalUrl}#step-${step.stepNumber}`,
@@ -856,6 +859,12 @@ export function EgglessVanillaCakePage() {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(EGGLESS_VANILLA_PATH)}
+          recipeTitle={EGGLESS_VANILLA_META.title}
+        />
 
         {/* RELATED RECIPES */}
         <RelatedCakeRecipesSection

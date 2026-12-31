@@ -37,6 +37,8 @@ import {
 } from '../components/GermanChocolateCakeCalculators';
 import {RelatedCakeRecipesSection} from '../components/RelatedCakeRecipesSection';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {
   calculateGermanCakeNutrition,
   type EquipmentItem,
@@ -180,6 +182,7 @@ export function GermanChocolateCakePage() {
         ),
         recipeInstructions: GERMAN_CAKE_STEPS.map((step) => ({
           '@type': 'HowToStep',
+          position: step.stepNumber,
           name: step.title,
           text: step.instruction,
           url: `${canonicalUrl}#step-${step.stepNumber}`,
@@ -750,6 +753,12 @@ export function GermanChocolateCakePage() {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(GERMAN_CAKE_PATH)}
+          recipeTitle={GERMAN_CAKE_META.title}
+        />
 
         {/* RELATED RECIPES */}
         <RelatedCakeRecipesSection

@@ -35,6 +35,8 @@ import {
   UtensilsCrossed,
 } from 'lucide-react';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {BrandLogo} from '../components/BrandLogo';
 import {
   HomemadeEgglessFruitGramsToCupsConverter,
@@ -193,7 +195,7 @@ export const HomemadeEgglessFruitCakePage: React.FC = () => {
             position: step.stepNumber,
             name: step.title,
             text: step.instruction,
-            image: `${SITE_URL}${step.image}`,
+            ...(step.image ? {image: `${SITE_URL}${step.image}`} : {}),
             url: `${canonicalUrl}#step-${step.stepNumber}`,
           })),
           nutrition: {
@@ -1024,6 +1026,12 @@ export const HomemadeEgglessFruitCakePage: React.FC = () => {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(HOMEMADE_EGGLESS_FRUIT_PATH)}
+          recipeTitle={HOMEMADE_EGGLESS_FRUIT_META.title}
+        />
 
         {/* PART 16 — RELATED RECIPES */}
         <section id="related-recipes" className="scroll-mt-24 no-print">

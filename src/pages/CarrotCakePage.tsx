@@ -37,6 +37,8 @@ import {
 } from '../components/CarrotCakeCalculators';
 import {RelatedCakeRecipesSection} from '../components/RelatedCakeRecipesSection';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {
   calculateCarrotCakeNutrition,
   CARROT_CAKE_EQUIPMENT,
@@ -181,6 +183,7 @@ export function CarrotCakePage() {
         ),
         recipeInstructions: CARROT_CAKE_STEPS.map((step) => ({
           '@type': 'HowToStep',
+          position: step.stepNumber,
           name: step.title,
           text: step.instruction,
           url: `${canonicalUrl}#step-${step.stepNumber}`,
@@ -811,6 +814,12 @@ export function CarrotCakePage() {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(CARROT_CAKE_PATH)}
+          recipeTitle={CARROT_CAKE_META.title}
+        />
 
         {/* RELATED RECIPES */}
         <RelatedCakeRecipesSection

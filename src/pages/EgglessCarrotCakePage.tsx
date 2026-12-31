@@ -37,6 +37,8 @@ import {
 } from '../components/EgglessCarrotCakeCalculators';
 import {RelatedCakeRecipesSection} from '../components/RelatedCakeRecipesSection';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {
   calculateEgglessCarrotNutrition,
   EGGLESS_CARROT_EQUIPMENT,
@@ -190,6 +192,7 @@ export function EgglessCarrotCakePage() {
         ),
         recipeInstructions: EGGLESS_CARROT_STEPS.map((step) => ({
           '@type': 'HowToStep',
+          position: step.stepNumber,
           name: step.title,
           text: step.instruction,
           url: `${canonicalUrl}#step-${step.stepNumber}`,
@@ -846,6 +849,12 @@ export function EgglessCarrotCakePage() {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(EGGLESS_CARROT_PATH)}
+          recipeTitle={EGGLESS_CARROT_META.title}
+        />
 
         {/* RELATED RECIPES */}
         <RelatedCakeRecipesSection

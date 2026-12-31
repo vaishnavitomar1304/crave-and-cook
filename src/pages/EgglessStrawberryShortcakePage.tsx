@@ -35,6 +35,8 @@ import {
   Zap,
 } from 'lucide-react';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {BrandLogo} from '../components/BrandLogo';
 import {
   EgglessStrawberryShortcakeGramsToCupsConverter,
@@ -199,7 +201,7 @@ export const EgglessStrawberryShortcakePage: React.FC = () => {
             position: step.stepNumber,
             name: step.title,
             text: step.instruction,
-            image: `${SITE_URL}${step.image}`,
+            ...(step.image ? {image: `${SITE_URL}${step.image}`} : {}),
             url: `${canonicalUrl}#step-${step.stepNumber}`,
           })),
           nutrition: {
@@ -1064,6 +1066,12 @@ export const EgglessStrawberryShortcakePage: React.FC = () => {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(EGGLESS_STRAWBERRY_SHORTCAKE_PATH)}
+          recipeTitle={EGGLESS_STRAWBERRY_SHORTCAKE_META.title}
+        />
 
         {/* PART 16 — RELATED RECIPES */}
         <section id="related-recipes" className="scroll-mt-24 no-print">

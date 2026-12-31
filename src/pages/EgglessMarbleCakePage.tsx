@@ -37,6 +37,8 @@ import {
 } from '../components/EgglessMarbleCakeCalculators';
 import {RelatedCakeRecipesSection} from '../components/RelatedCakeRecipesSection';
 import {SeoHead} from '../components/SeoHead';
+import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {
   calculateEgglessMarbleNutrition,
   EGGLESS_MARBLE_EQUIPMENT,
@@ -57,7 +59,7 @@ import {
   formatEgglessMarbleScaledQuantity,
   type QuickJumpItem,
 } from '../data/egglessMarbleCakeArticle';
-import {toCanonicalUrl} from '../utils/siteConfig';
+import {toCanonicalUrl, toAbsoluteImageUrl} from '../utils/siteConfig';
 
 function QuickJumpIcon({iconKey}: {iconKey: QuickJumpItem['iconKey']}) {
   const cls = 'h-3.5 w-3.5 shrink-0';
@@ -155,8 +157,8 @@ export function EgglessMarbleCakePage() {
         headline: EGGLESS_MARBLE_META.seoTitle,
         description: EGGLESS_MARBLE_META.metaDescription,
         image: [
-          toCanonicalUrl(EGGLESS_MARBLE_IMAGES.hero),
-          toCanonicalUrl(EGGLESS_MARBLE_IMAGES.ingredients),
+          toAbsoluteImageUrl(EGGLESS_MARBLE_IMAGES.hero),
+          toAbsoluteImageUrl(EGGLESS_MARBLE_IMAGES.ingredients),
         ],
         author: {
           '@type': 'Person',
@@ -177,9 +179,10 @@ export function EgglessMarbleCakePage() {
         ),
         recipeInstructions: EGGLESS_MARBLE_STEPS.map((step) => ({
           '@type': 'HowToStep',
+          position: step.stepNumber,
           name: step.title,
           text: step.instruction,
-          image: toCanonicalUrl(step.image),
+          ...(step.image ? {image: toAbsoluteImageUrl(step.image)} : {}),
           url: `${canonicalUrl}#step-${step.stepNumber}`,
         })),
         nutrition: {
@@ -829,6 +832,12 @@ export function EgglessMarbleCakePage() {
             })}
           </div>
         </section>
+
+        {/* RATE THIS RECIPE & REVIEWS */}
+        <RecipeRatingSection
+          recipeId={deriveRecipeIdFromPath(EGGLESS_MARBLE_PATH)}
+          recipeTitle={EGGLESS_MARBLE_META.title}
+        />
 
         {/* RELATED RECIPES */}
         <RelatedCakeRecipesSection
