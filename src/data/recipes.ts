@@ -4,6 +4,7 @@ import {CLOUD_SOFT_IDLI_CATALOG_RECIPE} from './cloudSoftIdliArticle';
 import {KANDA_POHA_CATALOG_RECIPE} from './kandaPohaArticle';
 import {PUNJABI_RAJMA_CATALOG_RECIPE} from './punjabiRajmaMasalaArticle';
 import {SAVORY_DINNER_RECIPES} from './savoryDinnerRecipes';
+import {VEGETABLE_LASAGNA_CATALOG_RECIPE} from './vegetableLasagnaArticle';
 
 export interface RecipeIngredient {
   amount: number;
@@ -56,6 +57,7 @@ export interface Recipe {
 }
 
 const CORE_RECIPES: Recipe[] = [
+  VEGETABLE_LASAGNA_CATALOG_RECIPE,
   PUNJABI_RAJMA_CATALOG_RECIPE,
   CLOUD_SOFT_IDLI_CATALOG_RECIPE,
   KANDA_POHA_CATALOG_RECIPE,
