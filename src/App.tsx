@@ -422,7 +422,8 @@ export default function App() {
               <Route path="/search" element={<SearchPage />} />
               <Route path="/favourites" element={<FavouritesPage />} />
 
-              <Route path="/about" element={<AboutPage />} />
+              <Route path="/about-us" element={<AboutPage />} />
+              <Route path="/about" element={<Navigate to="/about-us" replace />} />
               <Route path="/contact" element={<ContactPage />} />
 
               <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />

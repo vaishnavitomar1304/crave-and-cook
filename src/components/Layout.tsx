@@ -6,6 +6,7 @@ import {BottomNavigation} from './BottomNavigation';
 import {useTheme} from '../context/ThemeContext';
 import {useFavourites} from '../context/FavouritesContext';
 import {CATEGORIES} from '../data/categories';
+import {OFFICIAL_AUTHOR} from '../data/author';
 
 const DESKTOP_NAV_ITEMS = [
   {label: 'Home', to: '/'},
@@ -15,7 +16,7 @@ const DESKTOP_NAV_ITEMS = [
   {label: 'Tools', to: '/calculators'},
   {label: 'Meal Planner', to: '/meal-planner'},
   {label: 'Knowledge', to: '/knowledge'},
-  {label: 'About', to: '/about'},
+  {label: 'About Us', to: '/about-us'},
 ];
 
 const MOBILE_MENU_GROUPS = [
@@ -43,7 +44,7 @@ const MOBILE_MENU_GROUPS = [
   {
     heading: 'PUBLICATION & TRUST',
     links: [
-      {label: 'About Us', to: '/about'},
+      {label: 'About Us', to: '/about-us'},
       {label: 'Contact Us', to: '/contact'},
       {label: 'Saved Recipes', to: '/favourites'},
       {label: 'Privacy Policy', to: '/privacy-policy'},
@@ -297,11 +298,11 @@ export function Layout({children}: {children: React.ReactNode}) {
               Discover Flavours. Create Cravings.
             </p>
             <a
-              href="mailto:vaishnavitomar1304@gmail.com"
+              href={OFFICIAL_AUTHOR.mailto}
               className="inline-flex items-center gap-2 text-xs text-[#F9A8D4] hover:underline break-all"
             >
               <Mail className="w-3.5 h-3.5 shrink-0" />
-              vaishnavitomar1304@gmail.com
+              {OFFICIAL_AUTHOR.email}
             </a>
           </div>
         </nav>
@@ -319,13 +320,16 @@ export function Layout({children}: {children: React.ReactNode}) {
               <p className="text-sm text-[#E9D1EE] leading-relaxed max-w-xs">
                 Discover Flavours. Create Cravings. An international food magazine, recipe discovery platform, and smart kitchen calculator hub.
               </p>
-              <div className="pt-1">
+              <div className="pt-1 space-y-1">
+                <p className="text-[11px] uppercase tracking-wider text-[#F9DDF2]/80 font-semibold">
+                  Official Email
+                </p>
                 <a
-                  href="mailto:vaishnavitomar1304@gmail.com"
+                  href={OFFICIAL_AUTHOR.mailto}
                   className="inline-flex items-center gap-2 text-xs text-[#F9A8D4] hover:underline break-all"
                 >
                   <Mail className="w-3.5 h-3.5 shrink-0" />
-                  vaishnavitomar1304@gmail.com
+                  {OFFICIAL_AUTHOR.email}
                 </a>
               </div>
             </div>
@@ -361,7 +365,7 @@ export function Layout({children}: {children: React.ReactNode}) {
                 Publication &amp; Trust
               </h3>
               <ul className="space-y-2.5 text-sm text-[#E9D1EE]">
-                <li><Link to="/about" className="hover:text-[#F9A8D4] transition-colors">About Us</Link></li>
+                <li><Link to="/about-us" className="hover:text-[#F9A8D4] transition-colors">About Us</Link></li>
                 <li><Link to="/contact" className="hover:text-[#F9A8D4] transition-colors">Contact Us</Link></li>
                 <li><Link to="/favourites" className="hover:text-[#F9A8D4] transition-colors">Saved Recipes</Link></li>
                 <li><Link to="/privacy-policy" className="hover:text-[#F9A8D4] transition-colors">Privacy Policy</Link></li>

@@ -1,0 +1,27 @@
+export const OFFICIAL_AUTHOR = {
+  name: 'Vaishnavi Tomar',
+  role: 'Founder, Creator & Editor – CRAVE & COOK',
+  roleCard: 'Founder, Creator & Editor, CRAVE & COOK',
+  roleHi: 'संस्थापक, क्रिएटर एवं संपादक – CRAVE & COOK',
+  email: 'hello.cravecookonline@gmail.com',
+  mailto: 'mailto:hello.cravecookonline@gmail.com',
+  websiteName: 'CRAVE & COOK',
+  websiteTagline: 'Discover Flavours. Create Cravings.',
+  websiteUrl: 'https://www.craveandcook.online/',
+  aboutPath: '/about-us',
+  photoPath: '/assets/aistudio/1798816744823_96dc3e72.jpg',
+  photoAlt: 'Vaishnavi Tomar – Founder and Editor of CRAVE & COOK',
+  bioLines: [
+    "Hi, I'm Vaishnavi Tomar 💗",
+    'Sharing my love for food, one recipe at a time! 🍰',
+    'Homemade Recipes | Baking | Kitchen Tips',
+    "Let's create something delicious together! ✨",
+  ] as const,
+  bioExploreLine: '↓ Explore recipes & fall in love with food',
+  bioLinesHi: [
+    'नमस्ते, मैं वैष्णवी तोमर हूँ 💗',
+    'खाने के प्रति अपना प्यार, एक-एक रेसिपी के साथ साझा कर रही हूँ! 🍰',
+    'होममेड रेसिपीज़ | बेकिंग | किचन टिप्स',
+    'आइए मिलकर कुछ बेहद स्वादिष्ट बनाएं! ✨',
+  ] as const,
+} as const;

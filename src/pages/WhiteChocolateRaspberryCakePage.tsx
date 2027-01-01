@@ -20,7 +20,6 @@ import {
   Layers,
   Lightbulb,
   ListChecks,
-  Mail,
   Printer,
   Scale,
   Scissors,
@@ -36,6 +35,7 @@ import {SeoHead} from '../components/SeoHead';
 import {RecipeRatingSection} from '../components/RecipeRatingSection';
 import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {BrandLogo} from '../components/BrandLogo';
+import {AuthorProfileCard} from '../components/AuthorProfileCard';
 import {
   WhiteChocRaspberryGramsToCupsConverter,
   WhiteChocRaspberryNutritionCalculator,
@@ -1166,53 +1166,7 @@ export const WhiteChocolateRaspberryCakePage: React.FC = () => {
         </section>
 
         {/* PART 19 — AUTHOR */}
-        <section
-          id="author"
-          className="scroll-mt-24 rounded-[28px] border border-[#76127F]/14 bg-white/95 p-5 sm:p-8 shadow-cc-card dark:border-[#5E286D] dark:bg-[#31123B]"
-        >
-          <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#EC278F] dark:text-[#F9A8D4] mb-4">
-            About the Author
-          </p>
-
-          <div className="flex flex-col sm:flex-row gap-6 items-start">
-            <div className="shrink-0">
-              <BrandLogo variant="social" />
-            </div>
-
-            <div className="space-y-2.5 min-w-0">
-              <div>
-                <h2 className="font-display text-2xl font-extrabold text-[#241426] dark:text-[#FDF4FA]">
-                  {WHITE_CHOC_RASPBERRY_META.authorName}
-                </h2>
-                <p className="text-sm font-semibold text-[#76127F] dark:text-[#F9A8D4]">
-                  {WHITE_CHOC_RASPBERRY_META.authorRole}
-                </p>
-              </div>
-
-              <p className="text-sm text-[#241426]/90 dark:text-[#FDF4FA]/90 leading-relaxed max-w-2xl">
-                Vaishnavi Tomar founded CRAVE &amp; COOK — <em>Discover Flavours. Create Cravings.</em>{' '}
-                — to share clear metric and cup baking guides, step-by-step home baking methods, and
-                approachable fruit and celebration layer cakes with readers worldwide.
-              </p>
-
-              <div className="flex flex-wrap items-center gap-4 pt-1 text-xs font-semibold">
-                <a
-                  href="mailto:vaishnavitomar1304@gmail.com"
-                  className="inline-flex items-center gap-1.5 text-[#76127F] hover:text-[#EC278F] dark:text-[#F9A8D4]"
-                >
-                  <Mail className="h-3.5 w-3.5" aria-hidden="true" />
-                  vaishnavitomar1304@gmail.com
-                </a>
-                <Link
-                  to="/about"
-                  className="text-[#EC278F] hover:underline underline-offset-4 dark:text-[#F9A8D4]"
-                >
-                  Read More About CRAVE &amp; COOK &rarr;
-                </Link>
-              </div>
-            </div>
-          </div>
-        </section>
+        <AuthorProfileCard className="scroll-mt-24" />
       </div>
     </article>
   );

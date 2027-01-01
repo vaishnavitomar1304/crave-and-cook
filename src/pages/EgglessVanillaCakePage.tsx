@@ -14,7 +14,6 @@ import {
   HeartPulse,
   Lightbulb,
   ListChecks,
-  Mail,
   Printer,
   Scale,
   Share2,
@@ -29,6 +28,7 @@ import {
 import {useMemo, useState} from 'react';
 import {Link} from 'react-router-dom';
 import {BrandLogo} from '../components/BrandLogo';
+import {AuthorProfileCard} from '../components/AuthorProfileCard';
 import {Breadcrumbs} from '../components/Breadcrumbs';
 import {
   EgglessVanillaGramsToCupsConverter,
@@ -964,48 +964,7 @@ export function EgglessVanillaCakePage() {
         </section>
 
         {/* AUTHOR SECTION */}
-        <section
-          id="author"
-          className="rounded-[28px] border border-[#76127F]/14 bg-white/95 p-5 sm:p-8 shadow-cc-card dark:border-[#5E286D] dark:bg-[#31123B]"
-        >
-          <div className="flex flex-col sm:flex-row items-start sm:items-center gap-5">
-            <div className="shrink-0">
-              <BrandLogo variant="social" />
-            </div>
-            <div className="min-w-0 flex-1">
-              <p className="text-[11px] font-bold uppercase tracking-wider text-[#EC278F] dark:text-[#F9A8D4]">
-                Recipe Author &amp; Kitchen Editor
-              </p>
-              <h2 className="font-display text-xl sm:text-2xl font-extrabold text-[#241426] dark:text-[#FDF4FA] mt-0.5">
-                {EGGLESS_VANILLA_META.authorName}
-              </h2>
-              <p className="text-xs font-semibold text-[#76127F] dark:text-[#F9A8D4] mb-2">
-                {EGGLESS_VANILLA_META.authorRole}
-              </p>
-              <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] leading-relaxed mb-3">
-                Vaishnavi Tomar founded CRAVE &amp; COOK (<em>Discover Flavours. Create Cravings.</em>
-                ) to share dependable, kitchen-tested recipes with precise metric and cup
-                measurements, practical technique notes, and clear photography for home bakers
-                worldwide.
-              </p>
-              <div className="flex flex-wrap items-center gap-4 text-xs font-bold">
-                <a
-                  href={`mailto:${EGGLESS_VANILLA_META.authorEmail}`}
-                  className="inline-flex items-center gap-1.5 text-[#76127F] hover:text-[#EC278F] dark:text-[#F9A8D4]"
-                >
-                  <Mail className="h-3.5 w-3.5" aria-hidden="true" />
-                  {EGGLESS_VANILLA_META.authorEmail}
-                </a>
-                <Link
-                  to="/about"
-                  className="text-[#EC278F] hover:underline dark:text-[#F9A8D4]"
-                >
-                  About CRAVE &amp; COOK &rarr;
-                </Link>
-              </div>
-            </div>
-          </div>
-        </section>
+        <AuthorProfileCard className="scroll-mt-24" />
       </div>
     </article>
   );

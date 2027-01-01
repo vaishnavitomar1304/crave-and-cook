@@ -15,6 +15,8 @@ import {Breadcrumbs} from '../components/Breadcrumbs';
 import {FoodImage} from '../components/FoodImage';
 import {RecipeCard} from '../components/RecipeCard';
 import {RecipeRatingSection} from '../components/RecipeRatingSection';
+import {AuthorProfileCard} from '../components/AuthorProfileCard';
+import {OFFICIAL_AUTHOR} from '../data/author';
 import {RECIPES} from '../data/recipes';
 import {CATEGORIES} from '../data/categories';
 import {useFavourites} from '../context/FavouritesContext';
@@ -193,8 +195,11 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
     ...(recipeImageUrl ? {image: [recipeImageUrl]} : {}),
     author: {
       '@type': 'Person',
-      name: recipe.author,
-      url: toCanonicalUrl('/about'),
+      name: OFFICIAL_AUTHOR.name,
+      url: toCanonicalUrl(OFFICIAL_AUTHOR.aboutPath),
+      ...(toAbsoluteImageUrl(OFFICIAL_AUTHOR.photoPath)
+        ? {image: toAbsoluteImageUrl(OFFICIAL_AUTHOR.photoPath)}
+        : {}),
     },
     datePublished: recipe.publishedAt,
     dateModified: recipe.publishedAt,
@@ -280,7 +285,12 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
           <span aria-hidden="true">&middot;</span>
           <span>{recipe.dietary.join(' / ')}</span>
           <span aria-hidden="true">&middot;</span>
-          <span>By {recipe.author}</span>
+          <span>
+            By{' '}
+            <Link to={OFFICIAL_AUTHOR.aboutPath} className="font-medium hover:text-[#EC278F] transition-colors">
+              {recipe.author}
+            </Link>
+          </span>
         </div>
 
         <h1 className="font-display text-3xl sm:text-5xl font-semibold text-[#241426] dark:text-[#FDF4FA] leading-tight mb-4 text-balance">
@@ -577,8 +587,11 @@ export function RecipeDetailPage({overrideSlug}: {overrideSlug?: string}) {
       <RecipeRatingSection
         recipeId={recipe.slug}
         recipeTitle={recipe.title}
-        className="mb-12"
+        className="mb-10"
       />
+
+      {/* Official Author Profile Card */}
+      <AuthorProfileCard className="mb-12" />
 
       {/* Related Recipes */}
       {relatedRecipes.length > 0 && (

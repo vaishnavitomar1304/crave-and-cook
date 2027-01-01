@@ -228,7 +228,7 @@ export const STATIC_PUBLIC_ROUTES: string[] = [
   '/articles',
   '/calculators',
   '/meal-planner',
-  '/about',
+  '/about-us',
   '/contact',
   '/privacy-policy',
   '/terms',

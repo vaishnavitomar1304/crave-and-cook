@@ -50,7 +50,7 @@ export const LEMON_BLUEBERRY_META = {
   subcategorySlug: 'lemon-and-citrus-cakes',
   authorName: 'Vaishnavi Tomar',
   authorRole: 'Founder & Editor — CRAVE & COOK',
-  authorEmail: 'vaishnavitomar1304@gmail.com',
+  authorEmail: 'hello.cravecookonline@gmail.com',
   publishedAt: '2026-12-25',
   lastUpdated: '2026-12-25',
   prepMinutes: 30,

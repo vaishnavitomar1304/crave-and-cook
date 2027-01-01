@@ -18,7 +18,6 @@ import {
   Languages,
   Lightbulb,
   ListChecks,
-  Mail,
   Printer,
   Scale,
   Share2,
@@ -31,6 +30,7 @@ import {SeoHead} from '../components/SeoHead';
 import {RecipeRatingSection} from '../components/RecipeRatingSection';
 import {deriveRecipeIdFromPath} from '../utils/recipeSchema';
 import {BrandLogo} from '../components/BrandLogo';
+import {AuthorProfileCard} from '../components/AuthorProfileCard';
 import {
   CloudSoftIdliGramsToCupsConverter,
   CloudSoftIdliNutritionCalculator,
@@ -1186,66 +1186,7 @@ export const CloudSoftIdliPage: React.FC = () => {
           </section>
 
           {/* ABOUT THE AUTHOR */}
-          <section
-            id="author"
-            className="scroll-mt-24 rounded-[28px] border border-[#76127F]/14 bg-white/95 p-5 sm:p-8 shadow-cc-card dark:border-[#5E286D] dark:bg-[#31123B]"
-          >
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#EC278F] dark:text-[#F9A8D4] mb-4">
-              {isHi ? 'लेखक के बारे में' : 'About the Author'}
-            </p>
-
-            <div className="flex flex-col sm:flex-row gap-6 items-start">
-              <div className="shrink-0">
-                <BrandLogo variant="social" />
-              </div>
-
-              <div className="space-y-2.5 min-w-0">
-                <div>
-                  <h2 className="font-display text-2xl font-extrabold text-[#241426] dark:text-[#FDF4FA]">
-                    {CLOUD_SOFT_IDLI_META.authorName}
-                  </h2>
-                  <p className="text-sm font-semibold text-[#76127F] dark:text-[#F9A8D4]">
-                    {isHi ? CLOUD_SOFT_IDLI_META.authorRoleHi : CLOUD_SOFT_IDLI_META.authorRole}
-                  </p>
-                </div>
-
-                <p className="text-sm text-[#241426]/90 dark:text-[#FDF4FA]/90 leading-relaxed max-w-2xl">
-                  {isHi ? (
-                    <>
-                      वैष्णवी तोमर ने CRAVE &amp; COOK — <em>Discover Flavours. Create Cravings.</em>{' '}
-                      — की शुरुआत सरल और भरोसेमंद होम कुकिंग रेसिपीज़, सटीक ग्राम-कप माप और पारंपरिक
-                      साउथ इंडियन व इंडियन ब्रेकफास्ट व्यंजन पाठकों के साथ साझा करने के लिए की।
-                    </>
-                  ) : (
-                    <>
-                      Vaishnavi Tomar founded CRAVE &amp; COOK —{' '}
-                      <em>Discover Flavours. Create Cravings.</em> — to share approachable everyday
-                      Indian and South Indian breakfasts, clear metric and cup measurements, and
-                      practical home cooking guides with readers worldwide.
-                    </>
-                  )}
-                </p>
-
-                <div className="flex flex-wrap items-center gap-4 pt-1 text-xs font-semibold">
-                  <a
-                    href="mailto:vaishnavitomar1304@gmail.com"
-                    className="inline-flex items-center gap-1.5 text-[#76127F] hover:text-[#EC278F] dark:text-[#F9A8D4]"
-                  >
-                    <Mail className="h-3.5 w-3.5" aria-hidden="true" />
-                    vaishnavitomar1304@gmail.com
-                  </a>
-                  <Link
-                    to="/about"
-                    className="text-[#EC278F] hover:underline underline-offset-4 dark:text-[#F9A8D4]"
-                  >
-                    {isHi
-                      ? 'CRAVE & COOK के बारे में और जानें →'
-                      : 'Read More About CRAVE & COOK →'}
-                  </Link>
-                </div>
-              </div>
-            </div>
-          </section>
+          <AuthorProfileCard lang={lang} className="scroll-mt-24" />
         </div>
       </article>
     </div>

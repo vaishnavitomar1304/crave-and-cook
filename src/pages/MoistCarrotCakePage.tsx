@@ -14,7 +14,6 @@ import {
   HeartPulse,
   Lightbulb,
   ListChecks,
-  Mail,
   Printer,
   Scale,
   Share2,
@@ -29,6 +28,7 @@ import {
 import {useMemo, useState} from 'react';
 import {Link} from 'react-router-dom';
 import {BrandLogo} from '../components/BrandLogo';
+import {AuthorProfileCard} from '../components/AuthorProfileCard';
 import {Breadcrumbs} from '../components/Breadcrumbs';
 import {
   MoistCarrotCakeGramsToCupsConverter,
@@ -941,53 +941,7 @@ export function MoistCarrotCakePage() {
         </section>
 
         {/* ABOUT THE AUTHOR */}
-        <section
-          id="author"
-          className="scroll-mt-24 rounded-[28px] border border-[#76127F]/14 bg-white/95 p-5 sm:p-8 shadow-cc-card dark:border-[#5E286D] dark:bg-[#31123B]"
-        >
-          <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#EC278F] dark:text-[#F9A8D4] mb-4">
-            About the Author
-          </p>
-
-          <div className="flex flex-col sm:flex-row gap-6 items-start">
-            <div className="shrink-0">
-              <BrandLogo variant="social" />
-            </div>
-
-            <div className="space-y-2.5 min-w-0">
-              <div>
-                <h2 className="font-display text-2xl font-extrabold text-[#241426] dark:text-[#FDF4FA]">
-                  {MOIST_CARROT_CAKE_META.authorName}
-                </h2>
-                <p className="text-sm font-semibold text-[#76127F] dark:text-[#F9A8D4]">
-                  {MOIST_CARROT_CAKE_META.authorRole}
-                </p>
-              </div>
-
-              <p className="text-sm text-[#241426]/90 dark:text-[#FDF4FA]/90 leading-relaxed max-w-2xl">
-                Vaishnavi Tomar founded CRAVE &amp; COOK to share approachable homemade recipes,
-                step-by-step baking guidance, and practical kitchen calculators for home cooks
-                worldwide.
-              </p>
-
-              <div className="flex flex-wrap items-center gap-4 pt-1 text-xs font-semibold">
-                <a
-                  href={`mailto:${MOIST_CARROT_CAKE_META.authorEmail}`}
-                  className="inline-flex items-center gap-1.5 text-[#76127F] hover:text-[#EC278F] dark:text-[#F9A8D4]"
-                >
-                  <Mail className="h-3.5 w-3.5" aria-hidden="true" />
-                  {MOIST_CARROT_CAKE_META.authorEmail}
-                </a>
-                <Link
-                  to="/about"
-                  className="text-[#EC278F] hover:underline underline-offset-4 dark:text-[#F9A8D4]"
-                >
-                  Read More About CRAVE &amp; COOK &rarr;
-                </Link>
-              </div>
-            </div>
-          </div>
-        </section>
+        <AuthorProfileCard className="scroll-mt-24" />
       </div>
     </article>
   );

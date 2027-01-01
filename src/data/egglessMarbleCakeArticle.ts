@@ -40,7 +40,7 @@ export const EGGLESS_MARBLE_META = {
   subcategorySlug: 'easy-homemade-cakes',
   authorName: 'Vaishnavi Tomar',
   authorRole: 'Founder & Editor, CRAVE & COOK',
-  authorEmail: 'vaishnavitomar1304@gmail.com',
+  authorEmail: 'hello.cravecookonline@gmail.com',
   publishedAt: '2026-12-25',
   lastUpdated: '2026-12-25',
   prepMinutes: 20,

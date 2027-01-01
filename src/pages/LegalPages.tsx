@@ -1,5 +1,6 @@
 import {SeoHead} from '../components/SeoHead';
 import {Breadcrumbs} from '../components/Breadcrumbs';
+import {OFFICIAL_AUTHOR} from '../data/author';
 
 export function PrivacyPolicyPage() {
   return (
@@ -32,8 +33,8 @@ export function PrivacyPolicyPage() {
         </h2>
         <p>
           Questions or removal requests can be sent directly to{' '}
-          <a href="mailto:vaishnavitomar1304@gmail.com" className="underline text-[#241426] dark:text-[#EC278F]">
-            vaishnavitomar1304@gmail.com
+          <a href={OFFICIAL_AUTHOR.mailto} className="underline text-[#241426] dark:text-[#EC278F]">
+            {OFFICIAL_AUTHOR.email}
           </a>
           .
         </p>

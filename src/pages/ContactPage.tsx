@@ -1,9 +1,11 @@
 import React, {useState} from 'react';
-import {AlertCircle, CheckCircle2, Copy, Mail, Send} from 'lucide-react';
+import {Link} from 'react-router-dom';
+import {AlertCircle, ArrowRight, CheckCircle2, Copy, Mail, Send} from 'lucide-react';
 import {SeoHead} from '../components/SeoHead';
 import {Breadcrumbs} from '../components/Breadcrumbs';
+import {OFFICIAL_AUTHOR} from '../data/author';
 
-const SUPPORT_EMAIL = 'vaishnavitomar1304@gmail.com';
+const SUPPORT_EMAIL = OFFICIAL_AUTHOR.email;
 
 export function ContactPage() {
   const [fullName, setFullName] = useState('');
@@ -71,18 +73,37 @@ export function ContactPage() {
             </p>
           </div>
 
-          <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/15 dark:border-[#5E286D]/15 p-6 space-y-3">
-            <h2 className="font-display text-xl font-semibold">Direct Support Email</h2>
+          <div className="rounded-2xl bg-[#FFFFFF] dark:bg-[#31123B] border border-[#76127F]/15 dark:border-[#5E286D]/15 p-6 space-y-4">
+            <h2 className="font-display text-xl font-semibold">Official Contact Email</h2>
             <a
-              href={`mailto:${SUPPORT_EMAIL}`}
+              href={OFFICIAL_AUTHOR.mailto}
               className="inline-flex items-center gap-2 text-sm font-semibold text-[#241426] dark:text-[#EC278F] hover:underline break-all"
             >
-              <Mail className="w-4 h-4 shrink-0" />
+              <Mail className="w-4 h-4 shrink-0 text-[#EC278F]" />
               {SUPPORT_EMAIL}
             </a>
-            <p className="text-xs text-[#795D7B] dark:text-[#D9BEDF] leading-relaxed">
-              Founder: Vaishnavi Tomar (BA Honours in Philosophy, Final Year).
-            </p>
+            <div className="pt-3 border-t border-[#76127F]/12 dark:border-[#5E286D]/25 flex items-center gap-3.5">
+              <img
+                src={OFFICIAL_AUTHOR.photoPath}
+                alt={OFFICIAL_AUTHOR.photoAlt}
+                loading="lazy"
+                className="w-12 h-12 rounded-full object-cover object-[50%_18%] ring-2 ring-[#F9DDF2] dark:ring-[#5E286D] shrink-0"
+              />
+              <div className="min-w-0">
+                <p className="text-sm font-semibold text-[#241426] dark:text-[#FDF4FA]">
+                  {OFFICIAL_AUTHOR.name}
+                </p>
+                <p className="text-xs text-[#795D7B] dark:text-[#D9BEDF]">
+                  {OFFICIAL_AUTHOR.roleCard}
+                </p>
+                <Link
+                  to={OFFICIAL_AUTHOR.aboutPath}
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#76127F] dark:text-[#F9A8D4] hover:text-[#EC278F] mt-1"
+                >
+                  About Us <ArrowRight className="w-3 h-3" />
+                </Link>
+              </div>
+            </div>
           </div>
         </div>
 

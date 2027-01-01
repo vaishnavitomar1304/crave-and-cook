@@ -1,4 +1,5 @@
-import {normalizeRoutePath, SITE_URL, toAbsoluteImageUrl} from './siteConfig';
+import {normalizeRoutePath, SITE_URL, toAbsoluteImageUrl, toCanonicalUrl} from './siteConfig';
+import {OFFICIAL_AUTHOR} from '../data/author';
 
 export interface LiveAggregateRating {
   averageRating: number;
@@ -211,20 +212,29 @@ export function buildNormalizedJsonLd(
   const {origin, canonicalUrl, fallbackImage, liveRating} = options;
   const entities = flattenSchemaEntities(schema);
 
+  const canonicalAboutUrl = toCanonicalUrl(OFFICIAL_AUTHOR.aboutPath);
+  const canonicalAuthorImage = resolveValidAbsoluteImageUrl(OFFICIAL_AUTHOR.photoPath);
+  const canonicalAuthorId = `${canonicalAboutUrl}#author`;
+
+  const canonicalAuthorPerson: Record<string, unknown> = {
+    '@type': 'Person',
+    '@id': canonicalAuthorId,
+    name: OFFICIAL_AUTHOR.name,
+    url: canonicalAboutUrl,
+    ...(canonicalAuthorImage ? {image: canonicalAuthorImage} : {}),
+  };
+
   const orgSchema: Record<string, unknown> = {
     '@type': 'Organization',
     '@id': `${SITE_URL}/#organization`,
-    name: 'CRAVE & COOK',
+    name: OFFICIAL_AUTHOR.websiteName,
     url: origin,
-    email: 'vaishnavitomar1304@gmail.com',
-    founder: {
-      '@type': 'Person',
-      name: 'Vaishnavi Tomar',
-      alumniOf: 'BA Honours in Philosophy (Final Year)',
-    },
+    email: OFFICIAL_AUTHOR.email,
+    founder: canonicalAuthorPerson,
   };
 
   const resultEntities: Record<string, unknown>[] = [];
+  const seenPersonIds = new Set<string>();
   let hasOrganization = false;
   let hasRecipe = false;
   let primaryImage: string | null = resolveValidAbsoluteImageUrl(fallbackImage);
@@ -245,6 +255,14 @@ export function buildNormalizedJsonLd(
       continue;
     }
 
+    if (types.includes('Person')) {
+      const personId = typeof rawEntity['@id'] === 'string' ? rawEntity['@id'] : `${canonicalAuthorId}:${String(rawEntity.name ?? '')}`;
+      if (seenPersonIds.has(personId)) continue;
+      seenPersonIds.add(personId);
+      resultEntities.push(rawEntity);
+      continue;
+    }
+
     if (types.includes('Recipe')) {
       // Duplicate Recipe schema prevention: strictly one primary Recipe entity per page
       if (hasRecipe) continue;
@@ -253,6 +271,12 @@ export function buildNormalizedJsonLd(
       const recipe: Record<string, unknown> = {...rawEntity};
       delete recipe.video;
       delete recipe.aggregateRating;
+
+      // Normalize canonical Recipe author consistently across all recipe pages
+      recipe.author = canonicalAuthorPerson;
+      if (!recipe.publisher) {
+        recipe.publisher = {'@id': `${SITE_URL}/#organization`};
+      }
 
       // Guarantee canonical URL & mainEntityOfPage
       if (!recipe.url || typeof recipe.url !== 'string') {
@@ -313,6 +337,18 @@ export function buildNormalizedJsonLd(
 
       resultEntities.push(recipe);
       continue;
+    }
+
+    // Normalize Article author when authored by Vaishnavi Tomar
+    if (types.includes('Article') && rawEntity.author && typeof rawEntity.author === 'object') {
+      const articleAuthor = rawEntity.author as Record<string, unknown>;
+      if (articleAuthor.name === OFFICIAL_AUTHOR.name) {
+        resultEntities.push({
+          ...rawEntity,
+          author: canonicalAuthorPerson,
+        });
+        continue;
+      }
     }
 
     // Extract primary image from non-recipe schemas if available
