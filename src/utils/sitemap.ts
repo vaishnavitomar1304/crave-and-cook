@@ -1042,11 +1042,11 @@ export function getSitemapEntries(): SitemapEntry[] {
     });
   }
 
-  // 3. Individual recipe pages (/recipes/:slug)
+  // 3. Individual recipe pages (/recipes/:slug or canonical subcategory path)
   for (const recipe of RECIPES) {
     const imgLoc = toAbsoluteImageUrl(recipe.image);
     pushEntry({
-      loc: toCanonicalUrl(`/recipes/${recipe.slug}`),
+      loc: toCanonicalUrl(recipe.customPath || `/recipes/${recipe.slug}`),
       lastmod: isValidIsoDate(recipe.publishedAt) ? recipe.publishedAt : undefined,
       images: imgLoc
         ? [

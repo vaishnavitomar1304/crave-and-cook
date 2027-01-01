@@ -8,11 +8,12 @@ export function RecipeCard({recipe}: {recipe: Recipe}) {
   const {isFavourite, toggleFavourite} = useFavourites();
   const fav = isFavourite(recipe.slug);
   const totalMinutes = recipe.prepMinutes + recipe.cookMinutes;
+  const recipePath = recipe.customPath || `/recipes/${recipe.slug}`;
 
   return (
     <article className="group rounded-[24px] bg-white dark:bg-[#31123B] border border-[#76127F]/12 dark:border-[#5E286D] shadow-cc-card overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-1 hover:border-[#EC278F]/35 hover:shadow-[0_18px_36px_-14px_rgba(118,18,127,0.28)]">
       <div className="relative">
-        <Link to={`/recipes/${recipe.slug}`} className="block">
+        <Link to={recipePath} className="block">
           <FoodImage src={recipe.image} alt={recipe.imageAlt} />
         </Link>
         <button
@@ -46,7 +47,7 @@ export function RecipeCard({recipe}: {recipe: Recipe}) {
 
         <h3 className="font-display text-lg font-bold text-[#241426] dark:text-[#FDF4FA] leading-snug mb-2">
           <Link
-            to={`/recipes/${recipe.slug}`}
+            to={recipePath}
             className="hover:text-[#EC278F] dark:hover:text-[#F9A8D4] transition-colors"
           >
             {recipe.title}
@@ -82,7 +83,7 @@ export function RecipeCard({recipe}: {recipe: Recipe}) {
           </div>
 
           <Link
-            to={`/recipes/${recipe.slug}`}
+            to={recipePath}
             className="inline-flex items-center gap-1.5 text-xs font-bold text-[#EC278F] dark:text-[#F9A8D4] hover:text-[#76127F] dark:hover:text-white transition-colors whitespace-nowrap shrink-0"
           >
             View Recipe

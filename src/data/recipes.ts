@@ -1,5 +1,6 @@
 import {ADDITIONAL_RECIPES} from './additionalRecipes';
 import {BAKERY_AND_DRINK_RECIPES} from './bakeryDrinkRecipes';
+import {KANDA_POHA_CATALOG_RECIPE} from './kandaPohaArticle';
 import {SAVORY_DINNER_RECIPES} from './savoryDinnerRecipes';
 
 export interface RecipeIngredient {
@@ -24,6 +25,7 @@ export interface RecipeNutrition {
 
 export interface Recipe {
   slug: string;
+  customPath?: string;
   title: string;
   summary: string;
   intro: string;
@@ -51,7 +53,7 @@ export interface Recipe {
   trending?: boolean;
 }
 
-const CORE_RECIPES: Recipe[] = [];
+const CORE_RECIPES: Recipe[] = [KANDA_POHA_CATALOG_RECIPE];
 
 export const RECIPES: Recipe[] = [
   ...CORE_RECIPES,
