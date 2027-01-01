@@ -1,5 +1,6 @@
 import {ADDITIONAL_RECIPES} from './additionalRecipes';
 import {BAKERY_AND_DRINK_RECIPES} from './bakeryDrinkRecipes';
+import {CLOUD_SOFT_IDLI_CATALOG_RECIPE} from './cloudSoftIdliArticle';
 import {KANDA_POHA_CATALOG_RECIPE} from './kandaPohaArticle';
 import {SAVORY_DINNER_RECIPES} from './savoryDinnerRecipes';
 
@@ -53,7 +54,7 @@ export interface Recipe {
   trending?: boolean;
 }
 
-const CORE_RECIPES: Recipe[] = [KANDA_POHA_CATALOG_RECIPE];
+const CORE_RECIPES: Recipe[] = [CLOUD_SOFT_IDLI_CATALOG_RECIPE, KANDA_POHA_CATALOG_RECIPE];
 
 export const RECIPES: Recipe[] = [
   ...CORE_RECIPES,
