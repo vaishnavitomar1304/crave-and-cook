@@ -1,6 +1,8 @@
 import {ADDITIONAL_RECIPES} from './additionalRecipes';
 import {BAKERY_AND_DRINK_RECIPES} from './bakeryDrinkRecipes';
+import {BATATA_POHA_CATALOG_RECIPE} from './batataPohaArticle';
 import {CLOUD_SOFT_IDLI_CATALOG_RECIPE} from './cloudSoftIdliArticle';
+import {KANCHIPURAM_IDLI_CATALOG_RECIPE} from './kanchipuramIdliArticle';
 import {KANDA_POHA_CATALOG_RECIPE} from './kandaPohaArticle';
 import {PUNJABI_RAJMA_CATALOG_RECIPE} from './punjabiRajmaMasalaArticle';
 import {SAVORY_DINNER_RECIPES} from './savoryDinnerRecipes';
@@ -57,6 +59,8 @@ export interface Recipe {
 }
 
 const CORE_RECIPES: Recipe[] = [
+  KANCHIPURAM_IDLI_CATALOG_RECIPE,
+  BATATA_POHA_CATALOG_RECIPE,
   VEGETABLE_LASAGNA_CATALOG_RECIPE,
   PUNJABI_RAJMA_CATALOG_RECIPE,
   CLOUD_SOFT_IDLI_CATALOG_RECIPE,
