@@ -84,8 +84,8 @@ export const EASY_3ING_CHOC_META = {
   cuisineHi: 'इंटरनेशनल · होम बेकिंग',
   difficulty: 'Easy',
   difficultyHi: 'आसान',
-  dietLabel: 'Oil-Free · Butter-Free · Vegetarian (Contains Eggs)',
-  dietLabelHi: 'बिना तेल · बिना मक्खन · अंडे सहित',
+  dietLabel: 'Oil-Free · Butter-Free · Only contain eggs',
+  dietLabelHi: 'बिना तेल · बिना मक्खन · केवल अंडे शामिल हैं',
   prepMinutes: 10,
   cookMinutes: 25,
   coolingMinutes: 25,
@@ -115,13 +115,12 @@ export const EASY_3ING_CHOC_META = {
 } as const;
 
 /**
- * Owner-provided intro text preserved verbatim under the requested
- * "My Personal Experience" heading (truthful, with no fabricated story).
+ * Owner-provided intro text preserved verbatim under the "About This Recipe" heading.
  */
 export const EASY_3ING_CHOC_ABOUT = {
   sectionTitle: {
-    en: 'My Personal Experience',
-    hi: 'मेरा व्यक्तिगत अनुभव',
+    en: 'About This Recipe',
+    hi: 'इस रेसिपी के बारे में',
   },
   subheading: {
     en: 'A Little Chocolate Happiness',
@@ -634,8 +633,8 @@ export const EASY_3ING_CHOC_FINISHING = {
 };
 
 /**
- * Exact Owner-Provided 7 Important Tips (preserved verbatim in English,
- * naturally translated into Hindi).
+ * Practical baking tips specific to this 3-ingredient chocolate cake (preserved
+ * verbatim in English and naturally translated into Hindi).
  */
 export const EASY_3ING_CHOC_TIPS_SECTION = {
   eyebrow: {
@@ -643,8 +642,8 @@ export const EASY_3ING_CHOC_TIPS_SECTION = {
     hi: 'परफेक्ट बेकिंग टिप्स',
   },
   heading: {
-    en: 'A Few Helpful Tips for Your Chocolate Cake',
-    hi: 'आपके चॉकलेट केक के लिए कुछ ज़रूरी टिप्स',
+    en: 'My Baking Tips',
+    hi: 'मेरे बेकिंग टिप्स',
   },
   items: [
     {

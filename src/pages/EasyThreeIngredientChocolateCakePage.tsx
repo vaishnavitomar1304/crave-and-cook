@@ -614,7 +614,7 @@ export const EasyThreeIngredientChocolateCakePage: React.FC = () => {
           </div>
         </div>
 
-        {/* MY PERSONAL EXPERIENCE — PRESERVES GENUINE OWNER-PROVIDED COPY WITHOUT FABRICATION */}
+        {/* ABOUT THIS RECIPE — OWNER-PROVIDED INTRO COPY */}
         <section className="mb-8 rounded-[28px] border border-[#76127F]/14 bg-white/95 p-5 sm:p-8 shadow-cc-card dark:border-[#5E286D] dark:bg-[#31123B]">
           <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#241426] dark:text-[#FDF4FA] mb-1.5">
             {EASY_3ING_CHOC_ABOUT.sectionTitle[lang]}
@@ -949,7 +949,7 @@ export const EasyThreeIngredientChocolateCakePage: React.FC = () => {
             </div>
           </section>
 
-          {/* IMPORTANT TIPS — EXACT 7 OWNER-PROVIDED TIPS */}
+          {/* MY BAKING TIPS — PRACTICAL 3-INGREDIENT CHOCOLATE CAKE TIPS */}
           <section
             id="tips"
             className="scroll-mt-24 rounded-[28px] border border-[#76127F]/14 bg-white/95 p-5 sm:p-8 shadow-cc-card dark:border-[#5E286D] dark:bg-[#31123B]"
