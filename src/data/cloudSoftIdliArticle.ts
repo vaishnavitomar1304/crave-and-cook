@@ -9,9 +9,9 @@ export interface BilingualText {
   hi: string;
 }
 
-export const CLOUD_SOFT_IDLI_SLUG = 'cloud-soft-plain-idli-without-soda-and-eno';
+export const CLOUD_SOFT_IDLI_SLUG = 'no-soda-no-eno-soft-fluffy-plain-idli';
 export const CLOUD_SOFT_IDLI_PATH =
-  '/recipes/category/breakfast/south-indian-breakfast-recipes/cloud-soft-plain-idli-without-soda-and-eno';
+  '/recipes/category/breakfast/south-indian-breakfast-recipes/no-soda-no-eno-soft-fluffy-plain-idli';
 
 export const CLOUD_SOFT_IDLI_IMAGES = {
   hero: '/src/assets/images/cloud_soft_idli_hero_1798801338668.jpg',
@@ -25,23 +25,34 @@ export const CLOUD_SOFT_IDLI_IMAGES = {
 export const CLOUD_SOFT_IDLI_META = {
   slug: CLOUD_SOFT_IDLI_SLUG,
   path: CLOUD_SOFT_IDLI_PATH,
-  title: 'cloud soft plain idli without soda and eno',
-  titleHi: 'बिना सोडा और ईनो के बनाएं रुई जैसी मुलायम प्लेन इडली',
-  seoTitle: 'cloud soft plain idli without soda and eno | CRAVE & COOK',
+  title: 'No Soda, No Eno! How to Make Soft and Fluffy Plain Idli at Home',
+  titleHi: 'बिना सोडा, बिना ईनो! घर पर सॉफ्ट और फूली हुई प्लेन इडली कैसे बनाएं',
+  seoTitle: 'No Soda, No Eno! How to Make Soft and Fluffy Plain Idli at Home | CRAVE & COOK',
   metaDescription:
-    'Make cloud soft plain idli without soda and eno using a 3:1 idli rice-to-urad dal ratio, soaked poha, chilled-water grinding, natural overnight fermentation, and 10–12 minutes medium-heat steaming.',
+    'Learn how to make soft and fluffy plain idli at home without soda or Eno. This homemade idli recipe uses proper grinding and fermentation for light, airy idlis.',
   shortSummary:
-    'Light, airy South Indian plain idlis made naturally without baking soda or Eno—using a balanced 3:1 idli rice-to-urad dal ratio, a small handful of soaked thick poha, chilled-water grinding, overnight fermentation, and 10–12 minutes of medium-heat stovetop steaming.',
+    'This homemade plain idli recipe shows how to make soft and fluffy plain idli at home without soda or Eno—using a balanced 3:1 idli rice-to-urad dal ratio, soaked thick poha, chilled-water grinding, natural overnight fermentation, and 10–12 minutes of medium-heat stovetop steaming.',
   shortSummaryHi:
-    'बिना बेकिंग सोडा या ईनो के प्राकृतिक रूप से बनने वाली हल्की, फूली हुई और रुई जैसी मुलायम साउथ इंडियन प्लेन इडली—संतुलित 3:1 इडली चावल व उड़द दाल अनुपात, भीगे हुए मोटे पोहे, ठंडे पानी से पिसाई, रातभर खमीर और मध्यम आंच पर 10–12 मिनट की भाप में पकाई के साथ।',
-  primaryKeyword: 'cloud soft plain idli without soda and eno',
+    'बिना बेकिंग सोडा या ईनो के घर पर सॉफ्ट और फूली हुई प्लेन इडली बनाने की यह आसान होममेड रेसिपी संतुलित 3:1 इडली चावल व उड़द दाल अनुपात, भीगे हुए मोटे पोहे, ठंडे पानी से पिसाई, रातभर प्राकृतिक खमीर और मध्यम आंच पर 10–12 मिनट की भाप में पकाई पर आधारित है।',
+  primaryKeyword: 'Plain Idli Recipe',
   secondaryKeywords: [
-    'soft plain idli recipe',
-    'spongy idli without baking soda',
-    'idli batter 3:1 ratio',
-    'South Indian idli with poha',
-    'how to ferment idli batter naturally',
-    'homemade steamed plain idli',
+    'soft and fluffy idli',
+    'homemade fluffy idli',
+    'idli without eno and soda',
+    'idli without soda',
+    'idli without eno',
+    'soft plain idli',
+    'homemade idli recipe',
+    'South Indian idli recipe',
+    'fluffy idli recipe',
+    'plain idli at home',
+    'how to make soft idli at home',
+    'homemade idli batter recipe',
+    'best rice to urad dal ratio for idli',
+    'soft idli recipe with poha',
+    'how to ferment idli batter properly',
+    'how long to steam plain idli',
+    'how to make idli batter in a mixer grinder',
   ],
   categoryName: 'Breakfast Recipes',
   categoryNameHi: 'ब्रेकफास्ट रेसिपीज़',
@@ -94,9 +105,9 @@ export const CLOUD_SOFT_IDLI_META = {
     'Bilingual',
   ],
   heroAlt:
-    'Wide 16:9 landscape view of cloud-soft steamed white plain idlis stacked on a fresh green banana leaf over a matte slate-blue stoneware plate with gentle steam rising and small bowls of tempered coconut chutney and sambar in the background.',
+    'Wide 16:9 landscape view of soft and fluffy homemade plain idlis stacked on a fresh green banana leaf over a matte slate-blue stoneware plate with gentle steam rising and small bowls of tempered coconut chutney and sambar in the background.',
   heroAltHi:
-    'गहरे नीले सेरामिक प्लेट पर ताज़े हरे केले के पत्ते के ऊपर रखी रुई जैसी मुलायम, भाप देती सफेद प्लेन इडली—पृष्ठभूमि में नारियल चटनी और सांबर के साथ।',
+    'गहरे नीले सेरामिक प्लेट पर ताज़े हरे केले के पत्ते के ऊपर रखी सॉफ्ट और फूली हुई होममेड प्लेन इडली—पृष्ठभूमि में नारियल चटनी और सांबर के साथ।',
 } as const;
 
 /**
@@ -1105,8 +1116,6 @@ export const CLOUD_SOFT_IDLI_CATALOG_RECIPE: Recipe = {
     ...CLOUD_SOFT_IDLI_META.secondaryKeywords,
     'south indian breakfast',
     'plain idli',
-    'idli without soda',
-    'idli without eno',
   ],
   dietary: ['Vegetarian', 'Vegan', 'Gluten-Free'],
   categories: ['breakfast', 'indian', 'vegetarian'],

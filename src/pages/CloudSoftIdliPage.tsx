@@ -484,8 +484,8 @@ export const CloudSoftIdliPage: React.FC = () => {
             </div>
             <figcaption className="px-4 py-3 text-xs sm:text-[13px] text-[#795D7B] dark:text-[#D9BEDF] border-t border-[#76127F]/12 dark:border-[#5E286D] text-center">
               {isHi
-                ? 'बिना सोडा और ईनो के बनी रुई जैसी मुलायम, फूली हुई साउथ इंडियन प्लेन इडली—ताज़े केले के पत्ते पर गरमागरम सांबर और नारियल चटनी के साथ।'
-                : 'Cloud-soft, naturally fermented plain idlis stacked on a banana leaf and served warm with tempered coconut chutney and sambar.'}
+                ? 'बिना सोडा और ईनो के घर पर बनी सॉफ्ट और फूली हुई प्लेन इडली—ताज़े केले के पत्ते पर गरमागरम सांबर और नारियल चटनी के साथ।'
+                : 'Soft and fluffy homemade plain idlis stacked on a banana leaf and served warm with tempered coconut chutney and sambar.'}
             </figcaption>
           </figure>
 
@@ -803,8 +803,8 @@ export const CloudSoftIdliPage: React.FC = () => {
               <div>
                 <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#241426] dark:text-[#FDF4FA]">
                   {isHi
-                    ? 'स्टेप-बाय-स्टेप रुई जैसी मुलायम प्लेन इडली विधि'
-                    : 'Step-by-Step Cloud Soft Plain Idli Instructions'}
+                    ? 'स्टेप-बाय-स्टेप प्लेन इडली रेसिपी विधि'
+                    : 'Step-by-Step Plain Idli Recipe Instructions'}
                 </h2>
                 <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] mt-1">
                   {isHi ? (
@@ -1100,8 +1100,8 @@ export const CloudSoftIdliPage: React.FC = () => {
                 </h2>
                 <p className="text-sm text-[#795D7B] dark:text-[#D9BEDF] mt-0.5">
                   {isHi
-                    ? 'किचन के लिए साफ प्रिंट निकालें या इस बिना सोडा-ईनो वाली रुई जैसी मुलायम इडली रेसिपी को दोस्तों व परिवार के साथ शेयर करें।'
-                    : 'Print a tidy kitchen copy or share this cloud-soft plain idli recipe with friends and family.'}
+                    ? 'किचन के लिए साफ प्रिंट निकालें या बिना सोडा-ईनो वाली इस सॉफ्ट और फूली हुई होममेड प्लेन इडली रेसिपी को दोस्तों व परिवार के साथ शेयर करें।'
+                    : 'Print a tidy kitchen copy or share this homemade soft and fluffy plain idli recipe with friends and family.'}
                 </p>
               </div>
               <button
