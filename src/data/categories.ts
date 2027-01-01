@@ -56,7 +56,22 @@ export const CATEGORIES: CategoryItem[] = [
     image: '/src/assets/images/recipe_citrus_breakfast_1797411768308.jpg',
     iconKey: 'coffee',
     featuredOnHome: true,
-    relatedSlugs: ['healthy', 'smoothies-juices', 'dinner'],
+    relatedSlugs: ['lunch', 'healthy', 'smoothies-juices', 'dinner'],
+  },
+  {
+    slug: 'lunch',
+    name: 'Lunch Recipes',
+    shortDesc: 'Wholesome midday thalis, creamy pastas, comforting dals, fresh salads, and everyday lunch plates.',
+    intro:
+      'Discover satisfying lunch recipes made for busy weekdays and relaxed afternoons—from vibrant Indian thalis and protein-rich vegetarian plates to quick skillet pastas and fresh grain bowls.',
+    seoTitle: 'Lunch Recipes — Wholesome Midday Meals, Indian Thalis & Everyday Classics',
+    metaDescription:
+      'Explore delicious Lunch Recipes on CRAVE & COOK including Indian Lunch Recipes, Vegetarian Lunch Recipes, comforting dals, hearty bowls, and quick midday meals.',
+    image: '/assets/aistudio/category-lunch-recipes.jpg',
+    trimBorder: true,
+    iconKey: 'utensils',
+    featuredOnHome: true,
+    relatedSlugs: ['breakfast', 'dinner', 'healthy', 'salads-bowls'],
   },
   {
     slug: 'dinner',
@@ -71,7 +86,7 @@ export const CATEGORIES: CategoryItem[] = [
     trimBorder: true,
     iconKey: 'chef-hat',
     featuredOnHome: true,
-    relatedSlugs: ['international', 'pizza', 'casserole', 'soup'],
+    relatedSlugs: ['lunch', 'international', 'pizza', 'casserole'],
   },
   {
     slug: 'low-carb',

@@ -388,30 +388,6 @@
       "destination": "/api/gone"
     },
     {
-      "source": "/categories/lunch",
-      "destination": "/api/gone"
-    },
-    {
-      "source": "/recipes/category/lunch",
-      "destination": "/api/gone"
-    },
-    {
-      "source": "/categories/lunch/indian-lunch-recipes",
-      "destination": "/api/gone"
-    },
-    {
-      "source": "/categories/lunch/vegetarian-lunch-recipes",
-      "destination": "/api/gone"
-    },
-    {
-      "source": "/recipes/category/lunch/indian-lunch-recipes",
-      "destination": "/api/gone"
-    },
-    {
-      "source": "/recipes/category/lunch/vegetarian-lunch-recipes",
-      "destination": "/api/gone"
-    },
-    {
       "source": "/api/:path*",
       "destination": "/api/:path*"
     },

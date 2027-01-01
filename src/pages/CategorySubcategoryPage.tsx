@@ -19,6 +19,7 @@ import {
   type PrepTimeFilter,
   type RecipeSortOption,
 } from '../utils/recipeSearch';
+import {SITE_URL} from '../utils/siteConfig';
 
 export function CategorySubcategoryPage() {
   const {parentSlug = '', subSlug = ''} = useParams();
@@ -33,6 +34,7 @@ export function CategorySubcategoryPage() {
   const [difficulty, setDifficulty] = useState<DifficultyFilter>('all');
   const [sortBy, setSortBy] = useState<RecipeSortOption>('relevance');
   const [showFilters, setShowFilters] = useState(false);
+  const [visibleCount, setVisibleCount] = useState(9);
 
   useEffect(() => {
     setQuery('');
@@ -41,6 +43,7 @@ export function CategorySubcategoryPage() {
     setDifficulty('all');
     setSortBy('relevance');
     setShowFilters(false);
+    setVisibleCount(9);
   }, [parentSlug, subSlug]);
 
   const baseRecipes = useMemo(
@@ -128,7 +131,10 @@ export function CategorySubcategoryPage() {
     setDietary('all');
     setDifficulty('all');
     setSortBy('relevance');
+    setVisibleCount(9);
   };
+
+  const visibleRecipes = filteredRecipes.slice(0, visibleCount);
 
   return (
     <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-12 min-w-0">
@@ -136,6 +142,46 @@ export function CategorySubcategoryPage() {
         title={subcategory.seoTitle}
         description={subcategory.metaDescription}
         canonicalPath={`/recipes/category/${parentCategory.slug}/${subcategory.slug}`}
+        ogImage={subcategory.image}
+        schema={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'CollectionPage',
+            name: subcategory.name,
+            description: subcategory.metaDescription,
+            url: `${SITE_URL}/recipes/category/${parentCategory.slug}/${subcategory.slug}`,
+          },
+          {
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              {
+                '@type': 'ListItem',
+                position: 1,
+                name: 'Home',
+                item: `${SITE_URL}/`,
+              },
+              {
+                '@type': 'ListItem',
+                position: 2,
+                name: 'Categories',
+                item: `${SITE_URL}/categories`,
+              },
+              {
+                '@type': 'ListItem',
+                position: 3,
+                name: parentCategory.name,
+                item: `${SITE_URL}/recipes/category/${parentCategory.slug}`,
+              },
+              {
+                '@type': 'ListItem',
+                position: 4,
+                name: subcategory.name,
+                item: `${SITE_URL}/recipes/category/${parentCategory.slug}/${subcategory.slug}`,
+              },
+            ],
+          },
+        ]}
       />
 
       <Breadcrumbs
@@ -301,10 +347,21 @@ export function CategorySubcategoryPage() {
       {filteredRecipes.length > 0 ? (
         <section className="mb-12">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {filteredRecipes.map((recipe) => (
+            {visibleRecipes.map((recipe) => (
               <RecipeCard key={recipe.slug} recipe={recipe} />
             ))}
           </div>
+          {visibleCount < filteredRecipes.length && (
+            <div className="text-center mt-10">
+              <button
+                type="button"
+                onClick={() => setVisibleCount((n) => n + 9)}
+                className="bg-cc-purple-btn px-7 py-3 rounded-full text-sm font-bold text-white shadow-cc-nav hover:brightness-110 transition-all cursor-pointer"
+              >
+                Load More Recipes ({filteredRecipes.length - visibleCount} remaining)
+              </button>
+            </div>
+          )}
         </section>
       ) : (
         <div className="mb-12 rounded-[28px] bg-white dark:bg-[#31123B] border border-[#76127F]/14 dark:border-[#5E286D] shadow-cc-card p-8 sm:p-12 text-center">

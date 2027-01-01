@@ -12,6 +12,7 @@ import {
   getSubcategoryRecipes,
 } from '../data/categorySubcategories';
 import {RECIPES} from '../data/recipes';
+import {SITE_URL} from '../utils/siteConfig';
 
 export function CategoryDetailPage({overrideSlug}: {overrideSlug?: string}) {
   const params = useParams();
@@ -53,6 +54,40 @@ export function CategoryDetailPage({overrideSlug}: {overrideSlug?: string}) {
         title={category.seoTitle}
         description={category.metaDescription}
         canonicalPath={`/recipes/category/${category.slug}`}
+        ogImage={category.image}
+        schema={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'CollectionPage',
+            name: category.name,
+            description: category.metaDescription,
+            url: `${SITE_URL}/recipes/category/${category.slug}`,
+          },
+          {
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              {
+                '@type': 'ListItem',
+                position: 1,
+                name: 'Home',
+                item: `${SITE_URL}/`,
+              },
+              {
+                '@type': 'ListItem',
+                position: 2,
+                name: 'Categories',
+                item: `${SITE_URL}/categories`,
+              },
+              {
+                '@type': 'ListItem',
+                position: 3,
+                name: category.name,
+                item: `${SITE_URL}/recipes/category/${category.slug}`,
+              },
+            ],
+          },
+        ]}
       />
 
       <Breadcrumbs

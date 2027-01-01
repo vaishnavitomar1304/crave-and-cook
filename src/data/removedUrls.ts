@@ -93,12 +93,6 @@ export const REMOVED_RECIPE_PATHS: readonly string[] = [
 export const REMOVED_LEGACY_CATEGORY_PATHS: readonly string[] = [
   '/recipes/category/festive',
   '/categories/festive',
-  '/categories/lunch',
-  '/recipes/category/lunch',
-  '/categories/lunch/indian-lunch-recipes',
-  '/categories/lunch/vegetarian-lunch-recipes',
-  '/recipes/category/lunch/indian-lunch-recipes',
-  '/recipes/category/lunch/vegetarian-lunch-recipes',
 ];
 
 export const ALL_REMOVED_GONE_PATHS: readonly string[] = [

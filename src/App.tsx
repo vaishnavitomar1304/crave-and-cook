@@ -330,6 +330,12 @@ export default function App() {
               <Route path="/recipes/3-ingredient-chocolate-cake" element={<Navigate to={EASY_3ING_CHOC_PATH} replace />} />
               <Route path="/categories/breakfast/indian-breakfast-recipes/street-style-kanda-poha" element={<Navigate to={KANDA_POHA_PATH} replace />} />
               <Route path="/recipes/street-style-kanda-poha" element={<Navigate to={KANDA_POHA_PATH} replace />} />
+              <Route path="/recipes/category/lunch-recipes" element={<Navigate to="/recipes/category/lunch" replace />} />
+              <Route path="/recipes/category/lunch-recipes/indian-lunch-recipes" element={<Navigate to="/recipes/category/lunch/indian-lunch-recipes" replace />} />
+              <Route path="/recipes/category/lunch-recipes/vegetarian-lunch-recipes" element={<Navigate to="/recipes/category/lunch/vegetarian-lunch-recipes" replace />} />
+              <Route path="/categories/lunch-recipes" element={<Navigate to="/recipes/category/lunch" replace />} />
+              <Route path="/categories/lunch-recipes/indian-lunch-recipes" element={<Navigate to="/recipes/category/lunch/indian-lunch-recipes" replace />} />
+              <Route path="/categories/lunch-recipes/vegetarian-lunch-recipes" element={<Navigate to="/recipes/category/lunch/vegetarian-lunch-recipes" replace />} />
               <Route path="/categories/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/categories/:parentSlug/:subSlug" element={<CategorySubcategoryPage />} />
               <Route path="/categories/:slug" element={<CategoryDetailPage />} />

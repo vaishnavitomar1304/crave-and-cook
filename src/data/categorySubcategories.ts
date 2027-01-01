@@ -1,7 +1,7 @@
 import type {CategoryItem} from './categories';
 import {RECIPES, type Recipe} from './recipes';
 
-export type SubcategoryParentSlug = 'breakfast' | 'dinner' | 'low-carb';
+export type SubcategoryParentSlug = 'breakfast' | 'lunch' | 'dinner' | 'low-carb';
 
 export interface CategorySubcategory extends CategoryItem {
   parentSlug: SubcategoryParentSlug;
@@ -60,7 +60,41 @@ export const CATEGORY_SUBCATEGORIES: CategorySubcategory[] = [
     matchRecipe: (r) => r.categories.includes('breakfast') && isSouthIndianBreakfast(r),
   },
 
-  // 2. DINNER RECIPES (2 subcategories)
+  // 2. LUNCH RECIPES (2 subcategories)
+  {
+    slug: 'indian-lunch-recipes',
+    parentSlug: 'lunch',
+    name: 'Indian Lunch Recipes',
+    shortDesc: 'Comforting dal tadka, spiced vegetable sabzi, steamed rice, soft rotis, chutneys, and classic Indian thalis.',
+    intro:
+      'Enjoy wholesome Indian lunch recipes built around fragrant tempered dals, seasonal sabzis, fluffy steamed rice, soft homemade rotis, and fresh chutneys for a balanced midday meal.',
+    seoTitle: 'Indian Lunch Recipes — Dal, Sabzi, Roti, Rice & Wholesome Midday Thalis',
+    metaDescription:
+      'Discover comforting Indian Lunch Recipes on CRAVE & COOK including dal tadka, mixed vegetable sabzi, soft chapatis, fragrant rice bowls, and everyday home-style thalis.',
+    image: '/assets/aistudio/subcategory-indian-lunch-recipes.jpg',
+    trimBorder: true,
+    iconKey: 'utensils',
+    relatedSlugs: ['vegetarian-lunch-recipes'],
+    matchRecipe: (r) => r.categories.includes('lunch') && isIndianRecipe(r),
+  },
+  {
+    slug: 'vegetarian-lunch-recipes',
+    parentSlug: 'lunch',
+    name: 'Vegetarian Lunch Recipes',
+    shortDesc: 'Hearty paneer curries, yellow dal, vegetable sabzi, cooling raita, crisp salads, and soft flatbreads.',
+    intro:
+      'Explore nourishing vegetarian lunch recipes packed with plant-forward flavours—creamy paneer gravies, spiced lentils, colourful seasonal vegetables, fresh salads, cooling raita, and warm rotis.',
+    seoTitle: 'Vegetarian Lunch Recipes — Paneer Curries, Wholesome Dal, Salads & Midday Meals',
+    metaDescription:
+      'Cook flavourful Vegetarian Lunch Recipes on CRAVE & COOK featuring paneer curries, comforting dals, fresh salads, cooling raita, and balanced plant-forward midday plates.',
+    image: '/assets/aistudio/subcategory-vegetarian-lunch-recipes.jpg',
+    trimBorder: true,
+    iconKey: 'leaf',
+    relatedSlugs: ['indian-lunch-recipes'],
+    matchRecipe: (r) => r.categories.includes('lunch') && isVegetarianRecipe(r),
+  },
+
+  // 3. DINNER RECIPES (2 subcategories)
   {
     slug: 'indian-dinner-recipes',
     parentSlug: 'dinner',
