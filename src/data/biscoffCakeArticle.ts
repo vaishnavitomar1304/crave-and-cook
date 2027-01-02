@@ -47,11 +47,15 @@ export const BISCOFF_CAKE_IMAGES = {
   stepPansPrepped: '/src/assets/images/biscoff_step_pans_prepped_1798913007635.jpg',
   stepDryCrumbs: '/src/assets/images/biscoff_step_dry_crumbs_1798913007958.jpg',
   stepCreamingWet: '/src/assets/images/biscoff_step_creaming_wet_1798913009466.jpg',
+  stepEggsVanilla: '/src/assets/images/biscoff_step_eggs_vanilla_1798915208954.jpg',
+  stepMilkYogurt: '/src/assets/images/biscoff_step_milk_yogurt_1798915208621.jpg',
   step1Batter: '/src/assets/images/biscoff_cake_batter_1798910032398.jpg',
   stepDividedPans: '/src/assets/images/biscoff_step_divided_pans_1798913010661.jpg',
+  stepBakedDoneness: '/src/assets/images/biscoff_step_baked_doneness_1798915209917.jpg',
   step2Cooling: '/src/assets/images/biscoff_cake_cooling_layers_1798910031656.jpg',
   stepButtercreamWhipped: '/src/assets/images/biscoff_step_buttercream_whipped_1798913011315.jpg',
   step3Assembly: '/src/assets/images/biscoff_cake_frosting_assembly_1798910034876.jpg',
+  stepSmoothFrosting: '/src/assets/images/biscoff_step_smooth_frosting_1798915211926.jpg',
   stepDripPouring: '/src/assets/images/biscoff_step_drip_pouring_1798913011616.jpg',
   step4Finished: '/src/assets/images/biscoff_cake_decorated_finish_1798910034946.jpg',
 } as const;
@@ -582,6 +586,15 @@ export const BISCOFF_CAKE_STEPS: BiscoffCakeStep[] = [
       en: 'Add 3 room-temperature large eggs one at a time, beating well for about 20 seconds after each egg until fully blended. Mix in 2 tsp pure vanilla extract and scrape down the sides of the bowl.',
       hi: 'एक-एक करके 3 रूम-टेम्परेचर बड़े अंडे डालें और हर अंडे के बाद लगभग 20 सेकंड अच्छी तरह मिलाएं। अब 2 छोटे चम्मच शुद्ध वनीला एक्सट्रैक्ट डालें और बाउल के किनारों को स्पैचुला से साफ करके मिला लें।',
     },
+    image: BISCOFF_CAKE_IMAGES.stepEggsVanilla,
+    imageAlt: {
+      en: 'White ceramic mixing bowl filled with glossy, smoothly emulsified pale-caramel Biscoff cake batter beaten with eggs and pure vanilla extract beside a silicone spatula, eggs, and amber vanilla extract on a marble counter.',
+      hi: 'मार्बल काउंटर पर सफेद सिरेमिक बाउल में अंडे और वनीला एक्सट्रैक्ट के साथ स्मूद फेंटा हुआ हल्का कैरामेल बिस्कॉफ बैटर, पास में स्पैचुला और वनीला एक्सट्रैक्ट।',
+    },
+    imageCaption: {
+      en: 'Beating in each room-temperature egg one at a time keeps the batter smooth and prevents curdling.',
+      hi: 'हर रूम-टेम्परेचर अंडे को एक-एक करके फेंटने से बैटर स्मूद रहता है और फटता नहीं है।',
+    },
   },
   {
     stepNumber: 5,
@@ -594,6 +607,15 @@ export const BISCOFF_CAKE_STEPS: BiscoffCakeStep[] = [
     instruction: {
       en: 'Pour 200 ml room-temperature whole milk and 60 g room-temperature plain full-fat yogurt into a measuring jug. Whisk smoothly for 15 seconds until no yogurt lumps remain.',
       hi: 'एक मापने वाले जग में 200 मि.ली. रूम-टेम्परेचर फुल-क्रीम दूध और 60 ग्राम रूम-टेम्परेचर गाढ़ा दही डालें। लगभग 15 सेकंड तक फेंटें जब तक दही की सारी गांठें घुल न जाएं।',
+    },
+    image: BISCOFF_CAKE_IMAGES.stepMilkYogurt,
+    imageAlt: {
+      en: 'Clear glass measuring jug holding smooth, lump-free whisked whole milk and plain yogurt with a stainless steel wire whisk resting inside beside a bowl of yogurt and milk bottle on a marble counter.',
+      hi: 'मार्बल काउंटर पर कांच के मेज़रिंग जग में बिना गांठ के स्मूद फेंटा हुआ दूध और दही का मिश्रण, अंदर स्टील विस्क के साथ।',
+    },
+    imageCaption: {
+      en: 'Whisking the milk and yogurt smooth before mixing gives the Biscoff sponge a tender, moist crumb.',
+      hi: 'दूध और दही को पहले स्मूद फेंट लेने से बिस्कॉफ स्पंज बेहद नरम और नम बनता है।',
     },
   },
   {
@@ -651,6 +673,15 @@ export const BISCOFF_CAKE_STEPS: BiscoffCakeStep[] = [
     instruction: {
       en: 'Bake both tins side by side on the middle rack at 175°C (350°F) for 30 minutes, keeping the oven door closed so the centres stay risen. Insert a toothpick into the centre of each cake. The layers are ready when it comes out clean or with a few moist crumbs.',
       hi: 'दोनों टिन को मिडिल रैक पर 175°C (350°F) पर 30 मिनट बेक करें और बीच में ओवन का दरवाज़ा न खोलें। समय पूरा होने पर बीच में टूथपिक डालकर जांचें। अगर टूथपिक साफ या हल्के नम क्रम्ब्स के साथ बाहर आए, तो केक तैयार है।',
+    },
+    image: BISCOFF_CAKE_IMAGES.stepBakedDoneness,
+    imageAlt: {
+      en: 'Two freshly baked golden-caramel 8-inch round Biscoff sponge cakes still inside brushed aluminum cake tins on a folded linen trivet with a wooden toothpick showing a few moist crumbs across the front tin.',
+      hi: 'बेक होकर निकले दो सुनहरे-कैरामेल 8-इंच गोल बिस्कॉफ स्पंज केक एल्युमीनियम टिन के अंदर, सामने वाले टिन पर हल्के नम क्रम्ब्स वाली टूथपिक के साथ।',
+    },
+    imageCaption: {
+      en: 'A toothpick emerging clean or with a few moist crumbs confirms both sponge layers are baked through.',
+      hi: 'टूथपिक का साफ या कुछ नम क्रम्ब्स के साथ बाहर आना बताता है कि दोनों स्पंज पूरी तरह बेक हो चुके हैं।',
     },
   },
   {
@@ -730,6 +761,15 @@ export const BISCOFF_CAKE_STEPS: BiscoffCakeStep[] = [
     instruction: {
       en: 'Spread a thin layer of buttercream over the top and sides to seal in loose cake crumbs, reserving about ½ cup frosting for top swirls. Smooth the remaining buttercream evenly over the cake using an offset spatula. If your kitchen is warm, chill the cake for 15 minutes so the sides firm up cleanly.',
       hi: 'लगभग ½ कप बटरक्रीम पाइपिंग के लिए अलग रखें और केक पर पतली क्रम्ब कोट लगाएं ताकि खुले क्रम्ब्स सेट हो जाएं। अब बाकी बटरक्रीम को ऑफसेट स्पैचुला से ऊपर और किनारों पर स्मूद फैलाएं। अगर रसोई गरम हो तो केक को 15 मिनट फ्रिज में सेट होने दें।',
+    },
+    image: BISCOFF_CAKE_IMAGES.stepSmoothFrosting,
+    imageAlt: {
+      en: 'Round two-layer 8-inch Biscoff cake smoothly frosted all over in pale-caramel Biscoff buttercream on a white ceramic cake stand beside an offset icing spatula, bench scraper, and bowl of reserved buttercream.',
+      hi: 'सफेद सिरेमिक केक स्टैंड पर हल्की कैरामेल बिस्कॉफ बटरक्रीम से चारों तरफ स्मूद फ्रॉस्ट किया गया गोल दो-लेयर केक, पास में ऑफसेट स्पैचुला, स्क्रैपर और बची हुई बटरक्रीम।',
+    },
+    imageCaption: {
+      en: 'A smooth, chilled buttercream coat creates a clean canvas so the warm Biscoff drip glides neatly down the sides.',
+      hi: 'स्मूद और हल्की ठंडी फ्रॉस्टिंग पर गुनगुना बिस्कॉफ ड्रिप किनारों पर बिल्कुल साफ फिसलता है।',
     },
   },
   {

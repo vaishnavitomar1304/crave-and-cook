@@ -43,9 +43,14 @@ export const CHOC_COOKIES_BUTTER_CAKE_PATH =
 export const CHOC_COOKIES_BUTTER_CAKE_IMAGES = {
   hero: '/src/assets/images/choc_cookies_butter_cake_hero_1798890701959.jpg',
   step1Ingredients: '/src/assets/images/choc_cookies_cake_ingredients_1798890701609.jpg',
+  stepSiftDry: '/src/assets/images/choc_cookies_step_sift_dry_1798916076593.jpg',
   step2Creaming: '/src/assets/images/choc_cookies_cake_creaming_1798890703212.jpg',
+  stepBeatEggs: '/src/assets/images/choc_cookies_step_beat_eggs_1798916077698.jpg',
+  stepChocBatter: '/src/assets/images/choc_cookies_step_choc_batter_1798916078458.jpg',
   step3Folding: '/src/assets/images/choc_cookies_cake_folding_1798890704566.jpg',
   step4Pan: '/src/assets/images/choc_cookies_cake_pan_1798890706406.jpg',
+  stepBakedTest: '/src/assets/images/choc_cookies_step_baked_test_1798916078824.jpg',
+  stepWireRack: '/src/assets/images/choc_cookies_step_wire_rack_1798916080647.jpg',
   step5CooledSlice: '/src/assets/images/choc_cookies_round_cooled_slice_1798898657104.jpg',
 };
 
@@ -413,10 +418,10 @@ export const CHOC_COOKIES_EQUIPMENT: ChocCookiesEquipmentItem[] = [
 
 export interface ChocCookiesStep {
   stepNumber: number;
+  stage: BilingualText;
   title: BilingualText;
-  summary: BilingualText;
-  details: BilingualText;
   timingBadge: BilingualText;
+  instruction: BilingualText;
   image: string;
   imageAlt: BilingualText;
   imageCaption: BilingualText;
@@ -425,119 +430,214 @@ export interface ChocCookiesStep {
 export const CHOC_COOKIES_STEPS: ChocCookiesStep[] = [
   {
     stepNumber: 1,
+    stage: {en: 'Prep & Preheat', hi: 'तैयारी और प्रीहीट'},
     title: {
-      en: 'Prep the pan, preheat, and flour-toss the chopped cookies',
-      hi: 'टिन तैयार करें, प्रीहीट करें और कटी कुकीज़ में थोड़ा मैदा मिलाएं',
+      en: 'Preheat the Oven and Prepare the Pan & Cookies',
+      hi: 'ओवन प्रीहीट करें और टिन व कुकीज़ तैयार करें',
     },
-    summary: {
-      en: 'Preheat your oven to 175°C (350°F)—right inside the 170°C–180°C sweet spot—and line an 8-inch round pan with parchment paper.',
-      hi: 'ओवन को 175°C (350°F) पर प्रीहीट करें (170°C–180°C रेंज के बीच) और 8-इंच गोल टिन में पार्चमेंट पेपर लगाएं।',
+    timingBadge: {en: '3 mins · 175°C (350°F)', hi: '3 मिनट · 175°C (350°F)'},
+    instruction: {
+      en: 'Preheat your oven to 175°C (350°F) and line an 8-inch round pan with parchment paper, or preheat a covered kadhai with a stand on medium heat for 10 minutes. Bring butter, eggs, and milk to room temperature. Chop 110 g chocolate cookies, save a handful for topping, and toss the rest with 1 tbsp flour.',
+      hi: 'ओवन को 175°C (350°F) पर प्रीहीट करें और 8-इंच गोल टिन में पार्चमेंट पेपर लगाएं, या ढकी कड़ाही में स्टैंड रखकर मध्यम आंच पर 10 मिनट प्रीहीट करें। मक्खन, अंडे और दूध रूम टेम्परेचर पर लाएं। 110 ग्राम चॉकलेट कुकीज़ मोटे काटें, ऊपर के लिए थोड़ी अलग रखें और बाकी में 1 बड़ा चम्मच मैदा मिला दें।',
     },
-    details: {
-      en: 'Make sure your unsalted butter, eggs, and milk are at room temperature before you start. Roughly chop the chocolate sandwich cookies into chunky bite-sized pieces (keeping the cream filling intact), set aside a small handful for topping, and toss the rest with 1 tablespoon (8 g) of flour plus the dark chocolate chunks. That thin flour coat creates grip so the cookie pieces stay suspended throughout the batter instead of sinking to the bottom. Sift the remaining flour, cocoa powder, baking powder, and salt into a separate bowl. Baking on the stovetop instead? Preheat a heavy-bottomed kadhai or pressure cooker (with a steel stand inside, whistle and rubber gasket removed) over medium heat for 10 minutes.',
-      hi: 'शुरू करने से पहले मक्खन, अंडे और दूध रूम टेम्परेचर पर ले आएं। चॉकलेट सैंडविच कुकीज़ को क्रीम सहित मोटे टुकड़ों में काट लें, ऊपर छिड़कने के लिए थोड़े टुकड़े अलग रखें और बाकी में 1 बड़ा चम्मच (8 ग्राम) मैदा व डार्क चॉकलेट चंक्स हल्के से कोट कर दें ताकि बेक होते समय कुकीज़ नीचे न बैठें। बाकी मैदा, कोको पाउडर, बेकिंग पाउडर और नमक को अलग बाउल में छान लें। यदि आप बिना ओवन बना रहे हैं, तो भारी तले की कड़ाही या कुकर (अंदर स्टैंड रखकर, सीटी और गैस्केट हटाकर) को मध्यम आंच पर 10 मिनट प्रीहीट कर लें।',
-    },
-    timingBadge: {en: '5 mins prep', hi: '5 मिनट तैयारी'},
     image: CHOC_COOKIES_BUTTER_CAKE_IMAGES.step1Ingredients,
     imageAlt: {
-      en: 'Measured chocolate cookies butter cake ingredients including soft butter cubes, white sugar, eggs, flour, cocoa powder, milk, flour-dusted chopped chocolate cookies, and dark chocolate chunks',
-      hi: 'चॉकलेट कुकीज़ बटर केक की मापी हुई सामग्री: नरम मक्खन, चीनी, अंडे, मैदा, कोको पाउडर, दूध, मैदे में कोट की गई कटी चॉकलेट कुकीज़ और डार्क चॉकलेट चंक्स',
+      en: 'Measured room-temperature chocolate cookies butter cake ingredients including soft butter cubes, white sugar, eggs, flour, cocoa powder, milk, flour-dusted chopped chocolate cookies, and dark chocolate chunks',
+      hi: 'चॉकलेट कुकीज़ बटर केक की रूम-टेम्परेचर सामग्री: नरम मक्खन, चीनी, अंडे, मैदा, कोको पाउडर, दूध, मैदे में कोट की गई कटी चॉकलेट कुकीज़ और डार्क चॉकलेट चंक्स',
     },
     imageCaption: {
-      en: 'Room-temperature ingredients and flour-tossed cookie pieces set the cake up for an even, light crumb.',
-      hi: 'रूम टेम्परेचर सामग्री और मैदे में हल्की कोट की गई कुकीज़ से केक का क्रम्ब हल्का और समान बनता है।',
+      en: 'Tossing chopped cookies in 1 tbsp flour stops them from sinking to the bottom during baking.',
+      hi: 'कटी कुकीज़ में 1 बड़ा चम्मच मैदा मिलाने से वे बेक होते समय तले में नहीं बैठतीं।',
     },
   },
   {
     stepNumber: 2,
+    stage: {en: 'Dry Ingredients', hi: 'सूखी सामग्री'},
     title: {
-      en: 'Cream the soft butter and sugar until pale, then beat in eggs',
-      hi: 'नरम मक्खन और चीनी को हल्का होने तक फेंटें, फिर अंडे मिलाएं',
+      en: 'Sift the Dry Ingredients Together',
+      hi: 'सूखी सामग्री को एक साथ छानें',
     },
-    summary: {
-      en: 'Whip the soft, room-temperature unsalted butter (never melted) with fine white sugar for 2–3 minutes until noticeably paler and airy.',
-      hi: 'नरम, रूम टेम्परेचर अनसॉल्टेड मक्खन (पिघला हुआ नहीं) और बारीक चीनी को 2–3 मिनट तक फेंटें जब तक मिश्रण हल्का और क्रीमी न हो जाए।',
+    timingBadge: {en: '2 mins', hi: '2 मिनट'},
+    instruction: {
+      en: 'Place a fine-mesh sieve over a medium mixing bowl. Sift 160 g all-purpose flour, 30 g unsweetened cocoa powder, 1½ tsp baking powder, and ¼ tsp fine salt together to remove lumps and aerate the dry mix.',
+      hi: 'एक मध्यम बाउल के ऊपर बारीक छलनी रखें। 160 ग्राम मैदा, 30 ग्राम अनस्वीटेंड कोको पाउडर, 1½ छोटा चम्मच बेकिंग पाउडर और ¼ छोटा चम्मच नमक को एक साथ छान लें ताकि कोई गांठ न रहे।',
     },
-    details: {
-      en: 'Use an electric hand mixer on medium speed (or a sturdy whisk by hand for 3–4 minutes) and scrape down the sides of the bowl halfway so no pockets of dense butter remain. Add the room-temperature eggs one at a time, beating well for about 20–30 seconds after each egg until smooth and emulsified, then mix in the vanilla extract. Creaming air into cool-soft butter is what gives a real butter cake its tender, bakery-style lift.',
-      hi: 'इलेक्ट्रिक हैंड मिक्सर को मीडियम स्पीड पर चलाएं (या हाथ के व्हिस्क से 3–4 मिनट फेंटें) और बीच-बीच में बाउल के किनारे स्क्रैप करते रहें। अब रूम टेम्परेचर पर रखे अंडे एक-एक करके डालें और हर अंडे के बाद 20–30 सेकंड तक अच्छी तरह फेंटें, फिर वनीला एक्सट्रैक्ट मिला दें। नरम मक्खन में हवा भरने से ही बटर केक को असली बेकरी-स्टाइल हल्कापन मिलता है।',
-    },
-    timingBadge: {en: '5 mins creaming', hi: '5 मिनट क्रीमिंग'},
-    image: CHOC_COOKIES_BUTTER_CAKE_IMAGES.step2Creaming,
+    image: CHOC_COOKIES_BUTTER_CAKE_IMAGES.stepSiftDry,
     imageAlt: {
-      en: 'Pale airy creamed butter and sugar in a ceramic mixing bowl with electric hand mixer beaters resting on the rim beside eggs and vanilla extract',
-      hi: 'सिरेमिक बाउल में हल्का फेंटकर तैयार किया गया मक्खन और चीनी का क्रीमी मिश्रण, पास में अंडे और वनीला एक्सट्रैक्ट',
+      en: 'Fine-mesh stainless steel sieve resting over a speckled ceramic mixing bowl filled with sifted all-purpose flour, unsweetened cocoa powder, baking powder, and salt on a wooden baking counter',
+      hi: 'लकड़ी के काउंटर पर सिरेमिक बाउल के ऊपर बारीक छलनी में छनता मैदा, अनस्वीटेंड कोको पाउडर, बेकिंग पाउडर और नमक',
     },
     imageCaption: {
-      en: 'Properly creamed soft butter and sugar trap fine air bubbles for a tender, velvety crumb.',
-      hi: 'अच्छी तरह क्रीम किए मक्खन और चीनी में बारीक हवा भरती है जिससे क्रम्ब बेहद मुलायम बनता है।',
+      en: 'Sifting removes cocoa lumps and gives the chocolate butter cake a light, even crumb.',
+      hi: 'छानने से कोको की गांठें खत्म होती हैं और केक का क्रम्ब हल्का व एकसार बनता है।',
     },
   },
   {
     stepNumber: 3,
+    stage: {en: 'Creaming', hi: 'क्रीमिंग'},
     title: {
-      en: 'Fold in dry ingredients alternately with milk, then add cookies',
-      hi: 'छनी सूखी सामग्री और दूध बारी-बारी मिलाएं, फिर कुकीज़ फोल्ड करें',
+      en: 'Cream the Soft Butter and Sugar',
+      hi: 'नरम मक्खन और चीनी को क्रीम करें',
     },
-    summary: {
-      en: 'Add the sifted flour-cocoa mixture in two additions alternating with room-temperature milk, stopping the moment the streaks disappear.',
-      hi: 'छनी हुई मैदा-कोको सामग्री को दो भागों में रूम टेम्परेचर दूध के साथ बारी-बारी डालें और सूखे धब्बे गायब होते ही मिक्स करना बंद कर दें।',
+    timingBadge: {en: '3 mins', hi: '3 मिनट'},
+    instruction: {
+      en: 'In a large bowl, beat 115 g soft room-temperature unsalted butter (not melted) and 150 g fine white sugar on medium speed for 2 to 3 minutes. Scrape the bowl sides once until the mixture looks pale and airy.',
+      hi: 'बड़े बाउल में 115 ग्राम नरम रूम-टेम्परेचर अनसॉल्टेड मक्खन (पिघला नहीं) और 150 ग्राम बारीक सफेद चीनी को मध्यम गति पर 2 से 3 मिनट फेंटें। बीच में किनारे स्क्रैप करें जब तक मिश्रण हल्का और क्रीमी न हो जाए।',
     },
-    details: {
-      en: 'Switch to a silicone spatula now. Add half the sifted dry ingredients and fold gently in wide figure-eight strokes; pour in the milk, fold loosely, then add the remaining dry ingredients. Stop mixing as soon as the flour and cocoa blend in—over-beating develops gluten and turns a butter cake dry and dense. Gently fold in the flour-tossed chopped chocolate cookies and dark chocolate chunks with just 4–5 light turns so they stay evenly distributed.',
-      hi: 'अब सिलिकॉन स्पैचुला का उपयोग करें। आधी सूखी सामग्री डालकर हल्के हाथ से फोल्ड करें, फिर दूध डालें और उसके बाद बाकी सूखी सामग्री मिलाएं। जैसे ही मैदा और कोको बैटर में मिल जाएं, तुरंत मिक्स करना बंद कर दें—ज़्यादा फेंटने से केक सख्त और सूखा हो सकता है। अंत में मैदे में कोट की हुई कटी चॉकलेट कुकीज़ और डार्क चॉकलेट चंक्स को बस 4–5 हल्के फोल्ड में मिला दें।',
+    image: CHOC_COOKIES_BUTTER_CAKE_IMAGES.step2Creaming,
+    imageAlt: {
+      en: 'Pale airy creamed butter and sugar in a speckled ceramic mixing bowl with electric hand mixer beaters resting on the rim beside eggs and vanilla extract',
+      hi: 'सिरेमिक बाउल में हल्का फेंटकर तैयार किया गया मक्खन और चीनी का क्रीमी मिश्रण, पास में अंडे और वनीला एक्सट्रैक्ट',
     },
-    timingBadge: {en: '3 mins folding', hi: '3 मिनट फोल्डिंग'},
+    imageCaption: {
+      en: 'Creaming soft butter with sugar traps fine air bubbles for a tender bakery-style rise.',
+      hi: 'नरम मक्खन और चीनी को क्रीम करने से केक में हल्कापन और बेकरी जैसा फुलाव आता है।',
+    },
+  },
+  {
+    stepNumber: 4,
+    stage: {en: 'Wet Ingredients', hi: 'गीली सामग्री'},
+    title: {
+      en: 'Beat in the Eggs and Vanilla Extract',
+      hi: 'अंडे और वनीला एक्सट्रैक्ट मिलाएं',
+    },
+    timingBadge: {en: '2 mins', hi: '2 मिनट'},
+    instruction: {
+      en: 'Add 2 room-temperature large eggs one at a time, beating for 20 to 30 seconds after each egg until smooth and blended. Mix in 1 tsp pure vanilla extract and scrape down the sides.',
+      hi: '2 रूम-टेम्परेचर बड़े अंडे एक-एक करके डालें और हर अंडे के बाद 20 से 30 सेकंड स्मूद होने तक फेंटें। अब 1 छोटा चम्मच प्योर वनीला एक्सट्रैक्ट मिलाएं और बाउल के किनारे साफ कर लें।',
+    },
+    image: CHOC_COOKIES_BUTTER_CAKE_IMAGES.stepBeatEggs,
+    imageAlt: {
+      en: 'Smooth glossy pale-yellow creamed butter, sugar, eggs, and vanilla batter in a speckled ceramic mixing bowl with stainless beaters resting across the rim beside a small amber bottle of vanilla extract',
+      hi: 'सिरेमिक बाउल में अंडे और वनीला एक्सट्रैक्ट के साथ स्मूद फेंटा हुआ हल्का पीला बटर-शुगर मिश्रण, पास में वनीला की शीशी',
+    },
+    imageCaption: {
+      en: 'Adding room-temperature eggs one at a time keeps the butter emulsion smooth without curdling.',
+      hi: 'रूम-टेम्परेचर अंडे एक-एक करके फेंटने से मिश्रण फटता नहीं और बिल्कुल स्मूद रहता है।',
+    },
+  },
+  {
+    stepNumber: 5,
+    stage: {en: 'Cake Batter', hi: 'केक बैटर'},
+    title: {
+      en: 'Combine the Dry Ingredients and Milk',
+      hi: 'छनी सूखी सामग्री और दूध मिलाएं',
+    },
+    timingBadge: {en: '2 mins', hi: '2 मिनट'},
+    instruction: {
+      en: 'Switch to a silicone spatula and fold in half the sifted flour-cocoa mixture, followed by 120 ml room-temperature whole milk, then the remaining dry mix. Stop folding the moment the dry streaks disappear so the cake stays soft.',
+      hi: 'अब सिलिकॉन स्पैचुला से आधी छनी सूखी सामग्री हल्के हाथ से फोल्ड करें, फिर 120 मि.ली. रूम-टेम्परेचर दूध और उसके बाद बाकी सूखी सामग्री मिलाएं। सूखे धब्बे गायब होते ही मिलाना बंद कर दें ताकि केक मुलायम रहे।',
+    },
+    image: CHOC_COOKIES_BUTTER_CAKE_IMAGES.stepChocBatter,
+    imageAlt: {
+      en: 'Thick smooth velvety dark chocolate cake batter inside a speckled stoneware mixing bowl with a beige silicone spatula resting inside beside a small glass milk pitcher',
+      hi: 'सिरेमिक बाउल में तैयार गाढ़ा और मखमली डार्क चॉकलेट केक बैटर, अंदर सिलिकॉन स्पैचुला और पास में दूध का जग',
+    },
+    imageCaption: {
+      en: 'Gentle folding prevents excess gluten development and keeps the chocolate crumb moist.',
+      hi: 'हल्के हाथ से फोल्ड करने से केक सख्त नहीं होता और चॉकलेट क्रम्ब नरम बना रहता है।',
+    },
+  },
+  {
+    stepNumber: 6,
+    stage: {en: 'Cookie Mix-Ins', hi: 'कुकी मिक्स-इन्स'},
+    title: {
+      en: 'Fold in the Chopped Cookies and Chocolate Chunks',
+      hi: 'कटी कुकीज़ और चॉकलेट चंक्स फोल्ड करें',
+    },
+    timingBadge: {en: '1 min', hi: '1 मिनट'},
+    instruction: {
+      en: 'Add the flour-tossed chopped chocolate cookies and 75 g dark chocolate chunks to the thick batter. Fold gently with 4 to 5 light strokes so the pieces distribute evenly without overmixing.',
+      hi: 'गाढ़े बैटर में मैदे में कोट की हुई कटी चॉकलेट कुकीज़ और 75 ग्राम डार्क चॉकलेट चंक्स डालें। सिर्फ 4 से 5 हल्के फोल्ड में मिलाएं ताकि टुकड़े पूरे बैटर में बराबर फैल जाएं।',
+    },
     image: CHOC_COOKIES_BUTTER_CAKE_IMAGES.step3Folding,
     imageAlt: {
       en: 'Rich dark chocolate butter cake batter in a ceramic mixing bowl gently folded with chopped chocolate sandwich cookies and dark chocolate chunks using a silicone spatula',
       hi: 'सिरेमिक बाउल में गाढ़ा चॉकलेट बटर केक बैटर जिसमें स्पैचुला से कटी चॉकलेट कुकीज़ और डार्क चॉकलेट चंक्स फोल्ड किए जा रहे हैं',
     },
     imageCaption: {
-      en: 'A thick, velvety batter holds chunky cookie pieces in place without letting them drop to the base.',
-      hi: 'गाढ़ा और मखमली बैटर कुकी के टुकड़ों को पूरे केक में बराबर फैलाकर रखता है।',
+      en: 'A thick velvety batter suspends the chunky cookies and melted chocolate pockets evenly.',
+      hi: 'गाढ़ा मखमली बैटर कुकी के टुकड़ों को पूरे केक में बराबर फैलाकर रखता है।',
     },
   },
   {
-    stepNumber: 4,
+    stepNumber: 7,
+    stage: {en: 'Panning', hi: 'टिन में भरना'},
     title: {
-      en: 'Transfer to the lined pan, top with cookies, and bake undisturbed',
-      hi: 'तैयार टिन में बैटर डालें, ऊपर कुकीज़ सजाएं और बिना दरवाज़ा खोले बेक करें',
+      en: 'Fill the Cake Pan and Top with Reserved Cookies',
+      hi: 'टिन में बैटर भरें और ऊपर बची कुकीज़ सजाएं',
     },
-    summary: {
-      en: 'Spread the thick batter evenly into the parchment-lined pan, scatter the reserved cookie pieces on top, and bake at 175°C (350°F) for 35–40 minutes.',
-      hi: 'गाढ़े बैटर को पार्चमेंट लगे टिन में बराबर फैलाएं, ऊपर बची हुई कुकी के टुकड़े छिड़कें और 175°C (350°F) पर 35–40 मिनट बेक करें।',
+    timingBadge: {en: '2 mins', hi: '2 मिनट'},
+    instruction: {
+      en: 'Spread the thick chocolate batter evenly into the parchment-lined 8-inch pan and tap once on the counter to release air pockets. Scatter the reserved chopped chocolate cookies evenly over the top for a crisp crust.',
+      hi: 'गाढ़े बैटर को पार्चमेंट लगे 8-इंच गोल टिन में बराबर फैलाएं और हवा के बुलबुले निकालने के लिए टिन को एक बार हल्के से टैप करें। ऊपर अलग रखी कटी चॉकलेट कुकीज़ फैला दें।',
     },
-    details: {
-      en: 'Smooth the surface lightly with your spatula and tap the pan gently once on the counter to settle large air pockets. Scatter the reserved chopped chocolate cookies and a few chocolate chunks on top so they bake into a bakery-style crust. Bake on the middle rack at 170°C–180°C (175°C / 350°F ideal) and keep the oven door closed for at least the first 30 minutes so the cake does not sink in the center. Start checking at 35 minutes: take the cake out when a toothpick inserted in the center comes out with a few moist crumbs (not wet batter). For a 9×5-inch loaf pan, allow 42–46 minutes; in a preheated kadhai or cooker on low flame without the whistle, bake 45–50 minutes.',
-      hi: 'स्पैचुला से सतह बराबर करें और बड़ी हवा के बुलबुले निकालने के लिए टिन को एक बार हल्के से काउंटर पर टैप करें। ऊपर बचे हुए चॉकलेट कुकी के टुकड़े और थोड़े चॉकलेट चंक्स फैला दें। बीच की रैक पर 170°C–180°C (175°C / 350°F आदर्श) पर बेक करें और पहले 30 मिनट ओवन का दरवाज़ा बिल्कुल न खोलें ताकि केक बीच से धंसे नहीं। 35 मिनट पर टूथपिक से जांचें—जब टूथपिक पर गीले बैटर की जगह बस थोड़े नम क्रम्ब्स लगकर आएं, तो केक निकाल लें। 9×5-इंच लोफ पैन में 42–46 मिनट और प्रीहीटेड कड़ाही या बिना सीटी वाले कुकर में धीमी आंच पर 45–50 मिनट लग सकते हैं।',
-    },
-    timingBadge: {en: '35–40 mins bake', hi: '35–40 मिनट बेक'},
     image: CHOC_COOKIES_BUTTER_CAKE_IMAGES.step4Pan,
     imageAlt: {
       en: 'Parchment-lined 8-inch round cake pan filled with chocolate cookies butter cake batter topped with chopped chocolate sandwich cookies and chocolate chips ready for the oven',
       hi: 'पार्चमेंट लगे 8-इंच गोल केक टिन में भरा चॉकलेट कुकीज़ बटर केक बैटर, जिसके ऊपर कटी चॉकलेट कुकीज़ और चॉकलेट चिप्स सजे हैं',
     },
     imageCaption: {
-      en: 'Scatter a few reserved cookie chunks across the top for a bakery-style lightly crisp crust.',
-      hi: 'बेकरी-स्टाइल हल्की क्रिस्पी ऊपरी परत के लिए ऊपर थोड़े कुकी के टुकड़े छिड़कें।',
+      en: 'Topping the batter with reserved cookie chunks bakes into a lightly crisp bakery crust.',
+      hi: 'ऊपर थोड़े कुकी के टुकड़े छिड़कने से बेकरी-स्टाइल हल्की क्रिस्पी ऊपरी परत बनती है।',
     },
   },
   {
-    stepNumber: 5,
+    stepNumber: 8,
+    stage: {en: 'Baking', hi: 'बेकिंग'},
     title: {
-      en: 'Cool briefly in the pan, transfer to a rack, and slice warm or cool',
-      hi: 'टिन में थोड़ा ठंडा करें, वायर रैक पर रखें और स्लाइस करें',
+      en: 'Bake Until a Toothpick Shows Moist Crumbs',
+      hi: '175°C (350°F) पर बेक करें और टूथपिक से जांचें',
     },
-    summary: {
-      en: 'Rest the baked cake in the pan for 10 minutes, lift it out using the parchment, and cool on a wire rack for another 10 minutes before slicing.',
-      hi: 'बेक हुए केक को 10 मिनट टिन में ही रहने दें, फिर पार्चमेंट की मदद से निकालकर वायर रैक पर 10 मिनट और ठंडा करें।',
+    timingBadge: {en: '35–40 mins · 175°C (350°F)', hi: '35–40 मिनट · 175°C (350°F)'},
+    instruction: {
+      en: 'Bake on the middle rack at 175°C (350°F) for 35 to 40 minutes, keeping the oven door closed for the first 30 minutes. Remove when a centre toothpick emerges with a few moist crumbs. (Loaf pan: 42–46 mins; preheated kadhai on low: 45–50 mins.)',
+      hi: 'बीच की रैक पर 175°C (350°F) पर 35 से 40 मिनट बेक करें और पहले 30 मिनट ओवन का दरवाज़ा न खोलें। बीच में टूथपिक डालने पर थोड़े नम क्रम्ब्स लगकर आएं, तो केक निकाल लें। (लोफ पैन: 42–46 मिनट; धीमी आंच कड़ाही: 45–50 मिनट।)',
     },
-    details: {
-      en: 'Resting for 10 minutes lets the butter crumb firm up enough to lift cleanly without breaking, while moving it to a wire rack prevents steam from softening the lightly crisp edges. Slice gently with a serrated knife while still slightly warm if you want gooey melted chocolate pockets with evening tea, or cool completely to room temperature before adding an optional chocolate glaze or packing into an airtight container.',
-      hi: '10 मिनट टिन में आराम देने से बटर केक का क्रम्ब सेट हो जाता है और निकालते समय टूटता नहीं है, जबकि वायर रैक पर रखने से भाप नीचे जमा नहीं होती और किनारे हल्के क्रिस्प बने रहते हैं। अगर आप शाम की चाय के साथ पिघली चॉकलेट का मज़ा लेना चाहते हैं तो हल्के गुनगुने केक को दाँतेदार चाकू से काटें, या वैकल्पिक गनाश लगाने व एयरटाइट डिब्बे में रखने के लिए पूरी तरह ठंडा होने दें।',
+    image: CHOC_COOKIES_BUTTER_CAKE_IMAGES.stepBakedTest,
+    imageAlt: {
+      en: 'Freshly baked round 8-inch dark chocolate cookies butter cake inside its parchment-lined dark round cake pan on a linen cloth with a wooden toothpick showing a few moist chocolate crumbs across the rim',
+      hi: 'पार्चमेंट लगे 8-इंच गोल टिन में ताज़ा बेक हुआ चॉकलेट कुकीज़ बटर केक, किनारे पर हल्के नम क्रम्ब्स वाली टूथपिक के साथ',
+    },
+    imageCaption: {
+      en: 'Taking the cake out with a few moist crumbs on the toothpick prevents a dry butter crumb.',
+      hi: 'टूथपिक पर थोड़े नम क्रम्ब्स आते ही केक निकाल लेने से क्रम्ब सूखता नहीं है।',
+    },
+  },
+  {
+    stepNumber: 9,
+    stage: {en: 'Cooling', hi: 'ठंडा करना'},
+    title: {
+      en: 'Cool in the Pan, Then Transfer to a Wire Rack',
+      hi: 'टिन में 10 मिनट ठंडा करें, फिर वायर रैक पर रखें',
     },
     timingBadge: {en: '20 mins cooling', hi: '20 मिनट ठंडा करना'},
+    instruction: {
+      en: 'Let the baked cake rest in the pan for 10 minutes so the tender crumb sets cleanly. Lift it out using the parchment paper and cool on a wire rack for at least 10 more minutes.',
+      hi: 'बेक हुए केक को 10 मिनट टिन में ही रहने दें ताकि मुलायम क्रम्ब सेट हो जाए। अब पार्चमेंट पेपर की मदद से केक बाहर निकालें और वायर रैक पर कम से कम 10 मिनट और ठंडा करें।',
+    },
+    image: CHOC_COOKIES_BUTTER_CAKE_IMAGES.stepWireRack,
+    imageAlt: {
+      en: 'Whole round freshly baked 8-inch chocolate cookies butter cake removed from its tin and cooling on a black metal wire rack beside a linen towel',
+      hi: 'टिन से निकालकर काले वायर कूलिंग रैक पर ठंडा होता पूरा गोल 8-इंच चॉकलेट कुकीज़ बटर केक',
+    },
+    imageCaption: {
+      en: 'Cooling on a wire rack lets steam escape underneath so the outer edges stay lightly crisp.',
+      hi: 'वायर रैक पर ठंडा करने से भाप नीचे जमा नहीं होती और किनारे हल्के क्रिस्प रहते हैं।',
+    },
+  },
+  {
+    stepNumber: 10,
+    stage: {en: 'Serving', hi: 'परोसना'},
+    title: {
+      en: 'Slice and Serve Warm or at Room Temperature',
+      hi: 'स्लाइस काटें और गुनगुना या ठंडा परोसें',
+    },
+    timingBadge: {en: 'Serve warm or cool', hi: 'गुनगुना या ठंडा परोसें'},
+    instruction: {
+      en: 'Cut neat slices with a serrated knife while still slightly warm for gooey melted chocolate pockets with tea. For an optional glaze or airtight room-temperature storage, let the cake cool completely before glazing or packing.',
+      hi: 'चाय के साथ पिघली चॉकलेट पॉकेट्स का स्वाद लेने के लिए हल्के गुनगुने केक को दाँतेदार चाकू से स्लाइस करें। वैकल्पिक ग्लेज़ लगाने या रूम टेम्परेचर पर एयरटाइट स्टोर करने के लिए इसे पूरी तरह ठंडा होने दें।',
+    },
     image: CHOC_COOKIES_BUTTER_CAKE_IMAGES.step5CooledSlice,
     imageAlt: {
       en: 'Freshly baked round homemade chocolate cookies butter cake cooling on a black wire rack with a clean triangular slice plated beside a ceramic teacup showing moist chocolate crumb and cookie chunks',

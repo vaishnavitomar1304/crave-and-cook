@@ -177,7 +177,7 @@ export const ChocolateCookiesButterCakePage: React.FC = () => {
             '@type': 'HowToStep',
             position: step.stepNumber,
             name: step.title.en,
-            text: `${step.summary.en} ${step.details.en}`,
+            text: step.instruction.en,
             image: `${SITE_URL}${step.image}`,
           })),
           nutrition: {
@@ -647,51 +647,65 @@ export const ChocolateCookiesButterCakePage: React.FC = () => {
           </div>
         </section>
 
-        {/* Step-by-Step Instructions with 5 Natural 4:3 Photos */}
+        {/* Step-by-Step Instructions — 10 Clear Single-Action Steps With Unique 4:3 Photos */}
         <section
           id="recipe-steps"
           aria-labelledby="recipe-steps-heading"
-          className="scroll-mt-24 space-y-6"
+          className="scroll-mt-24 space-y-5"
         >
           <div className="flex flex-wrap items-baseline justify-between gap-2">
-            <h2
-              id="recipe-steps-heading"
-              className="text-xl sm:text-2xl font-bold text-[#1f1235] dark:text-white"
-            >
+            <div>
+              <h2
+                id="recipe-steps-heading"
+                className="text-xl sm:text-2xl font-bold text-[#1f1235] dark:text-white"
+              >
+                {isHi
+                  ? 'स्टेप-बाय-स्टेप बनाने की विधि (ओवन और कड़ाही)'
+                  : 'Step-by-Step Instructions (Oven & Stovetop)'}
+              </h2>
+              <p className="text-xs sm:text-sm text-gray-600 dark:text-gray-400 mt-0.5">
+                {isHi
+                  ? 'हर बेकिंग चरण को अलग और छोटे निर्देशों में बांटा गया है ताकि बनाना बिल्कुल आसान रहे।'
+                  : 'One clear baking stage per step so every part is effortless to follow on mobile or desktop.'}
+              </p>
+            </div>
+            <span className="text-xs font-semibold text-[#64257E] dark:text-[#f472b6] tabular-nums">
               {isHi
-                ? 'स्टेप-बाय-स्टेप बनाने की विधि (ओवन और कड़ाही)'
-                : 'Step-by-Step Instructions (Oven & Stovetop)'}
-            </h2>
-            <span className="text-xs font-semibold text-[#64257E] dark:text-[#f472b6]">
-              {isHi ? '5 आसान चरण' : '5 Chronological Steps'}
+                ? `${CHOC_COOKIES_STEPS.length} आसान चरण`
+                : `${CHOC_COOKIES_STEPS.length} Clear Steps`}
             </span>
           </div>
 
-          <ol className="space-y-6">
+          <ol className="space-y-5">
             {CHOC_COOKIES_STEPS.map((step) => (
               <li
                 key={step.stepNumber}
-                className="rounded-2xl border border-gray-200/80 dark:border-white/10 bg-white dark:bg-[#161024] p-5 sm:p-6 shadow-sm"
+                className="rounded-2xl border border-[#64257E]/15 dark:border-white/10 bg-white dark:bg-[#161024] p-5 sm:p-6 shadow-sm space-y-4 print:break-inside-avoid"
               >
-                <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-                  <div className="flex items-center gap-3">
-                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#64257E] to-[#EC278F] text-sm font-extrabold text-white">
-                      {step.stepNumber}
-                    </span>
-                    <h3 className="text-base sm:text-lg font-bold text-[#1f1235] dark:text-white">
+                <div className="flex items-start gap-3.5">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#64257E] to-[#EC278F] text-sm font-extrabold text-white shadow-xs tabular-nums">
+                    {String(step.stepNumber).padStart(2, '0')}
+                  </span>
+                  <div className="min-w-0 flex-1">
+                    <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-gray-500 dark:text-gray-400">
+                      <span className="font-semibold text-[#64257E] dark:text-[#f472b6]">
+                        {isHi ? `चरण ${step.stepNumber}` : `Step ${step.stepNumber}`}
+                      </span>
+                      <span aria-hidden="true">·</span>
+                      <span>{isHi ? step.stage.hi : step.stage.en}</span>
+                      <span aria-hidden="true">·</span>
+                      <span className="tabular-nums">
+                        {isHi ? step.timingBadge.hi : step.timingBadge.en}
+                      </span>
+                    </div>
+                    <h3 className="mt-1 text-base sm:text-lg font-bold text-[#1f1235] dark:text-white leading-snug">
                       {isHi ? step.title.hi : step.title.en}
                     </h3>
                   </div>
-                  <span className="rounded-lg bg-[#faf5fc] dark:bg-white/10 px-2.5 py-1 text-xs font-semibold text-[#64257E] dark:text-[#f472b6]">
-                    {isHi ? step.timingBadge.hi : step.timingBadge.en}
-                  </span>
                 </div>
 
-                <p className="text-sm sm:text-base font-medium text-[#1f1235] dark:text-gray-100 mb-2">
-                  {isHi ? step.summary.hi : step.summary.en}
-                </p>
-                <p className="text-sm sm:text-base leading-relaxed text-gray-700 dark:text-gray-300 mb-4">
-                  {isHi ? step.details.hi : step.details.en}
+                <p className="text-sm sm:text-base leading-relaxed text-gray-800 dark:text-gray-200 max-w-prose">
+                  {isHi ? step.instruction.hi : step.instruction.en}
                 </p>
 
                 <figure className="overflow-hidden rounded-xl border border-gray-200/70 dark:border-white/10 bg-gray-50 dark:bg-white/5">

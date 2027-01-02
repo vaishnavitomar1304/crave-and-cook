@@ -66,20 +66,20 @@ export const INDORI_POHA_META = {
   cookingMethod: 'Gentle Stovetop Steaming over Boiling Water',
   cookingMethodHi: 'उबलते पानी के ऊपर भाप में पकाना (स्टीमिंग)',
   /**
-   * Internally consistent timing breakdown:
-   * - Prep & Passive Rest: 12 mins (rinse thick poha 2–3 times and rest 10–15 mins in a colander;
-   *   chop onion, green chillies, coriander & prep toppings during the passive rest window).
-   * - Cook / Steam Time: 8 mins (~2 mins low-heat saunf & mustard tempering + 5–7 mins covered
-   *   steaming over boiling water).
-   * - Total Elapsed Time: 20 mins (~15 mins active hands-on work; 20 mins total elapsed including
-   *   the essential 10–12 min passive poha draining/resting step).
+   * Realistic, non-overlapping timing breakdown matching the complete recipe:
+   * - Prep & Rest Time: 15 mins (2 mins rinsing thick poha 2–3 times + 12 mins draining/resting
+   *   inside the required 10–15 min rest window while chopping onion, green chillies, coriander,
+   *   squeezing lemon & arranging garnishes + 1 min pre-seasoning with turmeric, sugar & salt).
+   * - Cook & Steam Time: 10 mins (~2–3 mins low-heat mustard & saunf tempering and folding +
+   *   bringing 2 cups of water to a steady boil and steaming covered for 5–7 mins + fluffing).
+   * - Total Time: 25 mins (15 mins prep & rest + 10 mins cook & steam).
    */
-  prepMinutes: 12,
-  cookMinutes: 8,
-  totalMinutes: 20,
+  prepMinutes: 15,
+  cookMinutes: 10,
+  totalMinutes: 25,
   timingNote: {
-    en: 'Active hands-on time is about 15 minutes; total elapsed time is ~20 minutes when including the essential 10–15 minute passive draining and resting step (prep your toppings during the rest).',
-    hi: 'सक्रिय तैयारी व पकाने का समय लगभग 15 मिनट है; पोहे को 10–15 मिनट छानकर रेस्ट देने का समय जोड़कर कुल लगभग 20 मिनट लगते हैं (इस दौरान प्याज़ व टॉपिंग्स काट लें)।',
+    en: 'Prep & rest takes 15 minutes (chop onions, chillies, coriander, and arrange toppings while the rinsed poha drains and rests for 10–15 minutes), followed by 10 minutes of tempering and gentle steaming—25 minutes total.',
+    hi: 'तैयारी व रेस्ट में 15 मिनट लगते हैं (धुले पोहे को 10–15 मिनट छानकर रेस्ट देते समय प्याज़, हरी मिर्च, धनिया काटें और टॉपिंग्स सजा लें), फिर 10 मिनट तड़का व भाप में पकाने के साथ कुल 25 मिनट लगते हैं।',
   },
   baseServings: 4,
   minServings: 1,
@@ -98,8 +98,8 @@ export const INDORI_POHA_META = {
 } as const;
 
 /**
- * Exact supplied "About This Recipe" wording preserved verbatim in English,
- * accompanied by a natural Hindi translation.
+ * "About This Recipe" wording preserved in its original personal voice,
+ * with only the total recipe timing aligned to the verified 25-minute total.
  */
 export const INDORI_POHA_ABOUT = {
   heading: {
@@ -112,8 +112,8 @@ export const INDORI_POHA_ABOUT = {
       hi: 'मुलायम, खिला-खिला, हल्का मीठा और हल्का खट्टा—इंदौरी पोहा भारत के सबसे पसंदीदा स्ट्रीट-स्टाइल नाश्तों में से एक है। कढ़ाई में भूनकर बनाए जाने वाले कांदा या बटाटा पोहे के विपरीत, इसे उबलते पानी के ऊपर धीमी भाप में पकाया जाता है, जिससे हर दाना हल्का, नम और मुंह में घुल जाने वाला बनता है—न सूखा, न चिपचिपा। सौंफ की भीनी खुशबू इसे पहले ही निवाले से खास बना देती है।',
     },
     {
-      en: 'Ready in about 15 minutes, this easy homemade recipe brings the authentic taste of Indore straight to your kitchen. Topped with crunchy Ratlami sev, roasted peanuts, fresh pomegranate pearls, finely chopped onions, a squeeze of lemon juice, and a pinch of Jeeravan masala, it makes a comforting morning meal that pairs wonderfully with a hot cup of chai—or even jalebi if you want the full street-style experience.',
-      hi: 'लगभग 15 मिनट की आसान तैयारी में बनने वाली यह होममेड रेसिपी इंदौर का असली स्वाद सीधे आपकी रसोई तक ले आती है। कुरकुरी रतलामी सेव, भुनी मूंगफली, ताज़े अनार के दाने, बारीक कटे प्याज़, नींबू के रस और चुटकी भर जीरावन मसाले के साथ सजा यह नाश्ता गरमागरम चाय—या पूरे स्ट्रीट-स्टाइल अनुभव के लिए जलेबी—के साथ लाजवाब लगता है।',
+      en: 'Ready in about 25 minutes, this easy homemade recipe brings the authentic taste of Indore straight to your kitchen. Topped with crunchy Ratlami sev, roasted peanuts, fresh pomegranate pearls, finely chopped onions, a squeeze of lemon juice, and a pinch of Jeeravan masala, it makes a comforting morning meal that pairs wonderfully with a hot cup of chai—or even jalebi if you want the full street-style experience.',
+      hi: 'लगभग 25 मिनट में तैयार होने वाली यह आसान होममेड रेसिपी इंदौर का असली स्वाद सीधे आपकी रसोई तक ले आती है। कुरकुरी रतलामी सेव, भुनी मूंगफली, ताज़े अनार के दाने, बारीक कटे प्याज़, नींबू के रस और चुटकी भर जीरावन मसाले के साथ सजा यह नाश्ता गरमागरम चाय—या पूरे स्ट्रीट-स्टाइल अनुभव के लिए जलेबी—के साथ लाजवाब लगता है।',
     },
   ] as readonly BilingualText[],
 } as const;
