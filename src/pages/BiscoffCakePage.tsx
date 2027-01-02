@@ -181,7 +181,7 @@ export const BiscoffCakePage: React.FC = () => {
             position: step.stepNumber,
             name: step.title.en,
             text: step.instruction.en,
-            image: `${SITE_URL}${step.image}`,
+            ...(step.image ? {image: `${SITE_URL}${step.image}`} : {}),
           })),
           nutrition: {
             '@type': 'NutritionInformation',
@@ -714,62 +714,93 @@ export const BiscoffCakePage: React.FC = () => {
           </div>
         </section>
 
-        {/* Step-by-Step Recipe — Natural Human Prose with 4 Matching 4:3 Photos */}
+        {/* Step-by-Step Recipe — 14 Short, Single-Action Beginner-Friendly Steps */}
         <section
           id="recipe-steps"
           aria-labelledby="biscoff-steps-heading"
-          className="scroll-mt-24 space-y-6"
+          className="scroll-mt-24 space-y-5"
         >
           <div className="flex flex-wrap items-baseline justify-between gap-2">
-            <h2
-              id="biscoff-steps-heading"
-              className="text-xl sm:text-2xl font-bold text-[#1f1235] dark:text-white"
-            >
-              {isHi ? 'स्टेप-बाय-स्टेप बनाने की विधि' : 'Step-by-Step Recipe'}
-            </h2>
-            <span className="text-xs font-semibold text-[#64257E] dark:text-[#f472b6]">
-              {isHi ? '4 आसान चरण' : '4 Chronological Steps'}
+            <div>
+              <h2
+                id="biscoff-steps-heading"
+                className="text-xl sm:text-2xl font-bold text-[#1f1235] dark:text-white"
+              >
+                {isHi ? 'स्टेप-बाय-स्टेप बनाने की विधि' : 'Step-by-Step Recipe'}
+              </h2>
+              <p className="text-xs sm:text-sm text-gray-600 dark:text-gray-400 mt-0.5">
+                {isHi
+                  ? 'आसान फॉलो करने के लिए हर चरण को अलग और छोटे निर्देशों में बांटा गया है।'
+                  : 'One clear baking action per step so every stage is easy to follow on mobile or desktop.'}
+              </p>
+            </div>
+            <span className="text-xs font-semibold text-[#64257E] dark:text-[#f472b6] tabular-nums">
+              {isHi
+                ? `${BISCOFF_CAKE_STEPS.length} आसान चरण`
+                : `${BISCOFF_CAKE_STEPS.length} Clear Steps`}
             </span>
           </div>
 
-          <ol className="space-y-6">
+          <ol className="space-y-5">
             {BISCOFF_CAKE_STEPS.map((step) => (
               <li
                 key={step.stepNumber}
-                className="rounded-2xl border border-gray-200/80 dark:border-white/10 bg-white dark:bg-[#161024] p-5 sm:p-6 shadow-sm"
+                className="rounded-2xl border border-[#64257E]/15 dark:border-white/10 bg-white dark:bg-[#161024] p-5 sm:p-6 shadow-sm space-y-4"
               >
-                <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-                  <div className="flex items-center gap-3">
-                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#64257E] to-[#EC278F] text-sm font-extrabold text-white">
-                      {step.stepNumber}
+                <div className="flex flex-wrap items-start justify-between gap-3">
+                  <div className="flex items-start gap-3.5">
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#64257E] to-[#EC278F] text-sm font-extrabold text-white shadow-xs tabular-nums">
+                      {String(step.stepNumber).padStart(2, '0')}
                     </span>
-                    <h3 className="text-base sm:text-lg font-bold text-[#1f1235] dark:text-white">
-                      {isHi ? step.title.hi : step.title.en}
-                    </h3>
+                    <div>
+                      <div className="flex flex-wrap items-center gap-2 text-xs text-gray-500 dark:text-gray-400">
+                        <span className="font-semibold text-[#64257E] dark:text-[#f472b6]">
+                          {isHi ? `चरण ${step.stepNumber}` : `Step ${step.stepNumber}`}
+                        </span>
+                        <span aria-hidden="true">·</span>
+                        <span>{isHi ? step.stage.hi : step.stage.en}</span>
+                        <span aria-hidden="true">·</span>
+                        <span className="tabular-nums">
+                          {isHi ? step.timingBadge.hi : step.timingBadge.en}
+                        </span>
+                      </div>
+                      <h3 className="mt-1 text-base sm:text-lg font-bold text-[#1f1235] dark:text-white leading-snug">
+                        {isHi ? step.title.hi : step.title.en}
+                      </h3>
+                    </div>
                   </div>
-                  <span className="text-xs font-semibold text-[#64257E] dark:text-[#f472b6]">
-                    {isHi ? step.timingBadge.hi : step.timingBadge.en}
-                  </span>
                 </div>
 
-                <p className="text-sm sm:text-base leading-relaxed text-gray-800 dark:text-gray-200 mb-4">
+                <p className="text-sm sm:text-base leading-relaxed text-gray-800 dark:text-gray-200 max-w-prose">
                   {isHi ? step.instruction.hi : step.instruction.en}
                 </p>
 
-                <figure className="overflow-hidden rounded-xl border border-gray-200/70 dark:border-white/10 bg-gray-50 dark:bg-white/5">
-                  <div className="aspect-[4/3] w-full overflow-hidden">
-                    <img
-                      src={step.image}
-                      alt={isHi ? step.imageAlt.hi : step.imageAlt.en}
-                      loading="lazy"
-                      referrerPolicy="no-referrer"
-                      className="h-full w-full object-cover"
-                    />
-                  </div>
-                  <figcaption className="px-3.5 py-2 text-xs text-gray-600 dark:text-gray-400">
-                    {isHi ? step.imageCaption.hi : step.imageCaption.en}
-                  </figcaption>
-                </figure>
+                {step.image && (
+                  <figure className="overflow-hidden rounded-xl border border-gray-200/70 dark:border-white/10 bg-gray-50 dark:bg-white/5">
+                    <div className="aspect-[4/3] w-full overflow-hidden">
+                      <img
+                        src={step.image}
+                        alt={
+                          step.imageAlt
+                            ? isHi
+                              ? step.imageAlt.hi
+                              : step.imageAlt.en
+                            : isHi
+                              ? step.title.hi
+                              : step.title.en
+                        }
+                        loading="lazy"
+                        referrerPolicy="no-referrer"
+                        className="h-full w-full object-cover"
+                      />
+                    </div>
+                    {step.imageCaption && (
+                      <figcaption className="px-3.5 py-2 text-xs text-gray-600 dark:text-gray-400">
+                        {isHi ? step.imageCaption.hi : step.imageCaption.en}
+                      </figcaption>
+                    )}
+                  </figure>
+                )}
               </li>
             ))}
           </ol>

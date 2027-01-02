@@ -44,9 +44,15 @@ export const BISCOFF_CAKE_PATH =
 export const BISCOFF_CAKE_IMAGES = {
   hero: '/src/assets/images/biscoff_cake_hero_1798910031581.jpg',
   ingredients: '/src/assets/images/biscoff_cake_ingredients_1798910031483.jpg',
+  stepPansPrepped: '/src/assets/images/biscoff_step_pans_prepped_1798913007635.jpg',
+  stepDryCrumbs: '/src/assets/images/biscoff_step_dry_crumbs_1798913007958.jpg',
+  stepCreamingWet: '/src/assets/images/biscoff_step_creaming_wet_1798913009466.jpg',
   step1Batter: '/src/assets/images/biscoff_cake_batter_1798910032398.jpg',
+  stepDividedPans: '/src/assets/images/biscoff_step_divided_pans_1798913010661.jpg',
   step2Cooling: '/src/assets/images/biscoff_cake_cooling_layers_1798910031656.jpg',
+  stepButtercreamWhipped: '/src/assets/images/biscoff_step_buttercream_whipped_1798913011315.jpg',
   step3Assembly: '/src/assets/images/biscoff_cake_frosting_assembly_1798910034876.jpg',
+  stepDripPouring: '/src/assets/images/biscoff_step_drip_pouring_1798913011616.jpg',
   step4Finished: '/src/assets/images/biscoff_cake_decorated_finish_1798910034946.jpg',
 } as const;
 
@@ -483,92 +489,282 @@ export const BISCOFF_EQUIPMENT: BiscoffEquipmentItem[] = [
 
 export interface BiscoffCakeStep {
   stepNumber: number;
+  stage: BilingualText;
   title: BilingualText;
   timingBadge: BilingualText;
   instruction: BilingualText;
-  image: string;
-  imageAlt: BilingualText;
-  imageCaption: BilingualText;
+  image?: string;
+  imageAlt?: BilingualText;
+  imageCaption?: BilingualText;
 }
 
 /**
- * Natural human writing (Part 8): no separate cue headings, every ingredient matches the list,
- * single consistent oven temp 175°C (350°F), and each major stage has its own matching 4:3 photo.
+ * 14 clearly separated, single-action, beginner-friendly steps (2–3 short sentences each).
+ * Every ingredient matches the master list, oven temperature is locked to 175°C (350°F),
+ * and every major stage has its own dedicated 4:3 photograph.
  */
 export const BISCOFF_CAKE_STEPS: BiscoffCakeStep[] = [
   {
     stepNumber: 1,
+    stage: {en: 'Cake Sponge', hi: 'केक स्पंज'},
     title: {
-      en: 'Prepare the Tins & Mix the Biscoff Cake Batter',
-      hi: 'केक टिन तैयार करें और बिस्कॉफ केक बैटर बनाएं',
+      en: 'Preheat the Oven and Prepare the Cake Tins',
+      hi: 'ओवन प्रीहीट करें और केक टिन तैयार करें',
     },
-    timingBadge: {en: '20 mins prep', hi: '20 मिनट तैयारी'},
+    timingBadge: {en: '5 mins · 175°C (350°F)', hi: '5 मिनट · 175°C (350°F)'},
     instruction: {
-      en: 'Preheat your oven to 175°C (350°F). Grease two 8-inch (20 cm) round cake tins and line the bottoms with parchment paper. In a medium bowl, whisk 240 g all-purpose flour, 45 g finely ground Lotus Biscoff biscuit crumbs, 2 tsp baking powder, ½ tsp baking soda, ½ tsp ground cinnamon, and ½ tsp fine salt. In a large bowl, beat 115 g room-temperature unsalted butter, 60 ml neutral oil, 180 g light brown sugar, and 90 g smooth Biscoff spread for 2 to 3 minutes until pale and creamy. Beat in 3 room-temperature eggs one at a time, then mix in 2 tsp vanilla extract. Whisk 200 ml room-temperature milk and 60 g plain yogurt together in a jug. Add the dry mixture in three additions alternating with the milk mixture in two additions, folding gently on low speed or with a spatula until the last streaks of flour just disappear. Stop mixing right away so the batter stays light and smooth.',
-      hi: 'ओवन को 175°C (350°F) पर प्रीहीट करें। दो 8-इंच (20 सेमी) गोल केक टिन को ग्रीस करके तले में बटर पेपर लगाएं। एक बाउल में 240 ग्राम मैदा, 45 ग्राम बारीक पिसे लोटस बिस्कॉफ क्रम्ब्स, 2 छोटे चम्मच बेकिंग पाउडर, ½ छोटा चम्मच बेकिंग सोडा, ½ छोटा चम्मच दालचीनी और ½ छोटा चम्मच नमक मिलाएं। दूसरे बड़े बाउल में 115 ग्राम नरम अनसॉल्टेड मक्खन, 60 मि.ली. तेल, 180 ग्राम लाइट ब्राउन शुगर और 90 ग्राम स्मूद बिस्कॉफ स्प्रेड को 2 से 3 मिनट तक हल्का और क्रीमी होने तक फेंटें। एक-एक करके 3 रूम-टेम्परेचर अंडे और फिर 2 छोटे चम्मच वनीला एक्सट्रैक्ट मिलाएं। एक जग में 200 मि.ली. दूध और 60 ग्राम सादा दही फेंट लें। सूखी सामग्री को तीन बार और दूध-दही को दो बार बारी-बारी से डालते हुए हल्के हाथ से मिलाएं और मैदे की आखिरी लकीर गायब होते ही मिक्स करना बंद कर दें।',
+      en: 'Preheat your oven to 175°C (350°F) and set the rack in the centre. Grease two 8-inch (20 cm) round cake tins lightly with butter and line both bottoms with parchment paper circles so the baked layers lift out cleanly.',
+      hi: 'ओवन को 175°C (350°F) पर प्रीहीट करें और रैक को बीच में सेट करें। दो 8-इंच (20 सेमी) गोल केक टिन को हल्का ग्रीस करें और तले में गोल बटर पेपर लगा दें ताकि बेक होने के बाद लेयर आसानी से निकल सकें।',
     },
-    image: BISCOFF_CAKE_IMAGES.step1Batter,
+    image: BISCOFF_CAKE_IMAGES.stepPansPrepped,
     imageAlt: {
-      en: 'Smooth pale-caramel Biscoff cake batter speckled with fine biscuit crumbs in a glass mixing bowl beside two parchment-lined 8-inch round cake tins.',
-      hi: 'कांच के बाउल में तैयार स्मूद बिस्कॉफ केक बैटर और पास रखे बटर पेपर लगे दो 8-इंच गोल केक टिन।',
+      en: 'Two 8-inch round aluminum cake tins lightly greased and base-lined with circular parchment paper on a marble countertop beside soft butter and a pastry brush.',
+      hi: 'मार्बल काउंटर पर बटर से ग्रीस किए और गोल बटर पेपर लगे हुए दो 8-इंच गोल केक टिन।',
     },
     imageCaption: {
-      en: 'Gentle mixing keeps the fine biscuit crumbs evenly distributed in a smooth, airy batter.',
-      hi: 'हल्के हाथ से मिलाने से बारीक बिस्किट क्रम्ब्स पूरे बैटर में बराबर फैल जाते हैं।',
+      en: 'Lining the bottoms with parchment paper prevents the tender sponge from sticking.',
+      hi: 'तले में बटर पेपर लगाने से मुलायम केक टिन से चिपकता नहीं है।',
     },
   },
   {
     stepNumber: 2,
+    stage: {en: 'Cake Sponge', hi: 'केक स्पंज'},
     title: {
-      en: 'Bake at 175°C (350°F) & Cool Both Layers Completely',
-      hi: '175°C (350°F) पर बेक करें और दोनों लेयर पूरी तरह ठंडा करें',
+      en: 'Grind the Biscoff Biscuits and Whisk the Dry Ingredients',
+      hi: 'बिस्कॉफ बिस्किट पीसें और सूखी सामग्री मिलाएं',
     },
-    timingBadge: {en: '30 mins bake + 60 mins cool', hi: '30 मिनट बेक + 60 मिनट ठंडा करना'},
+    timingBadge: {en: '4 mins', hi: '4 मिनट'},
     instruction: {
-      en: 'Divide the batter evenly between the two lined 8-inch tins and smooth the tops lightly. Tap each tin once on the counter to release trapped air bubbles. Bake on the middle rack at 175°C (350°F) for 30 minutes, keeping the oven door closed during baking so the centres do not sink. The layers are ready when the tops spring back lightly to a gentle touch and a toothpick inserted in the centre comes out clean or with a few moist crumbs. Rest the cakes in their tins for 10 minutes, then invert them onto a wire rack, peel off the parchment paper, and cool for another 50 minutes until completely cool to room temperature before frosting.',
-      hi: 'बैटर को दोनों तैयार 8-इंच टिन में बराबर बांटें और ऊपर से हल्का समतल करें। हवा के बुलबुले निकालने के लिए टिन को काउंटर पर एक बार हल्के से थपथपाएं। मिडिल रैक पर 175°C (350°F) पर 30 मिनट बेक करें और बेक होते समय ओवन का दरवाज़ा न खोलें ताकि केक बीच से बैठे नहीं। जब ऊपरी सतह हल्के स्पर्श पर वापस उठे और बीच में डाली गई टूथपिक साफ या हल्के नम क्रम्ब्स के साथ बाहर आए, तो केक तैयार है। दोनों लेयर को टिन में 10 मिनट रखने के बाद वायर रैक पर निकालें, बटर पेपर हटाएं और फ्रॉस्टिंग से पहले 50 मिनट तक पूरी तरह रूम टेम्परेचर पर ठंडा होने दें।',
+      en: 'Grind 45 g Lotus Biscoff biscuits (about 6 biscuits) into fine crumbs so your baked slices cut neatly. In a medium bowl, whisk 240 g all-purpose flour, the fine biscuit crumbs, 2 tsp baking powder, ½ tsp baking soda, ½ tsp cinnamon, and ½ tsp fine salt.',
+      hi: '45 ग्राम लोटस बिस्कॉफ बिस्किट (लगभग 6 बिस्किट) को बारीक पीस लें ताकि केक की स्लाइस साफ कटें। एक मध्यम बाउल में 240 ग्राम मैदा, बारीक बिस्किट क्रम्ब्स, 2 छोटे चम्मच बेकिंग पाउडर, ½ छोटा चम्मच बेकिंग सोडा, ½ छोटा चम्मच दालचीनी और ½ छोटा चम्मच नमक अच्छी तरह मिलाएं।',
     },
-    image: BISCOFF_CAKE_IMAGES.step2Cooling,
+    image: BISCOFF_CAKE_IMAGES.stepDryCrumbs,
     imageAlt: {
-      en: 'Two evenly risen golden-caramel 8-inch round Biscoff sponge cake layers cooling side by side on a black wire rack on a light marble countertop.',
-      hi: 'काले वायर कूलिंग रैक पर ठंडी होती हुई दो सुनहरी-कैरामेल 8-इंच गोल बिस्कॉफ स्पंज केक लेयर।',
+      en: 'Stainless steel bowl of sifted flour and leavening agents beside a ceramic bowl of finely ground Lotus Biscoff biscuit crumbs and a wire whisk.',
+      hi: 'स्टील के बाउल में छना मैदा और सूखी सामग्री, साथ में बारीक पिसे लोटस बिस्कॉफ बिस्किट क्रम्ब्स।',
     },
     imageCaption: {
-      en: 'Cool both 8-inch sponge layers completely on a wire rack so the buttercream never softens or slides.',
-      hi: 'दोनों स्पंज लेयर को पूरी तरह ठंडा करने से बटरक्रीम पिघलती या फिसलती नहीं है।',
+      en: 'Whisking the fine crumbs right into the flour distributes the caramel spice evenly through the batter.',
+      hi: 'बारीक क्रम्ब्स को मैदे के साथ मिलाने से बिस्कॉफ का स्वाद पूरे बैटर में बराबर फैलता है।',
     },
   },
   {
     stepNumber: 3,
+    stage: {en: 'Cake Sponge', hi: 'केक स्पंज'},
     title: {
-      en: 'Whip Smooth Biscoff Buttercream & Assemble the Layers',
-      hi: 'स्मूद बिस्कॉफ बटरक्रीम फेंटें और लेयर असेंबल करें',
+      en: 'Cream the Butter, Oil, Brown Sugar, and Biscoff Spread',
+      hi: 'मक्खन, तेल, ब्राउन शुगर और बिस्कॉफ स्प्रेड फेंटें',
     },
-    timingBadge: {en: '10 mins frosting (while cooling) + 10 mins assembly', hi: '10 मिनट फ्रॉस्टिंग + 10 मिनट लेयरिंग'},
+    timingBadge: {en: '3 mins', hi: '3 मिनट'},
     instruction: {
-      en: 'During the final 10 minutes of cooling, beat 230 g softened unsalted butter on medium speed for 3 minutes until pale and fluffy. Mix in 150 g smooth Lotus Biscoff spread and ¼ tsp fine salt until completely uniform. Add 340 g sifted icing sugar in two batches on low speed, then add 45 ml heavy cream or whole milk and whip on medium speed for 2 minutes until smooth, airy, and easily spreadable. Warm 110 g smooth Biscoff spread in a microwave-safe bowl for 15 to 20 seconds until pourable and slightly cool to lukewarm. Place the first cooled sponge layer on a cake stand, spread a generous even layer of Biscoff buttercream over the top, drizzle 35 g of the warmed spread in swirls across the buttercream, and set the second cooled sponge layer gently on top.',
-      hi: 'केक ठंडा होने के आखिरी 10 मिनट में 230 ग्राम नरम अनसॉल्टेड मक्खन को मध्यम गति पर 3 मिनट हल्का और फूला होने तक फेंटें। इसमें 150 ग्राम स्मूद बिस्कॉफ स्प्रेड और ¼ छोटा चम्मच नमक अच्छी तरह मिलाएं। धीमी गति पर 340 ग्राम छनी आइसिंग शुगर दो बार में मिलाएं, फिर 45 मि.ली. हैवी क्रीम या दूध डालकर मध्यम गति पर 2 मिनट स्मूद और हल्की बटरक्रीम बनने तक फेंटें। एक माइक्रोवेव-सेफ बाउल में 110 ग्राम स्मूद बिस्कॉफ स्प्रेड को 15 से 20 सेकंड हल्का गरम करके गुनगुना होने दें। केक स्टैंड पर पहली ठंडी स्पंज लेयर रखें, उस पर बटरक्रीम की बराबर परत फैलाएं, ऊपर 35 ग्राम गुनगुना बिस्कॉफ स्प्रेड ड्रिज़ल करें और दूसरी ठंडी स्पंज लेयर आराम से रख दें।',
+      en: 'In a large bowl, add 115 g room-temperature unsalted butter, 60 ml neutral oil, 180 g light brown sugar, and 90 g smooth Biscoff spread. Beat on medium speed for 2 to 3 minutes until the mixture turns pale, smooth, and creamy.',
+      hi: 'एक बड़े बाउल में 115 ग्राम रूम-टेम्परेचर अनसॉल्टेड मक्खन, 60 मि.ली. रिफाइंड तेल, 180 ग्राम लाइट ब्राउन शुगर और 90 ग्राम स्मूद बिस्कॉफ स्प्रेड डालें। मध्यम गति पर 2 से 3 मिनट तक हल्का और क्रीमी होने तक फेंटें।',
     },
-    image: BISCOFF_CAKE_IMAGES.step3Assembly,
+    image: BISCOFF_CAKE_IMAGES.stepCreamingWet,
     imageAlt: {
-      en: 'First cooled round Biscoff sponge layer on a cake turntable frosted evenly with pale-caramel Biscoff buttercream and drizzled with warm Biscoff spread beside a bowl of whipped buttercream and an offset spatula.',
-      hi: 'टर्नटेबल पर पहली ठंडी बिस्कॉफ स्पंज लेयर पर फैली स्मूद बटरक्रीम और गुनगुने बिस्कॉफ स्प्रेड की स्वर्ल, पास में बटरक्रीम बाउल और स्पैचुला।',
+      en: 'White ceramic bowl filled with pale, fluffy creamed butter, brown sugar, and smooth Biscoff spread beside room-temperature eggs and milk on a marble counter.',
+      hi: 'सिरेमिक बाउल में हल्का और क्रीमी फेंटा हुआ मक्खन, ब्राउन शुगर और बिस्कॉफ स्प्रेड।',
     },
     imageCaption: {
-      en: 'A light swirl of slightly warmed Biscoff spread over the middle buttercream adds a bakery finish to every slice.',
-      hi: 'बीच की बटरक्रीम पर हल्के गुनगुने बिस्कॉफ स्प्रेड की स्वर्ल हर स्लाइस को बेकरी जैसा स्वाद देती है।',
+      en: 'Creaming the butter and Biscoff spread until pale traps tiny air pockets for a soft crumb.',
+      hi: 'मक्खन और बिस्कॉफ स्प्रेड को हल्का होने तक फेंटने से केक नरम और फूला हुआ बनता है।',
     },
   },
   {
     stepNumber: 4,
+    stage: {en: 'Cake Sponge', hi: 'केक स्पंज'},
     title: {
-      en: 'Frost Smoothly, Add the Warm Biscoff Drip & Top with Crushed Biscuits',
-      hi: 'स्मूद फ्रॉस्टिंग करें, गुनगुना बिस्कॉफ ड्रिप डालें और कुचले बिस्किट सजाएं',
+      en: 'Beat in the Eggs and Vanilla Extract',
+      hi: 'अंडे और वनीला एक्सट्रैक्ट मिलाएं',
     },
-    timingBadge: {en: '10 mins decorating', hi: '10 मिनट सजावट'},
+    timingBadge: {en: '2 mins', hi: '2 मिनट'},
     instruction: {
-      en: 'Coat the top and sides of the stacked cake with a thin crumb coat of Biscoff buttercream, then smooth on the remaining buttercream (reserving about ½ cup for piping swirls) using an offset spatula. Chill the frosted cake for 15 minutes if your kitchen is warm so the buttercream holds crisp edges. Check that the remaining 75 g warmed Biscoff spread is lukewarm and pourable, never hot, then spoon it gently around the top edge so natural drips run down the sides before filling in the centre. Pipe neat swirls around the top rim with the reserved buttercream. Near serving time, crush 4 to 5 Lotus Biscoff biscuits coarsely and sprinkle them over the centre and base border, tucking the remaining 3 to 4 whole biscuits into the buttercream swirls so they stay crisp.',
-      hi: 'असेंबल किए केक के ऊपर और किनारों पर बटरक्रीम की पतली क्रम्ब कोट लगाएं, फिर लगभग ½ कप बटरक्रीम पाइपिंग के लिए बचाकर बाकी से ऑफसेट स्पैचुला की मदद से स्मूद फ्रॉस्टिंग कर लें। यदि रसोई गरम हो तो केक को 15 मिनट फ्रिज में रखें ताकि किनारे सेट हो जाएं। सुनिश्चित करें कि बचा हुआ 75 ग्राम बिस्कॉफ स्प्रेड हल्का गुनगुना और बहने लायक हो (गरम नहीं), फिर चम्मच से किनारों पर धीरे-धीरे ड्रिप गिराएं और बीच में फैलाएं। बची बटरक्रीम से ऊपर गोल स्वर्ल्स पाइप करें। परोसने के समय के पास 4 से 5 लोटस बिस्कॉफ बिस्किट दरदरे कुचलकर ऊपर और निचले किनारे पर छिड़कें और बाकी 3 से 4 साबुत बिस्किट स्वर्ल्स में सजा दें ताकि वे कुरकुरे रहें।',
+      en: 'Add 3 room-temperature large eggs one at a time, beating well for about 20 seconds after each egg until fully blended. Mix in 2 tsp pure vanilla extract and scrape down the sides of the bowl.',
+      hi: 'एक-एक करके 3 रूम-टेम्परेचर बड़े अंडे डालें और हर अंडे के बाद लगभग 20 सेकंड अच्छी तरह मिलाएं। अब 2 छोटे चम्मच शुद्ध वनीला एक्सट्रैक्ट डालें और बाउल के किनारों को स्पैचुला से साफ करके मिला लें।',
+    },
+  },
+  {
+    stepNumber: 5,
+    stage: {en: 'Cake Sponge', hi: 'केक स्पंज'},
+    title: {
+      en: 'Whisk the Milk and Yogurt Together',
+      hi: 'दूध और दही को एक साथ फेंटें',
+    },
+    timingBadge: {en: '1 min', hi: '1 मिनट'},
+    instruction: {
+      en: 'Pour 200 ml room-temperature whole milk and 60 g room-temperature plain full-fat yogurt into a measuring jug. Whisk smoothly for 15 seconds until no yogurt lumps remain.',
+      hi: 'एक मापने वाले जग में 200 मि.ली. रूम-टेम्परेचर फुल-क्रीम दूध और 60 ग्राम रूम-टेम्परेचर गाढ़ा दही डालें। लगभग 15 सेकंड तक फेंटें जब तक दही की सारी गांठें घुल न जाएं।',
+    },
+  },
+  {
+    stepNumber: 6,
+    stage: {en: 'Cake Sponge', hi: 'केक स्पंज'},
+    title: {
+      en: 'Mix the Batter Gently Without Overmixing',
+      hi: 'सूखी और गीली सामग्री को हल्के हाथ से मिलाएं',
+    },
+    timingBadge: {en: '3 mins', hi: '3 मिनट'},
+    instruction: {
+      en: 'Add the dry flour mixture in three parts, alternating with the milk-yogurt mixture in two parts, starting and ending with the dry mix. Fold gently on low speed or with a spatula and stop as soon as the last flour streaks disappear.',
+      hi: 'सूखे मैदे के मिश्रण को तीन बार और दूध-दही के मिश्रण को दो बार बारी-बारी से डालें, शुरुआत और अंत सूखे मिश्रण से करें। धीमी गति पर या स्पैचुला से हल्के हाथ से मिलाएं और मैदे की आखिरी लकीर गायब होते ही रोक दें।',
+    },
+    image: BISCOFF_CAKE_IMAGES.step1Batter,
+    imageAlt: {
+      en: 'Smooth pale-caramel Biscoff cake batter speckled with fine biscuit crumbs in a glass mixing bowl ready to pour.',
+      hi: 'कांच के बाउल में तैयार स्मूद और हल्का बिस्कॉफ केक बैटर।',
+    },
+    imageCaption: {
+      en: 'Stop mixing as soon as the batter looks uniform so the sponge bakes up soft instead of dense.',
+      hi: 'बैटर एकसार होते ही मिलाना बंद कर दें ताकि स्पंज सख्त नहीं बल्कि मुलायम बने।',
+    },
+  },
+  {
+    stepNumber: 7,
+    stage: {en: 'Baking & Cooling', hi: 'बेकिंग और ठंडा करना'},
+    title: {
+      en: 'Divide the Batter Evenly into Both Cake Tins',
+      hi: 'बैटर को दोनों केक टिन में बराबर बांटें',
+    },
+    timingBadge: {en: '2 mins', hi: '2 मिनट'},
+    instruction: {
+      en: 'Pour the Biscoff batter evenly between the two lined 8-inch cake tins so both layers bake at the same speed. Smooth the tops lightly with a spatula and tap each tin once on the counter to release trapped air bubbles.',
+      hi: 'तैयार बिस्कॉफ बैटर को दोनों बटर पेपर लगे 8-इंच टिन में बराबर बांटें ताकि दोनों लेयर एक साथ बेक हों। ऊपर से स्पैचुला से हल्का समतल करें और हवा के बुलबुले निकालने के लिए टिन को काउंटर पर एक बार थपथपाएं।',
+    },
+    image: BISCOFF_CAKE_IMAGES.stepDividedPans,
+    imageAlt: {
+      en: 'Two 8-inch parchment-lined aluminum cake tins evenly filled with smooth caramel-speckled Biscoff cake batter beside an offset spatula.',
+      hi: 'दोनों 8-इंच बटर पेपर लगे केक टिन में बराबर भरा और समतल किया हुआ बिस्कॉफ केक बैटर।',
+    },
+    imageCaption: {
+      en: 'Equal batter weight in both tins gives you two level layers that stack neatly.',
+      hi: 'दोनों टिन में बराबर बैटर डालने से लेयर एक समान ऊंचाई की बनती हैं।',
+    },
+  },
+  {
+    stepNumber: 8,
+    stage: {en: 'Baking & Cooling', hi: 'बेकिंग और ठंडा करना'},
+    title: {
+      en: 'Bake at 175°C (350°F) and Check Doneness',
+      hi: '175°C (350°F) पर बेक करें और केक जांचें',
+    },
+    timingBadge: {en: '30 mins · 175°C (350°F)', hi: '30 मिनट · 175°C (350°F)'},
+    instruction: {
+      en: 'Bake both tins side by side on the middle rack at 175°C (350°F) for 30 minutes, keeping the oven door closed so the centres stay risen. Insert a toothpick into the centre of each cake. The layers are ready when it comes out clean or with a few moist crumbs.',
+      hi: 'दोनों टिन को मिडिल रैक पर 175°C (350°F) पर 30 मिनट बेक करें और बीच में ओवन का दरवाज़ा न खोलें। समय पूरा होने पर बीच में टूथपिक डालकर जांचें। अगर टूथपिक साफ या हल्के नम क्रम्ब्स के साथ बाहर आए, तो केक तैयार है।',
+    },
+  },
+  {
+    stepNumber: 9,
+    stage: {en: 'Baking & Cooling', hi: 'बेकिंग और ठंडा करना'},
+    title: {
+      en: 'Cool Both Cake Layers Completely',
+      hi: 'दोनों केक लेयर को पूरी तरह ठंडा करें',
+    },
+    timingBadge: {en: '60 mins total', hi: 'कुल 60 मिनट'},
+    instruction: {
+      en: 'Let the baked cakes rest inside their tins for 10 minutes so the edges set gently. Run a thin knife around the rim, turn both layers out onto a wire rack, and peel off the parchment paper. Cool for another 50 minutes until completely cool to room temperature before frosting.',
+      hi: 'बेक किए केक को 10 मिनट टिन में ही रहने दें ताकि किनारे सेट हो जाएं। किनारों पर पतला चाकू घुमाकर दोनों लेयर वायर रैक पर निकालें और बटर पेपर हटा दें। फ्रॉस्टिंग से पहले 50 मिनट तक पूरी तरह रूम टेम्परेचर पर ठंडा होने दें।',
+    },
+    image: BISCOFF_CAKE_IMAGES.step2Cooling,
+    imageAlt: {
+      en: 'Two evenly risen golden-caramel 8-inch round Biscoff sponge cake layers cooling side by side on a black wire rack.',
+      hi: 'काले वायर कूलिंग रैक पर ठंडी होती हुई दो सुनहरी-कैरामेल 8-इंच गोल बिस्कॉफ स्पंज केक लेयर।',
+    },
+    imageCaption: {
+      en: 'Frosting even slightly warm layers will melt the buttercream, so let them cool fully.',
+      hi: 'हल्के गरम केक पर भी बटरक्रीम पिघल सकती है, इसलिए दोनों लेयर पूरी तरह ठंडा होने दें।',
+    },
+  },
+  {
+    stepNumber: 10,
+    stage: {en: 'Buttercream & Assembly', hi: 'बटरक्रीम और असेंबली'},
+    title: {
+      en: 'Whip the Smooth Biscoff Buttercream Frosting',
+      hi: 'स्मूद बिस्कॉफ बटरक्रीम फ्रॉस्टिंग फेंटें',
+    },
+    timingBadge: {en: '10 mins (during cooling)', hi: '10 मिनट (ठंडा होने के दौरान)'},
+    instruction: {
+      en: 'During the last 10 minutes of cooling, beat 230 g softened unsalted butter for 3 minutes until pale and fluffy, then mix in 150 g smooth Biscoff spread and ¼ tsp salt. Add 340 g sifted icing sugar in two batches on low speed. Pour in 45 ml heavy cream or milk and whip 2 minutes until light and silky.',
+      hi: 'केक ठंडा होने के आखिरी 10 मिनट में 230 ग्राम नरम अनसॉल्टेड मक्खन को 3 मिनट हल्का होने तक फेंटें, फिर 150 ग्राम स्मूद बिस्कॉफ स्प्रेड और ¼ छोटा चम्मच नमक मिलाएं। धीमी गति पर 340 ग्राम छनी आइसिंग शुगर दो बार में मिलाएं। 45 मि.ली. क्रीम या दूध डालकर 2 मिनट हल्की व स्मूद बटरक्रीम बनने तक फेंटें।',
+    },
+    image: BISCOFF_CAKE_IMAGES.stepButtercreamWhipped,
+    imageAlt: {
+      en: 'Ceramic mixing bowl filled with freshly whipped, light pale-caramel Biscoff buttercream frosting beside a silicone spatula and jar of Biscoff spread.',
+      hi: 'सिरेमिक बाउल में तैयार हल्की और स्मूद बिस्कॉफ बटरक्रीम फ्रॉस्टिंग, पास में स्पैचुला।',
+    },
+    imageCaption: {
+      en: 'The finished buttercream should hold soft swirls while gliding smoothly off a spatula.',
+      hi: 'तैयार बटरक्रीम स्पैचुला पर स्मूद फिसलनी चाहिए और हल्के स्वर्ल बनाए रखनी चाहिए।',
+    },
+  },
+  {
+    stepNumber: 11,
+    stage: {en: 'Buttercream & Assembly', hi: 'बटरक्रीम और असेंबली'},
+    title: {
+      en: 'Fill, Drizzle Warm Biscoff Spread, and Stack the Layers',
+      hi: 'लेयर भरें, गुनगुना बिस्कॉफ स्प्रेड ड्रिज़ल करें और स्टैक करें',
+    },
+    timingBadge: {en: '5 mins', hi: '5 मिनट'},
+    instruction: {
+      en: 'Warm 110 g smooth Biscoff spread for 15 to 20 seconds until pourable and slightly cool to lukewarm. Place the first cooled sponge layer on a cake stand and spread a generous even layer of buttercream over the top. Drizzle 35 g of the lukewarm spread across the frosting and place the second cooled layer gently on top.',
+      hi: '110 ग्राम स्मूद बिस्कॉफ स्प्रेड को 15 से 20 सेकंड हल्का गरम करके गुनगुना होने दें। केक स्टैंड पर पहली ठंडी स्पंज लेयर रखें और उस पर बटरक्रीम की बराबर परत फैलाएं। इसके ऊपर 35 ग्राम गुनगुना बिस्कॉफ स्प्रेड ड्रिज़ल करें और दूसरी ठंडी लेयर आराम से रख दें।',
+    },
+    image: BISCOFF_CAKE_IMAGES.step3Assembly,
+    imageAlt: {
+      en: 'First cooled round Biscoff sponge layer frosted evenly with Biscoff buttercream and drizzled with warm Biscoff spread beside a bowl of frosting and an offset spatula.',
+      hi: 'पहली ठंडी बिस्कॉफ स्पंज लेयर पर फैली स्मूद बटरक्रीम और गुनगुने बिस्कॉफ स्प्रेड की स्वर्ल।',
+    },
+    imageCaption: {
+      en: 'A middle drizzle of lukewarm Biscoff spread adds rich caramel biscuit flavour to every slice.',
+      hi: 'बीच की लेयर में गुनगुने बिस्कॉफ स्प्रेड की स्वर्ल हर स्लाइस का स्वाद दोगुना कर देती है।',
+    },
+  },
+  {
+    stepNumber: 12,
+    stage: {en: 'Buttercream & Assembly', hi: 'बटरक्रीम और असेंबली'},
+    title: {
+      en: 'Apply a Crumb Coat and Smooth the Final Frosting',
+      hi: 'क्रम्ब कोट लगाएं और फाइनल फ्रॉस्टिंग स्मूद करें',
+    },
+    timingBadge: {en: '5 mins', hi: '5 मिनट'},
+    instruction: {
+      en: 'Spread a thin layer of buttercream over the top and sides to seal in loose cake crumbs, reserving about ½ cup frosting for top swirls. Smooth the remaining buttercream evenly over the cake using an offset spatula. If your kitchen is warm, chill the cake for 15 minutes so the sides firm up cleanly.',
+      hi: 'लगभग ½ कप बटरक्रीम पाइपिंग के लिए अलग रखें और केक पर पतली क्रम्ब कोट लगाएं ताकि खुले क्रम्ब्स सेट हो जाएं। अब बाकी बटरक्रीम को ऑफसेट स्पैचुला से ऊपर और किनारों पर स्मूद फैलाएं। अगर रसोई गरम हो तो केक को 15 मिनट फ्रिज में सेट होने दें।',
+    },
+  },
+  {
+    stepNumber: 13,
+    stage: {en: 'Decoration & Serving', hi: 'सजावट और परोसना'},
+    title: {
+      en: 'Pour the Glossy Lukewarm Biscoff Drip',
+      hi: 'गुनगुना ग्लॉसी बिस्कॉफ ड्रिप डालें',
+    },
+    timingBadge: {en: '5 mins', hi: '5 मिनट'},
+    instruction: {
+      en: 'Check that the remaining 75 g warmed Biscoff spread feels lukewarm and pourable, never hot. Spoon it slowly around the top rim so natural drips glide down the sides, then pour the rest into the centre and smooth it lightly.',
+      hi: 'जांचें कि बचा हुआ 75 ग्राम बिस्कॉफ स्प्रेड हल्का गुनगुना और बहने लायक हो, ज़्यादा गरम नहीं। चम्मच से ऊपरी किनारों पर धीरे-धीरे ड्रिप गिराएं, फिर बाकी स्प्रेड बीच में डालकर हल्का फैला दें।',
+    },
+    image: BISCOFF_CAKE_IMAGES.stepDripPouring,
+    imageAlt: {
+      en: 'Smoothly frosted two-layer pale caramel Biscoff buttercream cake on a white ceramic stand with glossy amber Biscoff spread dripping neatly down the sides beside a small bowl of warm spread.',
+      hi: 'सेरामिक केक स्टैंड पर स्मूद फ्रॉस्ट किए केक के किनारों पर गिरता ग्लॉसी गुनगुना बिस्कॉफ ड्रिप।',
+    },
+    imageCaption: {
+      en: 'Lukewarm spread glides into neat glossy drips without melting the buttercream beneath.',
+      hi: 'गुनगुना स्प्रेड नीचे की बटरक्रीम को पिघलाए बिना साफ और चमकदार ड्रिप बनाता है।',
+    },
+  },
+  {
+    stepNumber: 14,
+    stage: {en: 'Decoration & Serving', hi: 'सजावट और परोसना'},
+    title: {
+      en: 'Pipe Swirls, Top with Crushed Biscuits, and Slice Cleanly',
+      hi: 'स्वर्ल्स पाइप करें, कुचले बिस्किट सजाएं और स्लाइस करें',
+    },
+    timingBadge: {en: '5 mins', hi: '5 मिनट'},
+    instruction: {
+      en: 'Pipe neat swirls around the top edge using the reserved buttercream. Close to serving time, sprinkle 4 to 5 coarsely crushed Lotus Biscoff biscuits over the centre and tuck 3 to 4 whole biscuits into the swirls so they stay crisp. Chill 15 minutes if needed for clean cuts, then slice into 12 pieces with a warm wiped knife.',
+      hi: 'बची हुई बटरक्रीम से केक के ऊपरी किनारे पर सुंदर स्वर्ल्स पाइप करें। परोसने के समय के पास 4 से 5 दरदरे कुचले बिस्कॉफ बिस्किट बीच में छिड़कें और 3 से 4 साबुत बिस्किट स्वर्ल्स में सजाएं ताकि वे कुरकुरे रहें। साफ कट के लिए ज़रूरत हो तो 15 मिनट ठंडा करें और गुनगुने पोंछे हुए चाकू से 12 स्लाइस काटें।',
     },
     image: BISCOFF_CAKE_IMAGES.step4Finished,
     imageAlt: {
@@ -576,8 +772,8 @@ export const BISCOFF_CAKE_STEPS: BiscoffCakeStep[] = [
       hi: 'सेरामिक केक स्टैंड पर सजा पूरा तैयार दो-लेयर गोल लोटस बिस्कॉफ केक, स्मूद बटरक्रीम, ग्लॉसी ड्रिप, पाइप किए स्वर्ल्स और कुरकुरे बिस्किट क्रम्ब्स के साथ।',
     },
     imageCaption: {
-      en: 'Add the crushed and whole Lotus Biscoff biscuits close to serving time so every bite keeps its crisp crunch.',
-      hi: 'कुरकुरापन बनाए रखने के लिए कुचले और साबुत लोटस बिस्कॉफ बिस्किट परोसने के समय के पास ही सजाएं।',
+      en: 'Adding the biscuits close to serving time keeps every bite crisp against the soft sponge.',
+      hi: 'परोसने से ठीक पहले बिस्किट सजाने से हर बाइट में कुरकुरापन बना रहता है।',
     },
   },
 ];
