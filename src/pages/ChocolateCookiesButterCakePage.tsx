@@ -668,47 +668,66 @@ export const ChocolateCookiesButterCakePage: React.FC = () => {
           </div>
 
           <ol className="space-y-6">
-            {CHOC_COOKIES_STEPS.map((step) => (
-              <li
-                key={step.stepNumber}
-                className="rounded-2xl border border-gray-200/80 dark:border-white/10 bg-white dark:bg-[#161024] p-5 sm:p-6 shadow-sm"
-              >
-                <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-                  <div className="flex items-center gap-3">
-                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#64257E] to-[#EC278F] text-sm font-extrabold text-white">
-                      {step.stepNumber}
+            {CHOC_COOKIES_STEPS.map((step, index) => {
+              const isFinalStep = index === CHOC_COOKIES_STEPS.length - 1;
+              return (
+                <li
+                  key={step.stepNumber}
+                  className="rounded-2xl border border-gray-200/80 dark:border-white/10 bg-white dark:bg-[#161024] p-5 sm:p-6 shadow-sm"
+                >
+                  <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <div className="flex items-center gap-3">
+                      <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#64257E] to-[#EC278F] text-sm font-extrabold text-white">
+                        {step.stepNumber}
+                      </span>
+                      <h3 className="text-base sm:text-lg font-bold text-[#1f1235] dark:text-white">
+                        {isHi ? step.title.hi : step.title.en}
+                      </h3>
+                    </div>
+                    <span className="rounded-lg bg-[#faf5fc] dark:bg-white/10 px-2.5 py-1 text-xs font-semibold text-[#64257E] dark:text-[#f472b6]">
+                      {isHi ? step.timingBadge.hi : step.timingBadge.en}
                     </span>
-                    <h3 className="text-base sm:text-lg font-bold text-[#1f1235] dark:text-white">
-                      {isHi ? step.title.hi : step.title.en}
-                    </h3>
                   </div>
-                  <span className="rounded-lg bg-[#faf5fc] dark:bg-white/10 px-2.5 py-1 text-xs font-semibold text-[#64257E] dark:text-[#f472b6]">
-                    {isHi ? step.timingBadge.hi : step.timingBadge.en}
-                  </span>
-                </div>
 
-                <p className="text-sm sm:text-base font-medium text-[#1f1235] dark:text-gray-100 mb-2">
-                  {isHi ? step.summary.hi : step.summary.en}
-                </p>
-                <p className="text-sm sm:text-base leading-relaxed text-gray-700 dark:text-gray-300 mb-4">
-                  {isHi ? step.details.hi : step.details.en}
-                </p>
+                  <p className="text-sm sm:text-base font-medium text-[#1f1235] dark:text-gray-100 mb-2">
+                    {isHi ? step.summary.hi : step.summary.en}
+                  </p>
+                  <p className="text-sm sm:text-base leading-relaxed text-gray-700 dark:text-gray-300 mb-4">
+                    {isHi ? step.details.hi : step.details.en}
+                  </p>
 
-                <figure className="overflow-hidden rounded-xl border border-gray-200/70 dark:border-white/10 bg-gray-50 dark:bg-white/5">
-                  <div className="aspect-[4/3] w-full overflow-hidden">
-                    <img
-                      src={step.image}
-                      alt={isHi ? step.imageAlt.hi : step.imageAlt.en}
-                      loading="lazy"
-                      className="h-full w-full object-cover"
-                    />
-                  </div>
-                  <figcaption className="px-3.5 py-2 text-xs text-gray-600 dark:text-gray-400">
-                    {isHi ? step.imageCaption.hi : step.imageCaption.en}
-                  </figcaption>
-                </figure>
-              </li>
-            ))}
+                  {isFinalStep ? (
+                    <figure className="flex flex-col items-center pt-1">
+                      <div className="w-full max-w-[280px] sm:max-w-[360px] md:max-w-[420px] aspect-square rounded-full overflow-hidden border-2 border-[#EC278F]/25 dark:border-[#f472b6]/30 bg-gray-50 dark:bg-white/5 shadow-sm">
+                        <img
+                          src={step.image}
+                          alt={isHi ? step.imageAlt.hi : step.imageAlt.en}
+                          loading="lazy"
+                          className="h-full w-full object-cover object-center"
+                        />
+                      </div>
+                      <figcaption className="mt-3 max-w-md text-center text-xs text-gray-600 dark:text-gray-400">
+                        {isHi ? step.imageCaption.hi : step.imageCaption.en}
+                      </figcaption>
+                    </figure>
+                  ) : (
+                    <figure className="overflow-hidden rounded-xl border border-gray-200/70 dark:border-white/10 bg-gray-50 dark:bg-white/5">
+                      <div className="aspect-[4/3] w-full overflow-hidden">
+                        <img
+                          src={step.image}
+                          alt={isHi ? step.imageAlt.hi : step.imageAlt.en}
+                          loading="lazy"
+                          className="h-full w-full object-cover"
+                        />
+                      </div>
+                      <figcaption className="px-3.5 py-2 text-xs text-gray-600 dark:text-gray-400">
+                        {isHi ? step.imageCaption.hi : step.imageCaption.en}
+                      </figcaption>
+                    </figure>
+                  )}
+                </li>
+              );
+            })}
           </ol>
         </section>
 

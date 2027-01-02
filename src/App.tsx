@@ -51,11 +51,13 @@ import {EasyThreeIngredientChocolateCakePage} from './pages/EasyThreeIngredientC
 import {ChocolateCookiesButterCakePage} from './pages/ChocolateCookiesButterCakePage';
 import {KandaPohaPage} from './pages/KandaPohaPage';
 import {BatataPohaPage} from './pages/BatataPohaPage';
+import {IndoriPohaPage} from './pages/IndoriPohaPage';
 import {CloudSoftIdliPage} from './pages/CloudSoftIdliPage';
 import {KanchipuramIdliPage} from './pages/KanchipuramIdliPage';
 import {PunjabiRajmaMasalaPage} from './pages/PunjabiRajmaMasalaPage';
 import {PunjabiChholeMasalaPage} from './pages/PunjabiChholeMasalaPage';
 import {VegetableLasagnaPage} from './pages/VegetableLasagnaPage';
+import {EggplantParmesanPage} from './pages/EggplantParmesanPage';
 import {RecipeDetailPage} from './pages/RecipeDetailPage';
 import {EGGLESS_CAKE_PATH} from './data/egglessChocolateCakeArticle';
 import {GERMAN_CAKE_PATH} from './data/germanChocolateCakeArticle';
@@ -99,11 +101,13 @@ import {EASY_3ING_CHOC_PATH} from './data/easyThreeIngredientChocolateCakeArticl
 import {CHOC_COOKIES_BUTTER_CAKE_PATH} from './data/chocolateCookiesButterCakeArticle';
 import {KANDA_POHA_PATH} from './data/kandaPohaArticle';
 import {BATATA_POHA_PATH} from './data/batataPohaArticle';
+import {INDORI_POHA_PATH} from './data/indoriPohaArticle';
 import {CLOUD_SOFT_IDLI_PATH} from './data/cloudSoftIdliArticle';
 import {KANCHIPURAM_IDLI_PATH} from './data/kanchipuramIdliArticle';
 import {PUNJABI_RAJMA_PATH} from './data/punjabiRajmaMasalaArticle';
 import {PUNJABI_CHHOLE_PATH} from './data/punjabiChholeMasalaArticle';
 import {VEGETABLE_LASAGNA_PATH} from './data/vegetableLasagnaArticle';
+import {EGGPLANT_PARMESAN_PATH} from './data/eggplantParmesanArticle';
 import {ArticlesPage} from './pages/ArticlesPage';
 import {ArticleDetailPage} from './pages/ArticleDetailPage';
 import {GuidesPage} from './pages/GuidesPage';
@@ -351,6 +355,12 @@ export default function App() {
               <Route path="/categories/breakfast/indian-breakfast-recipes/easy-batata-poha-recipe" element={<Navigate to={BATATA_POHA_PATH} replace />} />
               <Route path="/recipes/easy-batata-poha-recipe" element={<Navigate to={BATATA_POHA_PATH} replace />} />
               <Route path="/recipes/batata-poha-recipe" element={<Navigate to={BATATA_POHA_PATH} replace />} />
+              <Route path="/recipes/category/breakfast-recipes/indian-breakfast-recipes/indori-poha-recipe" element={<Navigate to={INDORI_POHA_PATH} replace />} />
+              <Route path="/categories/breakfast/indian-breakfast-recipes/indori-poha-recipe" element={<Navigate to={INDORI_POHA_PATH} replace />} />
+              <Route path="/categories/breakfast-recipes/indian-breakfast-recipes/indori-poha-recipe" element={<Navigate to={INDORI_POHA_PATH} replace />} />
+              <Route path="/recipes/indori-poha-recipe" element={<Navigate to={INDORI_POHA_PATH} replace />} />
+              <Route path="/recipes/category/breakfast-recipes" element={<Navigate to="/recipes/category/breakfast" replace />} />
+              <Route path="/recipes/category/breakfast-recipes/indian-breakfast-recipes" element={<Navigate to="/recipes/category/breakfast/indian-breakfast-recipes" replace />} />
               <Route path="/recipes/category/breakfast/south-indian-breakfast-recipes/cloud-soft-plain-idli-without-soda-and-eno" element={<Navigate to={CLOUD_SOFT_IDLI_PATH} replace />} />
               <Route path="/categories/breakfast/south-indian-breakfast-recipes/cloud-soft-plain-idli-without-soda-and-eno" element={<Navigate to={CLOUD_SOFT_IDLI_PATH} replace />} />
               <Route path="/recipes/cloud-soft-plain-idli-without-soda-and-eno" element={<Navigate to={CLOUD_SOFT_IDLI_PATH} replace />} />
@@ -368,6 +378,11 @@ export default function App() {
               <Route path="/categories/lunch/vegetarian-lunch-recipes/easy-vegetable-lasagna-recipe" element={<Navigate to={VEGETABLE_LASAGNA_PATH} replace />} />
               <Route path="/recipes/easy-vegetable-lasagna-recipe" element={<Navigate to={VEGETABLE_LASAGNA_PATH} replace />} />
               <Route path="/recipes/vegetable-lasagna-recipe" element={<Navigate to={VEGETABLE_LASAGNA_PATH} replace />} />
+              <Route path="/recipes/category/lunch-recipes/vegetarian-lunch-recipes/best-eggplant-parmesan-recipe" element={<Navigate to={EGGPLANT_PARMESAN_PATH} replace />} />
+              <Route path="/categories/lunch/vegetarian-lunch-recipes/best-eggplant-parmesan-recipe" element={<Navigate to={EGGPLANT_PARMESAN_PATH} replace />} />
+              <Route path="/categories/lunch-recipes/vegetarian-lunch-recipes/best-eggplant-parmesan-recipe" element={<Navigate to={EGGPLANT_PARMESAN_PATH} replace />} />
+              <Route path="/recipes/best-eggplant-parmesan-recipe" element={<Navigate to={EGGPLANT_PARMESAN_PATH} replace />} />
+              <Route path="/recipes/eggplant-parmesan-recipe" element={<Navigate to={EGGPLANT_PARMESAN_PATH} replace />} />
               <Route path="/recipes/category/lunch-recipes" element={<Navigate to="/recipes/category/lunch" replace />} />
               <Route path="/recipes/category/lunch-recipes/indian-lunch-recipes" element={<Navigate to="/recipes/category/lunch/indian-lunch-recipes" replace />} />
               <Route path="/recipes/category/lunch-recipes/vegetarian-lunch-recipes" element={<Navigate to="/recipes/category/lunch/vegetarian-lunch-recipes" replace />} />
@@ -422,11 +437,13 @@ export default function App() {
               <Route path={CHOC_COOKIES_BUTTER_CAKE_PATH} element={<ChocolateCookiesButterCakePage />} />
               <Route path={KANDA_POHA_PATH} element={<KandaPohaPage />} />
               <Route path={BATATA_POHA_PATH} element={<BatataPohaPage />} />
+              <Route path={INDORI_POHA_PATH} element={<IndoriPohaPage />} />
               <Route path={CLOUD_SOFT_IDLI_PATH} element={<CloudSoftIdliPage />} />
               <Route path={KANCHIPURAM_IDLI_PATH} element={<KanchipuramIdliPage />} />
               <Route path={PUNJABI_RAJMA_PATH} element={<PunjabiRajmaMasalaPage />} />
               <Route path={PUNJABI_CHHOLE_PATH} element={<PunjabiChholeMasalaPage />} />
               <Route path={VEGETABLE_LASAGNA_PATH} element={<VegetableLasagnaPage />} />
+              <Route path={EGGPLANT_PARMESAN_PATH} element={<EggplantParmesanPage />} />
               <Route path="/recipes/category/cakes-baking/:subSlug" element={<CakeSubcategoryPage />} />
               <Route path="/recipes/category/:parentSlug/:subSlug" element={<CategorySubcategoryPage />} />
               <Route path="/recipes/category/:slug" element={<CategoryDetailPage />} />

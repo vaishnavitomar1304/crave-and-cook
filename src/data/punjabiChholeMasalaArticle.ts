@@ -42,7 +42,7 @@ export const PUNJABI_CHHOLE_PATH =
   '/recipes/category/lunch/indian-lunch-recipes/punjabi-chhole-masala-recipe';
 
 export const PUNJABI_CHHOLE_IMAGES = {
-  hero: '/src/assets/images/punjabi_chhole_hero_1798891340386.jpg',
+  hero: '/src/assets/images/punjabi_chhole_bowl_hero_1798895212551.jpg',
   ingredients: '/src/assets/images/punjabi_chhole_ingredients_1798891342797.jpg',
   stepBoiled: '/src/assets/images/punjabi_chhole_boiled_1798891342549.jpg',
   stepMasala: '/src/assets/images/punjabi_chhole_masala_1798891342234.jpg',
@@ -101,8 +101,8 @@ export const PUNJABI_CHHOLE_META = {
   publishedDate: '2027-01-02',
   lastUpdated: '2027-01-02',
   heroAlt: {
-    en: 'Authentic Amritsari Punjabi Chhole Masala served in a dark matte ceramic bowl garnished with ginger juliennes, fresh coriander, and green chilli alongside warm puffed bhature, sliced red onion rings, lemon wedge, and green chutney',
-    hi: 'गहरे सिरेमिक बाउल में परोसा गया असली अमृतसरी पंजाबी छोले मसाला—अदरक के लच्छे, हरे धनिये व हरी मिर्च से सजा, साथ में गरम भटूरे, लाल प्याज़ के छल्ले, नींबू और हरी चटनी',
+    en: 'Single dark stoneware serving bowl centered on a warm wooden table filled with authentic Punjabi Chhole Masala showing plump chickpeas coated in thick, rich dark spiced gravy topped with fresh coriander leaves',
+    hi: 'गर्म लकड़ी की मेज़ पर रखे एक गहरे सिरेमिक बाउल में परोसा गया असली पंजाबी छोले मसाला—गाढ़ी गहरी मसालेदार ग्रेवी में लिपटे काबुली चने और ऊपर ताज़ा हरा धनिया',
   },
   ingredientsAlt: {
     en: 'Overhead view of Punjabi Chhole Masala ingredients including soaked kabuli chickpeas, finely chopped red onions, smooth tomato puree, ginger-garlic paste, black tea bags, whole spices, ground spices, kasuri methi, fresh coriander, and cooking oil',
