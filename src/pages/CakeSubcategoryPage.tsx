@@ -208,6 +208,12 @@ import {
   CHOC_COOKIES_BUTTER_CAKE_PATH,
   CHOC_COOKIES_BUTTER_CAKE_SLUG,
 } from '../data/chocolateCookiesButterCakeArticle';
+import {
+  BISCOFF_CAKE_IMAGES,
+  BISCOFF_CAKE_META,
+  BISCOFF_CAKE_PATH,
+  BISCOFF_CAKE_SLUG,
+} from '../data/biscoffCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -793,6 +799,19 @@ export function CakeSubcategoryPage() {
                   ]
                 : isOreoCookiesSub
                   ? [
+                      {
+                        id: BISCOFF_CAKE_SLUG,
+                        path: BISCOFF_CAKE_PATH,
+                        title: BISCOFF_CAKE_META.title,
+                        summary: BISCOFF_CAKE_META.shortSummary,
+                        image: BISCOFF_CAKE_IMAGES.hero as string,
+                        tags: BISCOFF_CAKE_META.tags,
+                        prepMinutes: BISCOFF_CAKE_META.prepMinutes,
+                        cookMinutes: BISCOFF_CAKE_META.cookMinutes,
+                        baseServings: BISCOFF_CAKE_META.baseServings,
+                        difficulty: BISCOFF_CAKE_META.difficulty,
+                        calories: 746,
+                      },
                       {
                         id: CHOC_COOKIES_BUTTER_CAKE_SLUG,
                         path: CHOC_COOKIES_BUTTER_CAKE_PATH,

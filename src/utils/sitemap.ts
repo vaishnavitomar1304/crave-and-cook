@@ -203,6 +203,11 @@ import {
   CHOC_COOKIES_BUTTER_CAKE_META,
   CHOC_COOKIES_BUTTER_CAKE_PATH,
 } from '../data/chocolateCookiesButterCakeArticle';
+import {
+  BISCOFF_CAKE_IMAGES,
+  BISCOFF_CAKE_META,
+  BISCOFF_CAKE_PATH,
+} from '../data/biscoffCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -1060,6 +1065,25 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: chocCookiesCakeHeroLoc,
               title: CHOC_COOKIES_BUTTER_CAKE_META.seoTitle,
               caption: CHOC_COOKIES_BUTTER_CAKE_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+
+  {
+    const biscoffCakeHeroLoc = toAbsoluteImageUrl(BISCOFF_CAKE_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(BISCOFF_CAKE_PATH),
+      lastmod: isValidIsoDate(BISCOFF_CAKE_META.lastUpdated)
+        ? BISCOFF_CAKE_META.lastUpdated
+        : undefined,
+      images: biscoffCakeHeroLoc
+        ? [
+            {
+              loc: biscoffCakeHeroLoc,
+              title: BISCOFF_CAKE_META.seoTitle,
+              caption: BISCOFF_CAKE_META.shortSummary,
             },
           ]
         : undefined,

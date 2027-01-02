@@ -200,6 +200,12 @@ import {
   CHOC_COOKIES_BUTTER_CAKE_PATH,
   CHOC_COOKIES_BUTTER_CAKE_SLUG,
 } from './chocolateCookiesButterCakeArticle';
+import {
+  BISCOFF_CAKE_IMAGES,
+  BISCOFF_CAKE_META,
+  BISCOFF_CAKE_PATH,
+  BISCOFF_CAKE_SLUG,
+} from './biscoffCakeArticle';
 
 export interface CakeCatalogEntry {
   slug: string;
@@ -858,6 +864,22 @@ export const CAKE_CATALOG: CakeCatalogEntry[] = [
     tags: CHOC_COOKIES_BUTTER_CAKE_META.tags,
     eggless: false,
     flavorGroup: ['chocolate', 'oreo', 'cookies', 'butter-cake'],
+  },
+  {
+    slug: BISCOFF_CAKE_SLUG,
+    path: BISCOFF_CAKE_PATH,
+    title: BISCOFF_CAKE_META.title,
+    summary: BISCOFF_CAKE_META.shortSummary,
+    image: BISCOFF_CAKE_IMAGES.hero as string,
+    subcategoryName: 'Oreo and Cookies Cakes',
+    subcategorySlug: 'oreo-and-cookies-cakes',
+    prepMinutes: BISCOFF_CAKE_META.prepMinutes,
+    cookMinutes: BISCOFF_CAKE_META.cookMinutes,
+    totalMinutes: BISCOFF_CAKE_META.totalMinutes,
+    baseServings: BISCOFF_CAKE_META.baseServings,
+    tags: BISCOFF_CAKE_META.tags,
+    eggless: false,
+    flavorGroup: ['cookies', 'biscoff', 'caramel', 'layer-cake'],
   },
 ];
 

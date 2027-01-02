@@ -7,6 +7,7 @@ import {INDORI_POHA_CATALOG_RECIPE} from './indoriPohaArticle';
 import {KANCHIPURAM_IDLI_CATALOG_RECIPE} from './kanchipuramIdliArticle';
 import {KANDA_POHA_CATALOG_RECIPE} from './kandaPohaArticle';
 import {PUNJABI_CHHOLE_CATALOG_RECIPE} from './punjabiChholeMasalaArticle';
+import {DAL_TADKA_CATALOG_RECIPE} from './dalTadkaArticle';
 import {PUNJABI_RAJMA_CATALOG_RECIPE} from './punjabiRajmaMasalaArticle';
 import {SAVORY_DINNER_RECIPES} from './savoryDinnerRecipes';
 import {VEGETABLE_LASAGNA_CATALOG_RECIPE} from './vegetableLasagnaArticle';
@@ -62,6 +63,7 @@ export interface Recipe {
 }
 
 const CORE_RECIPES: Recipe[] = [
+  DAL_TADKA_CATALOG_RECIPE,
   INDORI_POHA_CATALOG_RECIPE,
   EGGPLANT_PARMESAN_CATALOG_RECIPE,
   PUNJABI_CHHOLE_CATALOG_RECIPE,
