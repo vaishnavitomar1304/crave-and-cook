@@ -198,6 +198,11 @@ import {
   EASY_3ING_CHOC_META,
   EASY_3ING_CHOC_PATH,
 } from '../data/easyThreeIngredientChocolateCakeArticle';
+import {
+  CHOC_COOKIES_BUTTER_CAKE_IMAGES,
+  CHOC_COOKIES_BUTTER_CAKE_META,
+  CHOC_COOKIES_BUTTER_CAKE_PATH,
+} from '../data/chocolateCookiesButterCakeArticle';
 import {COOKING_GUIDES} from '../data/guides';
 import {KNOWLEDGE_TOPICS} from '../data/knowledge';
 import {RECIPES} from '../data/recipes';
@@ -1036,6 +1041,25 @@ export function getSitemapEntries(): SitemapEntry[] {
               loc: easy3IngChocHeroLoc,
               title: EASY_3ING_CHOC_META.seoTitle,
               caption: EASY_3ING_CHOC_META.shortSummary,
+            },
+          ]
+        : undefined,
+    });
+  }
+
+  {
+    const chocCookiesCakeHeroLoc = toAbsoluteImageUrl(CHOC_COOKIES_BUTTER_CAKE_IMAGES.hero);
+    pushEntry({
+      loc: toCanonicalUrl(CHOC_COOKIES_BUTTER_CAKE_PATH),
+      lastmod: isValidIsoDate(CHOC_COOKIES_BUTTER_CAKE_META.lastUpdated)
+        ? CHOC_COOKIES_BUTTER_CAKE_META.lastUpdated
+        : undefined,
+      images: chocCookiesCakeHeroLoc
+        ? [
+            {
+              loc: chocCookiesCakeHeroLoc,
+              title: CHOC_COOKIES_BUTTER_CAKE_META.seoTitle,
+              caption: CHOC_COOKIES_BUTTER_CAKE_META.shortSummary,
             },
           ]
         : undefined,

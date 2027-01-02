@@ -202,6 +202,12 @@ import {
   EASY_3ING_CHOC_PATH,
   EASY_3ING_CHOC_SLUG,
 } from '../data/easyThreeIngredientChocolateCakeArticle';
+import {
+  CHOC_COOKIES_BUTTER_CAKE_IMAGES,
+  CHOC_COOKIES_BUTTER_CAKE_META,
+  CHOC_COOKIES_BUTTER_CAKE_PATH,
+  CHOC_COOKIES_BUTTER_CAKE_SLUG,
+} from '../data/chocolateCookiesButterCakeArticle';
 import type {DietaryFilter, DifficultyFilter, PrepTimeFilter} from '../utils/recipeSearch';
 
 type SubRecipeSort = 'default' | 'name-asc' | 'fastest' | 'calories-asc';
@@ -787,6 +793,19 @@ export function CakeSubcategoryPage() {
                   ]
                 : isOreoCookiesSub
                   ? [
+                      {
+                        id: CHOC_COOKIES_BUTTER_CAKE_SLUG,
+                        path: CHOC_COOKIES_BUTTER_CAKE_PATH,
+                        title: CHOC_COOKIES_BUTTER_CAKE_META.title,
+                        summary: CHOC_COOKIES_BUTTER_CAKE_META.shortSummary,
+                        image: CHOC_COOKIES_BUTTER_CAKE_IMAGES.hero as string,
+                        tags: CHOC_COOKIES_BUTTER_CAKE_META.tags,
+                        prepMinutes: CHOC_COOKIES_BUTTER_CAKE_META.prepMinutes,
+                        cookMinutes: CHOC_COOKIES_BUTTER_CAKE_META.cookMinutes,
+                        baseServings: CHOC_COOKIES_BUTTER_CAKE_META.baseServings,
+                        difficulty: CHOC_COOKIES_BUTTER_CAKE_META.difficulty,
+                        calories: 322,
+                      },
                       {
                         id: '3-ingredient-oreo-cake',
                         path: THREE_ING_OREO_PATH,

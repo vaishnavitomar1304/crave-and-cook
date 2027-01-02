@@ -194,6 +194,12 @@ import {
   EASY_3ING_CHOC_PATH,
   EASY_3ING_CHOC_SLUG,
 } from './easyThreeIngredientChocolateCakeArticle';
+import {
+  CHOC_COOKIES_BUTTER_CAKE_IMAGES,
+  CHOC_COOKIES_BUTTER_CAKE_META,
+  CHOC_COOKIES_BUTTER_CAKE_PATH,
+  CHOC_COOKIES_BUTTER_CAKE_SLUG,
+} from './chocolateCookiesButterCakeArticle';
 
 export interface CakeCatalogEntry {
   slug: string;
@@ -836,6 +842,22 @@ export const CAKE_CATALOG: CakeCatalogEntry[] = [
     tags: THREE_ING_OREO_META.tags,
     eggless: true,
     flavorGroup: ['chocolate', 'oreo', 'no-bake', 'eggless'],
+  },
+  {
+    slug: CHOC_COOKIES_BUTTER_CAKE_SLUG,
+    path: CHOC_COOKIES_BUTTER_CAKE_PATH,
+    title: CHOC_COOKIES_BUTTER_CAKE_META.title,
+    summary: CHOC_COOKIES_BUTTER_CAKE_META.shortSummary,
+    image: CHOC_COOKIES_BUTTER_CAKE_IMAGES.hero as string,
+    subcategoryName: 'Oreo and Cookies Cakes',
+    subcategorySlug: 'oreo-and-cookies-cakes',
+    prepMinutes: CHOC_COOKIES_BUTTER_CAKE_META.prepMinutes,
+    cookMinutes: CHOC_COOKIES_BUTTER_CAKE_META.cookMinutes,
+    totalMinutes: CHOC_COOKIES_BUTTER_CAKE_META.totalMinutes,
+    baseServings: CHOC_COOKIES_BUTTER_CAKE_META.baseServings,
+    tags: CHOC_COOKIES_BUTTER_CAKE_META.tags,
+    eggless: false,
+    flavorGroup: ['chocolate', 'oreo', 'cookies', 'butter-cake'],
   },
 ];
 
