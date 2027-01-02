@@ -46,7 +46,7 @@ export const CHOC_COOKIES_BUTTER_CAKE_IMAGES = {
   step2Creaming: '/src/assets/images/choc_cookies_cake_creaming_1798890703212.jpg',
   step3Folding: '/src/assets/images/choc_cookies_cake_folding_1798890704566.jpg',
   step4Pan: '/src/assets/images/choc_cookies_cake_pan_1798890706406.jpg',
-  step5CooledSlice: '/src/assets/images/choc_cookies_cake_cooled_slice_1798890704865.jpg',
+  step5CooledSlice: '/src/assets/images/choc_cookies_round_cooled_slice_1798898657104.jpg',
 };
 
 export const CHOC_COOKIES_BUTTER_CAKE_META = {
@@ -540,8 +540,8 @@ export const CHOC_COOKIES_STEPS: ChocCookiesStep[] = [
     timingBadge: {en: '20 mins cooling', hi: '20 मिनट ठंडा करना'},
     image: CHOC_COOKIES_BUTTER_CAKE_IMAGES.step5CooledSlice,
     imageAlt: {
-      en: 'Freshly baked homemade chocolate cookies butter cake cooling on a black wire rack with a clean slice plated beside a ceramic teacup showing moist chocolate crumb and cookie chunks',
-      hi: 'वायर कूलिंग रैक पर ठंडा होता होममेड चॉकलेट कुकीज़ बटर केक और पास की प्लेट में कटी स्लाइस व चाय का कप',
+      en: 'Freshly baked round homemade chocolate cookies butter cake cooling on a black wire rack with a clean triangular slice plated beside a ceramic teacup showing moist chocolate crumb and cookie chunks',
+      hi: 'वायर कूलिंग रैक पर ठंडा होता गोल होममेड चॉकलेट कुकीज़ बटर केक और पास की प्लेट में कटी स्लाइस व चाय का कप',
     },
     imageCaption: {
       en: 'Lightly crisp outer edge, moist chocolate crumb, and tender cookie pockets—ideal with afternoon tea.',
