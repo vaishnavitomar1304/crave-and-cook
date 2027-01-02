@@ -44,9 +44,13 @@ export const DAL_TADKA_PATH =
 export const DAL_TADKA_IMAGES = {
   hero: '/src/assets/images/dal_tadka_hero_1798911367034.jpg',
   ingredients: '/src/assets/images/dal_tadka_ingredients_1798911367621.jpg',
+  stepSoaking: '/src/assets/images/dal_tadka_step_soaking_1798914109399.jpg',
+  stepPressureCook: '/src/assets/images/dal_tadka_step_pressure_cook_1798914109185.jpg',
   stepCookedDal: '/src/assets/images/dal_tadka_cooked_dal_1798911369207.jpg',
+  stepGoldenOnions: '/src/assets/images/dal_tadka_step_golden_onions_1798914112111.jpg',
   stepFirstMasala: '/src/assets/images/dal_tadka_first_masala_1798911369490.jpg',
   stepSimmering: '/src/assets/images/dal_tadka_simmering_1798911369144.jpg',
+  stepGheeTempering: '/src/assets/images/dal_tadka_step_ghee_tempering_1798914111502.jpg',
   stepSecondTadka: '/src/assets/images/dal_tadka_second_tadka_1798911372222.jpg',
 } as const;
 
@@ -504,6 +508,7 @@ export const DAL_TADKA_EQUIPMENT: DalTadkaEquipmentItem[] = [
 
 export interface DalTadkaStep {
   stepNumber: number;
+  stage: BilingualText;
   title: BilingualText;
   duration: BilingualText;
   heatLevel: BilingualText;
@@ -515,21 +520,81 @@ export interface DalTadkaStep {
 export const DAL_TADKA_STEPS: DalTadkaStep[] = [
   {
     stepNumber: 1,
+    stage: {
+      en: 'Prep & Soak',
+      hi: 'तैयारी और भिगोना',
+    },
     title: {
-      en: 'Soak, Pressure-Cook, and Lightly Mash the Toor Dal',
-      hi: 'तूर दाल को भिगोएं, प्रेशर कुक करें और हल्का मैश करें',
+      en: 'Rinse and Soak the Toor Dal',
+      hi: 'तूर दाल धोएं और भिगोएं',
     },
     duration: {
-      en: '20 mins soak + 15 mins pressure cook & release',
-      hi: '20 मिनट भिगोना + 15 मिनट प्रेशर कुकिंग',
+      en: '20–30 mins soak',
+      hi: '20–30 मिनट भिगोना',
+    },
+    heatLevel: {
+      en: 'No heat',
+      hi: 'बिना आंच के',
+    },
+    instruction: {
+      en: 'Rinse 1 cup (200 g) toor dal 3 to 4 times until the water runs mostly clear, then soak it in fresh water for 20 to 30 minutes. While the dal soaks, chop the onion, tomatoes, garlic, ginger, green chillies, and coriander so everything is ready.',
+      hi: '1 कप (200 ग्राम) तूर दाल को 3 से 4 बार पानी से अच्छी तरह धो लें जब तक पानी लगभग साफ न दिखे, फिर साफ पानी में 20 से 30 मिनट भिगो दें। इस दौरान प्याज़, टमाटर, लहसुन, अदरक, हरी मिर्च और हरा धनिया काटकर तैयार रखें।',
+    },
+    image: DAL_TADKA_IMAGES.stepSoaking,
+    imageAlt: {
+      en: 'Washed yellow toor dal soaking in clear water inside a stainless steel bowl beside finely chopped onion, tomatoes, garlic, ginger, and slit green chillies',
+      hi: 'स्टील के बाउल में साफ पानी में भीगती पीली तूर दाल, पास में कटा प्याज़, टमाटर, लहसुन, अदरक और चीरी हरी मिर्च',
+    },
+  },
+  {
+    stepNumber: 2,
+    stage: {
+      en: 'Cooking the Dal',
+      hi: 'दाल पकाना',
+    },
+    title: {
+      en: 'Pressure-Cook the Soaked Dal',
+      hi: 'भीगी हुई दाल को प्रेशर कुक करें',
+    },
+    duration: {
+      en: '15 mins',
+      hi: '15 मिनट',
     },
     heatLevel: {
       en: 'Medium heat (3–4 whistles)',
       hi: 'मध्यम आंच (3–4 सीटी)',
     },
     instruction: {
-      en: 'Rinse 1 cup (200 g) toor dal 3 to 4 times in fresh water until the water looks mostly clear. Cover with fresh water and soak for 20 to 30 minutes. While the dal soaks, finely chop the onion, tomatoes, and fresh coriander, mince 4 garlic cloves for the first tadka, thinly slice 4 garlic cloves for the second tadka, grate the ginger, and slit the green chillies. Drain the soaked dal and add it to a 3-litre pressure cooker along with 3 cups (720 ml) water, ½ tsp turmeric powder, ¾ tsp salt, and 1 tsp desi ghee. Close the lid and pressure-cook on medium heat for 3 to 4 whistles until the lentils turn completely soft. Turn off the heat and let the pressure release naturally. Open the lid and lightly mash the warm dal with the back of a ladle for 15 to 20 seconds so it becomes thick, creamy, and cohesive rather than watery.',
-      hi: '1 कप (200 ग्राम) तूर दाल को साफ पानी से 3 से 4 बार अच्छी तरह धो लें जब तक पानी लगभग साफ न दिखने लगे। साफ पानी में डालकर इसे 20 से 30 मिनट तक भिगो दें। जब दाल भीग रही हो, उसी दौरान प्याज़, टमाटर और हरा धनिया बारीक काट लें, पहले तड़के के लिए 4 लहसुन बारीक काट लें, दूसरे तड़के के लिए 4 लहसुन पतले स्लाइस कर लें, अदरक कद्दूकस करें और हरी मिर्च चीर लें। भीगी हुई दाल का पानी छानकर उसे 3-लीटर प्रेशर कुकर में डालें और साथ में 3 कप (720 मि.ली.) पानी, ½ छोटा चम्मच हल्दी, ¾ छोटा चम्मच नमक और 1 छोटा चम्मच देसी घी मिलाएं। ढक्कन बंद करके मध्यम आंच पर 3 से 4 सीटी आने तक पकाएं। गैस बंद करें और प्रेशर अपने-आप निकलने दें। ढक्कन खोलकर करछी के पिछले हिस्से से दाल को 15 से 20 सेकंड हल्का मैश कर लें ताकि दाल पतली न रहे बल्कि गाढ़ी और क्रीमी हो जाए।',
+      en: 'Drain the soaked dal into a 3-litre pressure cooker with 3 cups (720 ml) water, ½ tsp turmeric, ¾ tsp salt, and 1 tsp desi ghee. Pressure-cook on medium heat for 3 to 4 whistles until soft. Turn off the flame and let the pressure release naturally.',
+      hi: 'भीगी हुई दाल का पानी छानकर 3-लीटर प्रेशर कुकर में डालें और 3 कप (720 मि.ली.) पानी, ½ छोटा चम्मच हल्दी, ¾ छोटा चम्मच नमक व 1 छोटा चम्मच देसी घी मिलाएं। मध्यम आंच पर 3 से 4 सीटी आने तक पकाएं। गैस बंद करें और प्रेशर अपने-आप निकलने दें।',
+    },
+    image: DAL_TADKA_IMAGES.stepPressureCook,
+    imageAlt: {
+      en: 'Soaked yellow toor dal in a stainless steel pressure cooker with golden turmeric water, salt, and a glistening swirl of desi ghee ready to cook',
+      hi: 'स्टील प्रेशर कुकर में भीगी तूर दाल, हल्दी वाला पानी, नमक और देसी घी, प्रेशर कुक होने के लिए तैयार',
+    },
+  },
+  {
+    stepNumber: 3,
+    stage: {
+      en: 'Dal Texture',
+      hi: 'दाल की बनावट',
+    },
+    title: {
+      en: 'Lightly Mash the Boiled Dal',
+      hi: 'उबली हुई दाल को हल्का मैश करें',
+    },
+    duration: {
+      en: '1 min',
+      hi: '1 मिनट',
+    },
+    heatLevel: {
+      en: 'Off heat',
+      hi: 'गैस बंद',
+    },
+    instruction: {
+      en: 'Open the cooker once all pressure has dropped and check that the lentils press easily between your fingers. Lightly mash the warm dal with the back of a ladle for 15 to 20 seconds. Gentle mashing gives yellow dal tadka a thick, creamy body instead of turning watery.',
+      hi: 'प्रेशर पूरी तरह निकलने पर ढक्कन खोलें और देखें कि दाल के दाने उंगली से दबाने पर आसानी से मैश हो रहे हैं। अब करछी के पिछले हिस्से से गरम दाल को 15 से 20 सेकंड हल्का मैश करें। हल्की मैशिंग से पीली दाल तड़का पतली नहीं होती बल्कि गाढ़ी और क्रीमी बनती है।',
     },
     image: DAL_TADKA_IMAGES.stepCookedDal,
     imageAlt: {
@@ -538,46 +603,82 @@ export const DAL_TADKA_STEPS: DalTadkaStep[] = [
     },
   },
   {
-    stepNumber: 2,
+    stepNumber: 4,
+    stage: {
+      en: 'First Tadka Base',
+      hi: 'पहला तड़का बेस',
+    },
     title: {
-      en: 'Cook the First Onion-Tomato Masala Tadka',
-      hi: 'पहला प्याज़-टमाटर मसाला तड़का तैयार करें',
+      en: 'Sauté Onions, Garlic, and Ginger',
+      hi: 'प्याज़, लहसुन और अदरक भूनें',
     },
     duration: {
-      en: '8 mins',
-      hi: '8 मिनट',
+      en: '6 mins',
+      hi: '6 मिनट',
     },
     heatLevel: {
-      en: 'Medium heat, then low heat for spices',
-      hi: 'मध्यम आंच, फिर मसालों के लिए धीमी आंच',
+      en: 'Medium heat',
+      hi: 'मध्यम आंच',
     },
     instruction: {
-      en: 'Heat 1 tbsp desi ghee (or neutral oil) in a heavy-bottomed kadhai over medium heat. Add 1 tsp cumin seeds and ¼ tsp hing. As soon as the cumin crackles and smells nutty, add 1 medium finely chopped onion. Sauté for 5 to 6 minutes, stirring often, until the onions turn soft and light golden—do not let them turn dark brown, as over-browned onions make Punjabi dal tadka taste bitter. Add the 4 minced garlic cloves, 1-inch grated ginger, and 2 slit green chillies, and sauté for just 20 to 30 seconds until light golden and fragrant. Add 2 medium finely chopped tomatoes and ¼ tsp salt, then cook for 3 to 4 minutes, mashing the pieces gently with your spatula until soft and glossy. Lower the flame to minimum and stir in ¼ tsp turmeric powder, 1 tsp coriander powder, and ½ tsp Kashmiri red chilli powder for 30 seconds so the spices bloom without scorching.',
-      hi: 'एक भारी तले की कड़ाही में मध्यम आंच पर 1 बड़ा चम्मच देसी घी (या तेल) गरम करें। इसमें 1 छोटा चम्मच जीरा और ¼ छोटा चम्मच हींग डालें। जीरा चटकते ही 1 मध्यम बारीक कटा प्याज़ डालें और लगातार चलाते हुए 5 से 6 मिनट तक हल्का सुनहरा होने तक भूनें। प्याज़ को गहरा भूरा न करें, वरना पंजाबी दाल तड़का में कड़वाहट आ सकती है। अब 4 बारीक कटे लहसुन, 1 इंच कद्दूकस अदरक और 2 चीरी हुई हरी मिर्च डालकर सिर्फ 20 से 30 सेकंड हल्का सुनहरा और खुशबूदार होने तक भूनें। इसके बाद 2 मध्यम बारीक कटे टमाटर और ¼ छोटा चम्मच नमक डालें और 3 से 4 मिनट तक टमाटर के नरम व चमकदार होने तक पकाएं। अब आंच को बिल्कुल धीमा कर दें और ¼ छोटा चम्मच हल्दी, 1 छोटा चम्मच धनिया पाउडर व ½ छोटा चम्मच कश्मीरी लाल मिर्च पाउडर डालकर 30 सेकंड भून लें।',
+      en: 'Heat 1 tbsp desi ghee in a kadhai over medium heat, then crackle 1 tsp cumin seeds and ¼ tsp hing. Sauté 1 medium finely chopped onion for 5 to 6 minutes until light golden, not dark brown. Add 4 minced garlic cloves, 1-inch grated ginger, and 2 slit green chillies for 20 to 30 seconds until fragrant.',
+      hi: 'भारी कड़ाही में मध्यम आंच पर 1 बड़ा चम्मच देसी घी गरम करें और 1 छोटा चम्मच जीरा व ¼ छोटा चम्मच हींग चटकाएं। 1 मध्यम बारीक कटा प्याज़ डालकर 5 से 6 मिनट हल्का सुनहरा होने तक भूनें, गहरा भूरा न करें। अब 4 बारीक कटे लहसुन, 1 इंच कद्दूकस अदरक और 2 चीरी हरी मिर्च डालकर 20 से 30 सेकंड खुशबू आने तक भूनें।',
     },
-    image: DAL_TADKA_IMAGES.stepFirstMasala,
+    image: DAL_TADKA_IMAGES.stepGoldenOnions,
     imageAlt: {
-      en: 'First tadka onion-tomato masala with light golden onions, softened red tomatoes, slit green chillies, cumin seeds, and spices glistening inside a stainless steel kadhai',
-      hi: 'स्टील की कड़ाही में पहला प्याज़-टमाटर मसाला तड़का—हल्के सुनहरे प्याज़, नरम लाल टमाटर, हरी मिर्च, जीरा और मसाले',
+      en: 'Finely chopped onions sautéed to a light golden colour with toasted cumin seeds, minced garlic, grated ginger, and slit green chillies in a stainless steel kadhai',
+      hi: 'स्टील की कड़ाही में जीरा, बारीक कटे लहसुन, कद्दूकस अदरक और हरी मिर्च के साथ हल्के सुनहरे भुने प्याज़',
     },
   },
   {
-    stepNumber: 3,
+    stepNumber: 5,
+    stage: {
+      en: 'Onion-Tomato Masala',
+      hi: 'प्याज़-टमाटर मसाला',
+    },
     title: {
-      en: 'Combine the Dal, Adjust Consistency, and Simmer',
-      hi: 'दाल मिलाएं, गाढ़ापन संतुलित करें और धीमी आंच पर उबालें',
+      en: 'Cook the Tomatoes and Ground Spices',
+      hi: 'टमाटर और सूखे मसाले पकाएं',
     },
     duration: {
-      en: '4 to 5 mins',
-      hi: '4 से 5 मिनट',
+      en: '4 mins',
+      hi: '4 मिनट',
+    },
+    heatLevel: {
+      en: 'Medium, then low heat',
+      hi: 'मध्यम, फिर धीमी आंच',
+    },
+    instruction: {
+      en: 'Add 2 medium finely chopped tomatoes and ¼ tsp salt to the kadhai. Cook on medium heat for 3 to 4 minutes, mashing gently until soft and glossy. Lower the flame to minimum and stir in ¼ tsp turmeric, 1 tsp coriander powder, and ½ tsp Kashmiri red chilli powder for 30 seconds so the spices bloom without burning.',
+      hi: 'कड़ाही में 2 मध्यम बारीक कटे टमाटर और ¼ छोटा चम्मच नमक डालें। मध्यम आंच पर 3 से 4 मिनट तक हल्का मैश करते हुए नरम और चमकदार होने तक पकाएं। अब आंच बिल्कुल धीमी कर दें और ¼ छोटा चम्मच हल्दी, 1 छोटा चम्मच धनिया पाउडर व ½ छोटा चम्मच कश्मीरी लाल मिर्च पाउडर डालकर 30 सेकंड भून लें।',
+    },
+    image: DAL_TADKA_IMAGES.stepFirstMasala,
+    imageAlt: {
+      en: 'First tadka onion-tomato masala with softened red tomatoes, golden onions, slit green chillies, and bloomed Indian spices glistening inside a stainless steel kadhai',
+      hi: 'स्टील की कड़ाही में नरम पके लाल टमाटर, सुनहरे प्याज़, हरी मिर्च और भुने हुए मसालों का पहला तड़का मसाला',
+    },
+  },
+  {
+    stepNumber: 6,
+    stage: {
+      en: 'Simmering the Dal',
+      hi: 'दाल उबालना',
+    },
+    title: {
+      en: 'Combine the Dal, Adjust Consistency, and Simmer',
+      hi: 'दाल मिलाएं, गाढ़ापन संतुलित करें और उबालें',
+    },
+    duration: {
+      en: '5 mins',
+      hi: '5 मिनट',
     },
     heatLevel: {
       en: 'Medium-low heat',
       hi: 'मध्यम-धीमी आंच',
     },
     instruction: {
-      en: 'Pour the lightly mashed yellow toor dal into the kadhai over the cooked onion-tomato masala. Swirl ½ cup (120 ml) warm water inside the empty pressure cooker to lift any remaining dal and pour it into the kadhai, adjusting until the dal has a smooth, velvety pouring consistency that coats the back of a spoon. Stir well and simmer gently uncovered on medium-low heat for 4 to 5 minutes, stirring once or twice so the bottom never catches. Stir in ¼ tsp garam masala, 1 tsp lightly crushed kasuri methi if using, and 2 tbsp finely chopped fresh coriander leaves. Taste the dal and adjust salt if needed, then switch off the stove and ladle the steaming hot dal into your serving bowl or handi.',
-      hi: 'हल्की मैश की हुई पीली तूर दाल को कड़ाही में भुने हुए प्याज़-टमाटर मसाले के साथ डाल दें। खाली प्रेशर कुकर में ½ कप (120 मि.ली.) गुनगुना पानी घुमाकर कड़ाही में डाल दें ताकि दाल की गाढ़ापन बिल्कुल क्रीमी और स्मूद हो जाए। अच्छी तरह मिलाकर मध्यम-धीमी आंच पर 4 से 5 मिनट तक धीरे-धीरे उबलने दें और बीच-बीच में एक-दो बार चला दें ताकि तले में न लगे। अब इसमें ¼ छोटा चम्मच गरम मसाला, वैकल्पिक 1 छोटा चम्मच हल्की मसली कसूरी मेथी और 2 बड़े चम्मच बारीक कटा हरा धनिया मिलाएं। नमक चखकर ज़रूरत हो तो संतुलित करें, फिर गैस बंद कर दें और गरमागरम दाल को सर्विंग बाउल या हांडी में निकाल लें।',
+      en: 'Pour the mashed dal and ½ cup (120 ml) warm water into the masala until smooth and velvety. Simmer uncovered on medium-low heat for 4 to 5 minutes, stirring occasionally. Stir in ¼ tsp garam masala, 1 tsp crushed kasuri methi (optional), and 2 tbsp chopped coriander, check salt, and transfer to a serving bowl.',
+      hi: 'हल्की मैश की हुई दाल और कुकर में घुमाया हुआ ½ कप (120 मि.ली.) गुनगुना पानी मसाले में मिलाएं ताकि गाढ़ापन क्रीमी और स्मूद हो जाए। मध्यम-धीमी आंच पर 4 से 5 मिनट बीच-बीच में चलाते हुए उबालें। अब ¼ छोटा चम्मच गरम मसाला, 1 छोटा चम्मच मसली कसूरी मेथी (वैकल्पिक) और 2 बड़े चम्मच हरा धनिया मिलाकर नमक चखें और दाल को सर्विंग बाउल में निकाल लें।',
     },
     image: DAL_TADKA_IMAGES.stepSimmering,
     imageAlt: {
@@ -586,22 +687,54 @@ export const DAL_TADKA_STEPS: DalTadkaStep[] = [
     },
   },
   {
-    stepNumber: 4,
+    stepNumber: 7,
+    stage: {
+      en: 'Second Desi Ghee Tadka',
+      hi: 'दूसरा देसी घी तड़का',
+    },
     title: {
-      en: 'Finish with the Second Desi Ghee Tadka and Rest Covered',
-      hi: 'शुद्ध देसी घी का दूसरा स्मोकी तड़का लगाएं और 2 मिनट ढककर रखें',
+      en: 'Prepare the Final Desi Ghee Smoky Tadka',
+      hi: 'शुद्ध देसी घी का दूसरा स्मोकी तड़का तैयार करें',
     },
     duration: {
-      en: '3 mins (1 min tempering + 2 mins resting)',
-      hi: '3 मिनट (1 मिनट तड़का + 2 मिनट ढककर रखना)',
+      en: '1 min',
+      hi: '1 मिनट',
     },
     heatLevel: {
-      en: 'Medium-low heat, then heat OFF for chilli powder',
-      hi: 'मध्यम-धीमी आंच, फिर मिर्च पाउडर के लिए गैस बंद',
+      en: 'Medium-low, then heat OFF',
+      hi: 'मध्यम-धीमी, फिर गैस बंद',
     },
     instruction: {
-      en: 'Right before serving, heat 2 tbsp pure desi ghee in a small tadka pan over medium-low heat until hot and shimmering. Add ½ tsp cumin seeds and 2 whole dried red chillies and let them crackle for 5 seconds. Drop in the 4 thinly sliced garlic cloves and swirl the pan for just 20 to 30 seconds until the garlic edges turn light golden and fragrant—stay right by the stove so it does not darken or burn. Add ¼ tsp hing, immediately turn off the heat, wait 5 seconds for the sharpest sizzle to calm down, and stir in ¾ tsp Kashmiri red chilli powder so the tadka turns a vibrant bright red. Immediately spoon the sizzling smoky tadka over the hot yellow dal. Do not boil the dal after adding this final tadka; instead, cover the serving bowl with a lid for 2 minutes to lock in the dhaba-style aroma. Uncover, top with the remaining 1 tbsp fresh coriander, and serve hot with steamed jeera rice, extra ghee, sliced onions, and lemon wedges.',
-      hi: 'परोसने से ठीक पहले एक छोटे तड़का पैन में मध्यम-धीमी आंच पर 2 बड़े चम्मच शुद्ध देसी घी गरम करें। घी अच्छी तरह गरम होते ही ½ छोटा चम्मच जीरा और 2 साबुत सूखी लाल मिर्च डालें और 5 सेकंड चटकने दें। अब 4 पतले स्लाइस किए हुए लहसुन डालें और पैन को हल्का घुमाते हुए सिर्फ 20 से 30 सेकंड हल्का सुनहरा व खुशबूदार होने तक भूनें—लहसुन को जलने बिल्कुल न दें। अब ¼ छोटा चम्मच हींग डालें, तुरंत गैस बंद कर दें, 5 सेकंड रुकें और फिर ¾ छोटा चम्मच कश्मीरी लाल मिर्च पाउडर मिलाकर चलाएं ताकि तड़का चमकीला लाल बना रहे। इस गरमागरम स्मोकी तड़के को तुरंत पीली दाल के ऊपर फैला दें। अंतिम तड़का डालने के बाद दाल को बिल्कुल न उबालें; सीधे 2 मिनट के लिए ढक्कन से ढक दें ताकि ढाबा-स्टाइल खुशबू दाल के अंदर समा जाए। ढक्कन हटाकर बचा हुआ 1 बड़ा चम्मच हरा धनिया छिड़कें और गरमागरम जीरा राइस, थोड़े घी, कटे प्याज़ और नींबू के साथ परोसें।',
+      en: 'Heat 2 tbsp pure desi ghee in a tadka pan over medium-low heat and crackle ½ tsp cumin seeds and 2 whole dried red chillies. Swirl in 4 thinly sliced garlic cloves for 20 to 30 seconds until light golden. Add ¼ tsp hing, switch off the heat, and stir in ¾ tsp Kashmiri red chilli powder so the tadka stays bright red.',
+      hi: 'परोसने से ठीक पहले छोटे तड़का पैन में मध्यम-धीमी आंच पर 2 बड़े चम्मच शुद्ध देसी घी गरम करके ½ छोटा चम्मच जीरा और 2 साबुत सूखी लाल मिर्च चटकाएं। अब 4 पतले स्लाइस लहसुन डालकर सिर्फ 20 से 30 सेकंड हल्का सुनहरा होने तक घुमाएं। ¼ छोटा चम्मच हींग डालें, तुरंत गैस बंद करें और ¾ छोटा चम्मच कश्मीरी लाल मिर्च पाउडर मिलाएं ताकि तड़का चमकीला लाल रहे।',
+    },
+    image: DAL_TADKA_IMAGES.stepGheeTempering,
+    imageAlt: {
+      en: 'Sizzling bright red desi ghee tadka inside a small black iron tadka pan with toasted cumin seeds, light golden garlic slices, whole dried red chillies, and Kashmiri red chilli',
+      hi: 'छोटे लोहे के तड़का पैन में चमकीला लाल शुद्ध देसी घी तड़का—भुना जीरा, हल्के सुनहरे लहसुन स्लाइस, साबुत सूखी लाल मिर्च और कश्मीरी मिर्च',
+    },
+  },
+  {
+    stepNumber: 8,
+    stage: {
+      en: 'Garnish & Serve',
+      hi: 'गार्निश और परोसना',
+    },
+    title: {
+      en: 'Pour Over the Dal, Rest Covered, and Serve Hot',
+      hi: 'दाल पर तड़का डालें, 2 मिनट ढकें और गरमागरम परोसें',
+    },
+    duration: {
+      en: '2 mins resting',
+      hi: '2 मिनट ढककर रखना',
+    },
+    heatLevel: {
+      en: 'Do not boil',
+      hi: 'उबालें नहीं',
+    },
+    instruction: {
+      en: 'Spoon the sizzling smoky ghee tadka immediately over the hot yellow dal—do not boil the dal after adding it. Cover the serving bowl with a lid for 2 minutes to trap the authentic dhaba-style aroma. Uncover, garnish with the remaining 1 tbsp fresh coriander, and serve hot with jeera rice, extra ghee, and sliced onions.',
+      hi: 'गरमागरम स्मोकी घी तड़के को तुरंत पीली दाल के ऊपर फैला दें—अंतिम तड़का डालने के बाद दाल को बिल्कुल न उबालें। असली ढाबा-स्टाइल खुशबू अंदर लॉक करने के लिए बाउल को 2 मिनट ढककर रख दें। ढक्कन हटाएं, बचा हुआ 1 बड़ा चम्मच हरा धनिया छिड़कें और गरमागरम जीरा राइस, थोड़े घी व कटे प्याज़ के साथ परोसें।',
     },
     image: DAL_TADKA_IMAGES.stepSecondTadka,
     imageAlt: {
@@ -834,8 +967,8 @@ export const DAL_TADKA_FAQS: DalTadkaFaqItem[] = [
       hi: 'क्या मैं दाल तड़का में कसूरी मेथी डाल सकता/सकती हूँ और इसे डालने का सही समय क्या है?',
     },
     answer: {
-      en: 'Yes, 1 tsp of kasuri methi (dried fenugreek leaves) adds a lovely subtle restaurant aroma to yellow dal tadka. The best time to add it is near the end of Step 3—lightly crush the dry leaves between your palms and stir them into the simmering dal along with garam masala and coriander, just 1 minute before turning off the stove and pouring the second desi ghee tadka. Avoid frying kasuri methi for too long in hot oil or it can turn bitter.',
-      hi: 'हाँ, 1 छोटा चम्मच कसूरी मेथी पीली दाल तड़का में बहुत बढ़िया रेस्टोरेंट जैसी खुशबू जोड़ती है। इसे डालने का सबसे सही समय स्टेप 3 के अंत में होता है—सूखी पत्तियों को हथेलियों के बीच हल्का मसलकर गरम मसाला और हरे धनिये के साथ उबलती दाल में गैस बंद करने से ठीक 1 मिनट पहले मिलाएं, फिर ऊपर से दूसरा देसी घी तड़का डालें। इसे ज़्यादा गरम तेल में देर तक न भूनें वरना कड़वाहट आ सकती है।',
+      en: 'Yes, 1 tsp of kasuri methi (dried fenugreek leaves) adds a lovely subtle restaurant aroma to yellow dal tadka. The best time to add it is near the end of Step 6—lightly crush the dry leaves between your palms and stir them into the simmering dal along with garam masala and coriander, just 1 minute before turning off the stove and pouring the second desi ghee tadka. Avoid frying kasuri methi for too long in hot oil or it can turn bitter.',
+      hi: 'हाँ, 1 छोटा चम्मच कसूरी मेथी पीली दाल तड़का में बहुत बढ़िया रेस्टोरेंट जैसी खुशबू जोड़ती है। इसे डालने का सबसे सही समय स्टेप 6 के अंत में होता है—सूखी पत्तियों को हथेलियों के बीच हल्का मसलकर गरम मसाला और हरे धनिये के साथ उबलती दाल में गैस बंद करने से ठीक 1 मिनट पहले मिलाएं, फिर ऊपर से दूसरा देसी घी तड़का डालें। इसे ज़्यादा गरम तेल में देर तक न भूनें वरना कड़वाहट आ सकती है।',
     },
   },
 ];

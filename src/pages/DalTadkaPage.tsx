@@ -692,64 +692,86 @@ export const DalTadkaPage: React.FC = () => {
           </div>
         </section>
 
-        {/* Step-by-Step Instructions — Every Step With Matching 4:3 Photograph */}
+        {/* Step-by-Step Instructions — 8 Clear Single-Action Steps With Unique 4:3 Photographs */}
         <section
           id="step-by-step-recipe"
           aria-labelledby="dal-tadka-steps-heading"
           className="scroll-mt-24 space-y-6"
         >
-          <div className="space-y-1">
-            <h2
-              id="dal-tadka-steps-heading"
-              className="text-2xl sm:text-3xl font-extrabold text-[#1f1235] dark:text-white"
-            >
-              {isHi ? 'स्टेप-बाय-स्टेप रेसिपी' : 'Step-by-Step Recipe'}
-            </h2>
-            <p className="text-sm text-gray-600 dark:text-gray-400">
+          <div className="flex flex-wrap items-end justify-between gap-3">
+            <div className="space-y-1">
+              <h2
+                id="dal-tadka-steps-heading"
+                className="text-2xl sm:text-3xl font-extrabold text-[#1f1235] dark:text-white"
+              >
+                {isHi ? 'स्टेप-बाय-स्टेप रेसिपी' : 'Step-by-Step Recipe'}
+              </h2>
+              <p className="text-sm text-gray-600 dark:text-gray-400">
+                {isHi
+                  ? 'मुलायम क्रीमी तूर दाल और डबल देसी घी तड़के के लिए हर आसान चरण क्रम से फॉलो करें।'
+                  : 'Follow these clear, single-action stages in order for creamy yellow dal finished with a sizzling desi ghee tadka.'}
+              </p>
+            </div>
+            <span className="text-xs font-bold uppercase tracking-wider text-[#64257E] dark:text-[#FF85C2] tabular-nums">
               {isHi
-                ? 'मुलायम क्रीमी तूर दाल और डबल देसी घी तड़के के लिए हर चरण क्रम से फॉलो करें।'
-                : 'Follow each stage in order for soft, creamy yellow toor dal finished with a bright smoky double tadka.'}
-            </p>
+                ? `${DAL_TADKA_STEPS.length} आसान चरण`
+                : `${DAL_TADKA_STEPS.length} Clear Steps`}
+            </span>
           </div>
 
-          <ol className="space-y-6">
+          <ol className="space-y-5">
             {DAL_TADKA_STEPS.map((step) => (
               <li
                 key={step.stepNumber}
-                className="rounded-2xl border border-[#64257E]/15 bg-white dark:bg-[#161024] p-5 sm:p-7 shadow-sm space-y-4"
+                className="rounded-2xl border border-[#64257E]/15 bg-white dark:bg-[#161024] p-5 sm:p-6 shadow-sm space-y-4 print:break-inside-avoid"
               >
-                <div className="flex flex-wrap items-start justify-between gap-3">
-                  <div className="flex items-start gap-3">
-                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#64257E] to-[#EC278F] text-sm font-bold text-white tabular-nums">
-                      {step.stepNumber}
-                    </span>
-                    <div>
-                      <h3 className="text-lg sm:text-xl font-bold text-[#1f1235] dark:text-white">
-                        {isHi ? step.title.hi : step.title.en}
-                      </h3>
-                      <div className="mt-1 flex flex-wrap items-center gap-2 text-xs text-gray-500 dark:text-gray-400">
-                        <span>{isHi ? step.duration.hi : step.duration.en}</span>
-                        <span aria-hidden="true">·</span>
-                        <span>{isHi ? step.heatLevel.hi : step.heatLevel.en}</span>
-                      </div>
+                <div className="flex items-start gap-3.5">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#64257E] to-[#EC278F] text-sm font-extrabold text-white shadow-sm tabular-nums">
+                    {String(step.stepNumber).padStart(2, '0')}
+                  </span>
+                  <div className="min-w-0 flex-1 space-y-1">
+                    <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs font-semibold text-[#64257E] dark:text-[#FF85C2]">
+                      <span>
+                        {isHi ? `स्टेप ${step.stepNumber}` : `Step ${step.stepNumber}`}
+                      </span>
+                      <span aria-hidden="true" className="text-gray-300 dark:text-white/25">
+                        ·
+                      </span>
+                      <span>{isHi ? step.stage.hi : step.stage.en}</span>
+                      <span aria-hidden="true" className="text-gray-300 dark:text-white/25">
+                        ·
+                      </span>
+                      <span className="font-medium text-gray-500 dark:text-gray-400">
+                        {isHi ? step.duration.hi : step.duration.en}
+                      </span>
+                      <span aria-hidden="true" className="text-gray-300 dark:text-white/25">
+                        ·
+                      </span>
+                      <span className="font-medium text-gray-500 dark:text-gray-400">
+                        {isHi ? step.heatLevel.hi : step.heatLevel.en}
+                      </span>
                     </div>
+                    <h3 className="text-lg sm:text-xl font-bold text-[#1f1235] dark:text-white leading-snug">
+                      {isHi ? step.title.hi : step.title.en}
+                    </h3>
                   </div>
                 </div>
+
+                <p className="max-w-prose text-base text-gray-700 dark:text-gray-300 leading-relaxed">
+                  {isHi ? step.instruction.hi : step.instruction.en}
+                </p>
 
                 <figure className="overflow-hidden rounded-xl border border-gray-100 dark:border-white/10 bg-[#FAF7FC] dark:bg-[#1e1431]">
                   <div className="aspect-[4/3] w-full overflow-hidden">
                     <img
                       src={step.image}
                       alt={isHi ? step.imageAlt.hi : step.imageAlt.en}
+                      loading="lazy"
                       referrerPolicy="no-referrer"
                       className="h-full w-full object-cover"
                     />
                   </div>
                 </figure>
-
-                <p className="text-base text-gray-700 dark:text-gray-300 leading-relaxed">
-                  {isHi ? step.instruction.hi : step.instruction.en}
-                </p>
               </li>
             ))}
           </ol>
